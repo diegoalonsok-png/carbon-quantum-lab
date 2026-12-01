@@ -1,0 +1,6 @@
+git pull
+mkdir -p ai/chip
+cp chip_config.json chip_dataset.csv chip_pytorch.py ai/chip/
+git add ai/chip/
+git commit -m "Agrega chip hibrido diamante-tricapa"
+git push
