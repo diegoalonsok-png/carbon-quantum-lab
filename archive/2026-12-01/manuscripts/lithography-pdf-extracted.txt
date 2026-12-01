@@ -1,0 +1,124 @@
+TRANSCRIPCIÓN AUTOMÁTICA DEL ORIGINAL. No es el archivo binario; sin corrección científica. Fuente: Viabilidad-Litografia-Limitantes-Chip-Hibrido.pdf
+
+<PARSED TEXT FOR PAGE: 1 / 2>
+     Viabilidad, litografia y limitantes de fabricacion
+                Chip cuantico hibrido diamante NV + tricapa grafeno ABC, 3 placas
+               Documento tecnico de fabricacion - Diego A. Kurilo - Diciembre 2026
+
+
+Resumen ejecutivo
+El chip es viable como prototipo en sala limpia. No es viable como serie industrial. El proceso de
+litografia existe y usa herramientas estandar, pero el rendimiento total es 10 a 12 por ciento por lote,
+dominado por 6 limitantes. Si se controlan esos 6 limitantes, el chip funciona con T2 de 150 a 180 us,
+gap de 80 a 100 meV y fuga menor a 1 pA. Si se falla en uno solo, el chip no sirve.
+
+1. Viabilidad - veredicto
+Viable: 1 chip demostrador, sensor cuantico, memoria tunable. No viable: 1000 chips iguales,
+computador universal. TRL 3 a 4 como hibrido completo, TRL 5 a 6 como sensor.
+
+             Dimension                      Veredicto                   Porque
+
+             Fisica                         Viable                      NV + gap ABC demostrado por separado
+
+             Litografia                     Viable                      E-beam + transferencia 2D estandar
+
+             Materiales                     Viable con riesgo           Diamante y grafeno disponibles, ABC escaso
+
+             Rendimiento                    Limitado                    10-12% por lote
+
+             Escala                         No viable aun               Exfoliacion no escala a oblea
+
+             Costo prototipo                Viable                      5.000-10.000 USD por lote de 10
+                                                 Tabla 1. Veredicto por dimension.
+
+
+2. Litografia - 7 mascaras
+El proceso usa litografia por haz de electrones (EBL), no fotolitografia UV, porque el canal es de 10 x
+5 um y la alineacion debe ser de 50 nm. Resina PMMA 950K, dosis 600 uC/cm2 a 30 kV, revelado
+MIBK:IPA 1:3, 60 s.
+
+          Mascara         Nombre                     Receta                      Geometria              Funcion
+
+          M0              Marcas alineacion          Ti/Au 5/45 nm               Cruces 20 um en 4 esquinas
+                                                                                                       Alineacion de todas las demas
+
+          M1              Ventana NV                 PMMA + implantacion         Aperturas 100 nm, matrizDefine
+                                                                                                          5x5 donde va cada NV
+
+          M2              Mesa tricapa               Plasma O2 50 W, 30 s        Mesa 12 x 7 um         Recorta tricapa ABC
+
+          M3              Contactos fuente/drenajeTi/Au 5/45 nm, lift-off        Pads 50 x 50 um        Resistencia < 200 ohm um
+
+          M4              Compuerta inferior -       Grafeno + Ti/Au             Placa 15 x 10 um       Campo negativo
+
+          M5              Compuerta superior +       Grafeno + Ti/Au             Placa 15 x 10 um       Campo positivo
+
+          M6              Linea microondas           Au 100 nm, CPW 50 ohm       Linea 20 um ancho      Control espin 2,87 GHz
+
+                                         Tabla 2. Mascaras M0 a M6, en orden de proceso.
+
+Flujo paso a paso
+ • Paso 0: Limpieza diamante, piranha + plasma O2 suave, rugosidad menor a 0,5 nm.
+ • Paso 1: M0, marcas, evaporacion, lift-off en acetona 60 C.
+ • Paso 2: M1, implantacion N+ 5 keV, dosis 1e11 cm-2, recocido 800 C 2 h en vacio para formar
+   NV a 10 nm.
+ • Paso 3: Transferencia hBN inferior 10 nm con stamp PDMS/PC, sin burbujas, inspeccion optica.
+<PARSED TEXT FOR PAGE: 2 / 2>
+ • Paso 4: Transferencia tricapa ABC, verificacion Raman obligatoria. Si es ABA, descartar y
+   repetir, no seguir.
+ • Paso 5: M2, mesa con plasma O2, 50 W, 30 s, no sobre-grabar hBN.
+ • Paso 6: M3 a M5, contactos y compuertas, lift-off, control de resistencia.
+ • Paso 7: M6, linea microondas, wire bonding, encapsulado hBN superior.
+ • Paso 8: Test: fuga menor a 1 pA, T2 mayor a 100 us, fluorescencia NV a 637 nm, curva Isd vs
+   Vg.
+
+3. Los 6 limitantes que deciden si sale
+             Limitante                Que pasa si falla                       Como se controla
+
+             1. Apilado ABC           Solo 30-40% de dominios son ABC. El
+                                                                       Raman
+                                                                          resto es
+                                                                                antes
+                                                                                   ABAdey litografiar,
+                                                                                           no abre gap.no calentar > 300 C despues, descartar
+
+             2. Contaminacion interfaz Resto de resina o polimero baja T2 deLimpieza
+                                                                              180 a < solvente
+                                                                                      50 us. + recocido suave, encapsulado inmediato, sin ex
+
+             3. Alineacion            Error > 100 nm desbalancea campo EMarcas
+                                                                         y placaM0
+                                                                                 media
+                                                                                   en 4no
+                                                                                        esquinas,
+                                                                                          queda neutra.
+                                                                                                  alineacion EBL 50 nm, verificar en SEM.
+
+             4. Posicion NV           NV a mas de 15 nm o descentrado noImplantacion
+                                                                         siente campo5 keV
+                                                                                       de compuerta.
+                                                                                           controlada, matriz con marcas, test confocal.
+
+             5. Presupuesto termico   Recocido > 300 C convierte ABC a ABA
+                                                                        Todo
+                                                                           y degrada
+                                                                             despuesgrafeno.
+                                                                                     de transferencia ABC por debajo de 300 C.
+
+             6. Fuga y breakdown      hBN de 10 nm rompe a 0,8 V/nm. Si hay
+                                                                        hBNpinhole,
+                                                                            sin pinholes,
+                                                                                    fuga >inspeccion,
+                                                                                            1 pA y T2 colapsa.
+                                                                                                      clip de voltaje a +-5 V, test de fuga po
+                                              Tabla 3. Limitantes criticos.
+
+
+4. Checklist de control de calidad para sala limpia
+ • Raman ABC: pico 2D y modo de baja frecuencia confirma ABC, si no, repetir transferencia.
+ • AFM: rugosidad menor a 0,5 nm, burbujas cero en zona activa.
+ • SEM: alineacion menor a 50 nm, sin residuos de resina.
+ • Electrico: fuga menor a 1 pA a +-3 V, resistencia contacto menor a 200 ohm um.
+ • Optico: fluorescencia NV a 637 nm, T2 mayor a 100 us, Isd vs Vg con historesis menor a 5%.
+Conclusion: si pasas los 6 controles, el chip es viable. Si fallas en ABC o en limpieza, no lo sigas,
+volve a transferir. Ahi se pierde el 90% del tiempo y del dinero si se sigue igual.
