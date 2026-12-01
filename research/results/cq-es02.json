@@ -1,0 +1,73 @@
+{
+  "experiment": "CQ-ES02",
+  "date": "2026-12-01",
+  "torch": "2.10.0+cpu",
+  "target_v_nm": 0.15,
+  "tolerance": 0.05,
+  "scenarios": 45,
+  "validated_designs": 5,
+  "optimizer_agreement_v": 0.00001,
+  "results": [
+    {
+      "nm": [
+        10,
+        10
+      ],
+      "gate_v": [
+        1.4912687395267756,
+        -1.4912687395267756
+      ],
+      "baseline_worst": 0.03007518796992481,
+      "optimized_worst": 0.014950062551646881
+    },
+    {
+      "nm": [
+        10,
+        15
+      ],
+      "gate_v": [
+        1.4912687395584785,
+        -2.2369031093281326
+      ],
+      "baseline_worst": 0.12531328320802004,
+      "optimized_worst": 0.014950062552573251
+    },
+    {
+      "nm": [
+        10,
+        20
+      ],
+      "gate_v": [
+        1.4912687395364954,
+        -2.9825374790534864
+      ],
+      "baseline_worst": 0.17293233082706766,
+      "optimized_worst": 0.014950062552673088
+    },
+    {
+      "nm": [
+        15,
+        20
+      ],
+      "gate_v": [
+        2.2369031092968137,
+        -2.982537479059282
+      ],
+      "baseline_worst": 0.06766917293233082,
+      "optimized_worst": 0.01495006255184067
+    },
+    {
+      "nm": [
+        20,
+        20
+      ],
+      "gate_v": [
+        2.9825374778004496,
+        -2.9825374803254006
+      ],
+      "baseline_worst": 0.015037593984962405,
+      "optimized_worst": 0.014950062678257825
+    }
+  ],
+  "limits": "Ideal field surrogate only; no quantum capacitance, screening, spin, bandgap, diamond or experimental verification. Target field and thickness tolerance are illustrative assumptions, not measured parameters. Numerical agreement is not device validation."
+}
