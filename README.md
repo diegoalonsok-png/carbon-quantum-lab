@@ -1,2 +1,80 @@
-# carbon-quantum-lab
-Computational Research on Diamond–Graphene Hybrid Quantum Devices
+# Carbon Quantum Lab
+### Computational Research on Diamond–Graphene Hybrid Quantum Devices
+
+**Diego A. Kurilo · Buenos Aires, Argentina · Diciembre 2026**
+
+> 🔒 **Expediente privado.** Proyecto independiente. Sin afiliación institucional ni divulgación autorizada. Resultados computacionales, no mediciones de un chip fabricado.
+
+**[Portada académica HTML](site/index.html) · [Bitácora completa de la tarde](research/journal/2026-12-01.md) · [Historial de cambios](../../commits/main/)**
+
+---
+
+## Research programme
+
+Del modelo atómico al dispositivo fabricable a temperatura ambiente. La configuración de tres electrodos es una hipótesis de partida; se comparan alternativas sin imponer un resultado. La meta es un paper riguroso, una invención potencialmente patentable y un expediente constructivo reproducible.
+
+## 01 — Fundamentos y programa de investigación
+
+Diamante NV, grafeno y heteroestructuras; comparación de diseños y criterios de falsación.
+
+- [Revisión bibliográfica](research/literature/2026-12-01.md)
+- [Hoja de ruta de viabilidad](research/literature/feasibility-roadmap-2026-12-01.md)
+
+## 02 — Física computacional y resultados
+
+Ensayos documentados: 45 escenarios electrostáticos, 7 configuraciones electrónicas, 3 condiciones Hartree y 45 casos magnéticos. No son mediciones experimentales.
+
+- [CQ-ES02 · electrostática — código](research/electrostatic.py)
+- [CQ-ES02 · datos](research/results/cq-es02.json)
+- [CQ-TB01 · bandas ABC — código](research/abc_bands.py)
+- [CQ-TB01 · datos](research/results/cq-tb01.json)
+- [CQ-H01 · apantallamiento — código](research/hartree_screening.py)
+- [CQ-H01 · datos](research/results/cq-h01.json)
+- [CQ-NV01 · campo magnético — código](research/nv_strip.js)
+- [CQ-NV01 · datos](research/results/cq-nv01.json)
+
+## 03 — Arquitectura, litografía y fabricación
+
+Revisión dimensional; ningún plano ha sido liberado para fabricación.
+
+- [Plano CQ-006 revisión D](engineering/CQ-006-revD-review.svg)
+- [Auditoría constructiva](engineering/CQ-006-revD-review.md)
+- [Documento de litografía · transcripción](archive/2026-12-01/manuscripts/lithography-pdf-extracted.txt)
+
+## 04 — IA, PyTorch y modelos originales
+
+Copias recuperadas y conservadas; el modelo sintético no valida el chip.
+
+- [Configuración original](archive/2026-12-01/original/Chip-Config.json)
+- [Configuración alternativa A](archive/2026-12-01/original/Chip-Config%20(1).json)
+- [Configuración alternativa B](archive/2026-12-01/original/Chip-Config(1).json)
+- [PyTorch original](archive/2026-12-01/original/Chip-Pytorch.py)
+- [PyTorch copia A](archive/2026-12-01/original/Chip-Pytorch%20(1).py)
+- [PyTorch copia B](archive/2026-12-01/original/Chip-Pytorch(1).py)
+- [Motor recursivo original](archive/2026-12-01/original/Chip-Recursive.py)
+- [Guía de integración](archive/2026-12-01/original/README-GITHUB.md)
+
+## 05 — Manuscritos académicos
+
+Versiones aportadas por el autor, sin correcciones silenciosas. Las transcripciones no sustituyen los originales binarios.
+
+- [Paper completo · PDF transcrito](archive/2026-12-01/manuscripts/paper-pdf-extracted.txt)
+- [Paper v01 · Word transcrito](archive/2026-12-01/manuscripts/paper-v01-docx-extracted.txt)
+- [Paper v02 bilingüe · Word transcrito](archive/2026-12-01/manuscripts/paper-v02-docx-extracted.txt)
+
+## 06 — Archivo de visores
+
+Conservación histórica de interfaces; no evidencia de cómputo continuo.
+
+- [Visor inicial](site/archive/carbon-quantum-lab-preview.html)
+- [V02](site/archive/carbon-quantum-lab-v02.html)
+- [V03](site/archive/carbon-quantum-lab-v03.html)
+- [V04](site/archive/carbon-quantum-lab-v04.html)
+- [V05 · interrogación científica](site/archive/carbon-quantum-lab-v05-inquiry.html)
+
+## 07 — Propiedad intelectual y próximos pasos
+
+Confidencialidad indefinida. No hay solicitud de patente, prototipo físico ni validación experimental. Priorizar búsqueda de anterioridades, simulación independiente, compatibilidad litográfica, controles de ruido y carga NV, y revisión de especialistas.
+
+**[Inventario de pendientes y decisiones](research/journal/2026-12-01.md)**. Se preservan los originales sin afirmar que la recuperación sea completa. Los binarios y datos no recuperados siguen pendientes.
+
