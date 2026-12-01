@@ -9,6 +9,13 @@
 
 ---
 
+
+## Actualización — material recuperado de la tarde
+
+**[Expediente reintegrado y auditoría científica](research/journal/2026-12-01-reintegration.md)** · [Paper final PDF transcrito](archive/2026-12-01/manuscripts/paper-final-pdf-extracted.txt) · [Dataset completo (2.000 filas sintéticas)](ai/chip/chip_dataset.csv) · [Código original y configuración](ai/chip/)
+
+Se conserva el archivo integral binario local; los originales PDF/DOCX e imágenes todavía no están en GitHub. No confundir borradores y métricas sintéticas con resultados experimentales. El motor recursivo original está archivado, no en ejecución autónoma verificada.
+
 ## Research programme
 
 Del modelo atómico al dispositivo fabricable a temperatura ambiente. La configuración de tres electrodos es una hipótesis de partida; se comparan alternativas sin imponer un resultado. La meta es un paper riguroso, una invención potencialmente patentable y un expediente constructivo reproducible.
