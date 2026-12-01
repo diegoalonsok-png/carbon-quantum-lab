@@ -1,0 +1,91 @@
+TRANSCRIPCIÓN AUTOMÁTICA DEL ORIGINAL. No es el archivo binario; sin corrección científica. Fuente: Paper-Chip-Hibrido-Diamante-Tricapa-Grafeno (1).docx
+
+<PARSED TEXT FOR PAGE: 1 / 3>
+       Viabilidad constructiva de un chip
+                cuantico hibrido
+       Diamante con centros NV y tricapa de grafeno ABC en arquitectura de tres placas
+      Pros, contras, empresas que podrian fabricarlo hoy e implicaciones a mediano plazo
+                 Diego A. Kurilo | Buenos Aires, Argentina | Diciembre de 2026
+                         Version de trabajo para evaluacion y discusion.
+
+
+Resumen
+Este trabajo evalua si es construible un chip cuantico hibrido que combina diamante con centros
+nitrogeno-vacante (NV) como portador del qubit, y una tricapa de grafeno apilada ABC como
+capa de control, en una arquitectura de tres placas: una placa positiva, una placa media neutra y
+una placa negativa. La conclusion es que el dispositivo es construible hoy en sala limpia como
+prototipo de sensor y de memoria cuantica, con un rendimiento de lote estimado de 10 a 12 por
+ciento, y que no es todavia construible como computador cuantico universal en serie.
+Palabras clave: diamante, centro NV, grafeno tricapa, ABC, hBN, chip cuantico, litografia, sensor
+cuantico, viabilidad constructiva.
+
+
+1. Introduccion
+El diamante con centros NV ofrece espines que se pueden inicializar con laser verde, manipular
+con microondas a 2,87 GHz y leer por fluorescencia roja, incluso a temperatura ambiente. El
+grafeno ofrece conductividad y tunabilidad por campo. La hipotesis es que la combinacion es
+complementaria: diamante para el qubit, grafeno para el campo y el conexionado.
+
+
+2. Arquitectura propuesta
+Stack: diamante 300 um, hBN 10 nm, grafeno placa - 0,34 nm, hBN 10 nm, tricapa ABC neutra
+1,02 nm, hBN 10 nm, grafeno placa + 0,34 nm, hBN 10 nm, contactos Ti/Au 50 nm. Chip 5 x 5
+mm, canal 10 x 5 um, matriz NV 5 x 5, separacion 2 um. Punto de trabajo +3 V / -3 V / 0 V,
+campo 0,3 V/nm, Eg 88,3 meV, Isd 14,0 nA, T2 168,2 us.
+
+
+3. Viabilidad constructiva
+Proceso en sala limpia ISO 5: litografia e-beam, evaporacion, plasma O2, transferencia 2D y test
+confocal. Rendimiento por etapa: diamante 95%, NV 80%, hBN 70%, ABC 30-40%, litografia 85%,
+<PARSED TEXT FOR PAGE: 2 / 3>
+contactos 90%, test 75%. Total 10-12%. Cuello de botella: dominios ABC. Costo primer lote:
+5.000 a 10.000 USD por lote de 10 chips, mas sustrato 1.500 a 3.000 USD.
+
+
+4. Pros y contras
+Pros: complementariedad fisica, control por campo con 0,5 fJ por conmutacion, materiales
+abundantes sin tierras raras, litografia estandar, operacion hibrida 300 K / criogenia, mejora de
+coherencia por hibridacion. Contras: rendimiento ABC bajo, sensibilidad a contaminacion,
+criogenia por debajo de 1,7 K para superconductividad, exfoliacion no escala, lectura
+multiplexada sin resolver, sin correccion de errores.
+
+
+5. Empresas que podrian fabricarlo hoy
+Diamante: Element Six (De Beers), Quantum Brilliance (foundry Melbourne 2025),
+Qnami/Quantum Design, QZabre, NVision, SBQuantum, ViQium. Grafeno y hBN: Paragraf
+(MOCVD a 8 pulgadas), Grolltex (CVD roll-to-roll hasta 8 pulgadas, 30.000 obleas/año),
+Graphenea, General Graphene. Foundry: imec + ASML + TSMC (ruta 300 mm para 2D en VLSI
+2026, 94% rendimiento), GlobalFoundries (interposers y heterogeneo), CEA-Leti, Fraunhofer
+IZM, Oxford Instruments. Sistemas: Quantum Design, Lockheed Martin. Consorcio viable:
+Element Six + Paragraf/Grolltex + imec/GlobalFoundries + Qnami.
+
+
+6. Implicaciones a mediano plazo, 2027 a 2032
+Mercado magnetometros NV: 120,5 M USD en 2025 a 292,1 M en 2031 y 490,4 M en 2035,
+CAGR 14,7%. Sensores NV: 320 M en 2025 a 1.160 M en 2032, CAGR 20,2%. Aplicaciones:
+biomedicina (MEG sin SQUID), navegacion sin GPS, inspeccion de semiconductores, geofisica,
+electronica criogenica. Riesgos: rendimiento ABC, competencia SQUID/vapor, controles de
+exportacion, sobrepromesa como computador universal. Hoja de ruta: 2027 demostrador, 2028-
+2029 lote 10 chips, 2030-2031 array 10x10 con CMOS, 2032 producto sensor comercial por
+debajo de 5.000 USD por modulo.
+
+
+7. Conclusion
+El chip es construible hoy como prototipo, con pros fisicos reales y contras de fabricacion serios.
+Su viabilidad comercial a mediano plazo esta en sensores y memoria, no en computo universal.
+Las empresas que podrian fabricarlo son un consorcio, no una sola empresa.
+
+
+Referencias
+   Element Six, De Beers Group. Quantum-grade diamond DNV-B1/B14.
+   Quantum Brilliance. Quantum Diamond Foundry, Melbourne, 2025.
+   Qnami / Quantum Design. ProteusQ, adquisicion 2026.
+<PARSED TEXT FOR PAGE: 3 / 3>
+   Paragraf Ltd. MOCVD graphene at wafer scale, 2026.
+   Grolltex. CVD graphene and hBN up to 8 inches.
+   imec, ASML, TSMC. 300 mm 2D integration, VLSI 2026.
+   IDTechEx. Quantum Technology Market 2024-2034.
+   Global Market Insights. NV-Diamond Magnetometer Market 2025-2035.
+   Global Reports. Diamond NV-Center Quantum Sensors Market 2025-2032.
+   National Science Review 2025. Coherencia mejorada por hibridacion grafeno-diamante.
+   Trabajos sobre gap tunable en tricapa ABC.
