@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "updated_at": "2026-12-01",
+  "execution_status": "historical_only",
+  "entries": [
+    {
+      "id": "CQ-ES02",
+      "date": "2026-12-01",
+      "title_en": "Electrostatic optimisation",
+      "title_es": "Optimización electrostática",
+      "summary_en": "45 scenarios; five geometries. Ideal fields only.",
+      "summary_es": "45 escenarios; cinco geometrías. Campos ideales solamente.",
+      "source": "research/results/cq-es02.json"
+    },
+    {
+      "id": "CQ-TB01",
+      "date": "2026-12-01",
+      "title_en": "ABC electronic bands",
+      "title_es": "Bandas electrónicas ABC",
+      "summary_en": "Seven conditions; maximum calculated gap 162.8 meV at imposed 0.2 eV asymmetry. V3 only.",
+      "summary_es": "Siete condiciones; brecha calculada 162,8 meV para asimetría impuesta de 0,2 eV. Solo V3.",
+      "source": "research/results/cq-tb01.json"
+    },
+    {
+      "id": "CQ-H01",
+      "date": "2026-12-01",
+      "title_en": "Hartree screening",
+      "title_es": "Apantallamiento Hartree",
+      "summary_en": "Three conditions at 298 K; nominal screened gap 89.6 meV at 0.2 eV external asymmetry. V3 only.",
+      "summary_es": "Tres condiciones a 298 K; brecha nominal apantallada 89,6 meV a 0,2 eV de asimetría externa. Solo V3.",
+      "source": "research/results/cq-h01.json"
+    },
+    {
+      "id": "CQ-NV01",
+      "date": "2026-12-01",
+      "title_en": "Ideal NV magnetic field",
+      "title_es": "Campo magnético ideal NV",
+      "summary_en": "45 cases; numerical comparison with analytic strip model. No measured coherence.",
+      "summary_es": "45 casos; comparación numérica con modelo analítico de tira. Sin coherencia medida.",
+      "source": "research/results/cq-nv01.json"
+    }
+  ]
+}
