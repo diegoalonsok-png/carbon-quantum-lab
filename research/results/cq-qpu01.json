@@ -1,0 +1,96 @@
+{
+  "id": "CQ-QPU01",
+  "torch": "2.10.0+cpu",
+  "ghz": [
+    {
+      "qubits": 2,
+      "phase_flip_probability": 0,
+      "fidelity": 0.9999999999999997
+    },
+    {
+      "qubits": 2,
+      "phase_flip_probability": 0.01,
+      "fidelity": 0.9801999999999995
+    },
+    {
+      "qubits": 2,
+      "phase_flip_probability": 0.05,
+      "fidelity": 0.9049999999999996
+    },
+    {
+      "qubits": 2,
+      "phase_flip_probability": 0.1,
+      "fidelity": 0.8199999999999997
+    },
+    {
+      "qubits": 4,
+      "phase_flip_probability": 0,
+      "fidelity": 0.9999999999999997
+    },
+    {
+      "qubits": 4,
+      "phase_flip_probability": 0.01,
+      "fidelity": 0.9611840799999996
+    },
+    {
+      "qubits": 4,
+      "phase_flip_probability": 0.05,
+      "fidelity": 0.8280499999999996
+    },
+    {
+      "qubits": 4,
+      "phase_flip_probability": 0.1,
+      "fidelity": 0.7047999999999999
+    },
+    {
+      "qubits": 8,
+      "phase_flip_probability": 0,
+      "fidelity": 0.9999999999999997
+    },
+    {
+      "qubits": 8,
+      "phase_flip_probability": 0.01,
+      "fidelity": 0.9253815112908924
+    },
+    {
+      "qubits": 8,
+      "phase_flip_probability": 0.05,
+      "fidelity": 0.7152336049999997
+    },
+    {
+      "qubits": 8,
+      "phase_flip_probability": 0.1,
+      "fidelity": 0.5838860799999998
+    }
+  ],
+  "grover": [
+    {
+      "qubits": 2,
+      "iterations": 1,
+      "marked": 3,
+      "success": 1
+    },
+    {
+      "qubits": 4,
+      "iterations": 3,
+      "marked": 15,
+      "success": 0.9613189697265625
+    },
+    {
+      "qubits": 8,
+      "iterations": 12,
+      "marked": 255,
+      "success": 0.9999470421032738
+    }
+  ],
+  "ising": {
+    "assumed_J_Hz": 10000,
+    "cz_time_us": 50,
+    "max_matrix_error": 3.1401849173675503e-16
+  },
+  "autograd": {
+    "angle_rad": 3.1415925864018,
+    "process_overlap": 0.9999999999999989
+  },
+  "limitations": "Classical ideal circuit model; independent phase flips after state preparation, not measured NV noise. Ising J is an illustrative assumption, not measured hyperfine coupling; no leakage, control hardware, gate calibration or physical QPU. Grover uses ideal oracle."
+}
