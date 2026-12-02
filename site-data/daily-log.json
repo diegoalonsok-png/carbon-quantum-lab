@@ -4,9 +4,11 @@
     {
       "date": "2026-12-02",
       "kind": "automated_inventory_check",
-      "results": 16,
+      "results": 18,
       "errata": 10,
       "changed": [
+        "CQ-LOOP01",
+        "CQ-OP01",
         "CQ-DESIGN02",
         "CQ-AI03",
         "CQ-QPU01",
@@ -36,6 +38,20 @@
       ],
       "removed": [],
       "records": [
+        {
+          "kind": "result",
+          "id": "CQ-LOOP01",
+          "source": "research/results/cq-loop01.json",
+          "sha256": "06357d3b05b48db6750df162e45e5622bae17dd2d917801e535ae9dd51f0ee06",
+          "entry_sha256": "5ce858d777b46e24dd0859f16696c2c5319b67f33c1942b182b327f511359b0b"
+        },
+        {
+          "kind": "result",
+          "id": "CQ-OP01",
+          "source": "research/results/cq-op01.json",
+          "sha256": "c083a3f1cad3da8cb516d3d33314d1e3519ccf66dfde2facb28509b6d91e4fa8",
+          "entry_sha256": "b7bbb71b7694eada9f64e9f47aefa4b0ee8f5d6ed0723fa9259cac740a93e9fe"
+        },
         {
           "kind": "result",
           "id": "CQ-DESIGN02",
