@@ -7,6 +7,8 @@ on:
       - 'ai/chip/benchmark_v3.py'
       - 'research/design_robustness.py'
       - 'research/archive_benchmarks.py'
+      - 'research/build_benchmark_index.py'
+      - 'research/spin_coupling_screen.py'
       - 'research/results/cq-multi01.json'
       - 'ai/chip/chip_dataset.csv'
       - '.github/workflows/cql-synthetic-benchmark.yml'
@@ -31,6 +33,7 @@ jobs:
       - run: python ai/chip/benchmark_v2.py --output cq-ai02.json
       - run: python ai/chip/benchmark_v3.py > cq-ai03.json
       - run: python research/design_robustness.py > cq-design02.json
+      - run: python research/spin_coupling_screen.py > cq-spin02.json
       - uses: actions/upload-artifact@v4
         with:
           name: cq-ai02-results
@@ -38,14 +41,16 @@ jobs:
             cq-ai02.json
             cq-ai03.json
             cq-design02.json
+            cq-spin02.json
           retention-days: 30
       - name: Archive validated outputs
         if: github.ref == 'refs/heads/main'
         run: |
-          python research/archive_benchmarks.py --run "$GITHUB_RUN_ID" --sha "$GITHUB_SHA"
+          python research/archive_benchmarks.py --run "$GITHUB_RUN_ID" --sha "$GITHUB_SHA" --attempt "$GITHUB_RUN_ATTEMPT"
+          python research/build_benchmark_index.py
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add research/results/benchmark-history/
+          git add research/results/benchmark-history/ site-data/benchmark-history.json
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Archive synthetic benchmark run $GITHUB_RUN_ID"
           git pull --rebase origin main
