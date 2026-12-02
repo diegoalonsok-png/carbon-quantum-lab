@@ -1,8 +1,17 @@
 {
   "schema": 1,
   "updated_at": "2026-12-02",
-  "execution_status": "completed_autograd_benchmark",
+  "execution_status": "completed_conditional_dephasing_review",
   "entries": [
+    {
+      "id": "CQ-DD01",
+      "date": "2026-12-02",
+      "title_en": "Conditional dynamical decoupling and viability review",
+      "title_es": "Desacoplamiento dinámico condicional y revisión de viabilidad",
+      "summary_en": "20 PyTorch/SciPy pure-dephasing cases; 8-pulse T2 ranges 200–736 µs with assumed Hahn 186 µs. SIL disk covers 21/25 sites geometrically. No calibrated device prediction.",
+      "summary_es": "20 casos de desfasamiento puro PyTorch/SciPy; T2 con 8 pulsos de 200–736 µs con Hahn supuesto de 186 µs. Disco SIL abarca geométricamente 21/25 sitios. Sin predicción calibrada.",
+      "source": "research/results/cq-dd01.json"
+    },
     {
       "id": "CQ-AUTOGRAD01",
       "date": "2026-12-02",
