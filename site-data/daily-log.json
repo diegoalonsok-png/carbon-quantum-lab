@@ -39,16 +39,16 @@
         {
           "kind": "result",
           "id": "CQ-DESIGN02",
-          "source": "research/journal/2026-12-02-ai-design.md",
-          "sha256": "f2f234319e4784c3fbb2cdaa141f4aad8001408b0f658544a9f9c6c37a069da8",
-          "entry_sha256": "bc6465081eb1a576638c8c695263c66a9a3d7976ae4addb388b20b3d3f4551eb"
+          "source": "research/results/benchmark-history/46921072532/cq-design02.json",
+          "sha256": "c5947a701ad6a17a85e97bba6272ed12431648656ebd819beb4f47d061329c8b",
+          "entry_sha256": "35c4a977c62de5a869d9ba9d5263141a90bb9e41b9be55c80fc70d6c995ec80c"
         },
         {
           "kind": "result",
           "id": "CQ-AI03",
-          "source": "research/journal/2026-12-02-ai-design.md",
-          "sha256": "f2f234319e4784c3fbb2cdaa141f4aad8001408b0f658544a9f9c6c37a069da8",
-          "entry_sha256": "6bb7cad5b2e8c1ce4aaf1d1639447d2f50e254512b10358ae08db373d26b1e76"
+          "source": "research/results/benchmark-history/46921072532/cq-ai03.json",
+          "sha256": "243467b43fad39c69ea2f4bd4d274b277c96124a27bb2f014dba6773f0ed6294",
+          "entry_sha256": "880e1d2dfbd81da4b368f746dbe6d7be7b99f7f7bb1d51d3e078a2ba475f2310"
         },
         {
           "kind": "result",
