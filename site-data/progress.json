@@ -4,6 +4,15 @@
   "execution_status": "archived_ai03_design02_metrics_reviewed",
   "entries": [
     {
+      "id": "CQ-DIAMOND04",
+      "date": "2026-12-02",
+      "title_en": "Boron and sealed-environment screening",
+      "title_es": "Boro y condiciones de encapsulado",
+      "summary_en": "324 hypothetical PyTorch cases. At 300 K, dry-sealed conducting-B candidate: worst-case 30.30 nA and 20.35 s to SNR 5; graphitic no-B 35.77 s. Uncalibrated inputs, not an experimental package result.",
+      "summary_es": "324 casos hipotéticos PyTorch. A 300 K, candidato B conductor sellado seco: peor caso 30,30 nA y 20,35 s para SNR 5; grafítico sin B 35,77 s. Entradas no calibradas, sin resultado experimental de encapsulado.",
+      "source": "research/results/cq-diamond04-summary.json"
+    },
+    {
       "id": "CQ-DIAMOND03",
       "date": "2026-12-02",
       "title_en": "All-diamond robust co-design",
