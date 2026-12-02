@@ -5,6 +5,8 @@ on:
     paths:
       - 'ai/chip/benchmark_v2.py'
       - 'ai/chip/benchmark_v3.py'
+      - 'research/design_robustness.py'
+      - 'research/results/cq-multi01.json'
       - 'ai/chip/chip_dataset.csv'
       - '.github/workflows/cql-synthetic-benchmark.yml'
   schedule:
@@ -27,10 +29,12 @@ jobs:
       - run: pip install numpy==2.2.4 pandas==2.2.3 scikit-learn==1.6.1
       - run: python ai/chip/benchmark_v2.py --output cq-ai02.json
       - run: python ai/chip/benchmark_v3.py > cq-ai03.json
+      - run: python research/design_robustness.py > cq-design02.json
       - uses: actions/upload-artifact@v4
         with:
           name: cq-ai02-results
           path: |
             cq-ai02.json
             cq-ai03.json
+            cq-design02.json
           retention-days: 30
