@@ -4,9 +4,10 @@
     {
       "date": "2026-12-02",
       "kind": "automated_inventory_check",
-      "results": 24,
+      "results": 25,
       "errata": 10,
       "changed": [
+        "CQ-C5-IDEAL01",
         "CQ-C4-VIAB01",
         "CQ-C4-REVIEW01",
         "CQ-C4-01",
@@ -44,6 +45,13 @@
       ],
       "removed": [],
       "records": [
+        {
+          "kind": "result",
+          "id": "CQ-C5-IDEAL01",
+          "source": "research/results/cq-c5-ideal01.json",
+          "sha256": "74ec68431b6a32cb117295d31b317daf4f7b99c23c6be39841660205e8621842",
+          "entry_sha256": "b4da703eacbf69f1c96732d0cbbd82b80b2287385d9859e25b86a6338995ce59"
+        },
         {
           "kind": "result",
           "id": "CQ-C4-VIAB01",
