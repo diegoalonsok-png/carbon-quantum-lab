@@ -1,4 +1,6 @@
-# Deposit preparation checklist — CQL
+# Deposit preparation checklist — CQL (historical; superseded)
+
+**Do not prepare a separate v1.2 deposit. See [Zenodo v3 checklist](deposit-v3-checklist.md).**
 2 December 2026. Draft only; Zenodo v1.1 DOI remains unchanged.
 - Obtain original PDF/DOCX and source illustrations; preserve exact bytes and document provenance and rights. Recovered transcriptions are not originals. Do not include provisional patent drafts unless explicitly approved for public release.
 - Include the selected manuscript, code, environment, datasets, GDSII, figures, evidence limits and license inventory. Verify against the external v1.1 record before claiming completeness.
