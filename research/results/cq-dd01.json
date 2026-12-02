@@ -1,0 +1,71 @@
+{
+  "id": "CQ-DD01",
+  "date": "2026-12-02",
+  "torch": "2.10.0+cpu",
+  "scipy": "1.17.0",
+  "execution": "Local PyTorch float64 calculation and SciPy Brent root solve, 20 cases; root residual below 1e-9 for each case.",
+  "pulse_counts": [
+    1,
+    4,
+    8,
+    16,
+    32
+  ],
+  "assumed_hahn_us": 186,
+  "rows": [
+    {
+      "correlation_us": 1,
+      "T2_us": [
+        186,
+        192,
+        199.999985,
+        215.995234,
+        247.863223
+      ]
+    },
+    {
+      "correlation_us": 20,
+      "T2_us": [
+        186,
+        287.349824,
+        403.794295,
+        597.400579,
+        910.139156
+      ]
+    },
+    {
+      "correlation_us": 200,
+      "T2_us": [
+        186,
+        426.265635,
+        671.542046,
+        1061.736347,
+        1681.828075
+      ]
+    },
+    {
+      "correlation_us": 2000,
+      "T2_us": [
+        186,
+        463.435121,
+        735.570542,
+        1167.559552,
+        1853.301347
+      ]
+    }
+  ],
+  "sil_geometry": {
+    "radius_um": 5,
+    "outer_nv_radius_um": 5.656854249492381,
+    "channel_corner_radius_um": 8.48528137423857,
+    "sites_within_projected_disk": 21,
+    "total_sites": 25
+  },
+  "thermal_scale": {
+    "gap_meV": 88.3,
+    "temperature_K": 300,
+    "gap_over_kBT": 3.4155965005004507,
+    "ideal_activation_factor": 0.1812644525444085
+  },
+  "limitations": "Stationary Gaussian exponential covariance; amplitude normalised separately to assumed Hahn 186 us for each correlation time. Instantaneous pi pulses, pure dephasing only, no T1, pulse errors, transverse noise or experimental calibration. CPMG and XY8 phase differences are not resolved in this scalar model. SIL disk containment is geometry only, not optical efficiency. Activation factor is not a conductance prediction."
+}
