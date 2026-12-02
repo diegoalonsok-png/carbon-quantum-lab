@@ -4,9 +4,10 @@
     {
       "date": "2026-12-02",
       "kind": "automated_inventory_check",
-      "results": 12,
-      "errata": 8,
+      "results": 13,
+      "errata": 10,
       "changed": [
+        "CQ-DD01",
         "CQ-AUTOGRAD01",
         "CQ-BOUNDS01",
         "CQ-MULTI01",
@@ -26,10 +27,19 @@
         "E-005",
         "E-006",
         "E-007",
-        "E-008"
+        "E-008",
+        "E-009",
+        "E-010"
       ],
       "removed": [],
       "records": [
+        {
+          "kind": "result",
+          "id": "CQ-DD01",
+          "source": "research/results/cq-dd01.json",
+          "sha256": "5e30f3cd8549852b4e58d8507611eb38b91254341a5eb024b6018c3d173b3856",
+          "entry_sha256": "4bf8266d628c4ec1204c841c9325c98597acfe31f7edd4b800a699fdd851506b"
+        },
         {
           "kind": "result",
           "id": "CQ-AUTOGRAD01",
@@ -169,6 +179,20 @@
           "source": "research/results/cq-autograd01.json",
           "sha256": "217c732977c7513e4ea0029d509ec1b2fffe2f51b5e1f41e19704c6c6d074088",
           "entry_sha256": "11363c7e4a3f88b742db936e80c39c8de55546ddf70b8d21cb566380ea90c16b"
+        },
+        {
+          "kind": "erratum",
+          "id": "E-009",
+          "source": "research/viability-review-2026-12-02.md",
+          "sha256": "6ea34c5de61b429a98693699b2a795e4df85abdddef14de588ff1525cf64361a",
+          "entry_sha256": "25666c9ae70246b3d234c58df233cfd34d149addba39cfb31d4685b2e180c985"
+        },
+        {
+          "kind": "erratum",
+          "id": "E-010",
+          "source": "research/viability-review-2026-12-02.md",
+          "sha256": "6ea34c5de61b429a98693699b2a795e4df85abdddef14de588ff1525cf64361a",
+          "entry_sha256": "2f94571b7e7d2003562ace8e9edfd5f73c8f4ad0fee7da3b3681d96c72e2036a"
         }
       ]
     }
