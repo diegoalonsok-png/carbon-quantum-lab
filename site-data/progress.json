@@ -1,8 +1,17 @@
 {
   "schema": 1,
   "updated_at": "2026-12-02",
-  "execution_status": "completed_optical_thermal_sweep",
+  "execution_status": "completed_geometry_pareto_screening",
   "entries": [
+    {
+      "id": "CQ-GEO02",
+      "date": "2026-12-02",
+      "title_en": "Multiobjective NV array geometry",
+      "title_es": "Geometría multiobjetivo de matrices NV",
+      "summary_en": "PyTorch CPU: 160 centred array candidates; 61 satisfy assumed bounded placement and spacing criteria. For 12 × 12 µm, 25-site candidates at 2 and 2.5 µm pitch remain Pareto-optimal. Geometry only; no fabrication or NV yield validation.",
+      "summary_es": "PyTorch CPU: 160 matrices centradas candidatas; 61 cumplen criterios supuestos de posición y separación. Para 12 × 12 µm, las matrices de 25 sitios a paso 2 y 2,5 µm son óptimas de Pareto. Solo geometría; sin validar fabricación ni rendimiento NV.",
+      "source": "research/results/cq-geo02.json"
+    },
     {
       "id": "CQ-OPTTH01",
       "date": "2026-12-02",
