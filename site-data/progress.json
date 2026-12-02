@@ -4,6 +4,15 @@
   "execution_status": "archived_ai03_design02_metrics_reviewed",
   "entries": [
     {
+      "id": "CQ-C5-IDEAL01",
+      "date": "2026-12-02",
+      "title_en": "C5 capacitive diamond architecture proposal",
+      "title_es": "Propuesta C5 de arquitectura capacitiva de diamante",
+      "summary_en": "Five conceptual variants and 48 ideal arithmetic capacitor scenarios. Reference two plates: 1.0094 fF and 6.342 nA peak displacement current at 100 MHz and 10 mV peak. No PyTorch or experimental validation.",
+      "summary_es": "Cinco variantes conceptuales y 48 escenarios capacitivos ideales por aritmética. Referencia de dos placas: 1,0094 fF y 6,342 nA de desplazamiento de pico a 100 MHz y 10 mV de pico. Sin ejecución PyTorch ni validación experimental.",
+      "source": "research/results/cq-c5-ideal01.json"
+    },
+    {
       "id": "CQ-C4-VIAB01",
       "date": "2026-12-02",
       "title_en": "Conditional viability of C4-C contact and channel",
