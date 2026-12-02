@@ -1,8 +1,17 @@
 {
   "schema": 1,
   "updated_at": "2026-12-02",
-  "execution_status": "completed_numerical_replication",
+  "execution_status": "completed_robust_gate_screening",
   "entries": [
+    {
+      "id": "CQ-ES03",
+      "date": "2026-12-02",
+      "title_en": "Robust gate optimisation",
+      "title_es": "Optimización robusta de compuertas",
+      "summary_en": "PyTorch CPU: 405 tolerance cases across five candidate geometries; worst-case objective reduced by 4.7–7.8%, checked against SciPy linear programming. Ideal fields only; no device validation.",
+      "summary_es": "PyTorch CPU: 405 casos de tolerancia en cinco geometrías candidatas; reducción del peor error de 4,7–7,8 %, contrastada con programación lineal SciPy. Campos ideales solamente; sin validación del dispositivo.",
+      "source": "research/results/cq-es03.json"
+    },
     {
       "id": "CQ-REPRO-01",
       "date": "2026-12-02",
