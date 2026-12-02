@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "days": [
+    {
+      "date": "2026-12-02",
+      "kind": "automated_inventory_check",
+      "results": 11,
+      "errata": 6,
+      "changed": [
+        "CQ-BOUNDS01",
+        "CQ-MULTI01",
+        "CQ-GEO02",
+        "CQ-OPTTH01",
+        "CQ-ES03",
+        "CQ-REPRO-01",
+        "CQ-ES02",
+        "CQ-TB01",
+        "CQ-H01",
+        "CQ-NV01",
+        "CQ-LAYOUT-01",
+        "E-001",
+        "E-002",
+        "E-003",
+        "E-004",
+        "E-005",
+        "E-006"
+      ],
+      "removed": [],
+      "records": [
+        {
+          "kind": "result",
+          "id": "CQ-BOUNDS01",
+          "source": "research/results/cq-bounds01.json",
+          "sha256": "82f0066480ca5884dabe53df6e0ec16926506001f0749576b2fddfe08d16fffd",
+          "entry_sha256": "f4e673920c93f3692d5ba1f863278a22423e032da288a07c0beaf9d05d71c552"
+        },
+        {
+          "kind": "result",
+          "id": "CQ-MULTI01",
+          "source": "research/results/cq-multi01.json",
+          "sha256": "c637d47cbc6628aff73a9787dd2ec41caacde85553dd2069213aa497fe65d40e",
+          "entry_sha256": "315c91e2b45e80007c41d5e08f340ba4be70437a9589b409d845596c91bd6c97"
+        },
+        {
+          "kind": "result",
+          "id": "CQ-GEO02",
+          "source": "research/results/cq-geo02.json",
+          "sha256": "7b2285e1745fd6be62f40c8e4dba8c5a45ce3aa8737639098c4ea6bb1ab5eab5",
+          "entry_sha256": "88d592daf6ceb9f95af7c9597feb9fd7282b78b04c757ba52281c3209e5d36af"
+        },
+        {
+          "kind": "result",
+          "id": "CQ-OPTTH01",
+          "source": "research/results/cq-optth01.json",
+          "sha256": "8f25bfda0a6d2c25777a363a97edb29b546adf22467cc687d1e03f02f2681277",
+          "entry_sha256": "039e036d01c64a2b49e678575e72cee263416c4064d971563c65b8508fa938fc"
+        },
+        {
+          "kind": "result",
+          "id": "CQ-ES03",
+          "source": "research/results/cq-es03.json",
+          "sha256": "c6fb03aac70136ef5cc2d24106ea9e5b5e972f267318a4670608ceed859714f8",
+          "entry_sha256": "495c625468703c126ad313c3c3ae4c7de1f2f376c5022b24b619864c62e069bd"
+        },
+        {
+          "kind": "result",
+          "id": "CQ-REPRO-01",
+          "source": "research/results/cq-repro-01.json",
+          "sha256": "88385de0bff48c1f1861f5abf0cac617d727d477cc0a179b91adb8cc00de0201",
+          "entry_sha256": "1571cf53487d9c24773362c2604259fa5ce6d329d8fe0e0c013bc602196d4a9c"
+        },
+        {
+          "kind": "result",
+          "id": "CQ-ES02",
+          "source": "research/results/cq-es02.json",
+          "sha256": "7218c9df17d343a6e98e97b708ff27da67ba96ec554c7bc28ce8d2bb4256753d",
+          "entry_sha256": "d94708fb6da862734a27b12fde38f098163a86dbf07b8fd90928c9cd54893d0d"
+        },
+        {
+          "kind": "result",
+          "id": "CQ-TB01",
+          "source": "research/results/cq-tb01.json",
+          "sha256": "178492c999fa89bcb20c57bb3909b85f5f2848cbddcc12ae6004e9ac111d20dd",
+          "entry_sha256": "c891fca0eed215fda94d8f779fb0f9bd427beb732575887779b6453af765cb1c"
+        },
+        {
+          "kind": "result",
+          "id": "CQ-H01",
+          "source": "research/results/cq-h01.json",
+          "sha256": "bf5baf47f7f802391edda944d32f084bf5f9cdff3cae66fe6082569b02e3be33",
+          "entry_sha256": "ea9cab27e107708c808625fb4953a17174ceaa4b9500b238aadc82da4f8ce6e3"
+        },
+        {
+          "kind": "result",
+          "id": "CQ-NV01",
+          "source": "research/results/cq-nv01.json",
+          "sha256": "01488c22d0040148eb2e4d3762fbf67078094c7729eab31cb99aa0087677528c",
+          "entry_sha256": "c4fb42e9a7afc14840006ecaf6fa4b0213942c022b9dbe2b1747701b1cee7a4c"
+        },
+        {
+          "kind": "result",
+          "id": "CQ-LAYOUT-01",
+          "source": "research/results/cq-layout-01.json",
+          "sha256": "43f4949a04b6eeb15b0c43ed9470f78dfe723d6fc105a0da3d11b627609537a7",
+          "entry_sha256": "0dd72da315d65c79aabe244702fcd5120e96c603dc6c2e09d698894adb548986"
+        },
+        {
+          "kind": "erratum",
+          "id": "E-001",
+          "source": "research/design-supplement-review-v12.md",
+          "sha256": "8ebe1a553bf7a619cbaecc7cb926dc5a675b9bcbf5fe4d2519813277fdb2ecbd",
+          "entry_sha256": "9692333f67cafb0cd96ab178710a5d31ae41517a7078d85f343458d37f6c3fd4"
+        },
+        {
+          "kind": "erratum",
+          "id": "E-002",
+          "source": "research/results/cq-bounds01.json",
+          "sha256": "82f0066480ca5884dabe53df6e0ec16926506001f0749576b2fddfe08d16fffd",
+          "entry_sha256": "aafab08a7c12c1de9034fcad7ea558e27385ef742dbd035b01c3ed75da419695"
+        },
+        {
+          "kind": "erratum",
+          "id": "E-003",
+          "source": "research/design-supplement-review-v12.md",
+          "sha256": "8ebe1a553bf7a619cbaecc7cb926dc5a675b9bcbf5fe4d2519813277fdb2ecbd",
+          "entry_sha256": "286fab5cc28bbb89ca62ba3f89db080b4a6899d20666a044f9ed9f0e1f837921"
+        },
+        {
+          "kind": "erratum",
+          "id": "E-004",
+          "source": "research/design-supplement-review-v12.md",
+          "sha256": "8ebe1a553bf7a619cbaecc7cb926dc5a675b9bcbf5fe4d2519813277fdb2ecbd",
+          "entry_sha256": "90568968183739cd9b15563bb9f0fc6fb3722b3232a4a44904a1f689af3bd010"
+        },
+        {
+          "kind": "erratum",
+          "id": "E-005",
+          "source": "research/results/cq-repro-01.json",
+          "sha256": "88385de0bff48c1f1861f5abf0cac617d727d477cc0a179b91adb8cc00de0201",
+          "entry_sha256": "e2e83712565af803b60ebd4a1a819808ab84710f0973d50220ed63ee5ed2caf7"
+        },
+        {
+          "kind": "erratum",
+          "id": "E-006",
+          "source": "research/scientific-audit-revB1.md",
+          "sha256": "ab5238a4bd4cee8759582866ca57a5928a2735c8ef18c5f43a4d2428c26a9a1a",
+          "entry_sha256": "7ba61d9d5e2fd00757efbdbc752d5628b6ad9c4f39f0d967fe2d486cc1f6c076"
+        }
+      ]
+    }
+  ]
+}
