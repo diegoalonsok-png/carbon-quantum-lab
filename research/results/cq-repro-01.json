@@ -1,0 +1,73 @@
+{
+  "id": "CQ-REPRO-01",
+  "date": "2026-12-02",
+  "evidence": "Local numerical replication of the same model assumptions; no independent physical validation",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "bands_U_eV": [
+    0,
+    0.025,
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2
+  ],
+  "bands_meV": [
+    0,
+    24.5405636384236,
+    48.0737673525511,
+    70.47897388216253,
+    91.65426394570758,
+    130.0142468275527,
+    162.77609204840343
+  ],
+  "bands_max_abs_delta_meV": 0,
+  "hartree_Uext_eV": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "hartree_columns": [
+    "screened_U_eV",
+    "gap_meV"
+  ],
+  "hartree": [
+    [
+      0.023403953942490577,
+      23.002593878621177
+    ],
+    [
+      0.04723167187865269,
+      45.52158688688114
+    ],
+    [
+      0.09751185966101729,
+      89.60465548757564
+    ]
+  ],
+  "hartree_max_abs_delta_meV": 0,
+  "magnetic_cases": 45,
+  "magnetic_max_relative_error": 7.884818665248134e-15,
+  "dataset_audit": {
+    "blob_sha": "15c67525fbc5b1aea209b84c988f6f33b5517479",
+    "rows": 2000,
+    "temperature_counts": {
+      "1": 309,
+      "77": 323,
+      "300": 365,
+      "0.05": 337,
+      "0.3": 307,
+      "4.2": 359
+    },
+    "superconductor_positive": 0,
+    "joint_rounded_matches_88_3_14_168_2": 0,
+    "individual_rounded_matches": {
+      "gap": 4,
+      "current": 2,
+      "coherence": 4
+    },
+    "limitations": "No joint row at displayed precision; does not exclude historical surrogate inference. No positive superconductivity labels, so classification performance cannot establish superconductivity prediction. Synthetic labels, not measured data."
+  },
+  "doi_status": "Author supplied; external resolution remains unverified."
+}
