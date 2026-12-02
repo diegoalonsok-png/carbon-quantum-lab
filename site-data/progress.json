@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "updated_at": "2026-12-01",
-  "execution_status": "historical_only",
+  "execution_status": "completed_geometric_screening",
   "entries": [
     {
       "id": "CQ-ES02",
@@ -38,6 +38,15 @@
       "summary_en": "45 cases; numerical comparison with analytic strip model. No measured coherence.",
       "summary_es": "45 casos; comparación numérica con modelo analítico de tira. Sin coherencia medida.",
       "source": "research/results/cq-nv01.json"
+    },
+    {
+      "id": "CQ-LAYOUT-01",
+      "date": "2026-12-01",
+      "title_en": "Preliminary GDSII layout and geometric screening",
+      "title_es": "Layout GDSII preliminar y selección geométrica",
+      "summary_en": "PyTorch CPU: 27 candidates, 8 passed three selected overlap constraints. Seven mask layers; 19 rectangles including guides. No foundry DRC or physical validation.",
+      "summary_es": "PyTorch CPU: 27 candidatos, 8 cumplieron tres restricciones de solape. Siete capas de máscara; 19 rectángulos incluidos guías. Sin DRC de foundry ni validación física.",
+      "source": "research/results/cq-layout-01.json"
     }
   ]
 }
