@@ -4,9 +4,10 @@
     {
       "date": "2026-12-02",
       "kind": "automated_inventory_check",
-      "results": 11,
-      "errata": 6,
+      "results": 12,
+      "errata": 8,
       "changed": [
+        "CQ-AUTOGRAD01",
         "CQ-BOUNDS01",
         "CQ-MULTI01",
         "CQ-GEO02",
@@ -23,10 +24,19 @@
         "E-003",
         "E-004",
         "E-005",
-        "E-006"
+        "E-006",
+        "E-007",
+        "E-008"
       ],
       "removed": [],
       "records": [
+        {
+          "kind": "result",
+          "id": "CQ-AUTOGRAD01",
+          "source": "research/results/cq-autograd01.json",
+          "sha256": "217c732977c7513e4ea0029d509ec1b2fffe2f51b5e1f41e19704c6c6d074088",
+          "entry_sha256": "6a125ca7dff5ce2cadcd51b9d520155eafe47568d3a4d2bc1a5532be1d68e2cb"
+        },
         {
           "kind": "result",
           "id": "CQ-BOUNDS01",
@@ -145,6 +155,20 @@
           "source": "research/scientific-audit-revB1.md",
           "sha256": "ab5238a4bd4cee8759582866ca57a5928a2735c8ef18c5f43a4d2428c26a9a1a",
           "entry_sha256": "7ba61d9d5e2fd00757efbdbc752d5628b6ad9c4f39f0d967fe2d486cc1f6c076"
+        },
+        {
+          "kind": "erratum",
+          "id": "E-007",
+          "source": "research/v13-design-review.md",
+          "sha256": "d6ee1b3cd45ab8a529e5eb124bbd9d36c7e0329dc0a0850475bf2ad3ffc5ed68",
+          "entry_sha256": "be4f1c6c6f0cce101fc74ff5ecfc3538e07c93fc42b021c828f09e493fe7f1ee"
+        },
+        {
+          "kind": "erratum",
+          "id": "E-008",
+          "source": "research/results/cq-autograd01.json",
+          "sha256": "217c732977c7513e4ea0029d509ec1b2fffe2f51b5e1f41e19704c6c6d074088",
+          "entry_sha256": "11363c7e4a3f88b742db936e80c39c8de55546ddf70b8d21cb566380ea90c16b"
         }
       ]
     }
