@@ -4,6 +4,15 @@
   "execution_status": "archived_ai03_design02_metrics_reviewed",
   "entries": [
     {
+      "id": "CQ-DIAMOND03",
+      "date": "2026-12-02",
+      "title_en": "All-diamond robust co-design",
+      "title_es": "Optimización robusta del diamante monolítico",
+      "summary_en": "6075 conditional PyTorch evaluations. Best candidate at 300 K reduces worst-case ideal SNR-5 acquisition from 708.02 s to 24.15 s under identical assumed priors; zero candidates meet 1 s target. No physical validation.",
+      "summary_es": "6075 evaluaciones condicionales PyTorch. A 300 K el mejor candidato reduce el peor tiempo ideal para SNR 5 de 708,02 s a 24,15 s bajo iguales hipótesis; ningún candidato cumple 1 s. Sin validación física.",
+      "source": "research/results/cq-diamond03-summary.json"
+    },
+    {
       "id": "CQ-DIAMOND02",
       "date": "2026-12-02",
       "title_en": "All-diamond monolithic feasibility bounds",
