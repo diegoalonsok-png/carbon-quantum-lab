@@ -4,6 +4,15 @@
   "execution_status": "archived_ai03_design02_metrics_reviewed",
   "entries": [
     {
+      "id": "CQ-C4-VIAB01",
+      "date": "2026-12-02",
+      "title_en": "Conditional viability of C4-C contact and channel",
+      "title_es": "Viabilidad condicional del canal y contactos C4-C",
+      "summary_en": "20 deterministic resistance scenarios; nine meet SNR 5 in 1 s at fixed assumed AC sensitivity 8.64 nT/√Hz. Not fabrication yield or experimental validation. Arithmetic sweep.",
+      "summary_es": "20 escenarios deterministas de resistencia; nueve cumplen SNR 5 en 1 s a sensibilidad AC supuesta fija de 8,64 nT/√Hz. No es rendimiento de fabricación ni validación experimental. Barrido aritmético.",
+      "source": "research/results/cq-c4-viab01.json"
+    },
+    {
       "id": "CQ-C4-REVIEW01",
       "date": "2026-12-02",
       "title_en": "Consolidated monolithic diamond prototype review",
