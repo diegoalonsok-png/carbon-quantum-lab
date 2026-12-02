@@ -88,6 +88,28 @@
       "reason_en": "Uncalibrated objective explicitly favours 0.30 V/nm and high cleanliness; final print omits terms.",
       "reason_es": "Objetivo sin calibrar favorece explícitamente 0,30 V/nm y limpieza elevada; impresión final omite términos.",
       "source": "research/results/cq-autograd01.json"
+    },
+    {
+      "id": "E-009",
+      "date": "2026-12-02",
+      "title_en": "SIL geometric coverage",
+      "title_es": "Cobertura geométrica SIL",
+      "before": "5 µm radius SIL assumed to serve full 25-site matrix",
+      "after": "21/25 sites within projected disk; corners at 5.657 µm",
+      "reason_en": "Geometric containment only; optical and process compatibility remain unresolved.",
+      "reason_es": "Solo contención geométrica; compatibilidad óptica y de proceso pendiente.",
+      "source": "research/viability-review-2026-12-02.md"
+    },
+    {
+      "id": "E-010",
+      "date": "2026-12-02",
+      "title_en": "ABC operating temperature",
+      "title_es": "Temperatura de operación ABC",
+      "before": "ABC does not work at room temperature",
+      "after": "Room-temperature band gap reported; integrated transport remains unknown",
+      "reason_en": "Published evidence distinguishes tunable band gap from cryogenic correlated phases and actual device transport.",
+      "reason_es": "La bibliografía distingue brecha ajustable de fases correlacionadas criogénicas y transporte real del dispositivo.",
+      "source": "research/viability-review-2026-12-02.md"
     }
   ]
 }
