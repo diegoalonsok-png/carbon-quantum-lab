@@ -26,9 +26,11 @@ Kurilo, D. A. (2026). *Diseño y simulación de un chip cuántico híbrido: diam
 
 Se conserva el archivo integral binario local; los originales PDF/DOCX e imágenes todavía no están en GitHub. No confundir borradores y métricas sintéticas con resultados experimentales. El motor recursivo original está archivado, no en ejecución autónoma verificada.
 
+**[Current cryogenic scope / Alcance criogénico actual](research/v14-cryogenic-scope.md)** · 0.3 K nominal target; no validated prototype.
+
 ## Research programme
 
-Del modelo atómico al dispositivo fabricable a temperatura ambiente. La configuración de tres electrodos es una hipótesis de partida; se comparan alternativas sin imponer un resultado. La meta es un paper riguroso, un diseño abierto y un expediente constructivo reproducible.
+Del modelo atómico al sensor híbrido criogénico: objetivo nominal propuesto 0,3 K. Funcionamiento integrado a temperatura ambiente no demostrado. La configuración de tres electrodos es una hipótesis de partida; se comparan alternativas sin imponer un resultado. La meta es un paper riguroso, un diseño abierto y un expediente constructivo reproducible.
 
 ## 01 — Fundamentos y programa de investigación
 
