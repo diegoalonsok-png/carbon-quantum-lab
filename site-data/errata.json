@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "id": "E-001",
+      "date": "2026-12-02",
+      "title_en": "Channel power",
+      "title_es": "Potencia del canal",
+      "before": "0.14 pW",
+      "after": "141 pW (10 mV × 14.1 nA)",
+      "reason_en": "SI unit conversion; 0.141 nW. Not a measured power.",
+      "reason_es": "Conversión SI; 0,141 nW. No es una potencia medida.",
+      "source": "research/design-supplement-review-v12.md"
+    },
+    {
+      "id": "E-002",
+      "date": "2026-12-02",
+      "title_en": "Direct spin dipole interaction",
+      "title_es": "Interacción dipolar directa",
+      "before": "5 kHz at 2 µm",
+      "after": "0.0065 Hz prefactor at 2 µm",
+      "reason_en": "Electron dipole prefactor scales as r⁻³. Orientation-dependent interaction differs; not gate fidelity.",
+      "reason_es": "El prefactor dipolar electrónico escala como r⁻³. La interacción depende de orientación; no es fidelidad de puertas.",
+      "source": "research/results/cq-bounds01.json"
+    },
+    {
+      "id": "E-003",
+      "date": "2026-12-02",
+      "title_en": "Electric field notation",
+      "title_es": "Notación del campo eléctrico",
+      "before": "D (V/nm)",
+      "after": "E (V/nm); D (C/m²) in SI",
+      "reason_en": "Distinguish electric field from electric displacement; legacy dataset labels remain historical.",
+      "reason_es": "Distinguir campo de desplazamiento eléctrico; etiquetas históricas del dataset preservadas.",
+      "source": "research/design-supplement-review-v12.md"
+    },
+    {
+      "id": "E-004",
+      "date": "2026-12-02",
+      "title_en": "Yield estimate",
+      "title_es": "Estimación de rendimiento",
+      "before": "19.4% stated without reproducible correlated model",
+      "after": "Unvalidated scenario / escenario sin validar",
+      "reason_en": "The probability model and its correlations must be documented; not a manufacturing yield.",
+      "reason_es": "Se requiere documentar el modelo probabilístico y sus correlaciones; no es rendimiento de fabricación.",
+      "source": "research/design-supplement-review-v12.md"
+    },
+    {
+      "id": "E-005",
+      "date": "2026-12-02",
+      "title_en": "Historical surrogate operating point",
+      "title_es": "Punto operativo histórico del modelo sustituto",
+      "before": "88.3 meV / 14 nA / 168.2 µs",
+      "after": "Joint provenance unresolved / procedencia conjunta pendiente",
+      "reason_en": "No matching rounded joint row in archived dataset; 89.6 meV is a separate traceable Hartree result.",
+      "reason_es": "No hay fila conjunta redondeada coincidente; 89,6 meV es un resultado Hartree separado y trazable.",
+      "source": "research/results/cq-repro-01.json"
+    },
+    {
+      "id": "E-006",
+      "date": "2026-12-02",
+      "title_en": "Expected functional-device cost",
+      "title_es": "Costo por dispositivo funcional esperado",
+      "before": "USD 1,500–2,500",
+      "after": "USD 12,500–25,000 (assumed scenario)",
+      "reason_en": "Divide lot cost by expected number of good devices; excludes control, not a supplier quote.",
+      "reason_es": "Dividir costo de lote por cantidad esperada de unidades funcionales; excluye control, no cotizado.",
+      "source": "research/scientific-audit-revB1.md"
+    }
+  ]
+}
