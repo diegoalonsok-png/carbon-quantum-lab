@@ -1,0 +1,32 @@
+name: CQL daily research register
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 23 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: cql-daily-register
+  cancel-in-progress: false
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify source inventory and regenerate daily register
+        run: python research/daily_register.py
+      - name: Save dated report
+        run: |
+          git config user.name "CQL research register"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site-data/daily-log.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Update daily scientific register"
+          git pull --rebase origin main
+          git push origin HEAD:main
