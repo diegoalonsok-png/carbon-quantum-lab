@@ -4,9 +4,10 @@
     {
       "date": "2026-12-02",
       "kind": "automated_inventory_check",
-      "results": 21,
+      "results": 22,
       "errata": 10,
       "changed": [
+        "CQ-C4-01",
         "CQ-DIAMOND04",
         "CQ-DIAMOND03",
         "CQ-DIAMOND02",
@@ -41,6 +42,13 @@
       ],
       "removed": [],
       "records": [
+        {
+          "kind": "result",
+          "id": "CQ-C4-01",
+          "source": "research/results/cq-c4-01-summary.json",
+          "sha256": "163054511871253fa3e9d7e2b9afe7bb49d36ea1aa3b9e16b0dfd4857e495f44",
+          "entry_sha256": "28e1b4cda30003eac3d22e2b4abe10d11951e55e91b86d830f472a8b300edac7"
+        },
         {
           "kind": "result",
           "id": "CQ-DIAMOND04",
