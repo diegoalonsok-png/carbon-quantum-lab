@@ -1,0 +1,83 @@
+{
+  "id": "CQ-DIAMOND02",
+  "torch": "2.10.0+cpu",
+  "cases": 135,
+  "pass_under_assumed_bare_limit": 0,
+  "grid_relative_delta": 0.0000011170908550876732,
+  "reference": {
+    "width_um": 0.5,
+    "separation_nm": 20,
+    "total_contact_ohm": 100000,
+    "max_rho_ohm_cm": 0.30460992907801415,
+    "field_nT": 14.670639033779718,
+    "projected_field_nT": 8.470097395336554,
+    "required_T2_us": 1836.155234429698
+  },
+  "best_geometry": {
+    "width_um": 0.2,
+    "separation_nm": 10,
+    "projected_field_nT": 17.191159741763077,
+    "required_T2_us": 459.75900488960457
+  },
+  "alternatives_at_assumed_bare_T2": [
+    {
+      "width_um": 0.2,
+      "separation_nm": 10,
+      "T_K": 0.3,
+      "bare_T2_us": 186,
+      "eta": 5.5595,
+      "required_I_nA": 22.799,
+      "required_time_s": 2.615
+    },
+    {
+      "width_um": 0.2,
+      "separation_nm": 10,
+      "T_K": 77,
+      "bare_T2_us": 150,
+      "eta": 6.2567,
+      "required_I_nA": 25.658,
+      "required_time_s": 3.311
+    },
+    {
+      "width_um": 0.2,
+      "separation_nm": 10,
+      "T_K": 300,
+      "bare_T2_us": 100,
+      "eta": 7.8627,
+      "required_I_nA": 32.245,
+      "required_time_s": 5.23
+    },
+    {
+      "width_um": 0.5,
+      "separation_nm": 20,
+      "T_K": 0.3,
+      "bare_T2_us": 186,
+      "eta": 5.5595,
+      "required_I_nA": 46.274,
+      "required_time_s": 10.77
+    },
+    {
+      "width_um": 0.5,
+      "separation_nm": 20,
+      "T_K": 77,
+      "bare_T2_us": 150,
+      "eta": 6.2567,
+      "required_I_nA": 52.077,
+      "required_time_s": 13.641
+    },
+    {
+      "width_um": 0.5,
+      "separation_nm": 20,
+      "T_K": 300,
+      "bare_T2_us": 100,
+      "eta": 7.8627,
+      "required_I_nA": 65.445,
+      "required_time_s": 21.543
+    }
+  ],
+  "gate_20nm": {
+    "capacitance_fF_per_um2": 2.523443526648,
+    "field_V_nm_at_3V": 0.15
+  },
+  "limitations": "Conditional fixed-current normal-state model; no current return, noise calibration, process qualification or experimental validation. Alternative current and integration-time values assume unchanged coherence and optical readout; thermal and contact budgets must be rechecked."
+}
