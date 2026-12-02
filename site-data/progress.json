@@ -4,6 +4,15 @@
   "execution_status": "archived_ai03_design02_metrics_reviewed",
   "entries": [
     {
+      "id": "CQ-DIAMOND02",
+      "date": "2026-12-02",
+      "title_en": "All-diamond monolithic feasibility bounds",
+      "title_es": "Límites de viabilidad del diamante monolítico",
+      "summary_en": "135 PyTorch scenarios. At fixed 14.1 nA no scenario reaches ideal SNR 5 in 1 s under assumed bare coherence. Narrow channel candidate requires 32.25 nA at 300 K if T2=100 µs, or 5.23 s at 14.1 nA. No physical validation.",
+      "summary_es": "135 escenarios PyTorch. A 14,1 nA ningún caso alcanza SNR ideal 5 en 1 s bajo las coherencias supuestas. Canal estrecho candidato requiere 32,25 nA a 300 K si T2=100 µs, o 5,23 s a 14,1 nA. Sin validación física.",
+      "source": "research/results/cq-diamond02-summary.json"
+    },
+    {
       "id": "CQ-LOOP01",
       "date": "2026-12-02",
       "title_en": "Closed current loop and NV-axis projection",
