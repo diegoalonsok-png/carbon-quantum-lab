@@ -1,6 +1,13 @@
 name: CQL daily research register
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/cql-daily-register.yml'
+      - 'research/daily_register.py'
+      - 'research/results/**'
+      - 'site-data/progress.json'
+      - 'site-data/errata.json'
   schedule:
     - cron: '0 23 * * *'
 permissions:
