@@ -1,25 +1,25 @@
 {
   "schema": 1,
   "updated_at": "2026-12-02",
-  "execution_status": "completed_ai03_design02_ci",
+  "execution_status": "archived_ai03_design02_metrics_reviewed",
   "entries": [
     {
       "id": "CQ-DESIGN02",
       "date": "2026-12-02",
       "title_en": "Robust chip design screening",
       "title_es": "Selección robusta del diseño del chip",
-      "summary_en": "27 tolerance and clearance scenarios, Pareto screening and monotonicity checks. GitHub Actions run 46914407740 succeeded; numerical outputs pending independent inspection. No foundry DRC or physical validation.",
-      "summary_es": "27 escenarios de tolerancias y separaciones, selección de Pareto y comprobaciones de monotonía. Ejecución GitHub Actions 46914407740 exitosa; resultados numéricos pendientes de inspección independiente. Sin DRC de fábrica ni validación física.",
-      "source": "research/journal/2026-12-02-ai-design.md"
+      "summary_en": "Archived results: 900 tolerance evaluations, 27 combined criteria, 90–300 eligible candidates per scenario. No foundry rules or physical validation.",
+      "summary_es": "Resultados archivados: 900 evaluaciones de tolerancias, 27 criterios combinados, entre 90 y 300 candidatos admisibles por escenario. Sin reglas de fábrica ni validación física.",
+      "source": "research/results/benchmark-history/46921072532/cq-design02.json"
     },
     {
       "id": "CQ-AI03",
       "date": "2026-12-02",
       "title_en": "Validation-selected PyTorch surrogate",
       "title_es": "Modelo PyTorch seleccionado por validación",
-      "summary_en": "12 neural configurations, 36 training runs, early stopping, Ridge comparison and separate 300 K holdout. CI execution successful; no verified error reduction or experimental prediction.",
-      "summary_es": "12 configuraciones neuronales, 36 entrenamientos, detención temprana, comparación Ridge y prueba separada a 300 K. Ejecución CI exitosa; sin reducción de error verificada ni predicción experimental.",
-      "source": "research/journal/2026-12-02-ai-design.md"
+      "summary_en": "Archived synthetic results: test normalized MAE 0.27737 vs Ridge 0.38886 (28.67% lower); T2 MAE worsens and 300 K current MAE remains 354.76 nA. No experimental prediction.",
+      "summary_es": "Resultados sintéticos archivados: MAE normalizado de prueba 0,27737 frente a Ridge 0,38886 (28,67 % menor); empeora MAE de T2 y a 300 K el MAE de corriente es 354,76 nA. Sin predicción experimental.",
+      "source": "research/results/benchmark-history/46921072532/cq-ai03.json"
     },
     {
       "id": "CQ-QPU01",
