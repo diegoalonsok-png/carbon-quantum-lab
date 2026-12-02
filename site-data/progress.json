@@ -1,8 +1,17 @@
 {
   "schema": 1,
   "updated_at": "2026-12-02",
-  "execution_status": "completed_conditional_multiobjective_screening",
+  "execution_status": "archived_magnetic_thermal_bounds",
   "entries": [
+    {
+      "id": "CQ-BOUNDS01",
+      "date": "2026-12-02",
+      "title_en": "Finite-sheet magnetic and nonlinear thermal bounds",
+      "title_es": "Cotas magnéticas de lámina finita y térmicas no lineales",
+      "summary_en": "Archived 108 magnetic and 48 hypothetical nonlinear thermal cases; five dipole separations. No measured coupling, temperature or coherence.",
+      "summary_es": "108 casos magnéticos y 48 térmicos no lineales hipotéticos archivados; cinco separaciones dipolares. Sin acoplamiento, temperatura o coherencia medidos.",
+      "source": "research/results/cq-bounds01.json"
+    },
     {
       "id": "CQ-MULTI01",
       "date": "2026-12-02",
