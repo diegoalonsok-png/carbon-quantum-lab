@@ -66,6 +66,28 @@
       "reason_en": "Divide lot cost by expected number of good devices; excludes control, not a supplier quote.",
       "reason_es": "Dividir costo de lote por cantidad esperada de unidades funcionales; excluye control, no cotizado.",
       "source": "research/scientific-audit-revB1.md"
+    },
+    {
+      "id": "E-007",
+      "date": "2026-12-02",
+      "title_en": "Pulse sequence extrapolation",
+      "title_es": "Extrapolación de secuencias de pulsos",
+      "before": "CPMG 648 µs; XY8 982 µs claimed as simulated coherence",
+      "after": "Uncalibrated power law; XY8 not simulated / Ley supuesta; XY8 no simulado",
+      "reason_en": "186*N^0.6 is an imposed model, not quantum dynamics or a measured improvement.",
+      "reason_es": "186*N^0,6 es un modelo impuesto, no dinámica cuántica ni mejora medida.",
+      "source": "research/v13-design-review.md"
+    },
+    {
+      "id": "E-008",
+      "date": "2026-12-02",
+      "title_en": "v1.3 physical optimiser claims",
+      "title_es": "Afirmaciones físicas del optimizador v1.3",
+      "before": "Physical optimum and 33.2% yield",
+      "after": "Synthetic numerical optimum only / Solo óptimo numérico sintético",
+      "reason_en": "Uncalibrated objective explicitly favours 0.30 V/nm and high cleanliness; final print omits terms.",
+      "reason_es": "Objetivo sin calibrar favorece explícitamente 0,30 V/nm y limpieza elevada; impresión final omite términos.",
+      "source": "research/results/cq-autograd01.json"
     }
   ]
 }
