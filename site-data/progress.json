@@ -4,6 +4,24 @@
   "execution_status": "archived_ai03_design02_metrics_reviewed",
   "entries": [
     {
+      "id": "CQ-LOOP01",
+      "date": "2026-12-02",
+      "title_en": "Closed current loop and NV-axis projection",
+      "title_es": "Circuito de corriente cerrado y proyección sobre ejes NV",
+      "summary_en": "81 magnetostatic scenarios; maximum grid difference 4.31e-9. At assumed 14.1 nA, 5 × 10 µm channel and 30 nm depth: 16.10–40.69 Hz for a 6 µm return offset. No measured sensitivity.",
+      "summary_es": "81 escenarios magnetostáticos; diferencia máxima de malla 4,31e-9. Con 14,1 nA supuestos, canal 5 × 10 µm y profundidad de 30 nm: 16,10–40,69 Hz para retorno a 6 µm. Sin sensibilidad medida.",
+      "source": "research/results/cq-loop01.json"
+    },
+    {
+      "id": "CQ-OP01",
+      "date": "2026-12-02",
+      "title_en": "Operating-point traceability",
+      "title_es": "Trazabilidad del punto de operación",
+      "summary_en": "Historical surrogate values 88.3 meV, 14 nA and 168.2 µs retained; no common condition verified. Missing metadata explicitly marked null.",
+      "summary_es": "Se conservan 88,3 meV, 14 nA y 168,2 µs históricos; sin condición común verificada. Metadatos faltantes marcados como nulos.",
+      "source": "research/results/cq-op01.json"
+    },
+    {
       "id": "CQ-DESIGN02",
       "date": "2026-12-02",
       "title_en": "Robust chip design screening",
