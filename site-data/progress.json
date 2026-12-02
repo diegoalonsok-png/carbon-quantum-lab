@@ -4,6 +4,15 @@
   "execution_status": "archived_ai03_design02_metrics_reviewed",
   "entries": [
     {
+      "id": "CQ-C4-REVIEW01",
+      "date": "2026-12-02",
+      "title_en": "Consolidated monolithic diamond prototype review",
+      "title_es": "Revisión consolidada de prototipos de diamante monolítico",
+      "summary_en": "Archived C3/C4 research consolidated; nine C4 current/time calculations checked by arithmetic. For C4-C, conditional 1 s SNR-5 target requires 85.76 nA or sensitivity ≤2.52 nT/√Hz. Contact resistance limits current scaling. Not a new PyTorch run.",
+      "summary_es": "Investigación C3/C4 consolidada; nueve cálculos de corriente/tiempo C4 comprobados por aritmética. Para C4-C, SNR 5 en 1 s requiere condicionalmente 85,76 nA o sensibilidad ≤2,52 nT/√Hz. Los contactos limitan la corriente. No es una nueva ejecución PyTorch.",
+      "source": "research/results/cq-c4-review01.json"
+    },
+    {
       "id": "CQ-C4-01",
       "date": "2026-12-02",
       "title_en": "Boron-free structural carbon virtual prototypes",
