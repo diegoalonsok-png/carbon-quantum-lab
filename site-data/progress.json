@@ -1,8 +1,17 @@
 {
   "schema": 1,
   "updated_at": "2026-12-02",
-  "execution_status": "completed_conditional_dephasing_review",
+  "execution_status": "completed_v4_qpu_classical_benchmark",
   "entries": [
+    {
+      "id": "CQ-QPU01",
+      "date": "2026-12-02",
+      "title_en": "V4-QPU classical quantum register benchmark",
+      "title_es": "Prueba clásica de registros cuánticos V4-QPU",
+      "summary_en": "Executed PyTorch complex128: 12 GHZ phase-noise cases, three ideal Grover searches, effective Ising CZ and ideal rotation autograd. All analytic checks passed. No physical quantum processor.",
+      "summary_es": "Ejecutado PyTorch complex128: 12 casos GHZ con ruido de fase, tres búsquedas ideales de Grover, CZ Ising efectiva y rotación ideal Autograd. Comprobaciones analíticas superadas. Sin procesador cuántico físico.",
+      "source": "research/results/cq-qpu01.json"
+    },
     {
       "id": "CQ-DD01",
       "date": "2026-12-02",
