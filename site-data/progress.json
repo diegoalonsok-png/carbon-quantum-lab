@@ -1,8 +1,17 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-01",
-  "execution_status": "completed_geometric_screening",
+  "updated_at": "2026-12-02",
+  "execution_status": "completed_numerical_replication",
   "entries": [
+    {
+      "id": "CQ-REPRO-01",
+      "date": "2026-12-02",
+      "title_en": "Numerical replication and dataset audit",
+      "title_es": "Reproducción numérica y auditoría de datos",
+      "summary_en": "7/7 electronic band values and 3/3 nominal Hartree values reproduced; 45 ideal magnetic cases cross-checked by quadrature. Synthetic dataset: 365/2,000 rows at 300 K; no positive superconductivity labels. No experimental validation.",
+      "summary_es": "7/7 valores de bandas y 3/3 valores nominales Hartree reproducidos; 45 casos magnéticos ideales contrastados por cuadratura. Dataset sintético: 365/2.000 filas a 300 K; ninguna etiqueta positiva de superconductividad. Sin validación experimental.",
+      "source": "research/results/cq-repro-01.json"
+    },
     {
       "id": "CQ-ES02",
       "date": "2026-12-01",
