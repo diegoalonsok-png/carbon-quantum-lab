@@ -5,6 +5,14 @@
 
 > **Investigación científica abierta.** Proyecto independiente, sin afiliación institucional. Publicación autorizada por el autor el 1 de diciembre de 2026. Resultados computacionales, no mediciones de un chip fabricado.
 
+## Publicación científica · Zenodo v1.1
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24736372.svg)](https://doi.org/10.5281/zenodo.24736372)
+
+Kurilo, D. A. (2026). *Diseño y simulación de un chip cuántico híbrido: diamante con centros NV y tricapa de grafeno ABC en arquitectura de tres placas*, v1.1. Zenodo. [10.5281/zenodo.24736372](https://doi.org/10.5281/zenodo.24736372).
+
+[Registro Zenodo](https://zenodo.org/records/24736372) · Diciembre 2026 · Licencia del depósito: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Metadatos comunicados por el autor; el registro es la fuente autorizada. Diseño y simulación, sin prototipo fabricado. Eg, Isd y T₂ son resultados de modelo sintético, no mediciones. La licencia del sitio es independiente. La rama dev conserva el desarrollo v1.0.
+
 **[Revisión científica B.1: correcciones, antecedentes y validación](research/scientific-audit-revB1.md)**
 
 **[Portada académica HTML](site/index.html) · [Bitácora completa de la tarde](research/journal/2026-12-01.md) · [Historial de cambios](../../commits/main/)**
@@ -20,7 +28,7 @@ Se conserva el archivo integral binario local; los originales PDF/DOCX e imágen
 
 ## Research programme
 
-Del modelo atómico al dispositivo fabricable a temperatura ambiente. La configuración de tres electrodos es una hipótesis de partida; se comparan alternativas sin imponer un resultado. La meta es un paper riguroso, una invención potencialmente patentable y un expediente constructivo reproducible.
+Del modelo atómico al dispositivo fabricable a temperatura ambiente. La configuración de tres electrodos es una hipótesis de partida; se comparan alternativas sin imponer un resultado. La meta es un paper riguroso, un diseño abierto y un expediente constructivo reproducible.
 
 ## 01 — Fundamentos y programa de investigación
 
