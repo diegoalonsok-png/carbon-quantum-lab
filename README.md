@@ -3,7 +3,9 @@
 
 **Diego A. Kurilo · Buenos Aires, Argentina · Diciembre 2026**
 
-> 🔒 **Expediente privado.** Proyecto independiente. Sin afiliación institucional ni divulgación autorizada. Resultados computacionales, no mediciones de un chip fabricado.
+> **Investigación científica abierta.** Proyecto independiente, sin afiliación institucional. Publicación autorizada por el autor el 1 de diciembre de 2026. Resultados computacionales, no mediciones de un chip fabricado.
+
+**[Revisión científica B.1: correcciones, antecedentes y validación](research/scientific-audit-revB1.md)**
 
 **[Portada académica HTML](site/index.html) · [Bitácora completa de la tarde](research/journal/2026-12-01.md) · [Historial de cambios](../../commits/main/)**
 
@@ -81,7 +83,7 @@ Conservación histórica de interfaces; no evidencia de cómputo continuo.
 
 ## 07 — Propiedad intelectual y próximos pasos
 
-Confidencialidad indefinida. No hay solicitud de patente, prototipo físico ni validación experimental. Priorizar búsqueda de anterioridades, simulación independiente, compatibilidad litográfica, controles de ruido y carga NV, y revisión de especialistas.
+Publicación científica abierta y defensiva elegida por el autor; no equivale a patente ni garantiza libertad de explotación. No hay solicitud de patente, prototipo físico ni validación experimental. Priorizar búsqueda de anterioridades, simulación independiente, compatibilidad litográfica, controles de ruido y carga NV, y revisión de especialistas.
 
 **[Inventario de pendientes y decisiones](research/journal/2026-12-01.md)**. Se preservan los originales sin afirmar que la recuperación sea completa. Los binarios y datos no recuperados siguen pendientes.
 
