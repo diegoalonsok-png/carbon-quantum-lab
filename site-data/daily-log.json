@@ -4,9 +4,11 @@
     {
       "date": "2026-12-02",
       "kind": "automated_inventory_check",
-      "results": 14,
+      "results": 16,
       "errata": 10,
       "changed": [
+        "CQ-DESIGN02",
+        "CQ-AI03",
         "CQ-QPU01",
         "CQ-DD01",
         "CQ-AUTOGRAD01",
@@ -34,6 +36,20 @@
       ],
       "removed": [],
       "records": [
+        {
+          "kind": "result",
+          "id": "CQ-DESIGN02",
+          "source": "research/journal/2026-12-02-ai-design.md",
+          "sha256": "f2f234319e4784c3fbb2cdaa141f4aad8001408b0f658544a9f9c6c37a069da8",
+          "entry_sha256": "bc6465081eb1a576638c8c695263c66a9a3d7976ae4addb388b20b3d3f4551eb"
+        },
+        {
+          "kind": "result",
+          "id": "CQ-AI03",
+          "source": "research/journal/2026-12-02-ai-design.md",
+          "sha256": "f2f234319e4784c3fbb2cdaa141f4aad8001408b0f658544a9f9c6c37a069da8",
+          "entry_sha256": "6bb7cad5b2e8c1ce4aaf1d1639447d2f50e254512b10358ae08db373d26b1e76"
+        },
         {
           "kind": "result",
           "id": "CQ-QPU01",
