@@ -1,0 +1,32 @@
+name: CQL synthetic benchmark
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'ai/chip/benchmark_v2.py'
+      - 'ai/chip/chip_dataset.csv'
+      - '.github/workflows/cql-synthetic-benchmark.yml'
+  schedule:
+    - cron: '23 3 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: cql-synthetic-benchmark
+  cancel-in-progress: false
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install --index-url https://download.pytorch.org/whl/cpu torch==2.6.0
+      - run: pip install numpy==2.2.4 pandas==2.2.3 scikit-learn==1.6.1
+      - run: python ai/chip/benchmark_v2.py --output cq-ai02.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cq-ai02-results
+          path: cq-ai02.json
+          retention-days: 30
