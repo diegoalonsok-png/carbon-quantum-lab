@@ -5,7 +5,7 @@
 <section><h2 id="historyheading">Historial de ejecuciones</h2><div id="history" class="overflow"></div></section></main><footer>Carbon Quantum Lab · Open computational research</footer>
 <script>
 "use strict";
-const $=id=>document.getElementById(id);let lang="es",runs=[];
+const $=id=>document.getElementById(id);let lang=location.hash==="#en"?"en":"es",runs=[];
 const t=(a,b)=>lang==="es"?a:b;
 const E=(tag,value)=>{const el=document.createElement(tag);if(value!==undefined)el.textContent=value;return el};
 const n=(v,d=4)=>Number.isFinite(v)?v.toLocaleString(lang,{maximumFractionDigits:d}):"—";
@@ -20,5 +20,12 @@ target.append(E("h3","CQ-DESIGN02"),E("p",t("Evaluaciones / escenarios / candida
 target.append(E("h3","CQ-SPIN02"));if(r.spin){target.append(E("p",t("Modelo dipolar ideal y desfasamiento hipotético; no predicción física de fidelidad.","Ideal dipole model and hypothetical dephasing; not a physical fidelity prediction.")),table([t("Separación (µm)","Separation (µm)"),"T2 (µs)","J (Hz)","CZ (µs)",t("Fidelidad condicional","Conditional fidelity")],r.spin.rows.map(s=>[n(s.separation_um),n(s.assumed_T2_us),n(s.dipolar_angular_bound_Hz),n(s.conditional_CZ_time_us),n(s.conditional_average_gate_fidelity)])))}else target.append(E("p",t("Sin resultado archivado de SPIN02 en esta ejecución.","No archived SPIN02 result for this run.")));
 $("history").replaceChildren(table(["Run",t("Datos SHA","Dataset SHA"),"PyTorch MAE","Ridge MAE","300 K MAE"],runs.map(a=>[a.archive,a.dataset_sha256.slice(0,12),n(a.test.normalized_mae,5),n(a.ridge_test.normalized_mae,5),n(a.ambient?.normalized_mae,5)])))}
 $("run").onchange=render;for(const l of ["es","en"])$(l).onclick=()=>{lang=l;render()};
-(async()=>{try{const res=await fetch("../site-data/benchmark-history.json",{cache:"no-cache"});if(!res.ok)throw Error("index");const j=await res.json();if(j.schema!==1||!Array.isArray(j.runs)||!j.runs.length)throw Error("empty");runs=j.runs.filter(r=>/^[0-9]+(?:-[0-9]+)?$/.test(r.archive));if(!runs.length)throw Error("empty");runs.forEach((r,i)=>{const o=E("option",r.archive+" · "+r.selected);o.value=i;$("run").append(o)});$("run").disabled=false;render()}catch(e){$("status").textContent="Índice todavía no disponible / Benchmark index not yet available. ";const a=E("a","GitHub Actions");a.href="https://github.com/diegoalonsok-png/carbon-quantum-lab/actions";$("status").append(a)}})();
+async function loadIndex(){
+try{const res=await fetch("../site-data/benchmark-history.json",{cache:"no-cache"});if(res.ok){const j=await res.json();if(j.schema===1&&Array.isArray(j.runs)&&j.runs.length)return j}}catch(e){}
+const archive="46921072532",base="../research/results/benchmark-history/"+archive+"/";
+async function read(name){const r=await fetch(base+name);if(!r.ok)throw Error(name);return r.json()}
+const [m,a,d]=await Promise.all(["manifest.json","cq-ai03.json","cq-design02.json"].map(read));
+return {schema:1,runs:[{archive,run_id:m.run_id,source_commit:m.source_commit,dataset_sha256:a.dataset_sha256,torch:a.torch,selected:a.selected,test:a.test,ridge_test:a.ridge_test,ambient:a.ambient_holdout,ridge_ambient:a.ridge_ambient,design:{evaluations:d.screened_rows,scenarios:d.sweeps.length,eligible_min:Math.min(...d.sweeps.map(r=>r.eligible)),eligible_max:Math.max(...d.sweeps.map(r=>r.eligible))},spin:null}]};
+}
+(async()=>{try{const j=await loadIndex();if(j.schema!==1||!Array.isArray(j.runs)||!j.runs.length)throw Error("empty");runs=j.runs.filter(r=>/^[0-9]+(?:-[0-9]+)?$/.test(r.archive));if(!runs.length)throw Error("empty");runs.forEach((r,i)=>{const o=E("option",r.archive+" · "+r.selected);o.value=i;$("run").append(o)});$("run").disabled=false;render()}catch(e){$("status").textContent="Índice todavía no disponible / Benchmark index not yet available. ";const a=E("a","GitHub Actions");a.href="https://github.com/diegoalonsok-png/carbon-quantum-lab/actions";$("status").append(a)}})();
 </script></body></html>
