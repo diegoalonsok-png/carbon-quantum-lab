@@ -1,0 +1,141 @@
+{
+  "id": "CQ-GDS02",
+  "date": "2026-12-02",
+  "source_blob_sha": "145e4236c6f3763a8bdfad548ae78432a7740088",
+  "bytes": 1342,
+  "records": 103,
+  "units": [
+    0.001,
+    1e-9
+  ],
+  "layer_datatype_counts": {
+    "1/0": 8,
+    "2/0": 1,
+    "3/0": 1,
+    "4/0": 4,
+    "5/0": 1,
+    "6/0": 1,
+    "7/0": 1,
+    "90/0": 1,
+    "91/0": 1
+  },
+  "boundaries": 19,
+  "rectangle_errors": [],
+  "boxes": [
+    {
+      "layer": 1,
+      "datatype": 0,
+      "width_um": 20,
+      "height_um": 2.0000000000000004
+    },
+    {
+      "layer": 1,
+      "datatype": 0,
+      "width_um": 2.0000000000000004,
+      "height_um": 20
+    },
+    {
+      "layer": 1,
+      "datatype": 0,
+      "width_um": 20,
+      "height_um": 2.0000000000000004
+    },
+    {
+      "layer": 1,
+      "datatype": 0,
+      "width_um": 2.0000000000000004,
+      "height_um": 20
+    },
+    {
+      "layer": 1,
+      "datatype": 0,
+      "width_um": 20,
+      "height_um": 2.0000000000000004
+    },
+    {
+      "layer": 1,
+      "datatype": 0,
+      "width_um": 2.0000000000000004,
+      "height_um": 20
+    },
+    {
+      "layer": 1,
+      "datatype": 0,
+      "width_um": 20,
+      "height_um": 2.0000000000000004
+    },
+    {
+      "layer": 1,
+      "datatype": 0,
+      "width_um": 2.0000000000000004,
+      "height_um": 20
+    },
+    {
+      "layer": 2,
+      "datatype": 0,
+      "width_um": 0.1,
+      "height_um": 0.1
+    },
+    {
+      "layer": 3,
+      "datatype": 0,
+      "width_um": 12,
+      "height_um": 7.000000000000001
+    },
+    {
+      "layer": 4,
+      "datatype": 0,
+      "width_um": 50,
+      "height_um": 50
+    },
+    {
+      "layer": 4,
+      "datatype": 0,
+      "width_um": 35.75,
+      "height_um": 1.0000000000000002
+    },
+    {
+      "layer": 4,
+      "datatype": 0,
+      "width_um": 50,
+      "height_um": 50
+    },
+    {
+      "layer": 4,
+      "datatype": 0,
+      "width_um": 35.75,
+      "height_um": 1.0000000000000002
+    },
+    {
+      "layer": 5,
+      "datatype": 0,
+      "width_um": 15,
+      "height_um": 10
+    },
+    {
+      "layer": 6,
+      "datatype": 0,
+      "width_um": 15,
+      "height_um": 10
+    },
+    {
+      "layer": 7,
+      "datatype": 0,
+      "width_um": 200,
+      "height_um": 20
+    },
+    {
+      "layer": 90,
+      "datatype": 0,
+      "width_um": 10,
+      "height_um": 5
+    },
+    {
+      "layer": 91,
+      "datatype": 0,
+      "width_um": 5000,
+      "height_um": 5000
+    }
+  ],
+  "method": "Independent binary GDSII record framing, boundary closure and axis-aligned rectangle checks in JavaScript. No KLayout run, no layer semantics or process design rules."
+}
