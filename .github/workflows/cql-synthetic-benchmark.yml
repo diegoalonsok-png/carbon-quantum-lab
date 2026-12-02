@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'ai/chip/benchmark_v2.py'
+      - 'ai/chip/benchmark_v3.py'
       - 'ai/chip/chip_dataset.csv'
       - '.github/workflows/cql-synthetic-benchmark.yml'
   schedule:
@@ -16,7 +17,7 @@ concurrency:
 jobs:
   benchmark:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -25,8 +26,11 @@ jobs:
       - run: pip install --index-url https://download.pytorch.org/whl/cpu torch==2.6.0
       - run: pip install numpy==2.2.4 pandas==2.2.3 scikit-learn==1.6.1
       - run: python ai/chip/benchmark_v2.py --output cq-ai02.json
+      - run: python ai/chip/benchmark_v3.py > cq-ai03.json
       - uses: actions/upload-artifact@v4
         with:
           name: cq-ai02-results
-          path: cq-ai02.json
+          path: |
+            cq-ai02.json
+            cq-ai03.json
           retention-days: 30
