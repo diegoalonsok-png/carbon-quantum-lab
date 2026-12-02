@@ -1,8 +1,26 @@
 {
   "schema": 1,
   "updated_at": "2026-12-02",
-  "execution_status": "completed_v4_qpu_classical_benchmark",
+  "execution_status": "completed_ai03_design02_ci",
   "entries": [
+    {
+      "id": "CQ-DESIGN02",
+      "date": "2026-12-02",
+      "title_en": "Robust chip design screening",
+      "title_es": "Selección robusta del diseño del chip",
+      "summary_en": "27 tolerance and clearance scenarios, Pareto screening and monotonicity checks. GitHub Actions run 46914407740 succeeded; numerical outputs pending independent inspection. No foundry DRC or physical validation.",
+      "summary_es": "27 escenarios de tolerancias y separaciones, selección de Pareto y comprobaciones de monotonía. Ejecución GitHub Actions 46914407740 exitosa; resultados numéricos pendientes de inspección independiente. Sin DRC de fábrica ni validación física.",
+      "source": "research/journal/2026-12-02-ai-design.md"
+    },
+    {
+      "id": "CQ-AI03",
+      "date": "2026-12-02",
+      "title_en": "Validation-selected PyTorch surrogate",
+      "title_es": "Modelo PyTorch seleccionado por validación",
+      "summary_en": "12 neural configurations, 36 training runs, early stopping, Ridge comparison and separate 300 K holdout. CI execution successful; no verified error reduction or experimental prediction.",
+      "summary_es": "12 configuraciones neuronales, 36 entrenamientos, detención temprana, comparación Ridge y prueba separada a 300 K. Ejecución CI exitosa; sin reducción de error verificada ni predicción experimental.",
+      "source": "research/journal/2026-12-02-ai-design.md"
+    },
     {
       "id": "CQ-QPU01",
       "date": "2026-12-02",
