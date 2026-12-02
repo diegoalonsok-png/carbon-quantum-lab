@@ -1,8 +1,17 @@
 {
   "schema": 1,
   "updated_at": "2026-12-02",
-  "execution_status": "completed_geometry_pareto_screening",
+  "execution_status": "completed_conditional_multiobjective_screening",
   "entries": [
+    {
+      "id": "CQ-MULTI01",
+      "date": "2026-12-02",
+      "title_en": "Integrated conditional Pareto screening",
+      "title_es": "Selección integrada condicional de Pareto",
+      "summary_en": "915 combinations of archived geometry, ideal gate and optical assumptions; 300 nondominated candidates within six families. Thermal constraint unresolved; not a coupled multiphysics or fabrication model.",
+      "summary_es": "915 combinaciones de geometría, compuertas ideales e hipótesis ópticas archivadas; 300 candidatos no dominados en seis familias. Restricción térmica sin resolver; no es un modelo multifísico acoplado ni de fabricación.",
+      "source": "research/results/cq-multi01.json"
+    },
     {
       "id": "CQ-GEO02",
       "date": "2026-12-02",
