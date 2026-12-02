@@ -1,8 +1,17 @@
 {
   "schema": 1,
   "updated_at": "2026-12-02",
-  "execution_status": "archived_magnetic_thermal_bounds",
+  "execution_status": "completed_autograd_benchmark",
   "entries": [
+    {
+      "id": "CQ-AUTOGRAD01",
+      "date": "2026-12-02",
+      "title_en": "Differentiable optimiser benchmark and rejection review",
+      "title_es": "Evaluación de optimizador diferenciable y descarte",
+      "summary_en": "Five Adam restarts agree with SciPy differential evolution; +9.66% synthetic objective. The supplied uncalibrated surrogate is rejected for physical design; autograd methodology retained. No device performance claim.",
+      "summary_es": "Cinco reinicios Adam coinciden con evolución diferencial SciPy; +9,66 % en objetivo sintético. Se descarta el modelo suministrado sin calibración para diseño físico; se conserva la metodología autograd. Sin afirmar prestaciones del dispositivo.",
+      "source": "research/results/cq-autograd01.json"
+    },
     {
       "id": "CQ-BOUNDS01",
       "date": "2026-12-02",
