@@ -1,0 +1,38 @@
+{
+  "id": "CQ-OPTTH01",
+  "torch": "2.10.0+cpu",
+  "optical_cases": 108,
+  "optical_reference": [
+    {
+      "collection": 0.28,
+      "efficiency": 0.14196000000000003,
+      "detected_bright": 4.258800000000001,
+      "pairs_snr10": 4462
+    },
+    {
+      "collection": 0.55,
+      "efficiency": 0.27885000000000004,
+      "detected_bright": 8.3655,
+      "pairs_snr10": 2272
+    },
+    {
+      "collection": 0.62,
+      "efficiency": 0.31434,
+      "detected_bright": 9.430200000000001,
+      "pairs_snr10": 2015
+    }
+  ],
+  "optical_pairs_range": [
+    872,
+    4519154
+  ],
+  "thermal_cases": 81,
+  "thermal_cases_delta_t_le_50mK": 34,
+  "thermal_delta_K_range": [
+    0.0012000141000000001,
+    2.00000141
+  ],
+  "channel_power_W": 1.41e-10,
+  "reference_thermal_max_R_K_per_W_at_150uW": 333.33333333333337,
+  "limitations": "Hypothetical parameter sweep; Poisson-only paired counts, no measured emission, contrast, background, absorption, cooling capacity or thermal resistance. Scenario counts are not probabilities. Linear thermal approximation not valid over arbitrary temperature ranges."
+}
