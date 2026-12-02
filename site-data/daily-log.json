@@ -4,9 +4,10 @@
     {
       "date": "2026-12-02",
       "kind": "automated_inventory_check",
-      "results": 13,
+      "results": 14,
       "errata": 10,
       "changed": [
+        "CQ-QPU01",
         "CQ-DD01",
         "CQ-AUTOGRAD01",
         "CQ-BOUNDS01",
@@ -33,6 +34,13 @@
       ],
       "removed": [],
       "records": [
+        {
+          "kind": "result",
+          "id": "CQ-QPU01",
+          "source": "research/results/cq-qpu01.json",
+          "sha256": "346e5b19c4bf2198fc497a7b2c49255b0e7114a8913ea75fa8b9ff3423a713d5",
+          "entry_sha256": "6dfbb9ef132bc12d9d9b26df28164eb7d6d9c0ab91d83ceaeb0cda94ec34e5c1"
+        },
         {
           "kind": "result",
           "id": "CQ-DD01",
