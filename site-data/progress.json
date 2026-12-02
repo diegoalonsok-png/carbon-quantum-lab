@@ -1,8 +1,17 @@
 {
   "schema": 1,
   "updated_at": "2026-12-02",
-  "execution_status": "completed_robust_gate_screening",
+  "execution_status": "completed_optical_thermal_sweep",
   "entries": [
+    {
+      "id": "CQ-OPTTH01",
+      "date": "2026-12-02",
+      "title_en": "Optical and thermal sensitivity",
+      "title_es": "Sensibilidad óptica y térmica",
+      "summary_en": "108 optical and 81 thermal hypothetical scenarios evaluated with PyTorch; ideal paired Poisson readout and local linear thermal budget. No measured device parameters or validated operating temperature.",
+      "summary_es": "108 escenarios ópticos y 81 térmicos hipotéticos evaluados con PyTorch; lectura Poisson por pares y presupuesto térmico lineal local. Sin parámetros medidos ni temperatura de operación validada.",
+      "source": "research/results/cq-optth01.json"
+    },
     {
       "id": "CQ-ES03",
       "date": "2026-12-02",
