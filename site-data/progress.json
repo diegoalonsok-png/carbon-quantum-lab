@@ -4,6 +4,15 @@
   "execution_status": "archived_ai03_design02_metrics_reviewed",
   "entries": [
     {
+      "id": "CQ-C4-01",
+      "date": "2026-12-02",
+      "title_en": "Boron-free structural carbon virtual prototypes",
+      "title_es": "Prototipos virtuales de carbono estructural sin boro",
+      "summary_en": "189 PyTorch cases. C4-C minimizes worst-case ideal SNR-5 acquisition time among three geometries at 300 K: 11.77 s; conditional AC sensitivity 8.64 nT/√Hz. No atomistic or experimental validation.",
+      "summary_es": "189 casos PyTorch. C4-C minimiza el peor tiempo ideal para SNR 5 entre tres geometrías a 300 K: 11,77 s; sensibilidad AC condicional 8,64 nT/√Hz. Sin validación atomística ni experimental.",
+      "source": "research/results/cq-c4-01-summary.json"
+    },
+    {
       "id": "CQ-DIAMOND04",
       "date": "2026-12-02",
       "title_en": "Boron and sealed-environment screening",
