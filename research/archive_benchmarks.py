@@ -16,13 +16,15 @@ def main():
     p=argparse.ArgumentParser()
     p.add_argument("--run",required=True)
     p.add_argument("--sha",required=True)
+    p.add_argument("--attempt",type=int,default=1)
     a=p.parse_args()
     assert a.run.isdigit()
     assert len(a.sha)==40 and all(c in "0123456789abcdef" for c in a.sha)
-    root=Path("research/results/benchmark-history")/a.run
-    manifest={"run_id":a.run,"source_commit":a.sha,"evidence":"synthetic computational screening only","files":{}}
+    assert a.attempt>=1
+    root=Path("research/results/benchmark-history")/(a.run if a.attempt==1 else f"{a.run}-{a.attempt}")
+    manifest={"run_id":a.run,"source_commit":a.sha,"attempt":a.attempt,"evidence":"synthetic computational screening only","files":{}}
     payload={}
-    for name,expected in (("cq-ai02","CQ-AI02"),("cq-ai03","CQ-AI03"),("cq-design02","CQ-DESIGN02")):
+    for name,expected in (("cq-ai02","CQ-AI02"),("cq-ai03","CQ-AI03"),("cq-design02","CQ-DESIGN02"),("cq-spin02","CQ-SPIN02")):
         raw=Path(name+".json").read_bytes()
         obj=json.loads(raw)
         assert obj["id"]==expected and finite_tree(obj)
