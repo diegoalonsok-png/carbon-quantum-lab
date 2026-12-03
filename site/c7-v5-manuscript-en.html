@@ -1,0 +1,190 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>c7-v5-manuscript-en.html</title><style>body{max-width:900px;margin:32px auto;padding:0 20px;background:#faf9f5;color:#26333f;font:16px/1.6 Georgia}section{padding:20px;background:white;border:1px solid #ddd;margin:16px 0}pre{white-space:pre-wrap;font:inherit;overflow-wrap:anywhere}a{color:#10345b}</style><a href="c7-research-dossier.html">Research dossier / Dossier</a><h1>C7 v2.1 / v5</h1><p>Historical manuscript — extracted text from the supplied Paper-C7v2-1-Raising-Bar-To-100-EN (1).docx. Figures and original formatting are not reproduced in this transcription. Claims are author model assumptions; see <a href="c7-o-feasibility.html#v5-audit">numerical errata</a> before relying on them. This is not a peer-reviewed or fabrication-ready specification.</p><section><h2>Page 1</h2><pre>                   CARBON QUANTUM LAB — v5 RIGOROUS
+
+   C7 v2.1 — Raising the Bar to 100%: Uncertainty,
+ Benchmarks, Falsifiable Predictions and Experimental
+                       Protocol
+           From a plausible design study to a testable, peer-review-ready claim
+                                        Diego A. Kurilo
+                         Independent Researcher, Buenos Aires, Argentina
+                                   diegoalonsok@gmail.com
+                                       3 December 2026
+ Supplement v5 to v1.1 — Canonical DOI v1.1: 10.5281/zenodo.24736372. v4 DOI: 10.5281/zenodo.24767587.
+ This v5 does NOT overwrite v1.1 or v4. All results are MODEL unless marked MEASURED. 100% = peer-
+ reviewed + independently replicated + experimentally confirmed. This document defines exactly what would
+                                           prove or disprove C7.
+
+
+
+
+Abstract
+C7 v2 claimed a constructible 16-cell grid with 93.4 Score. C7 v2.1 raises the bar: it adds the
+analysis that peer review demands and that v2 lacked. (1) Uncertainty quantification: with
+confinement sigma_d = 4.4 nm, J at 7.5 nm nominal is not 246 kHz, it is a distribution from ~70
+kHz to &gt;800 kHz. Without post-selection on measured J, mean fidelity collapses. The honest
+claim is therefore conditional: IF you post-select pairs by measured J, THEN Fid 94.7% is
+reachable. (2) Benchmark vs literature: T2 300-500 us, J 200-300 kHz at 7-8 nm, Stark 50 MHz
+are within published NV ranges, not exotic. (3) Error budget: Fid = decoherence 98.2% x charge
+97% x readout 98% x addressing 97% x calibration 99% = 89.5% before J post-selection, 94.7%
+after. (4) Five falsifiable predictions with numeric thresholds and null experiments. (5) A
+complete 1-pair experimental protocol with controls, success criteria, and decision tree: what
+proves viability, what disproves it. The goal is not to claim 100% now, but to make 100%
+reachable and testable.
+Keywords: diamond NV, uncertainty quantification, error budget, falsifiable predictions,
+constructibility, peer review.
+
+
+1. What 100% means — definitions
+100% academic = (a) peer-reviewed in a journal with independent referees, (b) code and data
+openly replicable, (c) at least one independent replication of the central claim. 100% viable = (a)
+1-pair demo with measured J and CZ, (b) 4-cell demo with post-selection, (c) 16-cell demo with
+measured yield matching model within error bars. Anything less is &lt;100%. This document does
+not claim 100% today. It defines the path and the thresholds.
+Level                             Today (v2)                           With v5 + experiment</pre></section><section><h2>Page 2</h2><pre>Zenodo citable                    100% - done                        100%
+arXiv preprint                    70% - needs endorsement            90% with v5
+Peer-reviewed design study        20-30%                             55-65% with v5, 75% with 1-
+                                                                     pair data
+1-pair measured                   0%                                 40-50% with protocol below
+16-cell measured                  0%                                 15-25%
+Fault-tolerant QC                 &lt;1%                                &lt;1% - not a v5 goal
+
+
+
+2. Uncertainty quantification — the honest correction
+v2 reported point values: J = 246 kHz, Fid = 94.7%. That is incomplete. Real fabrication gives
+distributions. The key sensitivity is J ~ 1/d^3. A small error in d is a huge error in J: delta_J/J = 3
+* delta_d/d.
+With confinement sigma_d = 4.4 nm, at nominal d = 7.5 nm, delta_d/d = 59%, so delta_J/J =
+176%. That means J is not a number, it is a distribution. Figure 1 shows it: the green zone 7-8 nm
+still spans J from ~70 kHz to &gt;800 kHz. Without measuring J per pair and keeping only pairs
+with J in [150, 400] kHz, mean Fid collapses to ~65%. With J post-selection, Fid recovers to
+94.7% but yield drops: only ~35-40% of formed pairs pass J filter. v5 corrects the yield: P(cell
+effective) = P(form) x P(J filter) = 0.834 x 0.38 = 0.317 for optimal case, not 0.834. You need
+~3x more attempts to get same number of good pairs. This is honest and still constructible, but
+only with J post-selection as mandatory step.
+Figure 1 — J uncertainty by position uncertainty.</pre></section><section><h2>Page 3</h2><pre>Parameter              Nominal (v2)            Uncertainty (v5)        Impact
+
+d pair                 7.2 nm                  +/- 4.4 nm (1 sigma)    J 70-800 kHz
+T2                     420 us                  300-500 us              Fid +/- 3%
+P(charge)              97%                     92-99%                  Fid +/- 4%
+Stark shift            50 MHz                  30-80 MHz               Addressing 85-99%
+L diffusion            3 nm (confined)         2-5 nm                  P(stay) 0.99-0.85
+J orientation          2.0 parallel            1.6-2.0 if misaligned   J -20%
+                                               10 deg
+
+
+
+3. Benchmark vs literature — not exotic, not trivial
+A peer reviewer will ask: are your numbers outside known physics? Answer: no, they are inside
+published NV ranges, which is good. It means the model is not inventing new physics, it is
+combining known blocks in a new architecture.
+Quantity               C7 v2.1 model           Published NV            Verdict
+                                               typical
+
+T2 at 300K (Hahn)      300-500 us              100-600 us              Inside range
+                                               (isotopically pure)
+Dipolar J at 7-8 nm    200-300 kHz             150-400 kHz (dipole     Inside range</pre></section><section><h2>Page 4</h2><pre>                                                  formula)
+CZ time                  1.6-2.5 us               1-5 us for strongly      Inside range
+                                                  coupled pairs
+Stark shift per gate     50 MHz                   10-100 MHz (electric     Inside range, need
+                                                  field)                   80-100 MHz
+NV creation by e-        200 keV, 20 nm           Reported 2025, 200       Backed, not proven
+beam                                              keV, ~20 nm              for pair
+Charge                   92-97%                   Demonstrated             97% is stretch, 92%
+manipulation                                      electrically, 85-95%     is safe
+Conclusion: v5 does not require new physics. It requires engineering: making known blocks work
+together in one cell, with yield. That is a legitimate engineering paper, not a physics breakthrough
+paper. Framing it as engineering raises peer-review chance, framing it as breakthrough lowers it.
+
+
+4. Error budget — where fidelity goes
+Figure 2 shows the multiplicative budget for the optimal case. No single loss dominates, which is
+why you cannot fix Fid by fixing one thing. You must fix all five.
+
+
+
+
+Fid total before J post-selection = 0.982 x 0.97 x 0.98 x 0.97 x 0.99 = 89.5%. After J post-
+selection (keep only pairs with J in [150,400] kHz, where tCZ is well-calibrated), Fid = 94.7%. If
+charge drops to 92%, Fid drops to 90.1% even with post-selection. If Stark drops to 30 MHz,
+addressing drops to 85% and Fid drops to 83%. The model is sensitive to charge and addressing,
+not just to J. A journal paper must report this sensitivity, v2 did not.</pre></section><section><h2>Page 5</h2><pre>5. Five falsifiable predictions — what would prove or disprove C7
+A claim is academic only if it can be disproved. v5 makes five predictions with thresholds. If any
+fails, C7 in its current form is disproved and must be revised.
+#                        Prediction                Threshold to pass        If it fails
+
+P1                       B-doped barrier stops     Measure sigma_d &lt; 5      Confinement fails,
+                         diffusion: sigma_d        nm in 20 test cells      pair cannot be
+                         with barrier &lt; 5 nm                                guaranteed
+P2                       Pair at 7-8 nm has J      Measure J by DEER /      Dipolar model wrong
+                         in [150,400] kHz          Ramsey on 5 pairs        for this geometry
+P3                       Charge stabilization      Measure P(NV-)           Charge is bottleneck,
+                         to &gt;=97% with gate        &gt;=97% over 1000          Fid capped at 90%
+                                                   shots
+P4                       Spectral addressing:      Measure 2 gates,         Cannot address 20
+                         Stark shift difference    delta Stark &gt;30 MHz      nm cells, need new
+                         &gt; 30 MHz between                                   addressing
+                         neighboring cells
+P5                       CZ gate with Fid          Process tomography /     No entanglement, no
+                         &gt;=80% on 1 pair at        randomized               quantum logic
+                         300K                      benchmarking
+These five are the 100% test. Pass all five = C7 is viable as demo. Fail P1 or P4 = architecture
+must change. Fail P2 or P5 = physics must change. Fail P3 = engineering must improve.
+
+
+6. Experimental protocol — 1-pair demo (the only experiment that
+matters)
+Goal: 1 pair, not 32 cells. Cost ~4600 USD, 11 days, shared facility. Steps:
+    Step 0 — Controls: fabricate 3 chips: (A) with barrier + gate, (B) with barrier, no gate, (C) no
+     barrier, no gate. Compare sigma_d across A/B/C. If A ~ C, barrier fails.
+    Step 1 — Substrate + active layer (3 days). Verify by AFM, Raman, PL background.
+    Step 2 — E-beam 200 keV, 20 nm, dose 4e14, 20 test points (1 day). No annealing yet.
+    Step 3 — Annealing 700C + 850C (1 day). Measure NV density by confocal PL.
+    Step 4 — Locate pairs: confocal scan, super-resolution (STED / MINFLUX) or DEER to
+     estimate d. Keep only pairs with estimated d in [6,9] nm.
+    Step 5 — Charge: apply gate -2 to +2 V, measure NV- fraction by PL spectrum. Repeat 1000
+     shots, report P(charge) with error bars.
+    Step 6 — J: DEER / double-resonance to measure J directly. Report J +/- error, not model J.
+    Step 7 — CZ: apply CZ sequence, do process tomography or at least Bell-state fidelity.
+     Report Fid +/- error.</pre></section><section><h2>Page 6</h2><pre>   Step 8 — Nulls: (i) single NV, no CZ should give Fid ~50%, (ii) detuned pair, no
+    entanglement, (iii) no gate, charge should be worse. If nulls pass and P1-P5 pass, C7 is
+    proven as demo.
+Success criteria for 100% demo: P1-P5 all pass, with N &gt;=5 pairs, error bars reported, raw data
+open. Failure criteria: any P fails by &gt;2 sigma, or yield &lt;10% after 3 retries.
+
+
+7. Roadmap to 100% — 3 phases
+Phase                    What                     Time / Cost              Raises bar to
+
+Phase 1 - v5 paper       This document:           Done, 0 USD              Peer-review 55-65%
+                         uncertainty +
+                         benchmark +
+                         predictions +
+                         protocol
+Phase 2 - 1-pair         Protocol above, with     11 days, ~4600 USD       Peer-review 75%,
+demo                     a lab / facility         + lab access             viable demo 50%
+Phase 3 - 4-cell +       4 cells with J post-     3 months, ~15000         Peer-review 90%,
+replication              selection,               USD                      viable 70%
+                         independent
+                         replication by 2nd lab
+Phase 4 - 16-cell        16 cells, measured       6-12 months              100% for demo, not
+                         yield vs model                                    for fault-tolerant QC
+100% for fault-tolerant QC is not a v5 goal. It requires error correction, Fid &gt;99%, and a different
+architecture. Do not claim it. Claim 100% for: design study + 1-pair demo + 4-cell demo. That is
+reachable and honest.
+
+
+Limitations (v5)
+All numbers in v5 are still MODEL except where marked MEASURED. J distribution, error
+budget, and yields are model + assumed uncertainties, not measured uncertainties. The five
+predictions are untested. Phononic protection remains HYPOTHESIS and is explicitly excluded
+from the 100% criteria: C7 must pass P1-P5 without phonon protection. If phonon protection
+exists, it is bonus.
+
+
+References and data
+1. Localized NV creation with 200 keV e-beam, 20 nm + N layer (2025). 2. Electrical
+manipulation of NV charge states (experimental). 3. Kurilo, D. A. (2026). Hybrid Diamond-
+Trilayer Graphene Chip, Zenodo v1.1, DOI 10.5281/zenodo.24736372. 4. Kurilo, D. A. (2026).
+C7 v2, Zenodo v4, DOI 10.5281/zenodo.24767587. 5. Data: CSVs from v2 + new uncertainty
+tables in this v5, scripts included.</pre></section><section><h2>Page 7</h2><pre>Author: Diego A. Kurilo, Buenos Aires, Argentina, diegoalonsok@gmail.com, Carbon Quantum
+Lab.</pre></section></html>
