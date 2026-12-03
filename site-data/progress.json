@@ -4,6 +4,15 @@
   "execution_status": "archived_ai03_design02_metrics_reviewed",
   "entries": [
     {
+      "id": "CQ-C7V2-ROADMAP01",
+      "date": "2026-12-02",
+      "title_en": "C7 v2 geometric audit and experimental roadmap",
+      "title_es": "C7 v2 auditoría geométrica y hoja de ruta experimental",
+      "summary_en": "Original 36-case and 32-cell datasets; PyTorch charge and intercell coupling audit; seven figures; independent-site yield scenario. No device validation.",
+      "summary_es": "Datos originales de 36 casos y 32 celdas; auditoría PyTorch de carga y acoplamiento entre celdas; siete figuras; escenario de ocupación independiente. Sin validación del dispositivo.",
+      "source": "site/diamond-c7-v2.html"
+    },
+    {
       "id": "CQ-C7-SCREEN01",
       "date": "2026-12-02",
       "title_en": "C7 three-dimensional defect-grid hypothesis",
