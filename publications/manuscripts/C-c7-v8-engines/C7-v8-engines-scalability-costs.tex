@@ -1,0 +1,92 @@
+\documentclass[aps,prb,twocolumn,superscriptaddress,nofootinbib,floatfix]{revtex4-2}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx,amsmath,amssymb,bm,booktabs}
+\usepackage{xcolor}
+\usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
+\newcommand{\NV}{NV$^-$}
+
+\begin{document}
+\title{C7 v8: Engines, Masked Parallel Implantation (``Serigraphy''), Scalability and Costs\\ --- Sensor, Ring and Grid as Design Proposals}
+\author{Diego A. Kurilo}
+\affiliation{Carbon Quantum Lab, Independent Researcher, Buenos Aires, Argentina}
+\email{diegoalonsok@gmail.com}
+\date{3 December 2026}
+
+\begin{abstract}
+This supplement to C7 v7.1 restates four model engines --- a two-qubit sensor, a ring of nitrogen-vacancy (NV) centers, a three-dimensional grid and masked parallel implantation (``serigraphy'') --- with one common coupling law and real NV axes, and converts them into build statistics, a gated plan and planning costs.
+\textbf{Evidence boundary.} All device numbers are MODEL; there are no prototypes. Component processes are MEASURED by other groups and cited. Serigraphy steps S1--S3 are HYPOTHESES to be tested on witness plates.
+Three corrections to an earlier draft of this version are made explicit. (i) A field of 2--3~mT does not rotate NV axes, so rotating $B$ is not an ON/OFF switch; couplings are switched by detuning and selective decoupling. (ii) A planar ring cannot have $\theta = 0$ on every bond; with axes normal to a (111) ring all bonds have $\theta = 90^\circ$ and $J = +D_0/d^3$ (15.4~kHz at 15~nm, 7.5~kHz at 19.1~nm). (iii) A device that needs $k$ good sites succeeds with probability $p_{\rm site}^k$; single-NV occupancy per aperture is Poisson-limited to $1/e$, so rings of 8 and 3D grids cannot be built by post-selection.
+One pair by route M remains the only tier-A experiment: 12,600--36,100~USD in 3--4 months. The serigraphy process tests cost 8,000--22,000~USD. Costs are planning estimates from public facility rates, not quotations. This version supplements and does not overwrite v1.1, v4, v5, v6 or v7.
+\end{abstract}
+\maketitle
+
+\section{Common physics}
+All engines use the secular dipolar coupling between two NV electron spins with axes $\hat n_1,\hat n_2$ separated by $\bm r$,
+\begin{equation}
+J=\frac{D_0}{r^3}\left[\hat n_1\!\cdot\!\hat n_2-3(\hat n_1\!\cdot\!\hat r)(\hat n_2\!\cdot\!\hat r)\right],\quad D_0=52.07~{\rm MHz\,nm^3},
+\end{equation}
+and a CZ time $t_{\rm CZ}=1/(2|J|)$. The axes are one of the four $\langle111\rangle$ classes, fixed by the crystal and by fabrication. At 2--3~mT the zero-field splitting (2.87~GHz, equivalent to about 100~mT) keeps each axis in place, so the angle in Eq.~(1) is chosen when the pair is made, not by the field. The full $9\times9$ two-spin Hamiltonian of v7.1 shows two consequences~\cite{zenodo_v7}. Two NVs with the same axis and frequency exchange excitations (flip-flop), and the evolution is not a CZ ($F=0.40$) unless they are detuned by $\gtrsim1$~MHz. A mixed-axis pair whose secular coupling is 82~kHz at 7.5~nm has $J_{zz}=69$, 63 and 50~kHz at 2, 3 and 5~mT. Code: \texttt{c7\_v8\_engines.py} (numpy only, seed 20261203).
+
+\section{Engines}
+\textit{Sensor (one pair).} For a collinear same-axis pair $J=-2D_0/r^3$: 247~kHz at 7.5~nm ($t_{\rm CZ}=2.0~\mu$s), 104~kHz at 10~nm, 13~kHz at 20~nm. The threshold $J\ge45$~kHz (P2) holds for $r\le13.2$~nm. With dephasing only and $T_2=0.65$~ms~\cite{yamamoto}, the CZ fidelity is 0.994 at 10~nm and 0.955 at 20~nm, given the detuning above. At the magic angle $J=0$; this is a fabrication-defined pair vector, used to make two NVs non-interacting, not a switch.
+
+\textit{Ring.} For $N$ NVs on a circle in the (111) plane with nearest-neighbour spacing $d$, the only geometry with equal couplings on all bonds has every axis along [111], normal to the plane: $\theta=90^\circ$ and $J=+D_0/d^3$, an XY exchange ring [Fig.~\ref{fig}(a)]. This gives 15.4~kHz for $N=4$ at $d=15$~nm and 7.47~kHz for $N=8$ at $d=19.1$~nm. With all axes in the plane, bonds alternate between $+4.2$ and $-11.7$~kHz. With random implanted orientations the median $|J|$ is 5.1~kHz ($N=4$) and 4.6~kHz ($N=8$). The modelled GHZ fidelity after preparation is 0.85 for $N=4$ at 15~nm. Under Markovian dephasing a GHZ state gives no sensitivity gain over independent NVs~\cite{huelga}; with Hahn-type decay the optimum gain is 2.0 for $N=8$.
+
+\textit{Grid.} A $4\times4\times2$ grid at 20~nm pitch with random orientation classes has a $32\times32$ coupling matrix with maximum $|J|=8.7$~kHz and median nearest-neighbour $|J|=4.3$~kHz. Without decoupling of idle spins the spectator error per CZ is of order 0.1--1; with 99\% selective suppression it is $\sim10^{-3}$ (v7.1 engines). A 300~nm confocal spot covers 225 sites per layer, so site-resolved readout is not available.
+
+\textit{Serigraphy (masked parallel implantation).} An aperture mask exposed to a broad (``flood'') ion beam implants all sites at once. This is MEASURED in diamond with apertures in electron-beam resist~\cite{toyli,spinicelli} and with nanochannel masks~\cite{pezzagna11}. The number of NVs per aperture is Poisson-distributed with mean $m$ (dose $\times$ area $\times$ conversion efficiency~\cite{pezzagna10}), so the fraction of apertures with exactly one NV is $m e^{-m}\le1/e=0.368$ [Fig.~\ref{fig}(b)]. After charge and coherence filters (0.97 and 0.7, as in v7) the best per-site yield is $p_{\rm site}=0.25$: 500 apertures give about 125 usable single NVs, not 500. The lateral spread per axis is $\sigma=\sqrt{(D/4)^2+\sigma_s^2}$ for aperture diameter $D$ and ion straggle $\sigma_s$ (assumed 2--4~nm): 3.2--4.7~nm for $D=10$~nm and 7.8--8.5~nm for $D=30$~nm. Aperture diameter does not change ion energy and does not set depth. A mask with two thicknesses differing by $\Delta t$ shifts depth by about $(0.5\text{--}0.7)\Delta t$ (assumed stopping-power ratio); $\Delta t=20$~nm gives two depths 10--14~nm apart, resolved by SIMS for straggle $\sigma_z\le3$~nm. Electron-beam-induced etching (EBIE) of diamond in water vapour is MEASURED with a focused beam, including masked etching under a silica bead; parallel processing by flood exposure through a mask is suggested in the same work but not demonstrated at chip scale~\cite{martin}. ``Character projection'' is a resist-exposure technique of electron-beam lithography; we know of no report of its use for NV fabrication, so it is not used here.
+
+\begin{figure*}[t]
+\includegraphics[width=\textwidth]{fig-c7-v8.png}
+\caption{\label{fig}MODEL. (a) Nearest-neighbour coupling around an 8-NV ring of 50~nm diameter in the (111) plane: axes normal to the plane give a uniform $+7.5$~kHz; axes in the plane give alternating signs. No geometry has $\theta=0$ on all bonds. (b) Poisson occupancy of implantation apertures versus the mean number of NVs per aperture; exactly one NV occurs at most in $1/e$ of apertures. (c) Probability that all $k$ sites of a device hold a good single NV, $p_{\rm site}^k$, for three per-site yields; dashed lines mark rings of 4 and 8 and the $4\times4\times2$ grid. Code and data: \texttt{c7\_v8\_engines.py}, \texttt{c7-v8-engines.json}.}
+\end{figure*}
+
+\section{Build statistics and scalability}
+For pairs by route M the usable yield is $0.04\times0.5\times0.97\times0.7=0.014$ per site (pair formation~\cite{yamamoto}, $J\ge45$~kHz, charge, $T_2$). The number of sites needed for probability $\ge0.9$ follows from the binomial law: 164 for one pair, 1,013 for ten pairs and 5,312 for 64 pairs. The figure of 4,624 sites gives 64.7 pairs only on average ($P=0.55$). Multi-site devices scale as $p_{\rm site}^k$ [Fig.~\ref{fig}(c)]. A ring of 4 needs 589 attempts for $P\ge0.9$ if $p_{\rm site}=0.25$ but 23,025 if $p_{\rm site}=0.10$. A ring of 8 needs $1.5\times10^5$ attempts at the best $p_{\rm site}$. A 32-site grid has $P\le5\times10^{-20}$. Rings of 4 are therefore tier B, conditional on S1 giving $p_{\rm site}\ge0.2$. Rings of 8 and 3D grids are tier C and require deterministic single-ion placement and layer alignment below 5~nm, neither of which is demonstrated. The best demonstrated single-NV lateral placement in prefabricated structures is 46--102~nm~\cite{kim25}.
+
+\section{Gated plan and costs}
+\begin{table}[t]
+\caption{\label{tab}Phases, gates and planning costs (cash, USD; salaries and overheads excluded).}
+\begin{ruledtabular}
+\begin{tabular}{llll}
+Phase & Gate & USD & Months\\
+\hline
+P0 one pair & P1--P5 & 12,600--36,100 & 0--4\\
+S serigraphy tests & S1--S3 & 8,000--22,000 & 1--5\\
+P1 ring of 4 & PR1--PR2 & 13,000--38,000 & 5--9\\
+P2 C7-64 & scaling & 25,000--55,000 & 8--15\\
+P3 C7-Compute-4 & PC1 & 15,000--40,000 & 12--18\\
+P4 frontier R\&D & research & $>500{,}000$ & 18--60\\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+Table~\ref{tab} lists the phases. No phase starts before its gate passes; if P0 fails, P1--P3 remain paper designs. The process tests S1--S3 need no qubits and run on witness plates in parallel with P0. Itemised costs are in \texttt{Costs.csv}: for P2 they are a new device run (7,000--19,000), automated mapping of about 5,000 sites (8,000--16,000) and DEER and $T_2$ on candidates (10,000--20,000). The earlier figure of 4,600~USD and 11~days counted tool time only and should not be quoted as a total.
+
+\section{Falsifiable predictions}
+P1--P5 are those of v7.1~\cite{zenodo_v7}: lateral offset $\le2.5$~nm (route V only), $J\ge45$~kHz in 5 pairs, \NV\ $\ge97\%$ after pre-selection, closest-line separation $>30$~MHz at $B\ge2$~mT, CZ or Bell fidelity $\ge80\%$ at 300~K. New in v8:
+PR2 --- a 4-NV ring in the (111) plane with [111] axes shows $J=15\pm3$~kHz on all four bonds.
+S1 --- after one flood implantation through 500 apertures of 10--30~nm, the fraction with exactly one NV is 0.25--0.37 at a mean of about one NV per aperture, with lateral $\sigma\le10$~nm.
+S2 --- masked EBIE etches $\ge20$~nm in exposed areas with $\le10\%$ loss of NV photoluminescence or $T_2$ under the mask.
+S3 --- a two-thickness mask ($\Delta t=20$~nm) gives two $^{15}$N SIMS peaks $\ge10$~nm apart.
+If S1 fails, masked parallel implantation does not scale beyond single sites; if P2 fails, C7 is not a two-qubit device. Passing P1--P5 makes C7 a demonstrated two-qubit register, not a processor.
+
+\section{Limitations}
+All device numbers are MODEL; yields, straggle, stopping-power ratio and conversion efficiency are assumptions to be measured. Phononic protection is a HYPOTHESIS and is excluded from all success criteria. Readout of 1,000 NVs at 20~nm pitch and layer alignment below 5~nm are open research problems, not fabrication steps. Costs are planning estimates, not quotations. Computations and text were prepared with the assistance of an AI system (Claude, Anthropic) and reviewed by the author.
+
+\section*{Data availability}
+Engines, outputs, tables and this manuscript: Zenodo (this record; concept DOI \href{https://doi.org/10.5281/zenodo.24736371}{10.5281/zenodo.24736371}) and the repository~\cite{repo}.
+
+\begin{thebibliography}{99}
+\bibitem{zenodo_v7} D.~A. Kurilo, C7 v7, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.24783183}{doi:10.5281/zenodo.24783183}.
+\bibitem{repo} D.~A. Kurilo, Carbon Quantum Lab repository, \url{https://github.com/diegoalonsok-png/carbon-quantum-lab} (2026).
+\bibitem{yamamoto} T.~Yamamoto \textit{et al.}, Strongly coupled diamond spin qubits by molecular nitrogen implantation, Phys. Rev. B \textbf{88}, 201201 (2013), \href{https://doi.org/10.1103/PhysRevB.88.201201}{doi:10.1103/PhysRevB.88.201201}.
+\bibitem{huelga} S.~F. Huelga \textit{et al.}, Improvement of frequency standards with quantum entanglement, Phys. Rev. Lett. \textbf{79}, 3865 (1997), \href{https://doi.org/10.1103/PhysRevLett.79.3865}{doi:10.1103/PhysRevLett.79.3865}.
+\bibitem{toyli} D.~M. Toyli, C.~D. Weis, G.~D. Fuchs, T.~Schenkel and D.~D. Awschalom, Chip-scale nanofabrication of single spins and spin arrays in diamond, Nano Lett. \textbf{10}, 3168 (2010), \href{https://doi.org/10.1021/nl102066q}{doi:10.1021/nl102066q}.
+\bibitem{spinicelli} P.~Spinicelli \textit{et al.}, Engineered arrays of nitrogen-vacancy color centers in diamond based on implantation of CN$^-$ molecules through nanoapertures, New J. Phys. \textbf{13}, 025014 (2011), \href{https://doi.org/10.1088/1367-2630/13/2/025014}{doi:10.1088/1367-2630/13/2/025014}.
+\bibitem{pezzagna11} S.~Pezzagna \textit{et al.}, Creation of colour centres in diamond by collimated ion-implantation through nano-channels in mica, Phys. Status Solidi A \textbf{208}, 2017 (2011).
+\bibitem{pezzagna10} S.~Pezzagna, B.~Naydenov, F.~Jelezko, J.~Wrachtrup and J.~Meijer, Creation efficiency of nitrogen-vacancy centres in diamond, New J. Phys. \textbf{12}, 065017 (2010), \href{https://doi.org/10.1088/1367-2630/12/6/065017}{doi:10.1088/1367-2630/12/6/065017}.
+\bibitem{martin} A.~A. Martin, M.~Toth and I.~Aharonovich, Subtractive 3D printing of optically active diamond structures, Sci. Rep. \textbf{4}, 5022 (2014), \href{https://doi.org/10.1038/srep05022}{doi:10.1038/srep05022}.
+\bibitem{kim25} S.~Kim \textit{et al.}, Scalable, nanoscale positioning of highly coherent color centers in prefabricated diamond nanostructures, Nat. Commun. \textbf{16} (2025), \href{https://doi.org/10.1038/s41467-025-64758-4}{doi:10.1038/s41467-025-64758-4}.
+\end{thebibliography}
+\end{document}

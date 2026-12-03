@@ -1,0 +1,7 @@
+Phase,Months,Milestone,Gate to pass,Success criteria
+P0 One pair (route M),0-4,One pair fabricated and measured,P1-P5,"J >= 45 kHz in 5 pairs; NV- >= 97%; closest-line separation > 30 MHz at >= 2 mT; CZ/Bell >= 80%"
+S Serigraphy process tests,1-5 (parallel to P0),Aperture occupancy; masked EBIE; two-thickness depth,S1-S3,"single-NV fraction 0.25-0.37 with lateral sigma <= 10 nm; EBIE without NV loss under mask; two SIMS peaks >= 10 nm apart"
+P1 Ring of 4,5-9 (after P0 and S1),4-NV ring at d = 15 nm,PR1-PR2,"uniform J = 15 +/- 3 kHz; GHZ fidelity > 0.70"
+P2 C7-64,8-15 (after P0),64 independent pairs,Scaling,">= 64 pairs with J >= 45 kHz mapped; ~5300 sites for P >= 0.9"
+P3 C7-Compute-4,12-18 (after P0 and P1),Two coupled pairs,PC1 (see C7-Compute page),"inter-pair CZ fidelity > 0.80 with selective decoupling"
+P4 Frontier R&D,18-60,Deterministic placement; ring of 8; 3D grid; parallel readout,Research,"no fabrication commitment; capabilities not yet demonstrated"
