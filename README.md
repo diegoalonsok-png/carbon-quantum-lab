@@ -12,6 +12,9 @@
 | v1.1 | Hybrid NV / ABC-trilayer graphene chip (canonical design reference) | [10.5281/zenodo.24736372](https://doi.org/10.5281/zenodo.24736372) |
 | v4 · C7 v2 | NV-pair grid with geometric confinement | [10.5281/zenodo.24767587](https://doi.org/10.5281/zenodo.24767587) |
 | v5 · C7 v2.1 | Uncertainty, benchmarks, falsifiable predictions | [10.5281/zenodo.24776619](https://doi.org/10.5281/zenodo.24776619) |
+| v6 · C7 v2.2 | Corrected: vertical pairs, n-type charge, orientation addressing | [10.5281/zenodo.24779842](https://doi.org/10.5281/zenodo.24779842) |
+
+All versions: concept DOI [10.5281/zenodo.24736371](https://doi.org/10.5281/zenodo.24736371). Constructive route, process and cost: Section 5 of the site; `python3 validation/c7_v22_vertical_pairs.py`.
 
 ## Independent validation (3 December 2026)
 

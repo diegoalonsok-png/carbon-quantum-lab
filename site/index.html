@@ -23,7 +23,7 @@
 <div class="top"><div class="in">
  <a class="brand" href="#top">Carbon Quantum Lab</a>
  <nav>
-  <a href="#cite">What to cite</a><a href="#architecture">Architecture</a><a href="#methods">Methods</a><a href="#results">Results</a><a href="#uncertainty">Uncertainty</a><a href="#predictions">Predictions</a><a href="#limitations">Limitations</a><a href="#data">Data</a><a href="#references">References</a>
+  <a href="#cite">What to cite</a><a href="#architecture">Architecture</a><a href="#methods">Methods</a><a href="#results">Results</a><a href="#uncertainty">Uncertainty</a><a href="#construction">Construction</a><a href="#predictions">Predictions</a><a href="#limitations">Limitations</a><a href="#data">Data</a><a href="#references">References</a>
  </nav>
  <a class="lang" href="index-es.html" hreflang="es">Español</a>
 </div></div>
@@ -37,6 +37,8 @@
  Web edition C.1 · 3 December 2026 · source and history on <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab">GitHub</a></div>
  <div class="status"><b>Evidence status.</b> Theoretical design study. The project has no laboratory: no device has been fabricated or measured, and the experiments below are proposed tests for experimental groups. Every device number on this page is a <b>model output</b>; numbers marked <i>literature</i> are published measurements of individual components by other groups, cited in the <a href="#references">references</a>.</div>
 <div class="box"><b>What's new</b><ul>
+ <li>3 Dec 2026 — Zenodo v6, C7 v2.2 (vertical pairs, n-type charge, orientation addressing): <a href="https://doi.org/10.5281/zenodo.24779842">10.5281/zenodo.24779842</a>. It adopts the corrections of this validation; this edition adds the constructive route, process, cost and electron-beam geometry (Section 5).</li>
+ <li>3 Dec 2026 — Technical note CQL-TN-2026-01: <a href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf">independent quantitative validation (PDF, 3 pp.)</a>.</li>
  <li>3 Dec 2026 — Web edition C.1: academic reorganisation and independent validation (reproducible scripts, data integrity against Zenodo, corrected reference drawings).</li>
  <li>3 Dec 2026 — B.7: C7 v2.1 published as Zenodo v5, <a href="https://doi.org/10.5281/zenodo.24776619">10.5281/zenodo.24776619</a>.</li>
  <li>3 Dec 2026 — C7 v2 published as Zenodo v4, <a href="https://doi.org/10.5281/zenodo.24767587">10.5281/zenodo.24767587</a>.</li>
@@ -57,15 +59,17 @@
 </section>
 
 <h2 id="cite">What to cite</h2>
-<div class="box"><p>All three records are open access under CC BY 4.0. The v4 and v5 records were checked on Zenodo on 3 December 2026; both list v1.1 as the canonical earlier version. Later versions supplement and do not overwrite earlier ones.</p>
+<div class="box"><p>All four records are open access under CC BY 4.0. The v4 and v5 records were checked on Zenodo and v6 through DataCite on 3 December 2026; v1.1 is listed in all of them as the canonical earlier version. Later versions supplement and do not overwrite earlier ones.</p>
 <table>
  <tr><th>Version</th><th>Content</th><th>DOI</th></tr>
  <tr><td class="num">v1.1</td><td>Track A — hybrid NV / ABC-trilayer graphene chip in a three-plate architecture (Spanish). Canonical design reference.</td><td><a href="https://doi.org/10.5281/zenodo.24736372">10.5281/zenodo.24736372</a></td></tr>
  <tr><td class="num">v4 · C7 v2</td><td>Track B — 3D grid with geometric confinement, 36-case sweep, probability chain, 15 PyTorch scenarios (EN/ES).</td><td><a href="https://doi.org/10.5281/zenodo.24767587">10.5281/zenodo.24767587</a></td></tr>
  <tr><td class="num">v5 · C7 v2.1</td><td>Track B — uncertainty, literature benchmark, error budget, five falsifiable predictions, one-pair protocol (EN). Published 3 Dec 2026.</td><td><a href="https://doi.org/10.5281/zenodo.24776619">10.5281/zenodo.24776619</a></td></tr>
+ <tr><td class="num">v6 · C7 v2.2</td><td>Track B — corrected design: vertical pairs from two δ-doped layers along [111], n-type (phosphorus) charge control, orientation addressing; adopts the six corrections of the independent validation. Published 3 Dec 2026.</td><td><a href="https://doi.org/10.5281/zenodo.24779842">10.5281/zenodo.24779842</a></td></tr>
 </table>
+<p class="note">All versions together: concept DOI <a href="https://doi.org/10.5281/zenodo.24736371">10.5281/zenodo.24736371</a> (per DataCite).</p>
 <p class="note">In the v5 record, the v5 manuscript is inside <code>Zenodo_v5_FINAL_Para_Subir.zip</code> (MD5 557e1929…, verified), not listed as a top-level PDF. A future version should list the PDF directly, so that indexers and readers find it.</p>
-<p class="note"><a href="#citation">BibTeX</a> · <a href="../CITATION.cff">CITATION.cff</a></p></div>
+<p class="note"><a href="#citation">BibTeX</a> · <a href="../CITATION.cff">CITATION.cff</a> · <a href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf">Technical note CQL-TN-2026-01 (PDF)</a></p></div>
 
 <h2 id="architecture">1. Architecture</h2>
 <p class="note"><b>Evidence boundary.</b> Design values are MODEL. Component capabilities are MEASURED by other groups (literature). 0 prototypes. Phononic protection is a HYPOTHESIS and is not used anywhere on this page.</p>
@@ -123,7 +127,7 @@
 <p>The reference drawings are generated from the design values by the same scripts.</p>
 
 <h2 id="results">3. Results</h2>
-<p class="note"><b>Evidence boundary.</b> MODEL values recomputed and compared with MEASURED literature values. No result on this page is a measurement of the proposed devices.</p>
+<p class="note"><b>Evidence boundary.</b> MODEL values recomputed and compared with MEASURED literature values. No result on this page is a measurement of the proposed devices. Zenodo v6 (C7 v2.2) adopts the Track B corrections marked "requires revision" below.</p>
 <h3>3.1 Track A — hybrid chip</h3>
 <table>
  <tr><th>Claim</th><th>Independent check</th><th>Result</th></tr>
@@ -181,7 +185,69 @@
  <tr><td>Sensitivity to addressing</td><td>Stark 30 MHz → addressing 85% → fidelity 83%</td><td>Ground-state Stark addressing at 30 MHz is not supported (Results, Track B)</td></tr>
 </table>
 
-<h2 id="predictions">5. Falsifiable predictions P1–P5: proposed tests</h2>
+<h2 id="construction">5. Constructive route — C7 v2.2 (Zenodo v6): electron-beam geometry, process and cost</h2>
+<p class="note"><b>Evidence boundary.</b> MODEL statistics (<code>validation/c7_v22_vertical_pairs.py</code>, fixed seed) anchored to MEASURED literature values. Costs are planning estimates from public facility rates, not quotations. 0 prototypes. Phononic protection is not used.</p>
+<p>Version 6 replaces the stochastic placement of v2–v5 with a geometry defined by crystal growth. Two nitrogen δ-doped layers, ¹⁴N below and ¹⁵N above, are grown 7.5 nm apart along [111] in a ¹²C epilayer on a (111) plate. A phosphorus-doped n-type layer stabilises NV⁻. One 200 keV electron-beam column per site supplies the vacancies that form the NVs on annealing. The pair vector is then parallel to [111], giving the collinear factor and J ≈ 247 kHz, and the two nitrogen isotopes label the qubits through their hyperfine splittings (Fig. 5).</p>
+<figure><img src="../validation/results/fig-c7v22-ebeam-cross-section.svg" alt="Electron-beam stereostructure: two delta layers, beam column, NV pair">
+<figcaption><b>Fig. 5.</b> Electron-beam stereostructure for one coupled pair (cross-section, nm to scale). The vertical separation is fixed by growth (δ-layer FWHM 3.55 nm, measured by SIMS); the 200 keV column provides the vacancies.</figcaption></figure>
+<div class="grid2">
+<figure><img src="../validation/results/fig-c7v22-angle.svg" alt="Coupling versus angle and tilted-beam variant">
+<figcaption><b>Fig. 6.</b> J depends on the angle θ between the pair vector and the NV axes. It vanishes at the magic angle, 54.7°. On a (100) plate the beam is tilted by 54.7°, so that the column runs along a ⟨111⟩ axis (the angular variant).</figcaption></figure>
+<figure><img src="../validation/results/fig-c7v22-array-3d.svg" alt="3D view of the demonstration array">
+<figcaption><b>Fig. 7.</b> Demonstration array: one written site per µm, so that every site is optically resolved and can be measured individually by confocal microscopy.</figcaption></figure>
+</div>
+
+<h3>5.1 What limits the yield: lateral coincidence, not depth</h3>
+<p>Growth fixes the vertical separation. The two NVs must, however, also lie in the same column: a lateral offset ρ tilts the pair vector towards the magic angle. With the measured δ-layer width, the fraction of pairs in the 150–400 kHz window is as follows (Fig. 8):</p>
+<ul>
+ <li><b>Route V1</b> (e-beam vacancies, random NV axes): 0.15, 0.06 and 0.02 for lateral σ<sub>ρ</sub> = 2, 5 and 10 nm.</li>
+ <li><b>Route V2</b> (NVs formed during growth on (111), aligned 94–99% [22, 23]): 0.38, 0.12 and 0.03.</li>
+</ul>
+<p>A 20 nm beam and vacancy diffusion over tens of nanometres cannot guarantee σ<sub>ρ</sub> ≈ 2 nm. In addition, the probability that a column contains exactly one NV in each layer is at most e⁻² = 0.135 (Poisson statistics).</p>
+<div class="grid2">
+<figure><img src="../validation/results/fig-c7v22-pass-fraction.svg" alt="Pass fractions for routes V1 and V2">
+<figcaption><b>Fig. 8.</b> Fraction of pairs with J in 150–400 kHz. The lateral offset dominates the outcome.</figcaption></figure>
+<figure><img src="../validation/results/fig-c7v22-route-m.svg" alt="Route M molecular implantation through a nanohole">
+<figcaption><b>Fig. 9.</b> Route M: a molecular point source (¹⁵N₂⁺ or C₅N₄Hₙ⁺) implanted through an e-beam nanohole, with a 200 keV vacancy column registered to it.</figcaption></figure>
+</div>
+
+<h3>5.2 Recommended route for a first demonstration: molecular point source (route M)</h3>
+<p>Implanting a nitrogen molecule places two nitrogen atoms within a few nanometres of each other, because their separation is set only by straggling. This route has been demonstrated:</p>
+<ul>
+ <li><b>¹⁵N₂⁺ implantation:</b> about 4% pair yield per molecule, roughly half of the pairs with J &gt; 45 kHz, and one pair measured at 55 kHz with T₂ = 0.65 ms in ¹³C-depleted diamond [20].</li>
+ <li><b>C₅N₄Hₙ implantation:</b> strongly coupled NV triples [21].</li>
+</ul>
+<p>At J = 55 kHz, t<sub>CZ</sub> = 9.1 µs and the two-qubit decoherence factor is 0.972. The 150–400 kHz window of v5 is therefore narrower than necessary: J ≥ 45 kHz is sufficient for P5. About 500 implanted sites, a 23 × 23 array at 1 µm pitch, are expected to give about ten pairs with J &gt; 45 kHz. The δ-layers and the electron-beam column of v6 are kept: the δ-layers serve as depth reference and isotope labels, and the column as a registered vacancy supply that raises NV conversion.</p>
+
+<h3>5.3 Process (route M with v6 layers)</h3>
+<table>
+ <tr><th>#</th><th>Step</th><th>Tool and parameters</th><th>Basis</th></tr>
+ <tr><td>1</td><td>Substrate</td><td>Electronic-grade CVD plate, (111) polished to &lt; 0.5 nm (or (100) for the tilted variant); tri-acid clean</td><td>Commercial</td></tr>
+ <tr><td>2</td><td>Epilayer</td><td>PECVD ¹²C (99.99%), about 100 nm; P-doped n-type layer; optional ¹⁴N/¹⁵N δ-layers 7.5 nm apart; SIMS on a witness piece</td><td>[11, 24, 25]</td></tr>
+ <tr><td>3</td><td>Alignment marks</td><td>100 kV EBL with Ti/Au lift-off</td><td>Standard</td></tr>
+ <tr><td>4</td><td>Nanohole mask</td><td>PMMA, 20–50 nm holes, 1 µm pitch, 23 × 23 sites</td><td>[21]</td></tr>
+ <tr><td>5</td><td>Molecular implantation</td><td>¹⁵N₂⁺ at low keV with ¹²C⁺ co-implantation (or C₅N₄Hₙ⁺)</td><td>[20, 21]</td></tr>
+ <tr><td>6</td><td>Vacancy column</td><td>200 keV, 20 nm spot, registered to each hole; dose calibrated on test fields</td><td>[10]</td></tr>
+ <tr><td>7</td><td>Activation</td><td>Mask strip; vacuum anneal (about 850 °C, short) to limit diffusion; tri-acid clean; O-termination</td><td>[10, 20]</td></tr>
+ <tr><td>8</td><td>Characterisation</td><td>Confocal map; ODMR with the ¹⁵N hyperfine signature; DEER per site (J); single-shot charge readout; Hahn T₂; Bell-state or CZ tomography</td><td>[1, 2, 3]</td></tr>
+ <tr><td>9</td><td>Decision</td><td>P1–P5, with P2 restated as J ≥ 45 kHz and P4 as orientation or hyperfine addressing</td><td>Section 6</td></tr>
+</table>
+
+<h3>5.4 Cost and time (planning estimate)</h3>
+<table>
+ <tr><th>Item</th><th>Basis</th><th>USD</th></tr>
+ <tr><td>Three substrates (device, two controls)</td><td>Electronic grade is quoted on request; standard single-crystal CVD 3 × 3 mm costs from about 130 USD (<a href="https://msesupplies.com/products/single-crystal-diamond-plates">supplier list</a>)</td><td class="num">1,500–4,500</td></tr>
+ <tr><td>PECVD epilayer with δ-layers and SIMS</td><td>Custom growth by a collaborating group; no public price</td><td class="num">3,000–8,000</td></tr>
+ <tr><td>100 kV EBL (marks and nanohole mask)</td><td>US$100–165/h academic, US$300/h industry (<a href="https://research.yale.edu/cores/electron-beam-lithography">facility rates</a>); 4–8 h plus materials</td><td class="num">600–2,000</td></tr>
+ <tr><td>Molecular implantation run</td><td>Academic or commercial implanter</td><td class="num">1,500–4,000</td></tr>
+ <tr><td>200 keV local irradiation</td><td>JEOL JBX-8100FS class, which some facilities offer for electron displacement (<a href="https://www.southampton.ac.uk/research/facilities/electron-beam-lithography-facility">example</a>); 4–6 h</td><td class="num">800–2,000</td></tr>
+ <tr><td>Annealing, cleaning, termination</td><td>Shared furnaces and wet bench</td><td class="num">200–600</td></tr>
+ <tr><td>Characterisation (confocal, ODMR, DEER, tomography)</td><td>3–6 weeks in an NV laboratory, usually as a collaboration</td><td class="num">5,000–15,000</td></tr>
+ <tr><td><b>Total, first one-pair demonstration</b></td><td>About 3–4 months with a partner laboratory</td><td class="num"><b>≈ 12,600–36,100</b></td></tr>
+</table>
+<p class="note">The v5 estimate of about 4,600 USD and 11 days counted tool time only. The figures above add materials, the growth run and characterisation. With an academic collaboration, the cash cost can fall to substrates and consumables.</p>
+
+<h2 id="predictions">6. Falsifiable predictions P1–P5: proposed tests</h2>
 <p class="note"><b>Evidence boundary.</b> All predictions are untested. Each threshold is chosen so that a measurement can confirm or refute the model.</p>
 
 <p>The theory makes quantitative predictions that an NV-diamond laboratory can test with standard equipment (confocal microscopy, ODMR, DEER, tomography). The v5 predictions are kept and annotated with the outcome of this validation. Passing all five would make C7 a demonstrated two-qubit device, not a processor. Collaboration with experimental groups is welcome.</p>
@@ -200,7 +266,7 @@
  <li><b>H3.</b> Detect the channel current, modulated at the echo frequency, at the expected 0.7–1.8 nT.</li>
 </ul>
 
-<h2 id="limitations">6. Limitations</h2>
+<h2 id="limitations">7. Limitations</h2>
 <ul>
  <li>All device numbers are MODEL. Only literature values of individual components are MEASURED. There are 0 prototypes and 0 measured devices, and the project has no laboratory.</li>
  <li>Phononic protection is a HYPOTHESIS. It is explicitly excluded from the C7 v5 success criteria: C7 must pass P1–P5 without it.</li>
@@ -208,7 +274,7 @@
  <li>For Track A, each component is demonstrated separately; the complete gated stack on NV diamond is not, and component results do not transfer automatically.</li>
  <li>Cost and duration figures, such as about 4600 USD and 11 days for the one-pair protocol, are planning estimates.</li>
 </ul>
-<h3 id="route">6.1 Proposed revisions (constructive route)</h3>
+<h3 id="route">7.1 Proposed revisions (constructive route)</h3>
 <p>The validation points to a version of each design that relies only on demonstrated mechanisms. These theoretical revisions are proposed for the next Zenodo deposit.</p>
 <ol>
  <li><b>Pair geometry.</b> Use vertical pairs, with two δ-doped nitrogen layers 7.5 nm apart along [111] in a (111) substrate. This fixes d by growth, which is controlled at the nanometre level, gives the collinear factor 2 (J ≈ 247 kHz), and leaves only the lateral alignment to the e-beam.</li>
@@ -225,10 +291,11 @@
  <li><b>Fabrication flow.</b> Insert the G⁻ graphene and the second hBN transfer before the ABC trilayer. Keep every step after the ABC transfer below 300 °C, as the lithography document already requires.</li>
 </ol>
 
-<h2 id="data">7. Data availability</h2>
+<h2 id="data">8. Data availability</h2>
 <table>
  <tr><th>Item</th><th>Location</th></tr>
  <tr><td>Validation scripts (Python ≥ 3.10; numpy, scipy, matplotlib)</td><td><a href="../validation/c7_validation.py">validation/c7_validation.py</a> · <a href="../validation/hybrid_validation.py">validation/hybrid_validation.py</a></td></tr>
+ <tr><td>Technical note (LaTeX source and PDF)</td><td><a href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf">CQL-TN-2026-01-validation.pdf</a> · <a href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.tex">.tex</a></td></tr>
  <tr><td>Validation outputs</td><td><a href="../validation/results/c7-validation.json">c7-validation.json</a> · <a href="../validation/results/hybrid-validation.json">hybrid-validation.json</a> · SVG figures in <code>validation/results/</code></td></tr>
  <tr><td>C7 data (identical to Zenodo, MD5 listed in the script)</td><td><a href="../research/c7/today/">research/c7/today/</a> · <a href="../research/c7/v2/original/">research/c7/v2/original/</a></td></tr>
  <tr><td>Engineering review of the hybrid stack</td><td><a href="../engineering/CQ-006-revD-review.md">CQ-006 rev D</a></td></tr>
@@ -257,7 +324,7 @@ python3 validation/hybrid_validation.py</pre>
   doi    = {10.5281/zenodo.24776619}}</pre>
 <p class="note">Machine-readable citation: <a href="../CITATION.cff">CITATION.cff</a>.</p>
 
-<h2 id="references">8. References</h2>
+<h2 id="references">9. References</h2>
 <ol class="refs">
  <li>P. Neumann et al., Quantum register based on coupled electron spins in a room-temperature solid, <i>Nat. Phys.</i> 6, 249 (2010). <a href="https://doi.org/10.1038/nphys1536">doi:10.1038/nphys1536</a></li>
  <li>F. Dolde et al., Room-temperature entanglement between single defect spins in diamond, <i>Nat. Phys.</i> 9, 139 (2013). <a href="https://doi.org/10.1038/nphys2545">doi:10.1038/nphys2545</a></li>
@@ -278,6 +345,12 @@ python3 validation/hybrid_validation.py</pre>
  <li>Y. Hattori et al., Layer-by-layer dielectric breakdown of hexagonal boron nitride, <i>ACS Nano</i> 9, 916 (2015). <a href="https://doi.org/10.1021/nn506645q">doi:10.1021/nn506645q</a></li>
  <li>J. Tisler et al., Single defect center scanning near-field optical microscopy on graphene, <i>Nano Lett.</i> 13, 3152 (2013). <a href="https://doi.org/10.1021/nl401129m">doi:10.1021/nl401129m</a></li>
  <li>J.-P. Tetienne et al., Quantum imaging of current flow in graphene, <i>Sci. Adv.</i> 3, e1602429 (2017). <a href="https://doi.org/10.1126/sciadv.1602429">doi:10.1126/sciadv.1602429</a></li>
+ <li>T. Yamamoto et al., Strongly coupled diamond spin qubits by molecular nitrogen implantation, <i>Phys. Rev. B</i> 88, 201201 (2013). <a href="https://doi.org/10.1103/PhysRevB.88.201201">doi:10.1103/PhysRevB.88.201201</a></li>
+ <li>M. Haruyama et al., Triple nitrogen-vacancy centre fabrication by C<sub>5</sub>N<sub>4</sub>H<sub>n</sub> ion implantation, <i>Nat. Commun.</i> 10, 2664 (2019). <a href="https://doi.org/10.1038/s41467-019-10529-x">doi:10.1038/s41467-019-10529-x</a></li>
+ <li>J. Michl et al., Perfect alignment and preferential orientation of nitrogen-vacancy centers during CVD growth of diamond on (111) surfaces, <i>Appl. Phys. Lett.</i> 104, 102407 (2014). <a href="https://doi.org/10.1063/1.4868128">doi:10.1063/1.4868128</a></li>
+ <li>M. Lesik et al., Perfect preferential orientation of nitrogen-vacancy defects in a synthetic diamond sample. <a href="https://arxiv.org/abs/1401.2795">arXiv:1401.2795</a></li>
+ <li>K. Ohno et al., Engineering shallow spins in diamond with nitrogen delta-doping, <i>Appl. Phys. Lett.</i> 101, 082413 (2012). <a href="https://doi.org/10.1063/1.4748280">doi:10.1063/1.4748280</a></li>
+ <li>Nitrogen and NV layers in diamond by delta-doping during PECVD growth (SIMS FWHM 3.55 nm). <a href="https://arxiv.org/abs/2211.02282">arXiv:2211.02282</a></li>
 </ol>
 
 <h2 id="archive">Archive and working notes</h2>

@@ -14,7 +14,7 @@
 <div class="top"><div class="in">
  <a class="brand" href="#top">Carbon Quantum Lab</a>
  <nav>
-  <a href="#citar">Qué citar</a><a href="#arquitectura">Arquitectura</a><a href="#metodos">Métodos</a><a href="#resultados">Resultados</a><a href="#incertidumbre">Incertidumbre</a><a href="#predicciones">Predicciones</a><a href="#limitaciones">Limitaciones</a><a href="#datos">Datos</a><a href="#referencias">Referencias</a>
+  <a href="#citar">Qué citar</a><a href="#arquitectura">Arquitectura</a><a href="#metodos">Métodos</a><a href="#resultados">Resultados</a><a href="#incertidumbre">Incertidumbre</a><a href="#construccion">Construcción</a><a href="#predicciones">Predicciones</a><a href="#limitaciones">Limitaciones</a><a href="#datos">Datos</a><a href="#referencias">Referencias</a>
  </nav>
  <a class="lang" href="index.html" hreflang="en">English</a>
 </div></div>
@@ -28,6 +28,8 @@
  Edición web C.1 · 3 de diciembre de 2026 · código e historial en <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab">GitHub</a></div>
  <div class="status"><b>Estado de la evidencia.</b> Estudio teórico de diseño. El proyecto no tiene laboratorio: no se fabricó ni se midió ningún dispositivo, y los experimentos de esta página son pruebas propuestas para grupos experimentales. Todo número del dispositivo es <b>resultado de modelo</b>; los marcados como <i>literatura</i> son mediciones publicadas de componentes individuales por otros grupos, citadas en las <a href="#referencias">referencias</a>.</div>
 <div class="box"><b>Novedades</b><ul>
+ <li>3/12/2026 — Zenodo v6, C7 v2.2 (pares verticales, carga tipo n, direccionamiento por orientación): <a href="https://doi.org/10.5281/zenodo.24779842">10.5281/zenodo.24779842</a>. Adopta las correcciones de esta validación; esta edición agrega la ruta constructiva, el proceso, el costo y la geometría del haz de electrones (Sección 5).</li>
+ <li>3/12/2026 — Nota técnica CQL-TN-2026-01: <a href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf">validación cuantitativa independiente (PDF en inglés, 3 págs.)</a>.</li>
  <li>3/12/2026 — Edición web C.1: reorganización académica y validación independiente (scripts reproducibles, integridad de datos frente a Zenodo, planos de referencia corregidos).</li>
  <li>3/12/2026 — B.7: C7 v2.1 publicada como Zenodo v5, <a href="https://doi.org/10.5281/zenodo.24776619">10.5281/zenodo.24776619</a>.</li>
  <li>3/12/2026 — C7 v2 publicada como Zenodo v4, <a href="https://doi.org/10.5281/zenodo.24767587">10.5281/zenodo.24767587</a>.</li>
@@ -48,15 +50,17 @@
 </section>
 
 <h2 id="citar">Qué citar</h2>
-<div class="box"><p>Los tres registros son de acceso abierto con licencia CC BY 4.0. Los registros v4 y v5 se verificaron en Zenodo el 3 de diciembre de 2026; ambos citan al v1.1 como versión canónica anterior. Cada versión posterior complementa a las anteriores y no las reemplaza.</p>
+<div class="box"><p>Los cuatro registros son de acceso abierto con licencia CC BY 4.0. El 3 de diciembre de 2026 se verificaron v4 y v5 en Zenodo y v6 a través de DataCite; todos citan al v1.1 como versión canónica anterior. Cada versión posterior complementa a las anteriores y no las reemplaza.</p>
 <table>
  <tr><th>Versión</th><th>Contenido</th><th>DOI</th></tr>
  <tr><td class="num">v1.1</td><td>Carril A — chip híbrido NV / grafeno tricapa ABC en arquitectura de tres placas (castellano). Referencia canónica del diseño.</td><td><a href="https://doi.org/10.5281/zenodo.24736372">10.5281/zenodo.24736372</a></td></tr>
  <tr><td class="num">v4 · C7 v2</td><td>Carril B — grilla 3D con confinamiento geométrico, barrido de 36 casos, cadena de probabilidades, 15 escenarios PyTorch (EN/ES).</td><td><a href="https://doi.org/10.5281/zenodo.24767587">10.5281/zenodo.24767587</a></td></tr>
  <tr><td class="num">v5 · C7 v2.1</td><td>Carril B — incertidumbre, comparación con la literatura, presupuesto de error, cinco predicciones falsables, protocolo de un par (EN). Publicado el 3/12/2026.</td><td><a href="https://doi.org/10.5281/zenodo.24776619">10.5281/zenodo.24776619</a></td></tr>
+ <tr><td class="num">v6 · C7 v2.2</td><td>Carril B — diseño corregido: pares verticales a partir de dos capas δ-dopadas a lo largo de [111], control de carga tipo n (fósforo), direccionamiento por orientación; adopta las seis correcciones de la validación independiente. Publicado el 3/12/2026.</td><td><a href="https://doi.org/10.5281/zenodo.24779842">10.5281/zenodo.24779842</a></td></tr>
 </table>
+<p class="note">Todas las versiones juntas: DOI conceptual <a href="https://doi.org/10.5281/zenodo.24736371">10.5281/zenodo.24736371</a> (según DataCite).</p>
 <p class="note">En el registro v5, el manuscrito v5 está dentro de <code>Zenodo_v5_FINAL_Para_Subir.zip</code> (MD5 557e1929…, verificado) y no figura como PDF independiente. Conviene que una versión futura lo liste directamente, para que lo encuentren indexadores y lectores.</p>
-<p class="note"><a href="#formatos">BibTeX</a> · <a href="../CITATION.cff">CITATION.cff</a></p></div>
+<p class="note"><a href="#formatos">BibTeX</a> · <a href="../CITATION.cff">CITATION.cff</a> · <a href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf">Nota técnica CQL-TN-2026-01 (PDF)</a></p></div>
 
 <h2 id="arquitectura">1. Arquitectura</h2>
 <p class="note"><b>Frontera de evidencia.</b> Los valores de diseño son MODELO. Las capacidades de los componentes están MEDIDAS por otros grupos (literatura). 0 prototipos. La protección fonónica es una HIPÓTESIS y no se usa en ninguna parte de esta página.</p>
@@ -114,7 +118,7 @@
 <p>Los planos de referencia se generan a partir de los valores de diseño con los mismos scripts.</p>
 
 <h2 id="resultados">3. Resultados</h2>
-<p class="note"><b>Frontera de evidencia.</b> Valores de MODELO recalculados y comparados con valores MEDIDOS de la literatura. Ningún resultado de esta página es una medición de los dispositivos propuestos.</p>
+<p class="note"><b>Frontera de evidencia.</b> Valores de MODELO recalculados y comparados con valores MEDIDOS de la literatura. Ningún resultado de esta página es una medición de los dispositivos propuestos. Zenodo v6 (C7 v2.2) adopta las correcciones del carril B marcadas abajo como «requiere revisión».</p>
 <h3>3.1 Carril A — chip híbrido</h3>
 <table>
  <tr><th>Afirmación</th><th>Verificación independiente</th><th>Resultado</th></tr>
@@ -172,7 +176,69 @@
  <tr><td>Sensibilidad al direccionamiento</td><td>Stark de 30 MHz → direccionamiento del 85 % → fidelidad del 83 %</td><td>El direccionamiento Stark de 30 MHz en el estado fundamental no está sustentado (Resultados, carril B)</td></tr>
 </table>
 
-<h2 id="predicciones">5. Predicciones falsables P1–P5: pruebas propuestas</h2>
+<h2 id="construccion">5. Ruta constructiva — C7 v2.2 (Zenodo v6): geometría del haz de electrones, proceso y costo</h2>
+<p class="note"><b>Frontera de evidencia.</b> Estadística de MODELO (<code>validation/c7_v22_vertical_pairs.py</code>, semilla fija) anclada en valores MEDIDOS de la literatura. Los costos son estimaciones de planificación a partir de tarifas públicas de instalaciones, no presupuestos. 0 prototipos. No se usa la protección fonónica.</p>
+<p>La versión 6 reemplaza la ubicación estocástica de v2–v5 por una geometría definida por el crecimiento del cristal. Dos capas de nitrógeno δ-dopadas, ¹⁴N abajo y ¹⁵N arriba, se crecen a 7,5 nm de distancia a lo largo de [111] en una epicapa de ¹²C sobre una placa (111). Una capa tipo n dopada con fósforo estabiliza el NV⁻. Una columna de haz de electrones de 200 keV por sitio aporta las vacancias que forman los NV en el recocido. El vector del par queda así paralelo a [111], lo que da el factor colineal y J ≈ 247 kHz, y los dos isótopos del nitrógeno etiquetan a los qubits por su desdoblamiento hiperfino (Fig. 5).</p>
+<figure><img src="../validation/results/fig-c7v22-ebeam-cross-section.svg" alt="Estereoestructura de haz de electrones: dos capas delta, columna del haz, par NV">
+<figcaption><b>Fig. 5.</b> Estereoestructura de haz de electrones para un par acoplado (corte, nm a escala). La separación vertical la fija el crecimiento (FWHM de la capa δ de 3,55 nm, medido por SIMS); la columna de 200 keV aporta las vacancias.</figcaption></figure>
+<div class="grid2">
+<figure><img src="../validation/results/fig-c7v22-angle.svg" alt="Acoplamiento en función del ángulo y variante con haz inclinado">
+<figcaption><b>Fig. 6.</b> J depende del ángulo θ entre el vector del par y los ejes NV. Se anula en el ángulo mágico, 54,7°. Sobre una placa (100) se inclina el haz 54,7°, para que la columna siga un eje ⟨111⟩ (la variante angular).</figcaption></figure>
+<figure><img src="../validation/results/fig-c7v22-array-3d.svg" alt="Vista 3D de la matriz de demostración">
+<figcaption><b>Fig. 7.</b> Matriz de demostración: un sitio escrito por µm, de modo que cada sitio queda resuelto ópticamente y se puede medir por separado con microscopía confocal.</figcaption></figure>
+</div>
+
+<h3>5.1 Qué limita el rendimiento: la coincidencia lateral, no la profundidad</h3>
+<p>El crecimiento fija la separación vertical. Pero los dos NV además tienen que caer en la misma columna: un desvío lateral ρ inclina el vector del par hacia el ángulo mágico. Con el ancho medido de las capas δ, la fracción de pares en la ventana de 150–400 kHz es la siguiente (Fig. 8):</p>
+<ul>
+ <li><b>Ruta V1</b> (vacancias por haz, ejes NV al azar): 0,15, 0,06 y 0,02 para σ<sub>ρ</sub> lateral = 2, 5 y 10 nm.</li>
+ <li><b>Ruta V2</b> (NV formados durante el crecimiento sobre (111), alineados en 94–99 % [22, 23]): 0,38, 0,12 y 0,03.</li>
+</ul>
+<p>Un haz de 20 nm y la difusión de vacancias, de decenas de nanómetros, no garantizan σ<sub>ρ</sub> ≈ 2 nm. Además, la probabilidad de que una columna tenga exactamente un NV en cada capa es como máximo e⁻² = 0,135 (estadística de Poisson).</p>
+<div class="grid2">
+<figure><img src="../validation/results/fig-c7v22-pass-fraction.svg" alt="Fracciones de paso de las rutas V1 y V2">
+<figcaption><b>Fig. 8.</b> Fracción de pares con J entre 150 y 400 kHz. El desvío lateral domina el resultado.</figcaption></figure>
+<figure><img src="../validation/results/fig-c7v22-route-m.svg" alt="Ruta M: implantación molecular a través de un nanoagujero">
+<figcaption><b>Fig. 9.</b> Ruta M: una fuente puntual molecular (¹⁵N₂⁺ o C₅N₄Hₙ⁺) implantada a través de un nanoagujero escrito con haz de electrones, con una columna de vacancias de 200 keV registrada a él.</figcaption></figure>
+</div>
+
+<h3>5.2 Ruta recomendada para una primera demostración: fuente puntual molecular (ruta M)</h3>
+<p>Implantar una molécula de nitrógeno deja dos átomos de nitrógeno a pocos nanómetros entre sí, porque su separación la fija solo la dispersión del frenado (straggling). Esta ruta está demostrada:</p>
+<ul>
+ <li><b>Implantación de ¹⁵N₂⁺:</b> rendimiento de pares cercano al 4 % por molécula, alrededor de la mitad con J &gt; 45 kHz, y un par medido con 55 kHz y T₂ = 0,65 ms en diamante empobrecido en ¹³C [20].</li>
+ <li><b>Implantación de C₅N₄Hₙ:</b> tríos de NV fuertemente acoplados [21].</li>
+</ul>
+<p>Con J = 55 kHz, t<sub>CZ</sub> = 9,1 µs y el factor de decoherencia de dos qubits es 0,972. Por eso la ventana de 150–400 kHz de v5 es más estrecha de lo necesario: J ≥ 45 kHz alcanza para P5. Con unos 500 sitios implantados, una matriz de 23 × 23 con paso de 1 µm, se esperan unos diez pares con J &gt; 45 kHz. Las capas δ y la columna de haz de v6 se conservan: las capas como referencia de profundidad y etiqueta isotópica, y la columna como fuente registrada de vacancias que aumenta la conversión a NV.</p>
+
+<h3>5.3 Proceso (ruta M con las capas de v6)</h3>
+<table>
+ <tr><th>#</th><th>Paso</th><th>Equipo y parámetros</th><th>Base</th></tr>
+ <tr><td>1</td><td>Sustrato</td><td>Placa CVD de grado electrónico, (111) pulida a &lt; 0,5 nm (o (100) para la variante inclinada); limpieza en tres ácidos</td><td>Comercial</td></tr>
+ <tr><td>2</td><td>Epicapa</td><td>PECVD de ¹²C (99,99 %), unos 100 nm; capa tipo n dopada con P; capas δ de ¹⁴N/¹⁵N opcionales a 7,5 nm; SIMS sobre una pieza testigo</td><td>[11, 24, 25]</td></tr>
+ <tr><td>3</td><td>Marcas de alineación</td><td>EBL de 100 kV con lift-off de Ti/Au</td><td>Estándar</td></tr>
+ <tr><td>4</td><td>Máscara de nanoagujeros</td><td>PMMA, agujeros de 20–50 nm, paso de 1 µm, 23 × 23 sitios</td><td>[21]</td></tr>
+ <tr><td>5</td><td>Implantación molecular</td><td>¹⁵N₂⁺ de pocos keV con coimplantación de ¹²C⁺ (o C₅N₄Hₙ⁺)</td><td>[20, 21]</td></tr>
+ <tr><td>6</td><td>Columna de vacancias</td><td>200 keV, spot de 20 nm, registrado a cada agujero; dosis calibrada en campos de prueba</td><td>[10]</td></tr>
+ <tr><td>7</td><td>Activación</td><td>Remoción de la máscara; recocido en vacío (unos 850 °C, breve) para limitar la difusión; limpieza en tres ácidos; terminación en O</td><td>[10, 20]</td></tr>
+ <tr><td>8</td><td>Caracterización</td><td>Mapa confocal; ODMR con la firma hiperfina del ¹⁵N; DEER por sitio (J); lectura de carga en un solo disparo; T₂ Hahn; tomografía de estado de Bell o de CZ</td><td>[1, 2, 3]</td></tr>
+ <tr><td>9</td><td>Decisión</td><td>P1–P5, con P2 reformulada como J ≥ 45 kHz y P4 como direccionamiento por orientación o hiperfino</td><td>Sección 6</td></tr>
+</table>
+
+<h3>5.4 Costo y tiempo (estimación de planificación)</h3>
+<table>
+ <tr><th>Rubro</th><th>Base</th><th>USD</th></tr>
+ <tr><td>Tres sustratos (dispositivo y dos controles)</td><td>El grado electrónico se cotiza a pedido; un monocristal CVD estándar de 3 × 3 mm cuesta desde unos 130 USD (<a href="https://msesupplies.com/products/single-crystal-diamond-plates">lista de un proveedor</a>)</td><td class="num">1500–4500</td></tr>
+ <tr><td>Epicapa PECVD con capas δ y SIMS</td><td>Crecimiento a medida por un grupo colaborador; sin precio público</td><td class="num">3000–8000</td></tr>
+ <tr><td>EBL de 100 kV (marcas y máscara)</td><td>US$100–165/h académico, US$300/h industria (<a href="https://research.yale.edu/cores/electron-beam-lithography">tarifas de una instalación</a>); 4–8 h más materiales</td><td class="num">600–2000</td></tr>
+ <tr><td>Corrida de implantación molecular</td><td>Implantador académico o comercial</td><td class="num">1500–4000</td></tr>
+ <tr><td>Irradiación local a 200 keV</td><td>Clase JEOL JBX-8100FS, que algunas instalaciones ofrecen para desplazamiento atómico (<a href="https://www.southampton.ac.uk/research/facilities/electron-beam-lithography-facility">ejemplo</a>); 4–6 h</td><td class="num">800–2000</td></tr>
+ <tr><td>Recocido, limpieza, terminación</td><td>Hornos y mesada húmeda compartidos</td><td class="num">200–600</td></tr>
+ <tr><td>Caracterización (confocal, ODMR, DEER, tomografía)</td><td>3–6 semanas en un laboratorio de NV, por lo general como colaboración</td><td class="num">5000–15 000</td></tr>
+ <tr><td><b>Total, primera demostración de un par</b></td><td>Unos 3–4 meses con un laboratorio socio</td><td class="num"><b>≈ 12 600–36 100</b></td></tr>
+</table>
+<p class="note">La estimación de v5, de unos 4600 USD y 11 días, contaba solo el tiempo de equipos. Las cifras de arriba suman materiales, la corrida de crecimiento y la caracterización. Con una colaboración académica, el costo en efectivo puede reducirse a sustratos y consumibles.</p>
+
+<h2 id="predicciones">6. Predicciones falsables P1–P5: pruebas propuestas</h2>
 <p class="note"><b>Frontera de evidencia.</b> Ninguna predicción está probada. Cada umbral está elegido para que una medición pueda confirmar o refutar el modelo.</p>
 
 <p>La teoría hace predicciones cuantitativas que un laboratorio de NV en diamante puede poner a prueba con equipamiento estándar: microscopía confocal, ODMR, DEER y tomografía. Se mantienen las predicciones de v5, anotadas con el resultado de esta validación. Superar las cinco convertiría a C7 en un dispositivo demostrado de dos qubits, no en un procesador. Se recibe con gusto la colaboración de grupos experimentales.</p>
@@ -191,7 +257,7 @@
  <li><b>H3.</b> Detectar la corriente del canal, modulada a la frecuencia del eco, en los 0,7–1,8 nT esperados.</li>
 </ul>
 
-<h2 id="limitaciones">6. Limitaciones</h2>
+<h2 id="limitaciones">7. Limitaciones</h2>
 <ul>
  <li>Todos los números del dispositivo son MODELO. Solo los valores de literatura de componentes individuales están MEDIDOS. Hay 0 prototipos y 0 dispositivos medidos, y el proyecto no tiene laboratorio.</li>
  <li>La protección fonónica es una HIPÓTESIS. Está excluida explícitamente de los criterios de éxito de C7 v5: C7 debe superar P1–P5 sin ella.</li>
@@ -199,7 +265,7 @@
  <li>En el carril A, cada componente está demostrado por separado; la pila completa con compuertas sobre diamante NV no lo está, y los resultados de los componentes no se trasladan automáticamente.</li>
  <li>Los costos y plazos, como unos 4600 USD y 11 días para el protocolo de un par, son estimaciones de planificación.</li>
 </ul>
-<h3 id="ruta">6.1 Revisiones propuestas (ruta constructiva)</h3>
+<h3 id="ruta">7.1 Revisiones propuestas (ruta constructiva)</h3>
 <p>La validación señala una versión de cada diseño que se apoya solo en mecanismos demostrados. Estas revisiones teóricas se proponen para el próximo depósito en Zenodo.</p>
 <ol>
  <li><b>Geometría del par.</b> Usar pares verticales, con dos capas de nitrógeno δ-dopadas separadas 7,5 nm a lo largo de [111] en un sustrato (111). Así d queda fijada por el crecimiento, que se controla a escala nanométrica, se obtiene el factor colineal 2 (J ≈ 247 kHz) y el haz de electrones solo tiene que resolver la alineación lateral.</li>
@@ -216,10 +282,11 @@
  <li><b>Flujo de fabricación.</b> Insertar la transferencia del grafeno G⁻ y del segundo hBN antes de la tricapa ABC. Mantener todo paso posterior a la transferencia de la ABC por debajo de 300 °C, como ya exige el documento de litografía.</li>
 </ol>
 
-<h2 id="datos">7. Disponibilidad de datos</h2>
+<h2 id="datos">8. Disponibilidad de datos</h2>
 <table>
  <tr><th>Elemento</th><th>Ubicación</th></tr>
  <tr><td>Scripts de validación (Python ≥ 3.10; numpy, scipy, matplotlib)</td><td><a href="../validation/c7_validation.py">validation/c7_validation.py</a> · <a href="../validation/hybrid_validation.py">validation/hybrid_validation.py</a></td></tr>
+ <tr><td>Nota técnica (fuente LaTeX y PDF)</td><td><a href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf">CQL-TN-2026-01-validation.pdf</a> · <a href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.tex">.tex</a></td></tr>
  <tr><td>Resultados de la validación</td><td><a href="../validation/results/c7-validation.json">c7-validation.json</a> · <a href="../validation/results/hybrid-validation.json">hybrid-validation.json</a> · figuras SVG en <code>validation/results/</code></td></tr>
  <tr><td>Datos de C7 (idénticos a Zenodo; MD5 en el script)</td><td><a href="../research/c7/today/">research/c7/today/</a> · <a href="../research/c7/v2/original/">research/c7/v2/original/</a></td></tr>
  <tr><td>Revisión de ingeniería de la pila híbrida</td><td><a href="../engineering/CQ-006-revD-review.md">CQ-006 rev D</a></td></tr>
@@ -248,7 +315,7 @@ python3 validation/hybrid_validation.py</pre>
   doi    = {10.5281/zenodo.24776619}}</pre>
 <p class="note">Citación legible por máquina: <a href="../CITATION.cff">CITATION.cff</a>.</p>
 
-<h2 id="referencias">8. Referencias</h2>
+<h2 id="referencias">9. Referencias</h2>
 <ol class="refs">
  <li>P. Neumann et al., Quantum register based on coupled electron spins in a room-temperature solid, <i>Nat. Phys.</i> 6, 249 (2010). <a href="https://doi.org/10.1038/nphys1536">doi:10.1038/nphys1536</a></li>
  <li>F. Dolde et al., Room-temperature entanglement between single defect spins in diamond, <i>Nat. Phys.</i> 9, 139 (2013). <a href="https://doi.org/10.1038/nphys2545">doi:10.1038/nphys2545</a></li>
@@ -269,6 +336,12 @@ python3 validation/hybrid_validation.py</pre>
  <li>Y. Hattori et al., Layer-by-layer dielectric breakdown of hexagonal boron nitride, <i>ACS Nano</i> 9, 916 (2015). <a href="https://doi.org/10.1021/nn506645q">doi:10.1021/nn506645q</a></li>
  <li>J. Tisler et al., Single defect center scanning near-field optical microscopy on graphene, <i>Nano Lett.</i> 13, 3152 (2013). <a href="https://doi.org/10.1021/nl401129m">doi:10.1021/nl401129m</a></li>
  <li>J.-P. Tetienne et al., Quantum imaging of current flow in graphene, <i>Sci. Adv.</i> 3, e1602429 (2017). <a href="https://doi.org/10.1126/sciadv.1602429">doi:10.1126/sciadv.1602429</a></li>
+ <li>T. Yamamoto et al., Strongly coupled diamond spin qubits by molecular nitrogen implantation, <i>Phys. Rev. B</i> 88, 201201 (2013). <a href="https://doi.org/10.1103/PhysRevB.88.201201">doi:10.1103/PhysRevB.88.201201</a></li>
+ <li>M. Haruyama et al., Triple nitrogen-vacancy centre fabrication by C<sub>5</sub>N<sub>4</sub>H<sub>n</sub> ion implantation, <i>Nat. Commun.</i> 10, 2664 (2019). <a href="https://doi.org/10.1038/s41467-019-10529-x">doi:10.1038/s41467-019-10529-x</a></li>
+ <li>J. Michl et al., Perfect alignment and preferential orientation of nitrogen-vacancy centers during CVD growth of diamond on (111) surfaces, <i>Appl. Phys. Lett.</i> 104, 102407 (2014). <a href="https://doi.org/10.1063/1.4868128">doi:10.1063/1.4868128</a></li>
+ <li>M. Lesik et al., Perfect preferential orientation of nitrogen-vacancy defects in a synthetic diamond sample. <a href="https://arxiv.org/abs/1401.2795">arXiv:1401.2795</a></li>
+ <li>K. Ohno et al., Engineering shallow spins in diamond with nitrogen delta-doping, <i>Appl. Phys. Lett.</i> 101, 082413 (2012). <a href="https://doi.org/10.1063/1.4748280">doi:10.1063/1.4748280</a></li>
+ <li>Nitrogen and NV layers in diamond by delta-doping during PECVD growth (SIMS FWHM 3.55 nm). <a href="https://arxiv.org/abs/2211.02282">arXiv:2211.02282</a></li>
 </ol>
 
 <h2 id="archivo">Archivo y notas de trabajo</h2>
