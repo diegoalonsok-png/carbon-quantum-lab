@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-03",
+ "scripts": [
+  {
+   "script": "research/c7/v7/Simulaciones-C7-V7-Vertical.py",
+   "exit": 0
+  },
+  {
+   "script": "research/c7/v7/Simulaciones-C7-V7-Orientacion.py",
+   "exit": 0
+  },
+  {
+   "script": "research/c7/v7/Simulaciones-C7-V7-Carga.py",
+   "exit": 0
+  },
+  {
+   "script": "research/c7/v7/Simulaciones-C7-V7-Rendimiento.py",
+   "exit": 0
+  },
+  {
+   "script": "research/c7/v7/Simulaciones-C7-V7-Compuerta.py",
+   "exit": 0
+  },
+  {
+   "script": "research/c7/v7/Simulaciones-C7-V7-Construccion.py",
+   "exit": 0
+  },
+  {
+   "script": "validation/c7_validation.py",
+   "exit": 0
+  },
+  {
+   "script": "validation/hybrid_validation.py",
+   "exit": 0
+  },
+  {
+   "script": "validation/c7_v6_engines_check.py",
+   "exit": 0
+  }
+ ],
+ "checks": [
+  {
+   "check": "D0 from CODATA",
+   "ok": true,
+   "detail": "52.066 MHz nm^3"
+  },
+  {
+   "check": "Measured pair (Neumann 2010) within the dipolar law",
+   "ok": true,
+   "detail": "required angular factor 0.69-0.83 (allowed 0-2)"
+  },
+  {
+   "check": "Measured 55 kHz pair implies d <= 12.4 nm",
+   "ok": true,
+   "detail": "max distance 12.4 nm"
+  },
+  {
+   "check": "Engine sigma_layer matches measured FWHM",
+   "ok": true,
+   "detail": "1.51 and 0.68 nm"
+  },
+  {
+   "check": "Route V at demonstrated placement (46 nm per NV)",
+   "ok": true,
+   "detail": "usable fraction 0.003 at relative offset 65 nm: route V needs better placement; route M does not"
+  },
+  {
+   "check": "P4: closest-line separation > 30 MHz at 2 mT",
+   "ok": true,
+   "detail": "34.8 MHz"
+  },
+  {
+   "check": "Charge engine calibrated to intrinsic NV- (Aslam 2013)",
+   "ok": true,
+   "detail": "75.1 %"
+  },
+  {
+   "check": "Mixed pair is a CZ qubit pair (F >= 0.8 at T2 = 0.65 ms, leakage < 1e-5)",
+   "ok": true,
+   "detail": "J_zz 63.06 kHz, t_CZ 7.929 us, F 0.9903"
+  },
+  {
+   "check": "Identical NVs without detuning are flagged (flip-flop, not CZ)",
+   "ok": true,
+   "detail": "F 0.400014: a detuning >= ~1 MHz is required"
+  }
+ ],
+ "all_passed": true
+}

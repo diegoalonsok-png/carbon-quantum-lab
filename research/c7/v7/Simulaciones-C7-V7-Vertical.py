@@ -3,8 +3,9 @@ C7 v7 — Motor 1 corregido: pares verticales con orientacion NV y ancho de capa
 Base: Simulaciones-C7-V6-Vertical.py (autor). Correcciones (validation/c7_v6_engines_check.py):
   1. Acople dipolar general, J = D0/r^3 [n1.n2 - 3(n1.r)(n2.r)], con los ejes NV n1, n2 y el vector del par r.
      El factor 2 colineal solo vale si r y ambos ejes son paralelos a [111]; un desvio lateral inclina r.
-  2. La separacion vertical no es fija: cada capa delta tiene ancho medido (SIMS, FWHM 3.55 nm -> sigma 1.51 nm).
-     Escenarios 0.5 y 1.0 nm por capa para capas mas finas que las medidas.
+  2. La separacion vertical no es fija: cada capa delta tiene ancho medido por SIMS (Hughes et al., APL Mater. 11,
+     021101, 2023): FWHM 3.55 nm (sigma 1.51 nm) en una muestra y 1.6 nm (sigma 0.68 nm) en otra.
+     Escenarios adicionales 0.5 y 1.0 nm por capa.
   3. sigma_lat es el desvio lateral RELATIVO entre los dos NV, por eje.
   4. Dos rutas: 'alineado' (crecimiento sobre (111), 97% de NV en [111]) y 'aleatorio' (vacancias por haz, 4 ejes).
   5. Dos ventanas: 150-400 kHz (v5) y 45-400 kHz (par medido a 55 kHz con T2 0.65 ms, Yamamoto 2013).
@@ -38,7 +39,7 @@ def eval_vertical(sigma_lat, sigma_capa=1.51, ruta='alineado', p_alin=0.97, N=1_
             'tCZ_median_us': round(float(np.median(1e3 / (2 * J_kHz))), 2)}
 
 if __name__ == "__main__":
-    filas = [eval_vertical(s, c, ruta) for ruta in ('alineado', 'aleatorio') for c in (0.5, 1.0, 1.51) for s in (1.0, 2.0, 2.5, 3.0, 4.4)]
+    filas = [eval_vertical(s, c, ruta) for ruta in ('alineado', 'aleatorio') for c in (0.5, 0.68, 1.0, 1.51) for s in (1.0, 2.0, 2.5, 3.0, 4.4)]
     out = pathlib.Path(__file__).with_suffix('.csv')
     with out.open('w', newline='') as f:
         w = csv.DictWriter(f, fieldnames=list(filas[0])); w.writeheader(); w.writerows(filas)

@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite the Zenodo version that contains the result you use."
 title: "Carbon Quantum Lab: design studies of NV-diamond quantum devices"
-abstract: "Theoretical design studies of a hybrid NV-diamond / ABC-trilayer-graphene sensor and an all-diamond NV-pair grid (C7), with an independent validation against published measurements. No device has been fabricated or measured."
+abstract: "Theoretical design studies of a hybrid NV-diamond / ABC-trilayer-graphene sensor and an all-diamond NV-pair design (C7, current version v7.1), with an independent validation against published measurements, corrected simulation engines and two preprints. No device has been fabricated or measured."
 type: software
 authors:
   - family-names: Kurilo
@@ -30,12 +30,34 @@ identifiers:
     description: "Concept DOI (all versions)"
 preferred-citation:
   type: generic
-  title: "C7 v2.1 — Raising the Bar to 100%: Uncertainty, Benchmarks, Falsifiable Predictions and Experimental Protocol"
+  title: "C7 v2.2 — Corrected: Vertical Pairs, N-type Charge, and Orientation Addressing"
   authors:
     - family-names: Kurilo
       given-names: Diego A.
   publisher:
     name: Zenodo
-  version: "v5"
+  version: "v6"
   year: 2026
-  doi: 10.5281/zenodo.24776619
+  doi: 10.5281/zenodo.24779842
+references:
+  - type: report
+    title: "Vertical nitrogen-vacancy pairs from δ-doped diamond for a room-temperature dipolar two-qubit gate: a constructive yield analysis (C7 v7.1, preprint)"
+    authors:
+      - family-names: Kurilo
+        given-names: Diego A.
+    year: 2026
+    url: "https://github.com/diegoalonsok-png/carbon-quantum-lab/blob/main/publications/manuscripts/B-c7-vertical-pairs/C7-vertical-pairs.pdf"
+  - type: report
+    title: "Feasibility bounds for a hybrid NV-diamond sensor of a gate-tunable ABC-trilayer graphene channel (preprint)"
+    authors:
+      - family-names: Kurilo
+        given-names: Diego A.
+    year: 2026
+    url: "https://github.com/diegoalonsok-png/carbon-quantum-lab/blob/main/publications/manuscripts/A-hybrid-sensor/hybrid-NV-graphene-sensor.pdf"
+  - type: report
+    title: "Independent quantitative validation of two NV-diamond device designs (CQL-TN-2026-01)"
+    authors:
+      - family-names: Kurilo
+        given-names: Diego A.
+    year: 2026
+    url: "https://github.com/diegoalonsok-png/carbon-quantum-lab/blob/main/publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf"

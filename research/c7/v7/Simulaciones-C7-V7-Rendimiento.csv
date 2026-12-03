@@ -1,5 +1,8 @@
-ruta,sigma_lat_nm,P_J45_y_direccionable,aceptacion_carga,por_sitio_ocupado,por_sitio_escrito,sitios_para_10_pares
-V1 haz,2.0,0.405,0.918,0.31,0.0418,240
-V1 haz,2.5,0.38,0.918,0.291,0.0393,255
-V1 haz,3.0,0.356,0.918,0.272,0.0368,272
-M molecular,,0.375,0.918,,0.0138,727
+ruta,sigma_capa_nm,sigma_lat_nm,P_J45_y_direccionable,aceptacion_carga,por_sitio_ocupado,por_sitio_escrito,sitios_para_10_pares
+V1 haz,1.51,2.0,0.405,0.918,0.31,0.0418,240
+V1 haz,1.51,2.5,0.38,0.918,0.291,0.0393,255
+V1 haz,1.51,3.0,0.356,0.918,0.272,0.0368,272
+V1 haz,0.68,2.0,0.477,0.918,0.365,0.0493,203
+V1 haz,0.68,2.5,0.435,0.918,0.333,0.0449,223
+V1 haz,0.68,3.0,0.397,0.918,0.304,0.041,244
+M molecular,,,0.375,0.918,,0.0138,727
