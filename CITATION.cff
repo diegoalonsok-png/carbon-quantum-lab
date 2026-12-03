@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the Zenodo version that contains the result you use."
+title: "Carbon Quantum Lab: design studies of NV-diamond quantum devices"
+abstract: "Theoretical design studies of a hybrid NV-diamond / ABC-trilayer-graphene sensor and an all-diamond NV-pair grid (C7), with an independent validation against published measurements. No device has been fabricated or measured."
+type: software
+authors:
+  - family-names: Kurilo
+    given-names: Diego A.
+    affiliation: "Independent researcher, Buenos Aires, Argentina"
+    email: diegoalonsok@gmail.com
+repository-code: "https://github.com/diegoalonsok-png/carbon-quantum-lab"
+url: "https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index.html"
+date-released: 2026-12-03
+keywords: [NV centres, diamond, ABC trilayer graphene, hBN, quantum sensing, spin qubits, design study]
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24736372
+    description: "v1.1 — hybrid NV / ABC-trilayer graphene chip (canonical design reference)"
+  - type: doi
+    value: 10.5281/zenodo.24767587
+    description: "v4 — C7 v2, NV-pair grid with geometric confinement"
+  - type: doi
+    value: 10.5281/zenodo.24776619
+    description: "v5 — C7 v2.1, uncertainty, benchmarks, falsifiable predictions"
+preferred-citation:
+  type: generic
+  title: "C7 v2.1 — Raising the Bar to 100%: Uncertainty, Benchmarks, Falsifiable Predictions and Experimental Protocol"
+  authors:
+    - family-names: Kurilo
+      given-names: Diego A.
+  publisher:
+    name: Zenodo
+  version: "v5"
+  year: 2026
+  doi: 10.5281/zenodo.24776619
