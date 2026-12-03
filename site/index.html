@@ -39,6 +39,7 @@
  <div class="actions"><a class="primary" href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf">Technical note (PDF)</a><a href="https://doi.org/10.5281/zenodo.24779842">Zenodo v6</a><a href="https://github.com/diegoalonsok-png/carbon-quantum-lab">Code on GitHub</a><a href="#citation">Cite (BibTeX)</a><a href="index-es.html">Español</a></div>
  <div class="status"><b>Evidence status.</b> Theoretical design study. The project has no laboratory: no device has been fabricated or measured, and the experiments below are proposed tests for experimental groups. Every device number on this page is a <b>model output</b>; numbers marked <i>literature</i> are published measurements of individual components by other groups, cited in the <a href="#references">references</a>.</div>
 <div class="box"><b>What's new</b><ul>
+ <li>3 Dec 2026 — Two manuscripts in REVTeX (preprints, not yet peer reviewed): <a href="../publications/manuscripts/B-c7-vertical-pairs/C7-vertical-pairs.pdf">vertical NV pairs from δ-doped diamond (PDF, 4 pp.)</a> and <a href="../publications/manuscripts/A-hybrid-sensor/hybrid-NV-graphene-sensor.pdf">feasibility bounds for the hybrid sensor (PDF, 3 pp.)</a>; corrected engines v7 (Section 5.5).</li>
  <li>3 Dec 2026 — Zenodo v6, C7 v2.2 (vertical pairs, n-type charge, orientation addressing): <a href="https://doi.org/10.5281/zenodo.24779842">10.5281/zenodo.24779842</a>. It adopts the corrections of this validation; this edition adds the constructive route, process, cost and electron-beam geometry (Section 5).</li>
  <li>3 Dec 2026 — Technical note CQL-TN-2026-01: <a href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf">independent quantitative validation (PDF, 3 pp.)</a>.</li>
  <li>3 Dec 2026 — Web edition C.1: academic reorganisation and independent validation (reproducible scripts, data integrity against Zenodo, corrected reference drawings).</li>
@@ -118,7 +119,7 @@
 
 <h2 id="methods">2. Methods</h2>
 <p class="note"><b>Evidence boundary.</b> Computation only; no measurement.</p>
-<p><b>Design studies (deposited versions).</b> Track A uses Python and PyTorch models of electrostatics, ABC tight-binding bands, Hartree screening and NV magnetometry. Track B uses the dipolar coupling, a step-by-step probability chain, Monte Carlo constructibility and a PyTorch scenario search. All code is in <a href="../research/">research/</a>.</p>
+<p><b>Design studies (deposited versions).</b> Track A uses Python and PyTorch models of electrostatics, ABC tight-binding bands, Hartree screening and NV magnetometry. Track B uses the dipolar coupling, a step-by-step probability chain, Monte Carlo constructibility and a PyTorch scenario search. All code is in <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab/tree/main/research">research/</a>.</p>
 <p><b>Independent validation (this edition).</b> The validation has four parts:</p>
 <ol>
  <li><b>Data integrity.</b> MD5 checksums of the deposited CSVs against the Zenodo records.</li>
@@ -250,7 +251,7 @@
 <p class="note">The v5 estimate of about 4,600 USD and 11 days counted tool time only. The figures above add materials, the growth run and characterisation. With an academic collaboration, the cash cost can fall to substrates and consumables.</p>
 
 <h3 id="engines">5.5 Author's v6 engines and independent check</h3>
-<p>The author's two v6 engines are published unchanged in <a href="../research/c7/v6/">research/c7/v6/</a>. They are checked by <a href="../validation/c7_v6_engines_check.py">validation/c7_v6_engines_check.py</a>; the output is in <a href="../validation/results/c7-v6-engines-check.json">c7-v6-engines-check.json</a>.</p>
+<p>The author's three v6 engines are published unchanged in <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab/tree/main/research/c7/v6">research/c7/v6/</a>. They are checked by <a href="../validation/c7_v6_engines_check.py">validation/c7_v6_engines_check.py</a>; the output is in <a href="../validation/results/c7-v6-engines-check.json">c7-v6-engines-check.json</a>.</p>
 <p><b>Engine 1 (vertical pairs).</b> The engine keeps the collinear factor 2 for every pair and a fixed spacing of 7.5 nm. A lateral offset, however, also tilts the pair vector, and the δ-layers have a measured width.</p>
 <table>
  <tr><th>σ<sub>lat</sub> (nm)</th><th>Engine as written</th><th>+ angular factor</th><th>+ δ-layer width (full model)</th><th>Median J, full model</th></tr>
@@ -268,13 +269,22 @@
  <tr><td>Engine value (MHz)</td><td class="num">37.3</td><td class="num">56.0</td><td class="num">74.7</td><td class="num">112.0</td><td class="num">186.6</td><td class="num">373.3</td></tr>
 </table>
 <p class="note">P4 (&gt; 30 MHz) is met from B ≈ 2 mT and comfortably at 3–5 mT. Hyperfine labels (¹⁴N 2.16 MHz, ¹⁵N 3.03 MHz) and field gradients serve only for fine selection, as the engine notes.</p>
+<p><b>Engine 3 (charge state).</b> A logistic model of the NV⁻ fraction against the Fermi level, Ef = Ef<sub>0</sub> + αV<sub>g</sub> with 80 meV disorder, is calibrated to the literature: intrinsic diamond reaches at most 75–80 % NV⁻ under green light [3, 4], and phosphorus-doped diamond gives near-pure NV⁻ [4]. The check reproduces its medians:</p>
+<table>
+ <tr><th>Doping</th><th>V<sub>g</sub> = −2 V</th><th>0 V</th><th>+1 V</th><th>+2 V</th></tr>
+ <tr><td>P, n-type</td><td class="num">56.3 %</td><td class="num">94.5 %</td><td class="num">97.9 %</td><td class="num">98.7 %</td></tr>
+ <tr><td>Intrinsic</td><td class="num">9.4 %</td><td class="num">61.0 %</td><td class="num">84.0 %</td><td class="num">92.7 %</td></tr>
+ <tr><td>Boron</td><td class="num">0.5 %</td><td class="num">7.2 %</td><td class="num">23.5 %</td><td class="num">54.0 %</td></tr>
+</table>
+<p class="note">The ranking P &gt; intrinsic &gt; B agrees with the literature, and confirms that the boron barrier of v5 must go. The absolute values follow from the chosen inputs, not from an independent derivation. The gate lever arm α = 0.25 eV/V is not constrained by a device geometry: with α = 0.05–0.10 eV/V, P-doped diamond gives 95.6–96.4 % at +1 V, so P3 (≥ 97 %) relies on single-shot charge pre-selection, which is demonstrated. Intrinsic diamond at 0 V gives 61 %, below the measured 75–80 %; Ef<sub>0</sub> ≈ 0.23 eV would reproduce it.</p>
 <p><b>Design trade-off.</b> The collinear coupling needs both NV axes parallel to the pair vector, whereas orientation addressing needs different axes:</p>
 <ul>
  <li>A vertical pair with one aligned and one misaligned NV has a dipolar factor of 0.667, so J = 82 kHz at 7.5 nm and t<sub>CZ</sub> ≈ 6 µs. It is coupled and individually addressable.</li>
  <li>With random axes (e-beam route) and σ<sub>lat</sub> = 2.5 nm, 54% of pairs have J in 45–400 kHz, and 38% are also orientation-addressable.</li>
  <li>With aligned growth (route V2), only 3% are orientation-addressable.</li>
 </ul>
-<p>The constructive choice for v7 is therefore the following: <b>mixed-orientation vertical pairs, B = 3–5 mT along [111], and a coupling window J ≥ 45 kHz</b>. Per occupied site, the pair yield is 0.834 (chain) × 0.38 × 0.90 (charge) ≈ 0.29. This has to be multiplied by the occupancy probability (at most 0.135) or replaced by the molecular-implantation route M.</p>
+<p><b>Corrected engines (v7).</b> The corrections above are built into four engines in <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab/tree/main/research/c7/v7">research/c7/v7/</a>; the v6 engines stay unchanged. The integrated-yield engine multiplies only compatible factors and counts orientation once. With random axes, σ<sub>lat</sub> = 2.5 nm, P doping and charge pre-selection, it gives 0.29 per occupied site and 0.04 per written site, about 255 sites for ten usable pairs. Molecular implantation (route M) gives 0.014 per site, about 730 sites, but every factor of that route is measured.</p>
+<p>The constructive choice for v7 is therefore the following: <b>mixed-orientation vertical pairs, B = 3–5 mT along [111], and a coupling window J ≥ 45 kHz</b>. Per occupied site, the pair yield is 0.834 (chain) × 0.38 (coupled and addressable) × 0.92 (charge, engine 3) ≈ 0.29, against 0.834 × 0.22 = 0.18 for v5. This has to be multiplied by the occupancy probability (at most 0.135) or replaced by the molecular-implantation route M.</p>
 
 <h2 id="predictions">6. Falsifiable predictions P1–P5: proposed tests</h2>
 <p class="note"><b>Evidence boundary.</b> All predictions are untested. Each threshold is chosen so that a measurement can confirm or refute the model.</p>
@@ -326,13 +336,15 @@
  <tr><td>Validation scripts (Python ≥ 3.10; numpy, scipy, matplotlib)</td><td><a href="../validation/c7_validation.py">validation/c7_validation.py</a> · <a href="../validation/hybrid_validation.py">validation/hybrid_validation.py</a></td></tr>
  <tr><td>Technical note (LaTeX source and PDF)</td><td><a href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf">CQL-TN-2026-01-validation.pdf</a> · <a href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.tex">.tex</a></td></tr>
  <tr><td>Python engines — validation (this edition)</td><td><a href="../validation/c7_validation.py">c7_validation.py</a> · <a href="../validation/hybrid_validation.py">hybrid_validation.py</a> · <a href="../validation/c7_v22_vertical_pairs.py">c7_v22_vertical_pairs.py</a> · <a href="../validation/c7_v6_engines_check.py">c7_v6_engines_check.py</a></td></tr>
- <tr><td>Python engines — author, v6</td><td><a href="../research/c7/v6/Simulaciones-C7-V6-Vertical.py">Vertical</a> (<a href="../research/c7/v6/Simulaciones-C7-V6-Vertical.csv">CSV</a>) · <a href="../research/c7/v6/Simulaciones-C7-V6-Orientacion.py">Orientation</a> (<a href="../research/c7/v6/Simulaciones-C7-V6-Orientacion.csv">CSV</a>)</td></tr>
- <tr><td>Python engines — author, earlier versions</td><td><a href="../research/c7/today/Pytorch-Escenarios-Chip-C7-V2.py">C7 v2 PyTorch scenarios</a> · <a href="../research/c7/v2/original/Simulaciones-C7-V2-Geometrico.py">C7 v2 geometric</a> · <a href="../research/c7_v6_robust.py">C7 robust</a> · <a href="../simulaciones_torch_v14.py">Hybrid chip, PyTorch v1.4</a> · <a href="../research/">all of research/</a></td></tr>
+ <tr><td>Python engines — author, v6</td><td><a href="../research/c7/v6/Simulaciones-C7-V6-Vertical.py">Vertical</a> (<a href="../research/c7/v6/Simulaciones-C7-V6-Vertical.csv">CSV</a>) · <a href="../research/c7/v6/Simulaciones-C7-V6-Orientacion.py">Orientation</a> (<a href="../research/c7/v6/Simulaciones-C7-V6-Orientacion.csv">CSV</a>) · <a href="../research/c7/v6/Simulaciones-C7-V6-Carga.py">Charge</a> (<a href="../research/c7/v6/Simulaciones-C7-V6-Carga.csv">CSV</a>)</td></tr>
+ <tr><td>Python engines — v7 (corrected author engines)</td><td><a href="../research/c7/v7/Simulaciones-C7-V7-Vertical.py">Vertical</a> · <a href="../research/c7/v7/Simulaciones-C7-V7-Orientacion.py">Orientation</a> · <a href="../research/c7/v7/Simulaciones-C7-V7-Carga.py">Charge</a> · <a href="../research/c7/v7/Simulaciones-C7-V7-Rendimiento.py">Integrated yield</a> · <a href="../research/c7/v7/README.md">changes</a></td></tr>
+ <tr><td>Manuscripts (REVTeX sources and PDFs)</td><td><a href="https://github.com/diegoalonsok-png/carbon-quantum-lab/tree/main/publications/manuscripts/B-c7-vertical-pairs">C7 vertical pairs</a> · <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab/tree/main/publications/manuscripts/A-hybrid-sensor">Hybrid sensor</a></td></tr>
+ <tr><td>Python engines — author, earlier versions</td><td><a href="../research/c7/today/Pytorch-Escenarios-Chip-C7-V2.py">C7 v2 PyTorch scenarios</a> · <a href="../research/c7/v2/original/Simulaciones-C7-V2-Geometrico.py">C7 v2 geometric</a> · <a href="../research/c7_v6_robust.py">C7 robust</a> · <a href="../simulaciones_torch_v14.py">Hybrid chip, PyTorch v1.4</a> · <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab/tree/main/research">all of research/</a></td></tr>
  <tr><td>Data dictionary (Spanish file and column names)</td><td><a href="../research/c7/today/DATA-DICTIONARY.md">DATA-DICTIONARY.md</a></td></tr>
  <tr><td>Validation outputs</td><td><a href="../validation/results/c7-validation.json">c7-validation.json</a> · <a href="../validation/results/hybrid-validation.json">hybrid-validation.json</a> · SVG figures in <code>validation/results/</code></td></tr>
- <tr><td>C7 data (identical to Zenodo, MD5 listed in the script)</td><td><a href="../research/c7/today/">research/c7/today/</a> · <a href="../research/c7/v2/original/">research/c7/v2/original/</a></td></tr>
+ <tr><td>C7 data (identical to Zenodo, MD5 listed in the script)</td><td><a href="https://github.com/diegoalonsok-png/carbon-quantum-lab/tree/main/research/c7/today">research/c7/today/</a> · <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab/tree/main/research/c7/v2/original">research/c7/v2/original/</a></td></tr>
  <tr><td>Engineering review of the hybrid stack</td><td><a href="../engineering/CQ-006-revD-review.md">CQ-006 rev D</a></td></tr>
- <tr><td>Earlier models, notebooks and audits</td><td><a href="../research/">research/</a> · <a href="reproduce.html">reproduction guide</a></td></tr>
+ <tr><td>Earlier models, notebooks and audits</td><td><a href="https://github.com/diegoalonsok-png/carbon-quantum-lab/tree/main/research">research/</a> · <a href="reproduce.html">reproduction guide</a></td></tr>
 </table>
 <pre>git clone https://github.com/diegoalonsok-png/carbon-quantum-lab
 cd carbon-quantum-lab
