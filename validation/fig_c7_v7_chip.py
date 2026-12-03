@@ -82,7 +82,7 @@ ax.text(2760, -0.62, 'closest-line separation ≈ 17–18 MHz per mT (not 37)\nh
 
 # ---- DEER
 ax = fig.add_axes([.725, .29, .255, .16]); t = np.linspace(0, 40, 600)
-for J, c, lab in ((82.3, NAVY, 'mixed vertical pair, J = 82 kHz (t_CZ 6.1 µs)'), (55, ORANGE, 'measured molecular pair, J = 55 kHz (t_CZ 9.1 µs)')):
+for J, c, lab in ((63.1, NAVY, 'mixed vertical pair at 3 mT, J = 63 kHz (t_CZ 7.9 µs)'), (55, ORANGE, 'measured molecular pair, J = 55 kHz (t_CZ 9.1 µs)')):
     ax.plot(t, .5 + .5 * np.cos(2 * math.pi * J * 1e-3 * t) * np.exp(-2 * t / 650), color=c, lw=1.1, label=lab)
 ax.set_xlabel('DEER free evolution τ (µs)', fontsize=7.5); ax.set_ylabel('signal (model)', fontsize=7.5); ax.set_ylim(-.05, 1.42); ax.tick_params(labelsize=7)
 ax.legend(frameon=False, fontsize=6.8, loc='upper right'); ax.set_title('(d) DEER oscillation at J (kHz, not MHz)', loc='left', fontsize=9.5, weight='bold', color=NAVY)
@@ -90,7 +90,7 @@ ax.legend(frameon=False, fontsize=6.8, loc='upper right'); ax.set_title('(d) DEE
 # ---- bottlenecks
 items = [('1  Occupancy', 'P(exactly one NV per layer) ≤ e⁻² = 0.135.\nRoute M avoids it: ~4 % coupled pairs\nper implanted molecule (measured).'),
          ('2  Lateral coincidence', 'Angular factor + layer width (3.55 / 1.6 nm):\n32–44 % in 150–400 kHz at σ_lat = 2.5 nm (not 83 %).\nDemonstrated single-NV placement: 46–102 nm.'),
-         ('3  Coupling vs addressing', 'Collinear J = 247 kHz needs parallel axes;\naddressing needs different axes.\nMixed pair: J = 82 kHz → window J ≥ 45 kHz.'),
+         ('3  Coupling vs addressing', 'Collinear J = 247 kHz needs parallel axes;\naddressing needs different axes.\nMixed pair: J = 63–69 kHz at 2–3 mT\n(full Hamiltonian) → window J ≥ 45 kHz.'),
          ('4  From 1 pair to 16 cells', 'One pair is a two-qubit device, not a processor.\nNeeds T₂ at 10–20 nm depth (surface noise)\nand reproducibility over ~500 sites.')]
 for i, (t, b) in enumerate(items):
     x = .025 + i * .2405

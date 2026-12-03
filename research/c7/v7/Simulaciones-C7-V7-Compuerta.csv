@@ -1,0 +1,8 @@
+caso,J_zz_kHz,tCZ_us,F_coherente,fuga,F_CZ_T2_0.1ms,F_CZ_T2_0.65ms,F_CZ_T2_1.8ms
+"alineado 7.5 nm, B 3 mT, Delta 0 (NV identicos)",246.86,2.025,0.400014,5.3e-10,0.3936,0.399,0.3997
+"alineado 7.5 nm, B 3 mT, Delta 0.645 MHz (peor combinacion 14N/15N)",246.86,2.025,0.953181,4.4e-10,0.938,0.9508,0.9523
+"alineado 7.5 nm, B 3 mT, Delta 1.515 MHz",246.86,2.025,0.998832,5.3e-10,0.9829,0.9963,0.9979
+"mixto 7.5 nm, B 2 mT",69.4,7.205,0.999997,8.7e-09,0.9454,0.9912,0.9968
+"mixto 7.5 nm, B 3 mT",63.06,7.929,0.999997,1.8e-08,0.9402,0.9903,0.9965
+"mixto 7.5 nm, B 5 mT",50.47,9.907,0.999999,7.7e-08,0.9263,0.9879,0.9956
+"molecular, ejes distintos, 10.9 nm (J como el par medido de 55 kHz)",55.15,9.066,1.0,2.4e-07,0.9322,0.989,0.996

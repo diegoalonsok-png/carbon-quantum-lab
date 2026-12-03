@@ -89,13 +89,13 @@ ax.add_patch(Polygon([(mx + .8, 5.55), (mx + .55, 4.9), (mx + 1.05, 4.9)], fc=GR
 T(mx + 1.15, 5.85, 'confocal\n532 nm', fontsize=7.6, va='center')
 ax.add_patch(Rectangle((mx + .35, 4.72), .9, .13, fc='#d4a017', ec='#7a5c00', lw=.5)); T(mx + .3, 4.5, 'MW line ~2.87 GHz', fontsize=7.6)
 ax.add_patch(Rectangle((mx + 1.55, 4.9), .35, .6, fc=RED, ec='k', lw=.5)); ax.add_patch(Rectangle((mx + 1.55, 4.9), .35, .3, fc='#3b6fb6', ec='k', lw=.5))
-T(mx + .1, 4.05, 'magnet: B = 3–5 mT ∥ [111]\n(sample normal)', fontsize=7.6)
+T(mx + .1, 4.05, 'magnet: B = 2–3 mT ∥ [111]\n(sample normal)', fontsize=7.6)
 ax.add_patch(FancyArrowPatch((mx + 1.72, 4.3), (mx + 1.72, 4.85), arrowstyle='-|>', mutation_scale=8, color='k', lw=.8)); T(mx + 1.8, 4.5, 'B', fontsize=8, weight='bold')
 # DEER mini-plot
 dax = fig.add_axes([(mx + .2) / 14, 2.35 / 9.2, 1.85 / 14, 1.45 / 9.2]); t = np.linspace(0, 40, 400)
-dax.plot(t, .5 + .5 * np.cos(2 * math.pi * .055 * t), color=ORANGE, lw=1); dax.plot(t, .5 + .5 * np.cos(2 * math.pi * .0823 * t), color=NAVY, lw=1)
+dax.plot(t, .5 + .5 * np.cos(2 * math.pi * .055 * t), color=ORANGE, lw=1); dax.plot(t, .5 + .5 * np.cos(2 * math.pi * .0631 * t), color=NAVY, lw=1)
 dax.set_xlabel('τ (µs)', fontsize=7); dax.set_yticks([]); dax.tick_params(labelsize=6.5); dax.set_title('DEER: oscillation at J', fontsize=7.6, loc='left')
-T(mx + .05, 1.72, 'J = 0.045–0.25 MHz (kHz range)\norange 55 kHz · navy 82 kHz', fontsize=7.2, va='top')
+T(mx + .05, 1.72, 'J = 0.045–0.25 MHz (kHz range)\norange 55 kHz · navy 63 kHz', fontsize=7.2, va='top')
 
 # ---------- key values
 ax.add_patch(FancyBboxPatch((.35, .1), 13.3, .72, boxstyle='round,pad=0.02,rounding_size=0.06', fc='#f7f7f7', ec='#999', lw=.7))

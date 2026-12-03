@@ -1,0 +1,11 @@
+{
+  "_note": "Published measurements used to test the engines. Values as reported by the cited works; see the site references.",
+  "neumann2010_pair": {"distance_nm": 9.8, "distance_err_nm": 0.3, "coupling_kHz": 42, "ref": "Neumann et al., Nat. Phys. 6, 249 (2010)"},
+  "yamamoto2013_pair": {"coupling_kHz": 55, "T2_ms": 0.65, "pair_yield_per_molecule": 0.04, "fraction_J_gt_45kHz": 0.5, "ref": "Yamamoto et al., Phys. Rev. B 88, 201201 (2013)"},
+  "hughes2023_delta_layers": {"fwhm_nm": [3.55, 1.61], "ref": "Hughes et al., APL Mater. 11, 021101 (2023)"},
+  "kim2025_placement": {"depth_precision_nm": 4, "lateral_precision_nm": [46, 102], "ref": "Kim et al., Nat. Commun. 16 (2025)"},
+  "aslam2013_charge": {"intrinsic_NVminus_green": [0.75, 0.80], "ref": "Aslam et al., New J. Phys. 15, 013064 (2013)"},
+  "felton2009_hyperfine": {"A14N_MHz": 2.16, "A15N_MHz": 3.03, "ref": "Felton et al., Phys. Rev. B 79, 075203 (2009)"},
+  "ohno2012_shallow_T2": {"T2_us_at_5nm_min": 100, "T2_us_at_52nm_min": 600, "ref": "Ohno et al., Appl. Phys. Lett. 101, 082413 (2012)"},
+  "orwa_vacancy_diffusion": {"upper_limit_nm": 260, "conditions": "900 C, 1 h", "ref": "Orwa et al., arXiv:1608.07156"}
+}
