@@ -14,8 +14,7 @@
 <div class="top"><div class="in">
  <a class="brand" href="#top">Carbon Quantum Lab</a>
  <nav>
-  <a href="#base">Base constructiva</a><a href="#publicaciones">Publicaciones</a><a href="#hibrido">Chip híbrido</a><a href="#c7">Grilla C7</a>
-  <a href="#validacion">Validación</a><a href="#ruta">Ruta revisada</a><a href="#predicciones">Pruebas propuestas</a><a href="#datos">Datos y código</a><a href="#citar">Citar</a><a href="#referencias">Referencias</a><a href="#archivo">Archivo</a>
+  <a href="#citar">Qué citar</a><a href="#arquitectura">Arquitectura</a><a href="#metodos">Métodos</a><a href="#resultados">Resultados</a><a href="#incertidumbre">Incertidumbre</a><a href="#predicciones">Predicciones</a><a href="#limitaciones">Limitaciones</a><a href="#datos">Datos</a><a href="#referencias">Referencias</a>
  </nav>
  <a class="lang" href="index.html" hreflang="en">English</a>
 </div></div>
@@ -28,6 +27,11 @@
  <div class="meta">Investigador independiente, Buenos Aires, Argentina · Carbon Quantum Lab<br>
  Edición web C.1 · 3 de diciembre de 2026 · código e historial en <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab">GitHub</a></div>
  <div class="status"><b>Estado de la evidencia.</b> Estudio teórico de diseño. El proyecto no tiene laboratorio: no se fabricó ni se midió ningún dispositivo, y los experimentos de esta página son pruebas propuestas para grupos experimentales. Todo número del dispositivo es <b>resultado de modelo</b>; los marcados como <i>literatura</i> son mediciones publicadas de componentes individuales por otros grupos, citadas en las <a href="#referencias">referencias</a>.</div>
+<div class="box"><b>Novedades</b><ul>
+ <li>3/12/2026 — Edición web C.1: reorganización académica y validación independiente (scripts reproducibles, integridad de datos frente a Zenodo, planos de referencia corregidos).</li>
+ <li>3/12/2026 — B.7: C7 v2.1 publicada como Zenodo v5, <a href="https://doi.org/10.5281/zenodo.24776619">10.5281/zenodo.24776619</a>.</li>
+ <li>3/12/2026 — C7 v2 publicada como Zenodo v4, <a href="https://doi.org/10.5281/zenodo.24767587">10.5281/zenodo.24767587</a>.</li>
+</ul></div>
 </header>
 
 <section class="abstract">
@@ -43,21 +47,8 @@
  <p>Planos de referencia dimensionalmente consistentes reemplazan las ilustraciones conceptuales anteriores.</p>
 </section>
 
-<h2 id="base">Base constructiva: componentes demostrados</h2>
-<p>Ambos diseños se arman con componentes que otros grupos ya demostraron en laboratorio. La pregunta abierta es su integración, no física nueva. La tabla indica qué bloques están establecidos y qué pasos faltan demostrar.</p>
-<table>
- <tr><th>Bloque</th><th>Demostrado en la literatura</th><th>Función en el diseño</th></tr>
- <tr><td>Coherencia larga del espín NV a 300 K</td><td>T₂ Hahn de 0,6–2,4 ms en NV individuales; 3,3 ms con desacople dinámico [5–8]</td><td>Memoria del qubit (carril B); sensor (carril A)</td></tr>
- <tr><td>Acoplamiento dipolar coherente NV–NV a 300 K</td><td>Par acoplado a 9,8 nm [1]; entrelazamiento a unos 25 nm [2]</td><td>Compuerta de dos qubits de C7</td></tr>
- <tr><td>Creación localizada de NV con haz de electrones de 200 keV</td><td>Spot de 20 nm registrado a nanoestructuras, con capas de nitrógeno δ-dopadas [10–12]</td><td>Escritura de las celdas C7</td></tr>
- <tr><td>Control del estado de carga</td><td>Compuertas electrolíticas y Schottky [14, 15]; NV⁻ casi puro en diamante tipo n [4]</td><td>Estabilidad del NV⁻</td></tr>
- <tr><td>Imagen de corriente en grafeno con NV</td><td>Imagen de campo amplio del flujo de corriente en grafeno sobre diamante [19]</td><td>Principio de lectura del carril A</td></tr>
- <tr><td>Gap sintonizable en tricapa ABC</td><td>Hasta unos 120 meV [16]; rigidez dieléctrica del hBN de unos 1,2 V/nm [17]</td><td>Canal conmutable del carril A</td></tr>
- <tr><td><i>Todavía no demostrado</i></td><td colspan="2">Posicionar pares NV con σ<sub>d</sub> &lt; 5 nm; direccionar individualmente con paso de 20 nm; la pila completa con compuertas sobre diamante NV; estabilidad de carga superior al 97 % en el punto de operación. Son las pruebas propuestas <a href="#predicciones">más abajo</a> para grupos experimentales.</td></tr>
-</table>
-
-<h2 id="publicaciones">Publicaciones y versiones</h2>
-<p>Los tres registros son de acceso abierto con licencia CC BY 4.0 y se verificaron contra Zenodo el 3 de diciembre de 2026. Cada versión posterior complementa a las anteriores y no las reemplaza.</p>
+<h2 id="citar">Qué citar</h2>
+<div class="box"><p>Los tres registros son de acceso abierto con licencia CC BY 4.0 y se verificaron contra Zenodo el 3 de diciembre de 2026. Cada versión posterior complementa a las anteriores y no las reemplaza.</p>
 <table>
  <tr><th>Versión</th><th>Contenido</th><th>DOI</th></tr>
  <tr><td class="num">v1.1</td><td>Carril A — chip híbrido NV / grafeno tricapa ABC en arquitectura de tres placas (castellano). Referencia canónica del diseño.</td><td><a href="https://doi.org/10.5281/zenodo.24736372">10.5281/zenodo.24736372</a></td></tr>
@@ -65,8 +56,11 @@
  <tr><td class="num">v5 · C7 v2.1</td><td>Carril B — incertidumbre, comparación con la literatura, presupuesto de error, cinco predicciones falsables, protocolo de un par (EN). Publicado el 3/12/2026.</td><td><a href="https://doi.org/10.5281/zenodo.24776619">10.5281/zenodo.24776619</a></td></tr>
 </table>
 <p class="note">En el registro v5, el manuscrito v5 está dentro de <code>Zenodo_v5_FINAL_Para_Subir.zip</code> (MD5 557e1929…, verificado) y no figura como PDF independiente. Conviene que una versión futura lo liste directamente, para que lo encuentren indexadores y lectores.</p>
+<p class="note"><a href="#formatos">BibTeX</a> · <a href="../CITATION.cff">CITATION.cff</a></p></div>
 
-<h2 id="hibrido">Carril A — Sensor híbrido diamante NV / grafeno ABC</h2>
+<h2 id="arquitectura">1. Arquitectura</h2>
+<p class="note"><b>Frontera de evidencia.</b> Los valores de diseño son MODELO. Las capacidades de los componentes están MEDIDAS por otros grupos (literatura). 0 prototipos. La protección fonónica es una HIPÓTESIS y no se usa en ninguna parte de esta página.</p>
+<h3 id="hibrido">1.1 Carril A — Sensor híbrido diamante NV / grafeno ABC</h3>
 <p>Los centros NV detectan el campo magnético de la corriente que circula por un canal de grafeno sintonizable con compuertas. La tricapa ABC abre un gap inducido por campo cuando las compuertas de grafeno superior e inferior se polarizan a +3 V y −3 V, con el canal a 0 V. El diseño apunta a operar a 0,3 K.</p>
 <table>
  <tr><th>Parámetro</th><th>Valor de diseño</th><th>Estado</th></tr>
@@ -84,7 +78,44 @@
 <figcaption><b>Fig. 2.</b> Vista superior a escala. Con el canal de 10 × 5 µm, solo 15 de los 25 sitios NV quedan debajo (como señala CQ-006 rev D, D01). El candidato de 12 × 12 µm cubre los 25.</figcaption></figure>
 </div>
 
-<h3>Validación del carril A</h3>
+<h3 id="c7">1.2 Carril B — Grilla C7 de pares NV en diamante a 300 K</h3>
+<p>C7 elimina el grafeno y el criostato. Un diamante ¹²C (111) con capa activa dopada con nitrógeno se irradia en celdas de 20 nm con un haz de electrones de 200 keV y spot de 20 nm. El recocido forma pares NV separados unos 7–8 nm. Su acoplamiento dipolar J impulsa una compuerta de fase controlada (CZ) en unos 2 µs, muy por debajo de T₂.</p>
+<p class="eq">J(d, θ) = D₀ (1 − 3 cos²θ) / d³ , &nbsp; D₀ = μ₀(g μ<sub>B</sub>)²/(4πh) = 52,07 MHz nm³ , &nbsp; t<sub>CZ</sub> = 1/(2J)</p>
+<div class="grid2">
+<figure><img src="../validation/results/fig-J-vs-distance.svg" alt="Acoplamiento dipolar en función de la distancia con las 32 celdas del autor">
+<figcaption><b>Fig. 3.</b> |J| en función de la distancia NV–NV para pares colineales (θ = 0) y perpendiculares, con las 32 celdas del CSV depositado. Las 32 concuerdan con la fórmula.</figcaption></figure>
+<figure><img src="../validation/results/fig-J-distribution.svg" alt="Distribución Monte Carlo de J">
+<figcaption><b>Fig. 4.</b> Distribución de J para d ~ N(7,5 nm; 4,4 nm), el supuesto de v5, con 2 × 10⁶ pares. Solo el 22 % de los pares colineales cae en la ventana de 150–400 kHz.</figcaption></figure>
+</div>
+
+<h3 id="base">1.3 Componentes demostrados (base constructiva)</h3>
+<p>Ambos diseños se arman con componentes que otros grupos ya demostraron en laboratorio. La pregunta abierta es su integración, no física nueva. La tabla indica qué bloques están establecidos y qué pasos faltan demostrar.</p>
+<table>
+ <tr><th>Bloque</th><th>Demostrado en la literatura</th><th>Función en el diseño</th></tr>
+ <tr><td>Coherencia larga del espín NV a 300 K</td><td>T₂ Hahn de 0,6–2,4 ms en NV individuales; 3,3 ms con desacople dinámico [5–8]</td><td>Memoria del qubit (carril B); sensor (carril A)</td></tr>
+ <tr><td>Acoplamiento dipolar coherente NV–NV a 300 K</td><td>Par acoplado a 9,8 nm [1]; entrelazamiento a unos 25 nm [2]</td><td>Compuerta de dos qubits de C7</td></tr>
+ <tr><td>Creación localizada de NV con haz de electrones de 200 keV</td><td>Spot de 20 nm registrado a nanoestructuras, con capas de nitrógeno δ-dopadas [10–12]</td><td>Escritura de las celdas C7</td></tr>
+ <tr><td>Control del estado de carga</td><td>Compuertas electrolíticas y Schottky [14, 15]; NV⁻ casi puro en diamante tipo n [4]</td><td>Estabilidad del NV⁻</td></tr>
+ <tr><td>Imagen de corriente en grafeno con NV</td><td>Imagen de campo amplio del flujo de corriente en grafeno sobre diamante [19]</td><td>Principio de lectura del carril A</td></tr>
+ <tr><td>Gap sintonizable en tricapa ABC</td><td>Hasta unos 120 meV [16]; rigidez dieléctrica del hBN de unos 1,2 V/nm [17]</td><td>Canal conmutable del carril A</td></tr>
+ <tr><td><i>Todavía no demostrado</i></td><td colspan="2">Posicionar pares NV con σ<sub>d</sub> &lt; 5 nm; direccionar individualmente con paso de 20 nm; la pila completa con compuertas sobre diamante NV; estabilidad de carga superior al 97 % en el punto de operación. Son las pruebas propuestas <a href="#predicciones">más abajo</a> para grupos experimentales.</td></tr>
+</table>
+
+<h2 id="metodos">2. Métodos</h2>
+<p class="note"><b>Frontera de evidencia.</b> Solo cálculo; ninguna medición.</p>
+<p><b>Estudios de diseño (versiones depositadas).</b> El carril A usa modelos en Python y PyTorch de electrostática, bandas tight-binding de la ABC, apantallamiento Hartree y magnetometría NV. El carril B usa el acoplamiento dipolar, una cadena de probabilidades paso a paso, Monte Carlo de construibilidad y una búsqueda de escenarios en PyTorch. Todo el código está en <a href="../research/">research/</a>.</p>
+<p><b>Validación independiente (esta edición).</b> La validación tiene cuatro partes:</p>
+<ol>
+ <li><b>Integridad de datos.</b> Sumas MD5 de los CSV depositados frente a los registros de Zenodo.</li>
+ <li><b>Recálculo en forma cerrada.</b> D₀ a partir de constantes CODATA; J(d, θ); t<sub>CZ</sub> = 1/(2J); el producto del presupuesto de error; el campo de compuerta; E<sub>g</sub>/k<sub>B</sub>T; el campo de una tira de corriente, B = μ₀I/(πw)·arctan(w/2d); transferencia de energía al grafeno según d⁻⁴.</li>
+ <li><b>Monte Carlo.</b> 2 × 10⁶ pares con d ~ N(7,5; 4,4) nm truncada en 0,5 nm, tres casos de orientación, semilla fija 20261203.</li>
+ <li><b>Comparación con mediciones publicadas</b> [1–19].</li>
+</ol>
+<p>Los planos de referencia se generan a partir de los valores de diseño con los mismos scripts.</p>
+
+<h2 id="resultados">3. Resultados</h2>
+<p class="note"><b>Frontera de evidencia.</b> Valores de MODELO recalculados y comparados con valores MEDIDOS de la literatura. Ningún resultado de esta página es una medición de los dispositivos propuestos.</p>
+<h3>3.1 Carril A — chip híbrido</h3>
 <table>
  <tr><th>Afirmación</th><th>Verificación independiente</th><th>Resultado</th></tr>
  <tr><td>Campo de compuerta de 0,3 V/nm en hBN de 10 nm</td><td>Ruptura del hBN ≈ 12 MV/cm = 1,2 V/nm [17] → margen de 4× (geometría ideal; poros y fugas requieren medición)</td><td><span class="tag ok">consistente</span></td></tr>
@@ -97,28 +128,7 @@
  <tr><td>Flujo de fabricación (documento de litografía, pasos 3–4)</td><td>El flujo transfiere el hBN inferior y enseguida la tricapa ABC. La pila necesita antes G⁻ y un segundo hBN debajo del canal</td><td><span class="tag bad">requiere revisión</span></td></tr>
 </table>
 
-<h3>Auditoría de las ilustraciones anteriores (1 de diciembre de 2026)</h3>
-<p>Las nueve imágenes archivadas son ilustraciones conceptuales. Se conservan como material histórico, pero no son dimensionalmente consistentes con el diseño y no deberían usarse en un manuscrito. Las Figs. 1–2 las reemplazan.</p>
-<div class="thumbs">
- <a href="../publications/2026-12-01/images/image_20261201_140004.jpg"><img src="../publications/2026-12-01/images/image_20261201_140004.jpg" alt="" loading="lazy">140004 · sin dieléctrico entre las capas de grafeno, por lo que compuertas y canal quedarían en cortocircuito; línea de microondas dibujada dentro del hBN.</a>
- <a href="../publications/2026-12-01/images/image_20261201_141103.jpg"><img src="../publications/2026-12-01/images/image_20261201_141103.jpg" alt="" loading="lazy">141103 · titulada vista superior pero dibujada como corte; ubica los NV «en la capa de grafeno» (están en el diamante).</a>
- <a href="../publications/2026-12-01/images/image_20261201_141104.jpg"><img src="../publications/2026-12-01/images/image_20261201_141104.jpg" alt="" loading="lazy">141104 · chip de 5 × 5 mm con barra de escala de 1 mm y «escala 1:1»; canal dibujado de unos 2 mm frente a un diseño de 10 × 5 µm; fechada en 2024.</a>
- <a href="../publications/2026-12-01/images/image_20261201_141117.jpg"><img src="../publications/2026-12-01/images/image_20261201_141117.jpg" alt="" loading="lazy">141117 · el hBN de 10 nm está acotado como 300 µm; flechas de campo debajo de G⁻, donde el campo de compuerta está apantallado.</a>
- <a href="../publications/2026-12-01/images/image_20261201_144400.jpg"><img src="../publications/2026-12-01/images/image_20261201_144400.jpg" alt="" loading="lazy">144400 · tres láminas de grafeno lado a lado en planta, aunque van apiladas; hBN de 15/15/20 nm en el corte frente a 10 nm en el detalle; total 51,68 nm frente a 41,70 nm.</a>
- <a href="../publications/2026-12-01/images/image_20261201_144400-add-a-zoomed-detail-of-the-cross-section-stack-to-add-voltage-labels-3v-0v-and.jpg"><img src="../publications/2026-12-01/images/image_20261201_144400-add-a-zoomed-detail-of-the-cross-section-stack-to-add-voltage-labels-3v-0v-and.jpg" alt="" loading="lazy">144400 (tensiones) · +3 V sobre el canal, 0 V sobre G⁻ y −3 V sobre una capa de hBN. Lo correcto: G⁺ +3 V, canal 0 V, G⁻ −3 V.</a>
-</div>
-
-<h2 id="c7">Carril B — Grilla C7 de pares NV en diamante a 300 K</h2>
-<p>C7 elimina el grafeno y el criostato. Un diamante ¹²C (111) con capa activa dopada con nitrógeno se irradia en celdas de 20 nm con un haz de electrones de 200 keV y spot de 20 nm. El recocido forma pares NV separados unos 7–8 nm. Su acoplamiento dipolar J impulsa una compuerta de fase controlada (CZ) en unos 2 µs, muy por debajo de T₂.</p>
-<p class="eq">J(d, θ) = D₀ (1 − 3 cos²θ) / d³ , &nbsp; D₀ = μ₀(g μ<sub>B</sub>)²/(4πh) = 52,07 MHz nm³ , &nbsp; t<sub>CZ</sub> = 1/(2J)</p>
-<div class="grid2">
-<figure><img src="../validation/results/fig-J-vs-distance.svg" alt="Acoplamiento dipolar en función de la distancia con las 32 celdas del autor">
-<figcaption><b>Fig. 3.</b> |J| en función de la distancia NV–NV para pares colineales (θ = 0) y perpendiculares, con las 32 celdas del CSV depositado. Las 32 concuerdan con la fórmula.</figcaption></figure>
-<figure><img src="../validation/results/fig-J-distribution.svg" alt="Distribución Monte Carlo de J">
-<figcaption><b>Fig. 4.</b> Distribución de J para d ~ N(7,5 nm; 4,4 nm), el supuesto de v5, con 2 × 10⁶ pares. Solo el 22 % de los pares colineales cae en la ventana de 150–400 kHz.</figcaption></figure>
-</div>
-
-<h2 id="validacion">Validación de las afirmaciones del carril B</h2>
+<h3 id="validacion">3.2 Carril B — grilla C7</h3>
 <p>Cada valor se reproduce con <code>validation/c7_validation.py</code> (semilla fija). La salida completa está en <a href="../validation/results/c7-validation.json">c7-validation.json</a>.</p>
 <table>
  <tr><th>Afirmación (v4/v5)</th><th>Verificación independiente</th><th>Resultado</th></tr>
@@ -136,24 +146,35 @@
  <tr><td>Cadena de probabilidades</td><td>El producto de todos los pasos por celda es 0,170 (Cadena-Probabilidades.csv), mientras que Escenarios-PyTorch.csv usa P<sub>celda_base</sub> = 0,336–0,361. Hay que explicar la diferencia</td><td><span class="tag warn">condicional</span></td></tr>
 </table>
 
-<h2 id="ruta">Ruta constructiva revisada</h2>
-<p>La validación señala una versión de cada diseño que se apoya solo en mecanismos demostrados. Estas revisiones teóricas se proponen para el próximo depósito en Zenodo.</p>
-<ol>
- <li><b>Geometría del par.</b> Usar pares verticales, con dos capas de nitrógeno δ-dopadas separadas 7,5 nm a lo largo de [111] en un sustrato (111). Así d queda fijada por el crecimiento, que se controla a escala nanométrica, se obtiene el factor colineal 2 (J ≈ 247 kHz) y el haz de electrones solo tiene que resolver la alineación lateral.</li>
- <li><b>Direccionamiento.</b> Reemplazar el efecto Stark por un mecanismo demostrado:
-  <ul>
-   <li>distintas clases de orientación del NV;</li>
-   <li>un gradiente de campo magnético (el carril A ya menciona 8 MHz/µm);</li>
-   <li>etiquetas hiperfinas ¹⁴N/¹⁵N.</li>
-  </ul>
-  Reformular P4 en consecuencia.</li>
- <li><b>Carga.</b> Usar una capa tipo n (fósforo) o una compuerta electrostática en lugar de la barrera dopada con boro, y agregar preselección del estado de carga por lectura de carga en un solo disparo.</li>
- <li><b>Estadística.</b> Informar la distribución de J con cuantiles, la fracción que pasa el filtro derivada de σ<sub>d</sub> y un modelo de fidelidad en el que la post-selección actúe sobre un término explícito de error en J.</li>
- <li><b>Coherencia del carril A.</b> Reemplazar el modelo de T₂(T) por valores medidos de NV. Basar la necesidad criogénica en el gap del grafeno (E<sub>g</sub>/k<sub>B</sub>T) y en el espectro de ruido.</li>
- <li><b>Flujo de fabricación.</b> Insertar la transferencia del grafeno G⁻ y del segundo hBN antes de la tricapa ABC. Mantener todo paso posterior a la transferencia de la ABC por debajo de 300 °C, como ya exige el documento de litografía.</li>
-</ol>
+<h3>3.3 Auditoría de las ilustraciones anteriores</h3>
+<p>Las nueve imágenes archivadas son ilustraciones conceptuales. Se conservan como material histórico, pero no son dimensionalmente consistentes con el diseño y no deberían usarse en un manuscrito. Las Figs. 1–2 las reemplazan.</p>
+<div class="thumbs">
+ <a href="../publications/2026-12-01/images/image_20261201_140004.jpg"><img src="../publications/2026-12-01/images/image_20261201_140004.jpg" alt="" loading="lazy">140004 · sin dieléctrico entre las capas de grafeno, por lo que compuertas y canal quedarían en cortocircuito; línea de microondas dibujada dentro del hBN.</a>
+ <a href="../publications/2026-12-01/images/image_20261201_141103.jpg"><img src="../publications/2026-12-01/images/image_20261201_141103.jpg" alt="" loading="lazy">141103 · titulada vista superior pero dibujada como corte; ubica los NV «en la capa de grafeno» (están en el diamante).</a>
+ <a href="../publications/2026-12-01/images/image_20261201_141104.jpg"><img src="../publications/2026-12-01/images/image_20261201_141104.jpg" alt="" loading="lazy">141104 · chip de 5 × 5 mm con barra de escala de 1 mm y «escala 1:1»; canal dibujado de unos 2 mm frente a un diseño de 10 × 5 µm; fechada en 2024.</a>
+ <a href="../publications/2026-12-01/images/image_20261201_141117.jpg"><img src="../publications/2026-12-01/images/image_20261201_141117.jpg" alt="" loading="lazy">141117 · el hBN de 10 nm está acotado como 300 µm; flechas de campo debajo de G⁻, donde el campo de compuerta está apantallado.</a>
+ <a href="../publications/2026-12-01/images/image_20261201_144400.jpg"><img src="../publications/2026-12-01/images/image_20261201_144400.jpg" alt="" loading="lazy">144400 · tres láminas de grafeno lado a lado en planta, aunque van apiladas; hBN de 15/15/20 nm en el corte frente a 10 nm en el detalle; total 51,68 nm frente a 41,70 nm.</a>
+ <a href="../publications/2026-12-01/images/image_20261201_144400-add-a-zoomed-detail-of-the-cross-section-stack-to-add-voltage-labels-3v-0v-and.jpg"><img src="../publications/2026-12-01/images/image_20261201_144400-add-a-zoomed-detail-of-the-cross-section-stack-to-add-voltage-labels-3v-0v-and.jpg" alt="" loading="lazy">144400 (tensiones) · +3 V sobre el canal, 0 V sobre G⁻ y −3 V sobre una capa de hBN. Lo correcto: G⁺ +3 V, canal 0 V, G⁻ −3 V.</a>
+</div>
 
-<h2 id="predicciones">Predicciones falsables: pruebas propuestas</h2>
+<h2 id="incertidumbre">4. Incertidumbre y presupuesto de error — C7 v2.1 (Zenodo v5)</h2>
+<p class="note"><b>Frontera de evidencia.</b> MODELO. Las incertidumbres de v5 son supuestas, no medidas. La protección fonónica es una HIPÓTESIS, excluida de los criterios de éxito de v5.</p>
+<p>El suplemento v5 reemplaza los valores puntuales de v2 por distribuciones y una estrategia de post-selección. Sus afirmaciones se muestran junto a la recomputación independiente (Figs. 3–4).</p>
+<table>
+ <tr><th>Magnitud</th><th>Según v5</th><th>Recomputación independiente</th></tr>
+ <tr><td>J a 7,5 nm nominal</td><td>Distribución de 70–800 kHz (σ<sub>d</sub> = 4,4 nm; ΔJ/J = 3Δd/d = 176 %)</td><td>Pares colineales: mediana de 219 kHz, rango intercuartil de 86–790 kHz, rango del 5–95 % de 32 kHz a 14 MHz. La propagación lineal no vale con Δd/d = 59 %, y la distribución tiene una cola superior pesada</td></tr>
+ <tr><td>Fidelidad sin post-selección en J</td><td>≈ 65 %</td><td>No se puede recalcular: el modelo de fidelidad en función de J no está en el depósito</td></tr>
+ <tr><td>Fracción de pares con J ∈ [150, 400] kHz</td><td>0,35–0,40</td><td>0,22 (colineal), 0,17 (perpendicular), 0,14 (dirección aleatoria). Una fracción de 0,38 exige σ<sub>d</sub> ≈ 2,5 nm</td></tr>
+ <tr><td>Rendimiento efectivo por celda</td><td>0,834 × 0,38 = 0,317</td><td>0,834 × 0,22 = 0,18</td></tr>
+ <tr><td>Presupuesto de error antes de post-seleccionar</td><td>98,2 × 97 × 98 × 97 × 99 % = 89,5 %</td><td>89,64 %</td></tr>
+ <tr><td>Después de post-seleccionar en J</td><td>94,7 %</td><td>No se deduce de los cinco factores, ninguno de los cuales depende de J; hace falta un término explícito de error en J</td></tr>
+ <tr><td>Sensibilidad a la carga</td><td>Carga del 92 % → fidelidad del 90,1 % con post-selección</td><td>Escalando el mismo producto da ≈ 89,8 %; consistente</td></tr>
+ <tr><td>Sensibilidad al direccionamiento</td><td>Stark de 30 MHz → direccionamiento del 85 % → fidelidad del 83 %</td><td>El direccionamiento Stark de 30 MHz en el estado fundamental no está sustentado (Resultados, carril B)</td></tr>
+</table>
+
+<h2 id="predicciones">5. Predicciones falsables P1–P5: pruebas propuestas</h2>
+<p class="note"><b>Frontera de evidencia.</b> Ninguna predicción está probada. Cada umbral está elegido para que una medición pueda confirmar o refutar el modelo.</p>
+
 <p>La teoría hace predicciones cuantitativas que un laboratorio de NV en diamante puede poner a prueba con equipamiento estándar: microscopía confocal, ODMR, DEER y tomografía. Se mantienen las predicciones de v5, anotadas con el resultado de esta validación. Superar las cinco convertiría a C7 en un dispositivo demostrado de dos qubits, no en un procesador. Se recibe con gusto la colaboración de grupos experimentales.</p>
 <table>
  <tr><th></th><th>Predicción (v5)</th><th>Umbral</th><th>Nota de validación</th></tr>
@@ -170,7 +191,32 @@
  <li><b>H3.</b> Detectar la corriente del canal, modulada a la frecuencia del eco, en los 0,7–1,8 nT esperados.</li>
 </ul>
 
-<h2 id="datos">Disponibilidad de datos y código</h2>
+<h2 id="limitaciones">6. Limitaciones</h2>
+<ul>
+ <li>Todos los números del dispositivo son MODELO. Solo los valores de literatura de componentes individuales están MEDIDOS. Hay 0 prototipos y 0 dispositivos medidos, y el proyecto no tiene laboratorio.</li>
+ <li>La protección fonónica es una HIPÓTESIS. Está excluida explícitamente de los criterios de éxito de C7 v5: C7 debe superar P1–P5 sin ella.</li>
+ <li>Las incertidumbres y rendimientos de v5 son distribuciones supuestas, no medidas.</li>
+ <li>En el carril A, cada componente está demostrado por separado; la pila completa con compuertas sobre diamante NV no lo está, y los resultados de los componentes no se trasladan automáticamente.</li>
+ <li>Los costos y plazos, como unos 4600 USD y 11 días para el protocolo de un par, son estimaciones de planificación.</li>
+</ul>
+<h3 id="ruta">6.1 Revisiones propuestas (ruta constructiva)</h3>
+<p>La validación señala una versión de cada diseño que se apoya solo en mecanismos demostrados. Estas revisiones teóricas se proponen para el próximo depósito en Zenodo.</p>
+<ol>
+ <li><b>Geometría del par.</b> Usar pares verticales, con dos capas de nitrógeno δ-dopadas separadas 7,5 nm a lo largo de [111] en un sustrato (111). Así d queda fijada por el crecimiento, que se controla a escala nanométrica, se obtiene el factor colineal 2 (J ≈ 247 kHz) y el haz de electrones solo tiene que resolver la alineación lateral.</li>
+ <li><b>Direccionamiento.</b> Reemplazar el efecto Stark por un mecanismo demostrado:
+  <ul>
+   <li>distintas clases de orientación del NV;</li>
+   <li>un gradiente de campo magnético (el carril A ya menciona 8 MHz/µm);</li>
+   <li>etiquetas hiperfinas ¹⁴N/¹⁵N.</li>
+  </ul>
+  Reformular P4 en consecuencia.</li>
+ <li><b>Carga.</b> Usar una capa tipo n (fósforo) o una compuerta electrostática en lugar de la barrera dopada con boro, y agregar preselección del estado de carga por lectura de carga en un solo disparo.</li>
+ <li><b>Estadística.</b> Informar la distribución de J con cuantiles, la fracción que pasa el filtro derivada de σ<sub>d</sub> y un modelo de fidelidad en el que la post-selección actúe sobre un término explícito de error en J.</li>
+ <li><b>Coherencia del carril A.</b> Reemplazar el modelo de T₂(T) por valores medidos de NV. Basar la necesidad criogénica en el gap del grafeno (E<sub>g</sub>/k<sub>B</sub>T) y en el espectro de ruido.</li>
+ <li><b>Flujo de fabricación.</b> Insertar la transferencia del grafeno G⁻ y del segundo hBN antes de la tricapa ABC. Mantener todo paso posterior a la transferencia de la ABC por debajo de 300 °C, como ya exige el documento de litografía.</li>
+</ol>
+
+<h2 id="datos">7. Disponibilidad de datos</h2>
 <table>
  <tr><th>Elemento</th><th>Ubicación</th></tr>
  <tr><td>Scripts de validación (Python ≥ 3.10; numpy, scipy, matplotlib)</td><td><a href="../validation/c7_validation.py">validation/c7_validation.py</a> · <a href="../validation/hybrid_validation.py">validation/hybrid_validation.py</a></td></tr>
@@ -184,7 +230,7 @@ cd carbon-quantum-lab
 python3 validation/c7_validation.py
 python3 validation/hybrid_validation.py</pre>
 
-<h2 id="citar">Cómo citar</h2>
+<h3 id="formatos">Formatos de citación</h3>
 <p>Citar la versión de Zenodo que contiene el resultado utilizado. Para la validación de esta página, citar la edición web con su revisión de Git y la fecha de acceso.</p>
 <pre>@misc{kurilo2026hybrid,
   author = {Kurilo, Diego A.}, year = {2026}, publisher = {Zenodo}, version = {v1.1},
@@ -202,7 +248,7 @@ python3 validation/hybrid_validation.py</pre>
   doi    = {10.5281/zenodo.24776619}}</pre>
 <p class="note">Citación legible por máquina: <a href="../CITATION.cff">CITATION.cff</a>.</p>
 
-<h2 id="referencias">Referencias</h2>
+<h2 id="referencias">8. Referencias</h2>
 <ol class="refs">
  <li>P. Neumann et al., Quantum register based on coupled electron spins in a room-temperature solid, <i>Nat. Phys.</i> 6, 249 (2010). <a href="https://doi.org/10.1038/nphys1536">doi:10.1038/nphys1536</a></li>
  <li>F. Dolde et al., Room-temperature entanglement between single defect spins in diamond, <i>Nat. Phys.</i> 9, 139 (2013). <a href="https://doi.org/10.1038/nphys2545">doi:10.1038/nphys2545</a></li>

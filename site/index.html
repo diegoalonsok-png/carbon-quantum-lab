@@ -23,8 +23,7 @@
 <div class="top"><div class="in">
  <a class="brand" href="#top">Carbon Quantum Lab</a>
  <nav>
-  <a href="#basis">Constructive basis</a><a href="#publications">Publications</a><a href="#hybrid">Hybrid chip</a><a href="#c7">C7 diamond grid</a>
-  <a href="#validation">Validation</a><a href="#route">Revised route</a><a href="#predictions">Proposed tests</a><a href="#data">Data &amp; code</a><a href="#cite">Cite</a><a href="#references">References</a><a href="#archive">Archive</a>
+  <a href="#cite">What to cite</a><a href="#architecture">Architecture</a><a href="#methods">Methods</a><a href="#results">Results</a><a href="#uncertainty">Uncertainty</a><a href="#predictions">Predictions</a><a href="#limitations">Limitations</a><a href="#data">Data</a><a href="#references">References</a>
  </nav>
  <a class="lang" href="index-es.html" hreflang="es">Español</a>
 </div></div>
@@ -37,6 +36,11 @@
  <div class="meta">Independent researcher, Buenos Aires, Argentina · Carbon Quantum Lab<br>
  Web edition C.1 · 3 December 2026 · source and history on <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab">GitHub</a></div>
  <div class="status"><b>Evidence status.</b> Theoretical design study. The project has no laboratory: no device has been fabricated or measured, and the experiments below are proposed tests for experimental groups. Every device number on this page is a <b>model output</b>; numbers marked <i>literature</i> are published measurements of individual components by other groups, cited in the <a href="#references">references</a>.</div>
+<div class="box"><b>What's new</b><ul>
+ <li>3 Dec 2026 — Web edition C.1: academic reorganisation and independent validation (reproducible scripts, data integrity against Zenodo, corrected reference drawings).</li>
+ <li>3 Dec 2026 — B.7: C7 v2.1 published as Zenodo v5, <a href="https://doi.org/10.5281/zenodo.24776619">10.5281/zenodo.24776619</a>.</li>
+ <li>3 Dec 2026 — C7 v2 published as Zenodo v4, <a href="https://doi.org/10.5281/zenodo.24767587">10.5281/zenodo.24767587</a>.</li>
+</ul></div>
 </header>
 
 <section class="abstract">
@@ -52,21 +56,8 @@
  <p>Corrected, dimensionally consistent reference drawings replace the earlier conceptual illustrations.</p>
 </section>
 
-<h2 id="basis">Constructive basis: demonstrated components</h2>
-<p>Both designs are assembled from components that other groups have demonstrated in the laboratory. The open question is their integration, not new physics. The table lists which building blocks are established and which steps remain to be shown.</p>
-<table>
- <tr><th>Building block</th><th>Demonstrated in the literature</th><th>Role here</th></tr>
- <tr><td>Long NV spin coherence at 300 K</td><td>Hahn T₂ 0.6–2.4 ms for single NVs; 3.3 ms with dynamical decoupling [5–8]</td><td>Qubit memory (Track B); sensor (Track A)</td></tr>
- <tr><td>Coherent NV–NV dipolar coupling at 300 K</td><td>Coupled pair at 9.8 nm [1]; entanglement at about 25 nm [2]</td><td>Two-qubit gate of C7</td></tr>
- <tr><td>Localized NV creation by 200 keV e-beam</td><td>20 nm spot registered to nanostructures, with δ-doped nitrogen layers [10–12]</td><td>Writing C7 cells</td></tr>
- <tr><td>Charge-state control</td><td>Electrolytic and Schottky gating [14, 15]; near-pure NV⁻ in n-type diamond [4]</td><td>NV⁻ stability</td></tr>
- <tr><td>NV imaging of current in graphene</td><td>Wide-field imaging of current flow in graphene on diamond [19]</td><td>Readout principle of Track A</td></tr>
- <tr><td>Gate-tunable gap in ABC trilayer</td><td>Up to about 120 meV [16]; hBN dielectric strength about 1.2 V/nm [17]</td><td>Switchable channel of Track A</td></tr>
- <tr><td><i>Not yet demonstrated</i></td><td colspan="2">Placement of NV pairs to σ<sub>d</sub> &lt; 5 nm; individual addressing at 20 nm pitch; the complete gated stack on NV diamond; charge stability above 97% at the operating point. These are the tests proposed <a href="#predictions">below</a> for experimental groups.</td></tr>
-</table>
-
-<h2 id="publications">Publications and versions</h2>
-<p>All three records are open access under CC BY 4.0 and were checked against Zenodo on 3 December 2026. Later versions supplement and do not overwrite earlier ones.</p>
+<h2 id="cite">What to cite</h2>
+<div class="box"><p>All three records are open access under CC BY 4.0 and were checked against Zenodo on 3 December 2026. Later versions supplement and do not overwrite earlier ones.</p>
 <table>
  <tr><th>Version</th><th>Content</th><th>DOI</th></tr>
  <tr><td class="num">v1.1</td><td>Track A — hybrid NV / ABC-trilayer graphene chip in a three-plate architecture (Spanish). Canonical design reference.</td><td><a href="https://doi.org/10.5281/zenodo.24736372">10.5281/zenodo.24736372</a></td></tr>
@@ -74,8 +65,11 @@
  <tr><td class="num">v5 · C7 v2.1</td><td>Track B — uncertainty, literature benchmark, error budget, five falsifiable predictions, one-pair protocol (EN). Published 3 Dec 2026.</td><td><a href="https://doi.org/10.5281/zenodo.24776619">10.5281/zenodo.24776619</a></td></tr>
 </table>
 <p class="note">In the v5 record, the v5 manuscript is inside <code>Zenodo_v5_FINAL_Para_Subir.zip</code> (MD5 557e1929…, verified), not listed as a top-level PDF. A future version should list the PDF directly, so that indexers and readers find it.</p>
+<p class="note"><a href="#citation">BibTeX</a> · <a href="../CITATION.cff">CITATION.cff</a></p></div>
 
-<h2 id="hybrid">Track A — Hybrid NV-diamond / ABC-graphene sensor</h2>
+<h2 id="architecture">1. Architecture</h2>
+<p class="note"><b>Evidence boundary.</b> Design values are MODEL. Component capabilities are MEASURED by other groups (literature). 0 prototypes. Phononic protection is a HYPOTHESIS and is not used anywhere on this page.</p>
+<h3 id="hybrid">1.1 Track A — Hybrid NV-diamond / ABC-graphene sensor</h3>
 <p>The NV centres sense the magnetic field of the current in a gate-tunable graphene channel. The ABC trilayer opens a field-induced band gap when the top and bottom graphene gates are biased at +3 V and −3 V, with the channel at 0 V. The design targets operation at 0.3 K.</p>
 <table>
  <tr><th>Parameter</th><th>Design value</th><th>Status</th></tr>
@@ -93,7 +87,44 @@
 <figcaption><b>Fig. 2.</b> Top view to scale. With the 10 × 5 µm channel, only 15 of the 25 NV sites lie under it (as in CQ-006 rev D, D01). The 12 × 12 µm candidate covers all 25.</figcaption></figure>
 </div>
 
-<h3>Validation of Track A</h3>
+<h3 id="c7">1.2 Track B — C7 all-diamond NV-pair grid at 300 K</h3>
+<p>C7 removes the graphene and the cryostat. A ¹²C (111) diamond with a nitrogen-doped active layer is irradiated in 20 nm cells by a 200 keV electron beam with a 20 nm spot. Annealing forms NV pairs about 7–8 nm apart. Their dipolar coupling J drives a controlled-phase (CZ) gate in about 2 µs, well within T₂.</p>
+<p class="eq">J(d, θ) = D₀ (1 − 3 cos²θ) / d³ , &nbsp; D₀ = μ₀(g μ<sub>B</sub>)²/(4πh) = 52.07 MHz nm³ , &nbsp; t<sub>CZ</sub> = 1/(2J)</p>
+<div class="grid2">
+<figure><img src="../validation/results/fig-J-vs-distance.svg" alt="Dipolar coupling versus distance with the author's 32 cells">
+<figcaption><b>Fig. 3.</b> |J| versus NV–NV distance for collinear (θ = 0) and perpendicular pairs, with the 32 cells of the deposited CSV. All 32 agree with the formula.</figcaption></figure>
+<figure><img src="../validation/results/fig-J-distribution.svg" alt="Monte Carlo distribution of J">
+<figcaption><b>Fig. 4.</b> Distribution of J for d ~ N(7.5 nm, 4.4 nm), the v5 assumption, from 2 × 10⁶ pairs. Only 22% of collinear pairs fall in the 150–400 kHz window.</figcaption></figure>
+</div>
+
+<h3 id="basis">1.3 Demonstrated components (constructive basis)</h3>
+<p>Both designs are assembled from components that other groups have demonstrated in the laboratory. The open question is their integration, not new physics. The table lists which building blocks are established and which steps remain to be shown.</p>
+<table>
+ <tr><th>Building block</th><th>Demonstrated in the literature</th><th>Role here</th></tr>
+ <tr><td>Long NV spin coherence at 300 K</td><td>Hahn T₂ 0.6–2.4 ms for single NVs; 3.3 ms with dynamical decoupling [5–8]</td><td>Qubit memory (Track B); sensor (Track A)</td></tr>
+ <tr><td>Coherent NV–NV dipolar coupling at 300 K</td><td>Coupled pair at 9.8 nm [1]; entanglement at about 25 nm [2]</td><td>Two-qubit gate of C7</td></tr>
+ <tr><td>Localized NV creation by 200 keV e-beam</td><td>20 nm spot registered to nanostructures, with δ-doped nitrogen layers [10–12]</td><td>Writing C7 cells</td></tr>
+ <tr><td>Charge-state control</td><td>Electrolytic and Schottky gating [14, 15]; near-pure NV⁻ in n-type diamond [4]</td><td>NV⁻ stability</td></tr>
+ <tr><td>NV imaging of current in graphene</td><td>Wide-field imaging of current flow in graphene on diamond [19]</td><td>Readout principle of Track A</td></tr>
+ <tr><td>Gate-tunable gap in ABC trilayer</td><td>Up to about 120 meV [16]; hBN dielectric strength about 1.2 V/nm [17]</td><td>Switchable channel of Track A</td></tr>
+ <tr><td><i>Not yet demonstrated</i></td><td colspan="2">Placement of NV pairs to σ<sub>d</sub> &lt; 5 nm; individual addressing at 20 nm pitch; the complete gated stack on NV diamond; charge stability above 97% at the operating point. These are the tests proposed <a href="#predictions">below</a> for experimental groups.</td></tr>
+</table>
+
+<h2 id="methods">2. Methods</h2>
+<p class="note"><b>Evidence boundary.</b> Computation only; no measurement.</p>
+<p><b>Design studies (deposited versions).</b> Track A uses Python and PyTorch models of electrostatics, ABC tight-binding bands, Hartree screening and NV magnetometry. Track B uses the dipolar coupling, a step-by-step probability chain, Monte Carlo constructibility and a PyTorch scenario search. All code is in <a href="../research/">research/</a>.</p>
+<p><b>Independent validation (this edition).</b> The validation has four parts:</p>
+<ol>
+ <li><b>Data integrity.</b> MD5 checksums of the deposited CSVs against the Zenodo records.</li>
+ <li><b>Closed-form recomputation.</b> D₀ from CODATA constants; J(d, θ); t<sub>CZ</sub> = 1/(2J); the error-budget product; the gate field; E<sub>g</sub>/k<sub>B</sub>T; the field of a current strip, B = μ₀I/(πw)·arctan(w/2d); d⁻⁴ energy transfer to graphene.</li>
+ <li><b>Monte Carlo.</b> 2 × 10⁶ pairs with d ~ N(7.5, 4.4) nm truncated at 0.5 nm, three orientation cases, fixed seed 20261203.</li>
+ <li><b>Comparison with published measurements</b> [1–19].</li>
+</ol>
+<p>The reference drawings are generated from the design values by the same scripts.</p>
+
+<h2 id="results">3. Results</h2>
+<p class="note"><b>Evidence boundary.</b> MODEL values recomputed and compared with MEASURED literature values. No result on this page is a measurement of the proposed devices.</p>
+<h3>3.1 Track A — hybrid chip</h3>
 <table>
  <tr><th>Claim</th><th>Independent check</th><th>Result</th></tr>
  <tr><td>Gate field 0.3 V/nm in 10 nm hBN</td><td>hBN breakdown ≈ 12 MV/cm = 1.2 V/nm [17] → 4× margin (ideal geometry; pinholes and leakage need measurement)</td><td><span class="tag ok">consistent</span></td></tr>
@@ -106,28 +137,7 @@
  <tr><td>Fabrication flow (lithography document, steps 3–4)</td><td>The flow transfers the bottom hBN and then the ABC layer directly. The stack needs G⁻ and a second hBN below the channel first</td><td><span class="tag bad">requires revision</span></td></tr>
 </table>
 
-<h3>Audit of the earlier illustrations (1 December 2026)</h3>
-<p>The nine archived images are conceptual illustrations. They are kept as historical material, but they are not dimensionally consistent with the design and should not appear in a manuscript. Figs. 1–2 replace them.</p>
-<div class="thumbs">
- <a href="../publications/2026-12-01/images/image_20261201_140004.jpg"><img src="../publications/2026-12-01/images/image_20261201_140004.jpg" alt="" loading="lazy">140004 · no dielectric between the graphene layers, so gates and channel would short; microwave line drawn inside the hBN.</a>
- <a href="../publications/2026-12-01/images/image_20261201_141103.jpg"><img src="../publications/2026-12-01/images/image_20261201_141103.jpg" alt="" loading="lazy">141103 · titled a top view but drawn as a section; places NVs "in the graphene layer" (they are in diamond).</a>
- <a href="../publications/2026-12-01/images/image_20261201_141104.jpg"><img src="../publications/2026-12-01/images/image_20261201_141104.jpg" alt="" loading="lazy">141104 · 5 × 5 mm die with a 1 mm scale bar and "scale 1:1"; channel drawn about 2 mm wide against a 10 × 5 µm design; dated 2024.</a>
- <a href="../publications/2026-12-01/images/image_20261201_141117.jpg"><img src="../publications/2026-12-01/images/image_20261201_141117.jpg" alt="" loading="lazy">141117 · 10 nm hBN bracketed as 300 µm; field arrows below G⁻, where the gate field is screened.</a>
- <a href="../publications/2026-12-01/images/image_20261201_144400.jpg"><img src="../publications/2026-12-01/images/image_20261201_144400.jpg" alt="" loading="lazy">144400 · three graphene flakes side by side in plan, although they are stacked; hBN 15/15/20 nm in the section vs 10 nm in the zoom; total 51.68 nm vs 41.70 nm.</a>
- <a href="../publications/2026-12-01/images/image_20261201_144400-add-a-zoomed-detail-of-the-cross-section-stack-to-add-voltage-labels-3v-0v-and.jpg"><img src="../publications/2026-12-01/images/image_20261201_144400-add-a-zoomed-detail-of-the-cross-section-stack-to-add-voltage-labels-3v-0v-and.jpg" alt="" loading="lazy">144400 (voltages) · +3 V placed on the channel, 0 V on G⁻ and −3 V on an hBN layer. Correct: G⁺ +3 V, channel 0 V, G⁻ −3 V.</a>
-</div>
-
-<h2 id="c7">Track B — C7 all-diamond NV-pair grid at 300 K</h2>
-<p>C7 removes the graphene and the cryostat. A ¹²C (111) diamond with a nitrogen-doped active layer is irradiated in 20 nm cells by a 200 keV electron beam with a 20 nm spot. Annealing forms NV pairs about 7–8 nm apart. Their dipolar coupling J drives a controlled-phase (CZ) gate in about 2 µs, well within T₂.</p>
-<p class="eq">J(d, θ) = D₀ (1 − 3 cos²θ) / d³ , &nbsp; D₀ = μ₀(g μ<sub>B</sub>)²/(4πh) = 52.07 MHz nm³ , &nbsp; t<sub>CZ</sub> = 1/(2J)</p>
-<div class="grid2">
-<figure><img src="../validation/results/fig-J-vs-distance.svg" alt="Dipolar coupling versus distance with the author's 32 cells">
-<figcaption><b>Fig. 3.</b> |J| versus NV–NV distance for collinear (θ = 0) and perpendicular pairs, with the 32 cells of the deposited CSV. All 32 agree with the formula.</figcaption></figure>
-<figure><img src="../validation/results/fig-J-distribution.svg" alt="Monte Carlo distribution of J">
-<figcaption><b>Fig. 4.</b> Distribution of J for d ~ N(7.5 nm, 4.4 nm), the v5 assumption, from 2 × 10⁶ pairs. Only 22% of collinear pairs fall in the 150–400 kHz window.</figcaption></figure>
-</div>
-
-<h2 id="validation">Validation of Track B claims</h2>
+<h3 id="validation">3.2 Track B — C7 grid</h3>
 <p>Every value below is reproduced by <code>validation/c7_validation.py</code> (fixed random seed). The full output is in <a href="../validation/results/c7-validation.json">c7-validation.json</a>.</p>
 <table>
  <tr><th>Claim (v4/v5)</th><th>Independent check</th><th>Result</th></tr>
@@ -145,24 +155,35 @@
  <tr><td>Probability chain</td><td>The product of all per-cell steps is 0.170 (Cadena-Probabilidades.csv), whereas Escenarios-PyTorch.csv uses P<sub>celda_base</sub> = 0.336–0.361. The difference needs an explanation</td><td><span class="tag warn">conditional</span></td></tr>
 </table>
 
-<h2 id="route">Revised constructive route</h2>
-<p>The validation points to a version of each design that relies only on demonstrated mechanisms. These theoretical revisions are proposed for the next Zenodo deposit.</p>
-<ol>
- <li><b>Pair geometry.</b> Use vertical pairs, with two δ-doped nitrogen layers 7.5 nm apart along [111] in a (111) substrate. This fixes d by growth, which is controlled at the nanometre level, gives the collinear factor 2 (J ≈ 247 kHz), and leaves only the lateral alignment to the e-beam.</li>
- <li><b>Addressing.</b> Replace Stark addressing with a demonstrated mechanism:
-  <ul>
-   <li>different NV orientation classes;</li>
-   <li>a magnetic-field gradient (Track A already notes 8 MHz/µm);</li>
-   <li>¹⁴N/¹⁵N hyperfine labels.</li>
-  </ul>
-  Restate P4 accordingly.</li>
- <li><b>Charge.</b> Use an n-type (phosphorus) layer, or electrostatic gating, instead of a boron-doped barrier, and add charge-state pre-selection by single-shot charge readout.</li>
- <li><b>Statistics.</b> Report the J distribution with quantiles, the pass fraction derived from σ<sub>d</sub>, and a fidelity model in which post-selection acts on an explicit J-error term.</li>
- <li><b>Track A coherence.</b> Replace the T₂(T) model with measured NV values. Base the cryogenic requirement on the graphene gap (E<sub>g</sub>/k<sub>B</sub>T) and on the noise spectrum.</li>
- <li><b>Fabrication flow.</b> Insert the G⁻ graphene and the second hBN transfer before the ABC trilayer. Keep every step after the ABC transfer below 300 °C, as the lithography document already requires.</li>
-</ol>
+<h3>3.3 Audit of the earlier illustrations</h3>
+<p>The nine archived images are conceptual illustrations. They are kept as historical material, but they are not dimensionally consistent with the design and should not appear in a manuscript. Figs. 1–2 replace them.</p>
+<div class="thumbs">
+ <a href="../publications/2026-12-01/images/image_20261201_140004.jpg"><img src="../publications/2026-12-01/images/image_20261201_140004.jpg" alt="" loading="lazy">140004 · no dielectric between the graphene layers, so gates and channel would short; microwave line drawn inside the hBN.</a>
+ <a href="../publications/2026-12-01/images/image_20261201_141103.jpg"><img src="../publications/2026-12-01/images/image_20261201_141103.jpg" alt="" loading="lazy">141103 · titled a top view but drawn as a section; places NVs "in the graphene layer" (they are in diamond).</a>
+ <a href="../publications/2026-12-01/images/image_20261201_141104.jpg"><img src="../publications/2026-12-01/images/image_20261201_141104.jpg" alt="" loading="lazy">141104 · 5 × 5 mm die with a 1 mm scale bar and "scale 1:1"; channel drawn about 2 mm wide against a 10 × 5 µm design; dated 2024.</a>
+ <a href="../publications/2026-12-01/images/image_20261201_141117.jpg"><img src="../publications/2026-12-01/images/image_20261201_141117.jpg" alt="" loading="lazy">141117 · 10 nm hBN bracketed as 300 µm; field arrows below G⁻, where the gate field is screened.</a>
+ <a href="../publications/2026-12-01/images/image_20261201_144400.jpg"><img src="../publications/2026-12-01/images/image_20261201_144400.jpg" alt="" loading="lazy">144400 · three graphene flakes side by side in plan, although they are stacked; hBN 15/15/20 nm in the section vs 10 nm in the zoom; total 51.68 nm vs 41.70 nm.</a>
+ <a href="../publications/2026-12-01/images/image_20261201_144400-add-a-zoomed-detail-of-the-cross-section-stack-to-add-voltage-labels-3v-0v-and.jpg"><img src="../publications/2026-12-01/images/image_20261201_144400-add-a-zoomed-detail-of-the-cross-section-stack-to-add-voltage-labels-3v-0v-and.jpg" alt="" loading="lazy">144400 (voltages) · +3 V placed on the channel, 0 V on G⁻ and −3 V on an hBN layer. Correct: G⁺ +3 V, channel 0 V, G⁻ −3 V.</a>
+</div>
 
-<h2 id="predictions">Falsifiable predictions: proposed tests</h2>
+<h2 id="uncertainty">4. Uncertainty and error budget — C7 v2.1 (Zenodo v5)</h2>
+<p class="note"><b>Evidence boundary.</b> MODEL. The uncertainties in v5 are assumed, not measured. Phononic protection is a HYPOTHESIS and is excluded from the v5 success criteria.</p>
+<p>The v5 supplement replaces the v2 point values with distributions and a post-selection strategy. Its statements are shown next to the independent recomputation (Figs. 3–4).</p>
+<table>
+ <tr><th>Quantity</th><th>As stated in v5</th><th>Independent recomputation</th></tr>
+ <tr><td>J at 7.5 nm nominal</td><td>Distribution 70–800 kHz (σ<sub>d</sub> = 4.4 nm; ΔJ/J = 3Δd/d = 176%)</td><td>Collinear pairs: median 219 kHz, interquartile range 86–790 kHz, 5–95% range 32 kHz–14 MHz. Linear propagation is not valid at Δd/d = 59%, and the distribution has a heavy upper tail</td></tr>
+ <tr><td>Fidelity without J post-selection</td><td>≈ 65%</td><td>Not recomputable: the fidelity-versus-J model is not in the deposit</td></tr>
+ <tr><td>Fraction of pairs with J ∈ [150, 400] kHz</td><td>0.35–0.40</td><td>0.22 (collinear), 0.17 (perpendicular), 0.14 (random direction). A fraction of 0.38 requires σ<sub>d</sub> ≈ 2.5 nm</td></tr>
+ <tr><td>Effective cell yield</td><td>0.834 × 0.38 = 0.317</td><td>0.834 × 0.22 = 0.18</td></tr>
+ <tr><td>Error budget before post-selection</td><td>98.2 × 97 × 98 × 97 × 99% = 89.5%</td><td>89.64%</td></tr>
+ <tr><td>After J post-selection</td><td>94.7%</td><td>Not derivable from the five factors, none of which depends on J; an explicit J-error term is required</td></tr>
+ <tr><td>Sensitivity to charge</td><td>Charge 92% → fidelity 90.1% with post-selection</td><td>Scaling the same product gives ≈ 89.8%, consistent</td></tr>
+ <tr><td>Sensitivity to addressing</td><td>Stark 30 MHz → addressing 85% → fidelity 83%</td><td>Ground-state Stark addressing at 30 MHz is not supported (Results, Track B)</td></tr>
+</table>
+
+<h2 id="predictions">5. Falsifiable predictions P1–P5: proposed tests</h2>
+<p class="note"><b>Evidence boundary.</b> All predictions are untested. Each threshold is chosen so that a measurement can confirm or refute the model.</p>
+
 <p>The theory makes quantitative predictions that an NV-diamond laboratory can test with standard equipment (confocal microscopy, ODMR, DEER, tomography). The v5 predictions are kept and annotated with the outcome of this validation. Passing all five would make C7 a demonstrated two-qubit device, not a processor. Collaboration with experimental groups is welcome.</p>
 <table>
  <tr><th></th><th>Prediction (v5)</th><th>Threshold</th><th>Validation note</th></tr>
@@ -179,7 +200,32 @@
  <li><b>H3.</b> Detect the channel current, modulated at the echo frequency, at the expected 0.7–1.8 nT.</li>
 </ul>
 
-<h2 id="data">Data and code availability</h2>
+<h2 id="limitations">6. Limitations</h2>
+<ul>
+ <li>All device numbers are MODEL. Only literature values of individual components are MEASURED. There are 0 prototypes and 0 measured devices, and the project has no laboratory.</li>
+ <li>Phononic protection is a HYPOTHESIS. It is explicitly excluded from the C7 v5 success criteria: C7 must pass P1–P5 without it.</li>
+ <li>The uncertainties and yields in v5 are assumed distributions, not measured ones.</li>
+ <li>For Track A, each component is demonstrated separately; the complete gated stack on NV diamond is not, and component results do not transfer automatically.</li>
+ <li>Cost and duration figures, such as about 4600 USD and 11 days for the one-pair protocol, are planning estimates.</li>
+</ul>
+<h3 id="route">6.1 Proposed revisions (constructive route)</h3>
+<p>The validation points to a version of each design that relies only on demonstrated mechanisms. These theoretical revisions are proposed for the next Zenodo deposit.</p>
+<ol>
+ <li><b>Pair geometry.</b> Use vertical pairs, with two δ-doped nitrogen layers 7.5 nm apart along [111] in a (111) substrate. This fixes d by growth, which is controlled at the nanometre level, gives the collinear factor 2 (J ≈ 247 kHz), and leaves only the lateral alignment to the e-beam.</li>
+ <li><b>Addressing.</b> Replace Stark addressing with a demonstrated mechanism:
+  <ul>
+   <li>different NV orientation classes;</li>
+   <li>a magnetic-field gradient (Track A already notes 8 MHz/µm);</li>
+   <li>¹⁴N/¹⁵N hyperfine labels.</li>
+  </ul>
+  Restate P4 accordingly.</li>
+ <li><b>Charge.</b> Use an n-type (phosphorus) layer, or electrostatic gating, instead of a boron-doped barrier, and add charge-state pre-selection by single-shot charge readout.</li>
+ <li><b>Statistics.</b> Report the J distribution with quantiles, the pass fraction derived from σ<sub>d</sub>, and a fidelity model in which post-selection acts on an explicit J-error term.</li>
+ <li><b>Track A coherence.</b> Replace the T₂(T) model with measured NV values. Base the cryogenic requirement on the graphene gap (E<sub>g</sub>/k<sub>B</sub>T) and on the noise spectrum.</li>
+ <li><b>Fabrication flow.</b> Insert the G⁻ graphene and the second hBN transfer before the ABC trilayer. Keep every step after the ABC transfer below 300 °C, as the lithography document already requires.</li>
+</ol>
+
+<h2 id="data">7. Data availability</h2>
 <table>
  <tr><th>Item</th><th>Location</th></tr>
  <tr><td>Validation scripts (Python ≥ 3.10; numpy, scipy, matplotlib)</td><td><a href="../validation/c7_validation.py">validation/c7_validation.py</a> · <a href="../validation/hybrid_validation.py">validation/hybrid_validation.py</a></td></tr>
@@ -193,7 +239,7 @@ cd carbon-quantum-lab
 python3 validation/c7_validation.py
 python3 validation/hybrid_validation.py</pre>
 
-<h2 id="cite">How to cite</h2>
+<h3 id="citation">Citation formats</h3>
 <p>Cite the Zenodo version that contains the result you use. For the validation on this page, cite the web edition with its Git revision and access date.</p>
 <pre>@misc{kurilo2026hybrid,
   author = {Kurilo, Diego A.}, year = {2026}, publisher = {Zenodo}, version = {v1.1},
@@ -211,7 +257,7 @@ python3 validation/hybrid_validation.py</pre>
   doi    = {10.5281/zenodo.24776619}}</pre>
 <p class="note">Machine-readable citation: <a href="../CITATION.cff">CITATION.cff</a>.</p>
 
-<h2 id="references">References</h2>
+<h2 id="references">8. References</h2>
 <ol class="refs">
  <li>P. Neumann et al., Quantum register based on coupled electron spins in a room-temperature solid, <i>Nat. Phys.</i> 6, 249 (2010). <a href="https://doi.org/10.1038/nphys1536">doi:10.1038/nphys1536</a></li>
  <li>F. Dolde et al., Room-temperature entanglement between single defect spins in diamond, <i>Nat. Phys.</i> 9, 139 (2013). <a href="https://doi.org/10.1038/nphys2545">doi:10.1038/nphys2545</a></li>
