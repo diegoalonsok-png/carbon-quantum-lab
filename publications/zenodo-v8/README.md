@@ -22,7 +22,7 @@ Author: Diego A. Kurilo, Carbon Quantum Lab, Buenos Aires (diegoalonsok@gmail.co
 | File | Content |
 |---|---|
 | `C7-v8-engines-scalability-costs.pdf` | Manuscript (REVTeX, 3 pages, 1 figure, 10 references) |
-| `C7-v8-engines-scalability-costs.docx` | Editable version of the manuscript (equations 1 and the lateral-spread formula appear as TeX) |
+| `C7-v8-engines-scalability-costs.docx` | Editable source of the manuscript, converted from LaTeX; equations are native Word equation objects (some viewers, e.g. LibreOffice, may not display them). **The PDF is the canonical version.** |
 | `c7_v8_engines.py` | Engines: sensor, ring, grid, serigraphy, build statistics (Python 3, numpy; seed 20261203) |
 | `c7-v8-engines.json` | Output of the engines |
 | `fig-c7-v8.png` | Figure 1 |
