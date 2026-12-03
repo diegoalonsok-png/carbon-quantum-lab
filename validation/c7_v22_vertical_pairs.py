@@ -201,7 +201,7 @@ ax.text(5, -9, 'NV pair, separation set by\nstraggling (few nm)', fontsize=7.5, 
 ax.add_patch(Polygon([[-8, 30], [8, 30], [9, -38], [-9, -38]], closed=True, color=BLUE, alpha=.10, lw=0))
 ax.text(14, 34, '200 keV column: local vacancy supply\n(raises NV conversion, registered to the hole)', fontsize=7.2, color=BLUE)
 ax.text(-58, -34, 'Anneal (≥ 800 °C) → strip mask → O-termination → confocal + ODMR ($^{15}$N hyperfine) + DEER (J)', fontsize=7.2)
-ax.text(30, -20, 'Literature: pair 55 kHz, T$_2$ 0.65 ms\n→ t$_{CZ}$ = 9.1 µs $\ll$ T$_2$', fontsize=7.5, color=NAVY,
+ax.text(30, -20, 'Literature: pair 55 kHz, T$_2$ 0.65 ms\n→ t$_{CZ}$ = 9.1 µs $\\ll$ T$_2$', fontsize=7.5, color=NAVY,
         bbox=dict(boxstyle='round,pad=.4', fc='white', ec=NAVY, lw=.6))
 ax.set_xlim(-62, 62); ax.set_ylim(-42, 48); ax.set_aspect('equal'); ax.axis('off')
 ax.set_title('Route M — molecular point-source implantation registered to an electron-beam column (schematic, nm)', fontsize=9)

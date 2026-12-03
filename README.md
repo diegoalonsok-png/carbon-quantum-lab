@@ -5,7 +5,15 @@
 
 > **Theoretical design study.** The project has no laboratory: no device has been fabricated or measured. Device numbers are model outputs; component values are published measurements by other groups, cited on the site.
 
-**Academic site:** [English](https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index.html) · [Español](https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index-es.html)
+**Academic site:** [English](https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index.html) (reference edition) · [Español](https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index-es.html) (translation)
+
+**Current version: C7 v7.1** (site Sections 5.5–5.6). Window J ≥ 45 kHz; orientation addressing at about 17–18 MHz/mT with B = 3–5 mT along [111]; phosphorus doping with single-shot charge pre-selection; yield 0.29–0.33 per occupied site; first demonstration by molecular ¹⁵N₂⁺ implantation, with about ten coupled pairs expected from about 500 sites.
+
+| Preprint / report (not peer reviewed) | PDF |
+|---|---|
+| Vertical NV pairs from δ-doped diamond for a room-temperature dipolar two-qubit gate (C7 v7.1) | [C7-vertical-pairs.pdf](publications/manuscripts/B-c7-vertical-pairs/C7-vertical-pairs.pdf) |
+| Feasibility bounds for a hybrid NV-diamond sensor of a gate-tunable ABC-trilayer graphene channel | [hybrid-NV-graphene-sensor.pdf](publications/manuscripts/A-hybrid-sensor/hybrid-NV-graphene-sensor.pdf) |
+| Technical note CQL-TN-2026-01: independent quantitative validation | [CQL-TN-2026-01-validation.pdf](publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf) |
 
 | Version | Content | DOI |
 |---|---|---|
@@ -23,6 +31,9 @@ Every quantitative claim is recomputed from physical constants and the deposited
 ```bash
 python3 validation/c7_validation.py       # C7: dipolar coupling, CZ time, error budget, J post-selection Monte Carlo, Stark, charge
 python3 validation/hybrid_validation.py   # hybrid chip: stack, gate field, band gap vs kT, T2 vs literature, current field at the NV, drawings
+python3 validation/c7_v22_vertical_pairs.py  # C7 v2.2 routes V1/V2/M, figures
+python3 validation/c7_v6_engines_check.py   # check of the author's v6 engines
+for m in Vertical Orientacion Carga Rendimiento; do python3 research/c7/v7/Simulaciones-C7-V7-$m.py; done  # corrected v7 engines
 ```
 
 Results: `validation/results/` (JSON and SVG). The C7 CSV files in `research/c7/today/` are byte-identical to the Zenodo v4/v5 files (MD5 checked by the script). Citation metadata: [`CITATION.cff`](CITATION.cff).

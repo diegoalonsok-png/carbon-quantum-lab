@@ -89,7 +89,7 @@ ax.legend(frameon=False, fontsize=6.8, loc='upper right'); ax.set_title('(d) DEE
 
 # ---- bottlenecks
 items = [('1  Occupancy', 'P(exactly one NV per layer) ≤ e⁻² = 0.135.\nRoute M avoids it: ~4 % coupled pairs\nper implanted molecule (measured).'),
-         ('2  Lateral coincidence', 'With angular factor and measured layer width:\n32 % in 150–400 kHz at σ_lat = 2.5 nm\n(not 83 %); median J 129 kHz.'),
+         ('2  Lateral coincidence', 'Angular factor + layer width (3.55 / 1.6 nm):\n32–44 % in 150–400 kHz at σ_lat = 2.5 nm (not 83 %).\nDemonstrated single-NV placement: 46–102 nm.'),
          ('3  Coupling vs addressing', 'Collinear J = 247 kHz needs parallel axes;\naddressing needs different axes.\nMixed pair: J = 82 kHz → window J ≥ 45 kHz.'),
          ('4  From 1 pair to 16 cells', 'One pair is a two-qubit device, not a processor.\nNeeds T₂ at 10–20 nm depth (surface noise)\nand reproducibility over ~500 sites.')]
 for i, (t, b) in enumerate(items):
@@ -99,6 +99,6 @@ for i, (t, b) in enumerate(items):
     ax.text(.05, .86, t, weight='bold', color=RED, fontsize=9.5, va='top', transform=ax.transAxes)
     ax.text(.05, .6, b, fontsize=7.8, va='top', linespacing=1.4, transform=ax.transAxes)
 fig.text(.025, .19, 'Four bottlenecks before a processor', weight='bold', fontsize=10.5, color=RED)
-fig.text(.975, .19, 'Yield (engine v7): 0.29 per occupied site · 0.04 per written site · route M: ~500 sites → ~10 pairs with J > 45 kHz · 12.6–36.1 k USD, 3–4 months with a partner lab',
+fig.text(.975, .19, 'Yield (engine v7): 0.29–0.33 per occupied site · 0.04 per written site · route M: ~500 sites → ~10 pairs with J > 45 kHz · 12.6–36.1 k USD, 3–4 months with a partner lab',
          ha='right', fontsize=7.8, color='#333')
 for ext in ('svg', 'png'): fig.savefig(OUT / f'fig-c7v7-chip.{ext}', dpi=160, facecolor='white')

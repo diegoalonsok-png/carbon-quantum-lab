@@ -8,6 +8,8 @@
 <meta name="author" content="Diego A. Kurilo">
 <link rel="canonical" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index-es.html">
 <link rel="alternate" hreflang="en" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index.html">
+<link rel="alternate" hreflang="es" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index-es.html">
+<link rel="alternate" hreflang="x-default" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index.html">
 <link rel="stylesheet" href="cql-journal.css">
 </head>
 <body>
@@ -26,10 +28,12 @@
  <h1>Estudios de diseño de dispositivos cuánticos con centros NV en diamante: un sensor híbrido diamante–grafeno y una grilla de pares NV en diamante</h1>
  <div class="authors">Diego A. Kurilo</div>
  <div class="meta">Investigador independiente, Buenos Aires, Argentina · Carbon Quantum Lab<br>
- Edición web C.1 · 3 de diciembre de 2026 · código e historial en <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab">GitHub</a></div>
+ Edición web C.2 · 3 de diciembre de 2026 · código e historial en <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab">GitHub</a></div>
+ <p class="note" style="margin:10px 0 0">Traducción al castellano. La edición de referencia es la <a href="index.html" hreflang="en">versión en inglés</a>.</p>
  <div class="actions"><a class="primary" href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf">Nota técnica (PDF)</a><a href="https://doi.org/10.5281/zenodo.24779842">Zenodo v6</a><a href="https://github.com/diegoalonsok-png/carbon-quantum-lab">Código en GitHub</a><a href="#formatos">Citar (BibTeX)</a><a href="index.html">English</a></div>
  <div class="status"><b>Estado de la evidencia.</b> Estudio teórico de diseño. El proyecto no tiene laboratorio: no se fabricó ni se midió ningún dispositivo, y los experimentos de esta página son pruebas propuestas para grupos experimentales. Todo número del dispositivo es <b>resultado de modelo</b>; los marcados como <i>literatura</i> son mediciones publicadas de componentes individuales por otros grupos, citadas en las <a href="#referencias">referencias</a>.</div>
 <div class="box"><b>Novedades</b><ul>
+ <li>3/12/2026 — Edición web C.2: referencias verificadas con editoriales y arXiv (datos bibliográficos completos, tres referencias nuevas); se usan los dos anchos medidos de capa δ (3,55 y 1,6 nm); se agrega la precisión demostrada de ubicación de NV; predicciones reformuladas como v7.1; Fig. 11 (esquema); la edición de referencia es la inglesa y esta es su traducción.</li>
  <li>3/12/2026 — Sección 5.6: los cuatro cuellos de botella del chip de un par y una figura de proceso corregida, a escala (Fig. 10).</li>
  <li>3/12/2026 — Dos manuscritos en REVTeX (preprints, sin revisión por pares): <a href="../publications/manuscripts/B-c7-vertical-pairs/C7-vertical-pairs.pdf">pares NV verticales en diamante δ-dopado, C7 v7.1 (PDF en inglés, 5 págs.)</a> y <a href="../publications/manuscripts/A-hybrid-sensor/hybrid-NV-graphene-sensor.pdf">límites de factibilidad del sensor híbrido (PDF en inglés, 3 págs.)</a>; motores corregidos v7 (Sección 5.5).</li>
  <li>3/12/2026 — Zenodo v6, C7 v2.2 (pares verticales, carga tipo n, direccionamiento por orientación): <a href="https://doi.org/10.5281/zenodo.24779842">10.5281/zenodo.24779842</a>. Adopta las correcciones de esta validación; esta edición agrega la ruta constructiva, el proceso, el costo y la geometría del haz de electrones (Sección 5).</li>
@@ -51,6 +55,7 @@
   <li>El modelo de coherencia del carril A, que da T₂ = 1,6 ns a 300 K, contradice los valores medidos, de cientos de microsegundos a milisegundos.</li>
  </ul>
  <p>Planos de referencia dimensionalmente consistentes reemplazan las ilustraciones conceptuales anteriores.</p>
+ <p><b>Estado actual (C7 v7.1).</b> Zenodo v6 adoptó estas correcciones, y el diseño vigente se resume en la <a href="#sintesis">Sección 5.6</a>. El acoplamiento, el direccionamiento por orientación y el estado de carga se recalculan con ejes NV explícitos, los anchos medidos de las capas δ y el hamiltoniano exacto del estado fundamental. La ventana pasa a J ≥ 45 kHz, el direccionamiento funciona desde B ≈ 2 mT a lo largo de [111], y el dopaje con fósforo con preselección de carga cumple P3. El rendimiento es de 0,29–0,33 por sitio ocupado. La primera demostración usa implantación molecular, con unos diez pares acoplados esperados en unos 500 sitios. Dos manuscritos (preprints, sin revisión por pares) presentan estos resultados.</p>
 </section>
 
 <h2 id="citar">Qué citar</h2>
@@ -148,7 +153,7 @@
  <tr><td>Presupuesto de error: 89,5 % antes y 94,7 % después de post-seleccionar en J</td><td>El producto de los cinco factores es 89,64 %. Ningún factor depende de J, así que post-seleccionar en J no puede aumentarlo. El 94,7 % requiere un modelo explícito del error de calibración de J</td><td><span class="tag warn">condicional</span></td></tr>
  <tr><td>El 35–40 % de los pares pasa el filtro de 150–400 kHz</td><td>Con σ<sub>d</sub> = 4,4 nm: 22 % (colineal), 17 % (perpendicular), 14 % (dirección aleatoria). Llegar al 38 % exige σ<sub>d</sub> ≈ 2,5 nm. P(celda) = 0,834 × 0,22 = 0,18, no 0,317</td><td><span class="tag bad">requiere revisión</span></td></tr>
  <tr><td>Fidelidad de la grilla (titular de v2: 94,7 %, puntaje 93,4)</td><td>En el CSV depositado de 32 celdas, ninguna llega a F<sub>CZ</sub> ≥ 90 % (máximo 89,82 %). Esto coincide con el 89,5 % de v5 antes de la post-selección</td><td><span class="tag warn">condicional</span></td></tr>
- <tr><td>Creación localizada con haz de 200 keV y spot de 20 nm</td><td>Demostrada para NV individuales registrados a nanopilares de 280–480 nm [10], con capas δ-dopadas [11]. La difusión de vacancias durante el recocido suele abarcar unos 100 nm [13]. Ubicar pares con σ<sub>d</sub> &lt; 5 nm no está demostrado</td><td><span class="tag warn">paso abierto</span></td></tr>
+ <tr><td>Creación localizada con haz de 200 keV y spot de 20 nm</td><td>Demostrada para NV individuales registrados a nanopilares de 280–480 nm, con precisión de unos 4 nm en profundidad y de 46 nm (pilares) o 102 nm (diamante macizo) en lateral [10], y con capas δ-dopadas [11]. El límite superior de la difusión lateral de vacancias durante el recocido es de unos cientos de nanómetros (unos 260 nm estimados para 900 °C durante 1 h) [13]. Ubicar pares con σ<sub>d</sub> &lt; 5 nm no está demostrado</td><td><span class="tag warn">paso abierto</span></td></tr>
  <tr><td>Carga NV⁻ del 97 % con barrera dopada con boro</td><td>Bajo luz verde, el diamante intrínseco llega como máximo a un 75–80 % de NV⁻ [3, 4]. El diamante tipo n dopado con fósforo da NV⁻ casi puro [4]. Los aceptores de boro bajan el nivel de Fermi y favorecen NV⁰/NV⁺</td><td><span class="tag bad">requiere revisión</span></td></tr>
  <tr><td>Direccionamiento Stark de 30–50 MHz, «dentro de los 10–100 MHz publicados»</td><td>Los coeficientes Stark del estado fundamental son 0,35 y 17 Hz·cm/V [9]; el corrimiento medido es de 28,4 kHz a unos 3 kV/cm. Llegar a 30–50 MHz exige 1,8–2,9 MV/cm transversales (3,5–5,9 V en 20 nm), y los corrimientos transversales se suprimen con un campo de polarización axial. No se encontró una referencia de 10–100 MHz para el estado fundamental</td><td><span class="tag bad">requiere revisión</span></td></tr>
  <tr><td>Cadena de probabilidades</td><td>El producto de todos los pasos por celda es 0,170 (Cadena-Probabilidades.csv), mientras que Escenarios-PyTorch.csv usa P<sub>celda_base</sub> = 0,336–0,361. Hay que explicar la diferencia</td><td><span class="tag warn">condicional</span></td></tr>
@@ -184,7 +189,7 @@
 <p class="note"><b>Frontera de evidencia.</b> Estadística de MODELO (<code>validation/c7_v22_vertical_pairs.py</code>, semilla fija) anclada en valores MEDIDOS de la literatura. Los costos son estimaciones de planificación a partir de tarifas públicas de instalaciones, no presupuestos. 0 prototipos. No se usa la protección fonónica.</p>
 <p>La versión 6 reemplaza la ubicación estocástica de v2–v5 por una geometría definida por el crecimiento del cristal. Dos capas de nitrógeno δ-dopadas, ¹⁴N abajo y ¹⁵N arriba, se crecen a 7,5 nm de distancia a lo largo de [111] en una epicapa de ¹²C sobre una placa (111). Una capa tipo n dopada con fósforo estabiliza el NV⁻. Una columna de haz de electrones de 200 keV por sitio aporta las vacancias que forman los NV en el recocido. El vector del par queda así paralelo a [111], lo que da el factor colineal y J ≈ 247 kHz, y los dos isótopos del nitrógeno etiquetan a los qubits por su desdoblamiento hiperfino (Fig. 5).</p>
 <figure><img src="../validation/results/fig-c7v22-ebeam-cross-section.svg" alt="Estereoestructura de haz de electrones: dos capas delta, columna del haz, par NV">
-<figcaption><b>Fig. 5.</b> Estereoestructura de haz de electrones para un par acoplado (corte, nm a escala). La separación vertical la fija el crecimiento (FWHM de la capa δ de 3,55 nm, medido por SIMS); la columna de 200 keV aporta las vacancias.</figcaption></figure>
+<figcaption><b>Fig. 5.</b> Estereoestructura de haz de electrones para un par acoplado (corte, nm a escala). La separación vertical la fija el crecimiento (FWHM de la capa δ de 3,55 nm en una muestra y de 1,6 nm en otra, medidos por SIMS [25]); la columna de 200 keV aporta las vacancias.</figcaption></figure>
 <div class="grid2">
 <figure><img src="../validation/results/fig-c7v22-angle.svg" alt="Acoplamiento en función del ángulo y variante con haz inclinado">
 <figcaption><b>Fig. 6.</b> J depende del ángulo θ entre el vector del par y los ejes NV. Se anula en el ángulo mágico, 54,7°. Sobre una placa (100) se inclina el haz 54,7°, para que la columna siga un eje ⟨111⟩ (la variante angular).</figcaption></figure>
@@ -193,10 +198,10 @@
 </div>
 
 <h3>5.1 Qué limita el rendimiento: la coincidencia lateral, no la profundidad</h3>
-<p>El crecimiento fija la separación vertical. Pero los dos NV además tienen que caer en la misma columna: un desvío lateral ρ inclina el vector del par hacia el ángulo mágico. Con el ancho medido de las capas δ, la fracción de pares en la ventana de 150–400 kHz es la siguiente (Fig. 8):</p>
+<p>El crecimiento fija la separación vertical. Pero los dos NV además tienen que caer en la misma columna: un desvío lateral ρ inclina el vector del par hacia el ángulo mágico. Con un ancho de capa δ de 3,55 nm FWHM, la fracción de pares en la ventana de 150–400 kHz es la siguiente (Fig. 8; la capa más fina medida, de 1,6 nm, da los valores más altos de la Sección 5.5):</p>
 <ul>
  <li><b>Ruta V1</b> (vacancias por haz, ejes NV al azar): 0,15, 0,06 y 0,02 para σ<sub>ρ</sub> lateral = 2, 5 y 10 nm.</li>
- <li><b>Ruta V2</b> (NV formados durante el crecimiento sobre (111), alineados en 94–99 % [22, 23]): 0,38, 0,12 y 0,03.</li>
+ <li><b>Ruta V2</b> (NV formados durante el crecimiento sobre (111), alineados en 94–99 % [22, 23, 26]): 0,38, 0,12 y 0,03.</li>
 </ul>
 <p>Un haz de 20 nm y la difusión de vacancias, de decenas de nanómetros, no garantizan σ<sub>ρ</sub> ≈ 2 nm. Además, la probabilidad de que una columna tenga exactamente un NV en cada capa es como máximo e⁻² = 0,135 (estadística de Poisson).</p>
 <div class="grid2">
@@ -254,13 +259,13 @@
  <tr><td class="num">4,4</td><td class="num">0,435</td><td class="num">0,225</td><td class="num">0,150</td><td class="num">57 kHz</td></tr>
 </table>
 <p class="note">Fracción de pares con J entre 150 y 400 kHz. El diseño vertical mejora a v5 (0,22) solo si σ<sub>lat</sub> ≲ 2 nm. Con la ventana ampliada J ≥ 45 kHz (Sección 5.2), califica alrededor del 80 % de los pares alineados con σ<sub>lat</sub> = 2,5 nm.</p>
-<p><b>Motor 2 (direccionamiento por orientación).</b> El principio es correcto: con B ∥ [111], una clase de NV queda alineada y tres a 109,47°. El motor usa 2γB(2/3) = 37,3 MHz/mT, que es la diferencia entre los desdoblamientos ±1 de ambas clases. Para excitar selectivamente importa la separación entre las líneas más cercanas de las dos clases. Con el hamiltoniano exacto del estado fundamental da unos 18 MHz/mT.</p>
+<p><b>Motor 2 (direccionamiento por orientación).</b> El principio es correcto: con B ∥ [111], una clase de NV queda alineada y tres a 109,47°. El motor usa 2γB(2/3) = 37,3 MHz/mT, que es la diferencia entre los desdoblamientos ±1 de ambas clases. Para excitar selectivamente importa la separación entre las líneas más cercanas de las dos clases. Con el hamiltoniano exacto del estado fundamental da unos 17–18 MHz/mT.</p>
 <table>
  <tr><th>B (mT)</th><th>1</th><th>1,5</th><th>2</th><th>3</th><th>5</th><th>10</th></tr>
  <tr><td>Separación entre líneas más cercanas (MHz)</td><td class="num">18,3</td><td class="num">27,2</td><td class="num">35,9</td><td class="num">52,8</td><td class="num">84,3</td><td class="num">150,2</td></tr>
  <tr><td>Valor del motor (MHz)</td><td class="num">37,3</td><td class="num">56,0</td><td class="num">74,7</td><td class="num">112,0</td><td class="num">186,6</td><td class="num">373,3</td></tr>
 </table>
-<p class="note">P4 (&gt; 30 MHz) se cumple desde B ≈ 2 mT, y con margen a 3–5 mT. Las etiquetas hiperfinas (¹⁴N 2,16 MHz, ¹⁵N 3,03 MHz) y los gradientes de campo sirven solo para la selección fina, como señala el motor.</p>
+<p class="note">P4 (&gt; 30 MHz) se cumple desde B ≈ 2 mT, y con margen a 3–5 mT. Las etiquetas hiperfinas (¹⁴N 2,16 MHz, ¹⁵N 3,03 MHz [27]) y los gradientes de campo sirven solo para la selección fina, como señala el motor.</p>
 <p><b>Motor 3 (estado de carga).</b> Un modelo logístico de la fracción NV⁻ en función del nivel de Fermi, Ef = Ef<sub>0</sub> + αV<sub>g</sub> con desorden de 80 meV, está calibrado con la literatura: el diamante intrínseco llega como máximo a 75–80 % de NV⁻ bajo luz verde [3, 4], y el diamante dopado con fósforo da NV⁻ casi puro [4]. La verificación reproduce sus medianas:</p>
 <table>
  <tr><th>Dopaje</th><th>V<sub>g</sub> = −2 V</th><th>0 V</th><th>+1 V</th><th>+2 V</th></tr>
@@ -268,7 +273,7 @@
  <tr><td>Intrínseco</td><td class="num">9,4 %</td><td class="num">61,0 %</td><td class="num">84,0 %</td><td class="num">92,7 %</td></tr>
  <tr><td>Boro</td><td class="num">0,5 %</td><td class="num">7,2 %</td><td class="num">23,5 %</td><td class="num">54,0 %</td></tr>
 </table>
-<p class="note">El orden P &gt; intrínseco &gt; B coincide con la literatura y confirma que la barrera de boro de v5 debe eliminarse. Los valores absolutos se siguen de los parámetros elegidos, no de una derivación independiente. El brazo de palanca α = 0,25 eV/V no está fijado por una geometría de dispositivo: con α = 0,05–0,10 eV/V, el diamante con fósforo da 95,6–96,4 % a +1 V, de modo que P3 (≥ 97 %) depende de la preselección de carga por lectura single-shot, que está demostrada. El intrínseco a 0 V da 61 %, por debajo del 75–80 % medido; Ef<sub>0</sub> ≈ 0,23 eV lo reproduciría.</p>
+<p class="note">El orden P &gt; intrínseco &gt; B coincide con la literatura y confirma que la barrera de boro de v5 debe eliminarse. Los valores absolutos se siguen de los parámetros elegidos, no de una derivación independiente. El brazo de palanca α = 0,25 eV/V no está fijado por una geometría de dispositivo: con α = 0,05–0,10 eV/V, el diamante con fósforo da 95,6–96,4 % a +1 V, de modo que P3 (≥ 97 %) depende de la preselección de carga por lectura single-shot, que está demostrada [28]. El intrínseco a 0 V da 61 %, por debajo del 75–80 % medido; Ef<sub>0</sub> ≈ 0,23 eV lo reproduciría.</p>
 <p><b>Compromiso de diseño.</b> El acoplamiento colineal necesita los dos ejes NV paralelos al vector del par; el direccionamiento por orientación, en cambio, necesita ejes distintos:</p>
 <ul>
  <li>Un par vertical con un NV alineado y otro desalineado tiene factor dipolar 0,667: J = 82 kHz a 7,5 nm y t<sub>CZ</sub> ≈ 6 µs. Queda acoplado y direccionable por separado.</li>
@@ -286,23 +291,23 @@
 <p>Un dispositivo de un par acoplado a temperatura ambiente está limitado por cuatro pasos concretos, no por física que falte:</p>
 <ol>
  <li><b>Ocupación.</b> Con una columna de haz y dos capas δ, la probabilidad de que una columna tenga exactamente un NV en cada capa es como máximo e<sup>−2</sup> = 0,135 (Poisson). Aunque cada par fuera perfecto, el 86,5 % de las columnas tendría cero NV o dos en una misma capa. Por eso se recomienda la ruta M para la primera demostración.</li>
- <li><b>Coincidencia lateral, ángulo y ancho de capa.</b> Con el factor angular y el ancho medido de las capas δ (FWHM 3,55 nm), la fracción de pares entre 150 y 400 kHz con σ<sub>lat</sub> = 2,5 nm es 32,5 %, no 82,9 %, y la mediana de J es 129 kHz. El diseño vertical mejora a v5 en esa ventana solo si σ<sub>lat</sub> ≲ 2 nm.</li>
+ <li><b>Coincidencia lateral, ángulo y ancho de capa.</b> Con el factor angular y un ancho de capa δ de 3,55 nm FWHM, la fracción de pares entre 150 y 400 kHz con σ<sub>lat</sub> = 2,5 nm es 32,5 %, no 82,9 %, y la mediana de J es 129 kHz; con la capa más fina también medida (1,6 nm FWHM [25]) es 44 %. El diseño vertical mejora a v5 en esa ventana solo si σ<sub>lat</sub> ≲ 2 nm. La ubicación lateral demostrada de NV individuales con haz de 200 keV es de 46–102 nm [10], entre 20 y 40 veces más gruesa que σ<sub>lat</sub> ≈ 2,5 nm.</li>
  <li><b>Acoplamiento frente a direccionamiento.</b> J = 247 kHz exige los dos ejes NV paralelos al vector del par; el direccionamiento por orientación exige ejes distintos. Un par de orientación mixta tiene factor 0,667: J = 82 kHz a 7,5 nm y t<sub>CZ</sub> ≈ 6 µs. Queda acoplado y direccionable, y la ventana pasa a J ≥ 45 kHz.</li>
  <li><b>De un par a 16 celdas.</b> Un par es un dispositivo de dos qubits, no un procesador. Escalar exige medir T₂ a 10–20 nm de profundidad con ruido de superficie, y reproducibilidad en unos 500 sitios.</li>
 </ol>
-<p><b>Parámetros consolidados (v7.1).</b> Rendimiento de 0,29 por sitio ocupado; ventana J ≥ 45 kHz; direccionamiento por orientación de unos 18 MHz/mT con B = 3–5 mT a lo largo de [111]; ruta M para la primera demostración, donde unos 500 sitios dan unos 10 pares con J &gt; 45 kHz (unos 730 si además los dos NV deben ser direccionables por orientación). A J = 55 kHz, t<sub>CZ</sub> = 9,1 µs y el factor de decoherencia es 0,972. Costo estimado: 12.600–36.100 USD y 3–4 meses con un laboratorio colaborador. La cifra anterior de 4.600 USD y 11 días contaba solo el tiempo de equipo, y el rendimiento anterior de 0,478 combinaba factores incompatibles.</p>
+<p><b>Parámetros consolidados (v7.1).</b> Rendimiento de 0,29–0,33 por sitio ocupado (FWHM de la capa δ entre 3,55 y 1,6 nm); ventana J ≥ 45 kHz; direccionamiento por orientación de unos 17–18 MHz/mT con B = 3–5 mT a lo largo de [111]; ruta M para la primera demostración, donde unos 500 sitios dan unos 10 pares con J &gt; 45 kHz (unos 730 si además los dos NV deben ser direccionables por orientación). A J = 55 kHz, t<sub>CZ</sub> = 9,1 µs y el factor de decoherencia es 0,972. Costo estimado: 12.600–36.100 USD y 3–4 meses con un laboratorio colaborador. La cifra anterior de 4.600 USD y 11 días contaba solo el tiempo de equipo, y el rendimiento anterior de 0,478 combinaba factores incompatibles.</p>
 
 <h2 id="predicciones">6. Predicciones falsables P1–P5: pruebas propuestas</h2>
 <p class="note"><b>Frontera de evidencia.</b> Ninguna predicción está probada. Cada umbral está elegido para que una medición pueda confirmar o refutar el modelo.</p>
 
-<p>La teoría hace predicciones cuantitativas que un laboratorio de NV en diamante puede poner a prueba con equipamiento estándar: microscopía confocal, ODMR, DEER y tomografía. Se mantienen las predicciones de v5, anotadas con el resultado de esta validación. Superar las cinco convertiría a C7 en un dispositivo demostrado de dos qubits, no en un procesador. Se recibe con gusto la colaboración de grupos experimentales.</p>
+<p>La teoría hace predicciones cuantitativas que un laboratorio de NV en diamante puede poner a prueba con equipamiento estándar: microscopía confocal, ODMR, DEER, lectura de carga single-shot y tomografía. El conjunto vigente (v7.1) reformula las predicciones de v5 después de esta validación; los umbrales de v5 se conservan en la última columna para su trazabilidad. Superar las cinco convertiría a C7 en un dispositivo demostrado de dos qubits, no en un procesador. Se recibe con gusto la colaboración de grupos experimentales.</p>
 <table>
- <tr><th></th><th>Predicción (v5)</th><th>Umbral</th><th>Nota de validación</th></tr>
- <tr><td>P1</td><td>Confinamiento lateral de la formación de pares</td><td>σ<sub>d</sub> &lt; 5 nm en 20 celdas</td><td>Paso crítico. Para alcanzar el rendimiento de v5 se necesita σ<sub>d</sub> ≈ 2,5 nm</td></tr>
- <tr><td>P2</td><td>Acoplamiento dipolar de pares de 7–8 nm, medido por DEER</td><td>J ∈ [150, 400] kHz en 5 pares</td><td>Informar θ; el J esperado es de 123 o 247 kHz según la geometría</td></tr>
- <tr><td>P3</td><td>Estabilidad de carga del NV⁻</td><td>≥ 97 % en 1000 disparos</td><td>Usar dopaje tipo n o preselección; la barrera de boro juega en contra</td></tr>
- <tr><td>P4</td><td>Direccionamiento espectral de celdas vecinas</td><td>Separación &gt; 30 MHz</td><td>Reformular con orientación, gradiente o etiquetas hiperfinas</td></tr>
- <tr><td>P5</td><td>Fidelidad de la compuerta CZ a 300 K, por tomografía</td><td>≥ 80 % en un par</td><td>Consistente con t<sub>CZ</sub> ≈ 2 µs ≪ T₂</td></tr>
+ <tr><th></th><th>Predicción (v7.1)</th><th>Umbral</th><th>Umbral de v5 y motivo del cambio</th></tr>
+ <tr><td>P1</td><td>Desvío lateral relativo de los dos NV en una columna escrita (ruta V)</td><td>σ<sub>lat</sub> ≤ 2,5 nm en 20 sitios</td><td>σ<sub>d</sub> &lt; 5 nm. Paso crítico: la ubicación demostrada de NV individuales es de 46–102 nm [10]; la ruta M lo evita</td></tr>
+ <tr><td>P2</td><td>Acoplamiento dipolar medido por DEER, informando las clases de orientación</td><td>J ≥ 45 kHz en 5 pares</td><td>J ∈ [150, 400] kHz. Hay un par medido a 55 kHz con T₂ = 0,65 ms [20]; t<sub>CZ</sub> ≤ 11 µs alcanza para P5</td></tr>
+ <tr><td>P3</td><td>Estado de carga NV⁻ después de la preselección single-shot</td><td>≥ 97 % en 1000 disparos</td><td>Mismo umbral; capa tipo n (P) en lugar de la barrera de boro [4, 28]</td></tr>
+ <tr><td>P4</td><td>Separación entre las líneas más cercanas de los dos NV de un par, B ∥ [111]</td><td>&gt; 30 MHz con B ≥ 2 mT (se usan 3–5 mT)</td><td>&gt; 30 MHz por efecto Stark, que no está respaldado [9]; las clases de orientación dan unos 17–18 MHz/mT</td></tr>
+ <tr><td>P5</td><td>Fidelidad CZ o de estado de Bell a 300 K, por tomografía</td><td>≥ 80 % en un par</td><td>Mismo umbral; t<sub>CZ</sub> = 2–11 µs ≪ T₂</td></tr>
 </table>
 <p>Para el carril A, tres pruebas propuestas deciden la viabilidad:</p>
 <ul>
@@ -314,13 +319,13 @@
 <h2 id="limitaciones">7. Limitaciones</h2>
 <ul>
  <li>Todos los números del dispositivo son MODELO. Solo los valores de literatura de componentes individuales están MEDIDOS. Hay 0 prototipos y 0 dispositivos medidos, y el proyecto no tiene laboratorio.</li>
- <li>La protección fonónica es una HIPÓTESIS. Está excluida explícitamente de los criterios de éxito de C7 v5: C7 debe superar P1–P5 sin ella.</li>
- <li>Las incertidumbres y rendimientos de v5 son distribuciones supuestas, no medidas.</li>
+ <li>La protección fonónica es una HIPÓTESIS. Está excluida de los criterios de éxito de C7 desde v5: C7 debe superar P1–P5 sin ella.</li>
+ <li>Las incertidumbres y rendimientos son distribuciones de modelo, no medidas. El desvío lateral σ<sub>lat</sub>, el brazo de palanca del gate y la fidelidad de lectura de carga son supuestos; el ancho de las capas δ y la estadística de pares moleculares provienen de mediciones [20, 25].</li>
  <li>En el carril A, cada componente está demostrado por separado; la pila completa con compuertas sobre diamante NV no lo está, y los resultados de los componentes no se trasladan automáticamente.</li>
- <li>Los costos y plazos, como unos 4600 USD y 11 días para el protocolo de un par, son estimaciones de planificación.</li>
+ <li>Los costos y plazos (12.600–36.100 USD y 3–4 meses con un laboratorio colaborador) son estimaciones de planificación a partir de tarifas públicas, no cotizaciones. La cifra anterior de unos 4.600 USD y 11 días contaba solo el tiempo de equipo.</li>
 </ul>
 <h3 id="ruta">7.1 Revisiones propuestas (ruta constructiva)</h3>
-<p>La validación señala una versión de cada diseño que se apoya solo en mecanismos demostrados. Estas revisiones teóricas se proponen para el próximo depósito en Zenodo.</p>
+<p>La validación señala una versión de cada diseño que se apoya solo en mecanismos demostrados. Los puntos 1–4 se adoptaron en Zenodo v6 (C7 v2.2) y se refinaron en v7.1 (Secciones 5.5–5.6); los puntos 5–6 corresponden al carril A.</p>
 <ol>
  <li><b>Geometría del par.</b> Usar pares verticales, con dos capas de nitrógeno δ-dopadas separadas 7,5 nm a lo largo de [111] en un sustrato (111). Así d queda fijada por el crecimiento, que se controla a escala nanométrica, se obtiene el factor colineal 2 (J ≈ 247 kHz) y el haz de electrones solo tiene que resolver la alineación lateral.</li>
  <li><b>Direccionamiento.</b> Reemplazar el efecto Stark por un mecanismo demostrado:
@@ -372,7 +377,25 @@ python3 validation/hybrid_validation.py</pre>
   author = {Kurilo, Diego A.}, year = {2026}, publisher = {Zenodo}, version = {v5 (C7 v2.1)},
   title  = {C7 v2.1 -- Raising the Bar to 100\%: Uncertainty, Benchmarks, Falsifiable Predictions
             and Experimental Protocol},
-  doi    = {10.5281/zenodo.24776619}}</pre>
+  doi    = {10.5281/zenodo.24776619}}
+@misc{kurilo2026c7v22,
+  author = {Kurilo, Diego A.}, year = {2026}, publisher = {Zenodo}, version = {v6 (C7 v2.2)},
+  title  = {C7 v2.2 -- Corrected: Vertical Pairs, N-type Charge, and Orientation Addressing},
+  doi    = {10.5281/zenodo.24779842}}
+@misc{kurilo2026verticalpairs,
+  author = {Kurilo, Diego A.}, year = {2026}, note = {Preprint, C7 v7.1, not peer reviewed},
+  title  = {Vertical nitrogen-vacancy pairs from $\delta$-doped diamond for a room-temperature
+            dipolar two-qubit gate: a constructive yield analysis},
+  url    = {https://github.com/diegoalonsok-png/carbon-quantum-lab/blob/main/publications/manuscripts/B-c7-vertical-pairs/C7-vertical-pairs.pdf}}
+@misc{kurilo2026hybridbounds,
+  author = {Kurilo, Diego A.}, year = {2026}, note = {Preprint, not peer reviewed},
+  title  = {Feasibility bounds for a hybrid NV-diamond sensor of a gate-tunable ABC-trilayer graphene channel},
+  url    = {https://github.com/diegoalonsok-png/carbon-quantum-lab/blob/main/publications/manuscripts/A-hybrid-sensor/hybrid-NV-graphene-sensor.pdf}}
+@techreport{kurilo2026tn01,
+  author = {Kurilo, Diego A.}, year = {2026}, institution = {Carbon Quantum Lab}, number = {CQL-TN-2026-01},
+  title  = {Independent quantitative validation of two NV-diamond device designs},
+  url    = {https://github.com/diegoalonsok-png/carbon-quantum-lab/blob/main/publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf}}</pre>
+<p class="note">Los dos preprints y la nota técnica todavía no tienen DOI; lo recibirán al depositarse como Zenodo v7. Mientras tanto, se citan con la URL del repositorio y la fecha de acceso.</p>
 <p class="note">Citación legible por máquina: <a href="../CITATION.cff">CITATION.cff</a>.</p>
 
 <h2 id="referencias">9. Referencias</h2>
@@ -386,9 +409,9 @@ python3 validation/hybrid_validation.py</pre>
  <li>P. L. Stanwix et al., Coherence of nitrogen-vacancy electronic spin ensembles in diamond, <i>Phys. Rev. B</i> 82, 201201 (2010). <a href="https://arxiv.org/abs/1006.4219">arXiv:1006.4219</a></li>
  <li>N. Bar-Gill et al., Solid-state electronic spin coherence time approaching one second, <i>Nat. Commun.</i> 4, 1743 (2013). <a href="https://doi.org/10.1038/ncomms2771">doi:10.1038/ncomms2771</a></li>
  <li>F. Dolde et al., Electric-field sensing using single diamond spins, <i>Nat. Phys.</i> 7, 459 (2011). <a href="https://doi.org/10.1038/nphys1969">doi:10.1038/nphys1969</a></li>
- <li>Scalable, nanoscale positioning of highly coherent color centers in prefabricated diamond nanostructures, <i>Nat. Commun.</i> (2025). <a href="https://doi.org/10.1038/s41467-025-64758-4">doi:10.1038/s41467-025-64758-4</a></li>
+ <li>S. Kim et al., Scalable, nanoscale positioning of highly coherent color centers in prefabricated diamond nanostructures, <i>Nat. Commun.</i> 16 (2025). <a href="https://doi.org/10.1038/s41467-025-64758-4">doi:10.1038/s41467-025-64758-4</a></li>
  <li>C. A. McLellan et al., Patterned formation of highly coherent nitrogen-vacancy centers using a focused electron irradiation technique, <i>Nano Lett.</i> 16, 2450 (2016). <a href="https://arxiv.org/abs/1512.08821">arXiv:1512.08821</a></li>
- <li>C. C. Newsom, B. L. Green, M. E. Newton, 200 keV energy electron irradiation of single-crystal diamond, <i>Phys. Rev. B</i> 114, 065203 (2026). <a href="https://doi.org/10.1103/hls1-92jc">doi:10.1103/hls1-92jc</a></li>
+ <li>C. C. Newsom et al., 200 keV energy electron irradiation of single-crystal diamond: Quantification of vacancy and nitrogen-vacancy production, <i>Phys. Rev. B</i> 114, 065203 (2026). <a href="https://doi.org/10.1103/hls1-92jc">doi:10.1103/hls1-92jc</a></li>
  <li>J. O. Orwa et al., An upper limit on the lateral vacancy diffusion length in diamond. <a href="https://arxiv.org/abs/1608.07156">arXiv:1608.07156</a></li>
  <li>B. Grotz et al., Charge state manipulation of qubits in diamond, <i>Nat. Commun.</i> 3, 729 (2012). <a href="https://doi.org/10.1038/ncomms1729">doi:10.1038/ncomms1729</a></li>
  <li>C. Schreyvogel et al., Active charge state control of single NV centres in diamond by in-plane Al-Schottky junctions, <i>Sci. Rep.</i> 5, 12160 (2015). <a href="https://doi.org/10.1038/srep12160">doi:10.1038/srep12160</a></li>
@@ -399,9 +422,12 @@ python3 validation/hybrid_validation.py</pre>
  <li>T. Yamamoto et al., Strongly coupled diamond spin qubits by molecular nitrogen implantation, <i>Phys. Rev. B</i> 88, 201201 (2013). <a href="https://doi.org/10.1103/PhysRevB.88.201201">doi:10.1103/PhysRevB.88.201201</a></li>
  <li>M. Haruyama et al., Triple nitrogen-vacancy centre fabrication by C<sub>5</sub>N<sub>4</sub>H<sub>n</sub> ion implantation, <i>Nat. Commun.</i> 10, 2664 (2019). <a href="https://doi.org/10.1038/s41467-019-10529-x">doi:10.1038/s41467-019-10529-x</a></li>
  <li>J. Michl et al., Perfect alignment and preferential orientation of nitrogen-vacancy centers during CVD growth of diamond on (111) surfaces, <i>Appl. Phys. Lett.</i> 104, 102407 (2014). <a href="https://doi.org/10.1063/1.4868128">doi:10.1063/1.4868128</a></li>
- <li>M. Lesik et al., Perfect preferential orientation of nitrogen-vacancy defects in a synthetic diamond sample. <a href="https://arxiv.org/abs/1401.2795">arXiv:1401.2795</a></li>
+ <li>M. Lesik et al., Perfect preferential orientation of nitrogen-vacancy defects in a synthetic diamond sample, <i>Appl. Phys. Lett.</i> 104, 113107 (2014). <a href="https://doi.org/10.1063/1.4869103">doi:10.1063/1.4869103</a></li>
  <li>K. Ohno et al., Engineering shallow spins in diamond with nitrogen delta-doping, <i>Appl. Phys. Lett.</i> 101, 082413 (2012). <a href="https://doi.org/10.1063/1.4748280">doi:10.1063/1.4748280</a></li>
- <li>Nitrogen and NV layers in diamond by delta-doping during PECVD growth (SIMS FWHM 3.55 nm). <a href="https://arxiv.org/abs/2211.02282">arXiv:2211.02282</a></li>
+ <li>L. B. Hughes et al., Two-dimensional spin systems in PECVD-grown diamond with tunable density and long coherence for enhanced quantum sensing and simulation, <i>APL Mater.</i> 11, 021101 (2023). <a href="https://doi.org/10.1063/5.0133501">doi:10.1063/5.0133501</a> (FWHM por SIMS de 3,55 nm; 1,6 nm en una segunda muestra)</li>
+ <li>T. Fukui et al., Perfect selective alignment of nitrogen-vacancy centers in diamond, <i>Appl. Phys. Express</i> 7, 055201 (2014). <a href="https://arxiv.org/abs/1403.5057">arXiv:1403.5057</a></li>
+ <li>S. Felton et al., Hyperfine interaction in the ground state of the negatively charged nitrogen vacancy center in diamond, <i>Phys. Rev. B</i> 79, 075203 (2009). <a href="https://doi.org/10.1103/PhysRevB.79.075203">doi:10.1103/PhysRevB.79.075203</a></li>
+ <li>B. J. Shields et al., Efficient readout of a single spin state in diamond via spin-to-charge conversion, <i>Phys. Rev. Lett.</i> 114, 136402 (2015). <a href="https://doi.org/10.1103/PhysRevLett.114.136402">doi:10.1103/PhysRevLett.114.136402</a></li>
 </ol>
 
 <h2 id="archivo">Archivo y notas de trabajo</h2>

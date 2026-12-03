@@ -17,7 +17,7 @@
 \date{3 December 2026 \quad (C7 v7.1)}
 
 \begin{abstract}
-We analyse a constructive route to coupled pairs of nitrogen-vacancy (NV) centres in diamond, for a controlled-phase gate driven by the magnetic dipolar interaction at room temperature. Two nitrogen $\delta$-doped layers grown \SI{7.5}{nm} apart along [111] fix the vertical separation, and a localized vacancy source fixes the lateral position. Using the general secular dipolar coupling with explicit NV axes, the measured $\delta$-layer width and the exact NV ground-state Hamiltonian, we obtain three results. (i)~The coupling distribution is limited by the relative lateral offset of the two NVs, not by depth: for a lateral offset of \SI{2.5}{nm} per axis, 31\,\% of aligned pairs fall in a \SIrange{150}{400}{kHz} window, but 80\,\% satisfy $J\ge\SI{45}{kHz}$, a coupling already measured in a pair with $T_2=\SI{0.65}{ms}$. (ii)~Addressing by orientation class has a closest-line separation of about \SI{17}{MHz} per mT, half the value of a simple splitting estimate; \SI{30}{MHz} is reached from \SI{2}{mT}. Strong coupling and orientation addressing are in tension, and a pair with one aligned and one misaligned NV gives $J=\SI{82}{kHz}$ and is individually addressable. (iii)~With phosphorus doping and single-shot charge pre-selection, NV$^-$ exceeds 99\,\% at an acceptance of 0.90--0.93; a boron-doped layer cannot reach 97\,\%. The resulting yield is 0.29 per site containing one NV in each layer and 0.04 per written site, against 0.014 for molecular implantation, provided a lateral offset of about \SI{2.5}{nm} can be reached; that step is not demonstrated and is the first falsifiable prediction. No device has been fabricated; all device values are model outputs.
+We analyse a constructive route to coupled pairs of nitrogen-vacancy (NV) centres in diamond, for a controlled-phase gate driven by the magnetic dipolar interaction at room temperature. Two nitrogen $\delta$-doped layers grown \SI{7.5}{nm} apart along [111] fix the vertical separation, and a localized vacancy source fixes the lateral position. Using the general secular dipolar coupling with explicit NV axes, measured $\delta$-layer widths and the exact NV ground-state Hamiltonian, we obtain three results. (i)~The coupling distribution is limited by the relative lateral offset of the two NVs, not by depth: for a lateral offset of \SI{2.5}{nm} per axis, 31--44\,\% of aligned pairs fall in a \SIrange{150}{400}{kHz} window, but 80--91\,\% satisfy $J\ge\SI{45}{kHz}$, a coupling already measured in a pair with $T_2=\SI{0.65}{ms}$. (ii)~Addressing by orientation class has a closest-line separation of about 17--\SI{18}{MHz} per mT, half the value of a simple splitting estimate; \SI{30}{MHz} is reached from \SI{2}{mT}. Strong coupling and orientation addressing are in tension, and a pair with one aligned and one misaligned NV gives $J=\SI{82}{kHz}$ and is individually addressable. (iii)~With phosphorus doping and single-shot charge pre-selection, NV$^-$ exceeds 99\,\% at an acceptance of 0.90--0.93; a boron-doped layer cannot reach 97\,\%. The resulting yield is 0.29--0.33 per site containing one NV in each layer and about 0.04 per written site, against 0.014 for molecular implantation, provided a lateral offset of about \SI{2.5}{nm} can be reached. Demonstrated placement of single NVs is 20--40 times coarser, so this step is the first falsifiable prediction. No device has been fabricated; all device values are model outputs.
 \end{abstract}
 
 \maketitle
@@ -37,7 +37,7 @@ J=\frac{D_0}{r^3}\left[\hat n_1\!\cdot\!\hat n_2-3(\hat n_1\!\cdot\!\hat r)(\hat
 \end{equation}
 with $D_0=\SI{52.07}{MHz\,nm^3}$ and $t_{\rm CZ}=1/(2|J|)$. For $\hat n_1=\hat n_2=\hat r$ it reduces to the collinear value $2D_0/r^3=\SI{246.8}{kHz}$ at \SI{7.5}{nm}; it vanishes at the magic angle, \SI{54.7}{\degree} (Fig.~\ref{fig:angle}).
 
-The Monte Carlo samples $10^6$ pairs per case (seed 20261203). Each layer position is Gaussian with $\sigma_{\rm layer}=\SI{1.51}{nm}$, from a measured SIMS width of \SI{3.55}{nm} FWHM~\cite{deltasims}; thinner layers (0.5 and \SI{1.0}{nm}) are tested as scenarios. The relative vertical spread of a pair is therefore $\sqrt2\,\sigma_{\rm layer}=\SI{2.13}{nm}$, not the sub-nanometre value sometimes assumed for epitaxial growth. The relative lateral offset is Gaussian with $\sigma_{\rm lat}$ per axis. Two orientation routes are compared: NVs formed during growth on (111), aligned with [111] with probability 0.97~\cite{michl,lesik,fukui}, and NVs formed from beam-generated vacancies, with random axes among the four $\langle111\rangle$ directions.
+The Monte Carlo samples $10^6$ pairs per case (seed 20261203). Each layer position is Gaussian. SIMS gives \SI{3.55}{nm} FWHM for one $\delta$-doped sample and \SI{1.6}{nm} for another~\cite{deltasims}, i.e. $\sigma_{\rm layer}=1.51$ and \SI{0.68}{nm}; both are upper bounds, broadened by roughness and SIMS resolution. We use \SI{1.51}{nm} as the conservative case and \SI{0.68}{nm} as the measured best case; the relative vertical spread of a pair, $\sqrt2\,\sigma_{\rm layer}$, is then 2.13 or \SI{0.97}{nm}. Values of 0.5 and \SI{1.0}{nm} are added as scenarios. The relative lateral offset is Gaussian with $\sigma_{\rm lat}$ per axis. Two orientation routes are compared: NVs formed during growth on (111), aligned with [111] with probability 0.97~\cite{michl,lesik,fukui}, and NVs formed from beam-generated vacancies, with random axes among the four $\langle111\rangle$ directions.
 
 \begin{figure}[t]
 \includegraphics[width=\columnwidth]{fig-ebeam-cross-section.pdf}
@@ -50,20 +50,20 @@ The Monte Carlo samples $10^6$ pairs per case (seed 20261203). Each layer positi
 \end{figure}
 
 \section{Coupling statistics}
-Table~\ref{tab:J} gives the results for $\sigma_{\rm lat}=\SI{2.5}{nm}$. A lateral offset tilts $\hat r$ away from [111] and reduces the angular factor; the finite layer width adds a vertical spread. For aligned pairs the median coupling drops from \SI{247}{kHz} to \SI{125}{kHz}, and only 31\,\% of pairs fall in \SIrange{150}{400}{kHz} (Figs.~\ref{fig:dist} and \ref{fig:pass}). This is no better than the isotropic v5 assumption: fixing depth alone does not solve placement.
+Table~\ref{tab:J} gives the results for $\sigma_{\rm lat}=\SI{2.5}{nm}$. A lateral offset tilts $\hat r$ away from [111] and reduces the angular factor; the finite layer width adds a vertical spread. For aligned pairs and the wider layer, the median coupling drops from \SI{247}{kHz} to \SI{125}{kHz}, and only 31\,\% of pairs fall in \SIrange{150}{400}{kHz} (Figs.~\ref{fig:dist} and \ref{fig:pass}); with the thinner layer the fraction is 44\,\%. Fixing depth alone therefore improves on the isotropic v5 assumption (22\,\%) only modestly: the lateral offset dominates.
 
 The \SIrange{150}{400}{kHz} window, however, is narrower than necessary. A pair formed by molecular implantation with $J=\SI{55}{kHz}$ and $T_2=\SI{0.65}{ms}$ has been measured~\cite{yamamoto}. At this coupling $t_{\rm CZ}=\SI{9.1}{\micro s}$, and the two-qubit decoherence factor $\exp(-2t_{\rm CZ}/T_2)$ is 0.972. With $J\ge\SI{45}{kHz}$, 80\,\% of aligned pairs qualify at $\sigma_{\rm lat}=\SI{2.5}{nm}$, and 54\,\% of random-axis pairs.
 
 \begin{table}[b]
-\caption{Coupling statistics at $\sigma_{\rm lat}=\SI{2.5}{nm}$ per axis (model).}\label{tab:J}
+\caption{Coupling statistics at $\sigma_{\rm lat}=\SI{2.5}{nm}$ per axis (model), for the two measured layer widths.}\label{tab:J}
 \begin{ruledtabular}
 \begin{tabular}{lcccc}
 Route, $\sigma_{\rm layer}$ & median $J$ & \multicolumn{2}{c}{fraction in window} & addressable\\
  & (kHz) & 150--400 & $\ge45$ & and $\ge45$\\\hline
 aligned, 1.51\,nm & 125 & 0.31 & 0.80 & 0.03\\
-aligned, 0.5\,nm & 146 & 0.47 & 0.92 & 0.04\\
+aligned, 0.68\,nm & 141 & 0.44 & 0.91 & 0.04\\
 random, 1.51\,nm & 55 & 0.13 & 0.54 & 0.38\\
-random, 0.5\,nm & 59 & 0.07 & 0.63 & 0.44\\
+random, 0.68\,nm & 58 & 0.09 & 0.62 & 0.44\\
 \end{tabular}
 \end{ruledtabular}
 \end{table}
@@ -92,9 +92,9 @@ Collinear coupling requires both axes parallel to $\hat r$, whereas orientation 
 Under green illumination, intrinsic diamond holds NV$^-$ about 75\,\% of the time~\cite{aslam}; phosphorus-doped n-type diamond gives near-pure NV$^-$~\cite{doi}, and gating shifts the charge state~\cite{grotz,schreyvogel}. A logistic model of the NV$^-$ fraction against the Fermi level, calibrated to these values, gives a median of 94.5\,\% for P doping at zero gate bias and 7.2\,\% for a boron-doped layer. The gate lever arm is not fixed by a device geometry; at +1\,V the P-doped value is 95.6--97.9\,\% for 0.05--0.25\,eV/V. After pre-selection by single-shot charge readout~\cite{shields} with fidelity 0.95, NV$^-$ exceeds 99.7\,\% at an acceptance of 0.90--0.93. Boron doping stays below 97\,\% even with a readout fidelity of 0.99.
 
 \section{Yield}
-The yield multiplies four compatible factors: occupancy, the fabrication chain of the design~\cite{zenodo_v5} (0.834), the joint probability of a coupling in window \emph{and} different orientation classes (one sample, so orientation is not counted twice), and the charge acceptance (0.918). For random axes at $\sigma_{\rm lat}=\SI{2.5}{nm}$ this gives $0.834\times0.38\times0.918=0.29$ per site containing one NV in each layer, against $0.834\times0.22=0.18$ for v5. Poisson statistics limit the probability of exactly one NV per layer to $e^{-2}=0.135$, so the yield per written site is 0.04, and about 255 sites are needed for ten usable pairs.
+The yield multiplies four compatible factors: occupancy, the fabrication chain of the design~\cite{zenodo_v5} (0.834), the joint probability of a coupling in window \emph{and} different orientation classes (one sample, so orientation is not counted twice), and the charge acceptance (0.918). For random axes at $\sigma_{\rm lat}=\SI{2.5}{nm}$ this gives $0.834\times0.38\times0.918=0.29$ per site containing one NV in each layer (0.33 with the thinner layer), against $0.834\times0.22=0.18$ for v5. Poisson statistics limit the probability of exactly one NV per layer to $e^{-2}=0.135$, so the yield per written site is 0.04, and about 255 sites are needed for ten usable pairs.
 
-Molecular implantation of $^{15}$N$_2^+$ through a nanohole~\cite{yamamoto,haruyama} gives about 4\,\% pairs per molecule, half with $J>\SI{45}{kHz}$. A $23\times23$ array at \SI{1}{\micro m} pitch (about 500 sites) is thus expected to give about ten pairs with $J>\SI{45}{kHz}$. If both NVs must also be orientation-addressable (random axes, 3/4) and pass charge pre-selection, the yield is 0.014 per site, about 730 sites for ten pairs. Route M is the lower-risk first demonstration because its numbers are measured; the vertical route outperforms it only if $\sigma_{\rm lat}\approx\SI{2.5}{nm}$ can be reached. A \SI{20}{nm} beam and vacancy diffusion over tens of nanometres~\cite{orwa} do not guarantee this.
+Molecular implantation of $^{15}$N$_2^+$ through a nanohole~\cite{yamamoto,haruyama} gives about 4\,\% pairs per molecule, half with $J>\SI{45}{kHz}$. A $23\times23$ array at \SI{1}{\micro m} pitch (about 500 sites) is thus expected to give about ten pairs with $J>\SI{45}{kHz}$. If both NVs must also be orientation-addressable (random axes, 3/4) and pass charge pre-selection, the yield is 0.014 per site, about 730 sites for ten pairs. Route M is the lower-risk first demonstration because its numbers are measured; the vertical route outperforms it only if $\sigma_{\rm lat}\approx\SI{2.5}{nm}$ can be reached. Demonstrated single-NV placement with a \SI{200}{keV} beam reaches \SI{4}{nm} in depth but 46--\SI{102}{nm} laterally~\cite{natcomm25}, and the upper limit on lateral vacancy diffusion during annealing is a few hundred nanometres~\cite{orwa}.
 
 \begin{figure*}[t]
 \includegraphics[width=\textwidth]{fig-c7v7-chip.pdf}
@@ -104,7 +104,7 @@ Molecular implantation of $^{15}$N$_2^+$ through a nanohole~\cite{yamamoto,haruy
 \section{Process and falsifiable predictions}
 A one-pair demonstration (Fig.~\ref{fig:chip}) requires: an electronic-grade (111) plate; a PECVD $^{12}$C epilayer with P doping and, as depth reference, a $^{14}$N $\delta$-layer below the implantation depth, checked by SIMS~\cite{ohno,deltasims} (a $^{15}$N layer would mask the $^{15}$N label of the implanted pair); alignment marks and a nanohole mask by \SI{100}{kV} electron-beam lithography (23$\times$23 sites at \SI{1}{\micro m} pitch); molecular implantation; a registered \SI{200}{keV} vacancy column; annealing near \SI{850}{\celsius}; confocal mapping, ODMR, DEER and tomography. We estimate 3--4 months with a partner laboratory and \SIrange{12.6}{36.1}{k} USD at public facility rates~\cite{repo}. The model is decided by five measurements:
 \begin{description}
-\item[P1] relative lateral offset of NVs in one column, $\sigma_{\rm lat}\le\SI{2.5}{nm}$ over 20 sites;
+\item[P1] relative lateral offset of NVs in one column, $\sigma_{\rm lat}\le\SI{2.5}{nm}$ over 20 sites (route V only);
 \item[P2] $J\ge\SI{45}{kHz}$ by DEER in five pairs, with the orientation classes reported;
 \item[P3] NV$^-\ge97\,\%$ over 1000 shots after charge pre-selection;
 \item[P4] closest-line separation $>\SI{30}{MHz}$ between the two NVs of a pair at $B\ge\SI{2}{mT}$ along [111];
@@ -128,9 +128,9 @@ All device values are model outputs; no device has been fabricated or measured. 
 \bibitem{note} D.~A. Kurilo, Technical note CQL-TN-2026-01, in Ref.~\cite{repo}.
 \bibitem{zenodo_v6} D.~A. Kurilo, C7 v2.2, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.24779842}{doi:10.5281/zenodo.24779842}.
 \bibitem{repo} D.~A. Kurilo, Carbon Quantum Lab repository, \url{https://github.com/diegoalonsok-png/carbon-quantum-lab} (2026).
-\bibitem{natcomm25} Scalable, nanoscale positioning of highly coherent color centers in prefabricated diamond nanostructures, Nat. Commun. (2025), \href{https://doi.org/10.1038/s41467-025-64758-4}{doi:10.1038/s41467-025-64758-4}.
+\bibitem{natcomm25} S.~Kim \textit{et al.}, Scalable, nanoscale positioning of highly coherent color centers in prefabricated diamond nanostructures, Nat. Commun. \textbf{16} (2025), \href{https://doi.org/10.1038/s41467-025-64758-4}{doi:10.1038/s41467-025-64758-4}.
 \bibitem{mclellan} C.~A. McLellan \textit{et al.}, Nano Lett. \textbf{16}, 2450 (2016).
-\bibitem{deltasims} Nitrogen and NV layers in diamond by $\delta$-doping during PECVD growth, arXiv:2211.02282.
+\bibitem{deltasims} L.~B. Hughes \textit{et al.}, APL Mater. \textbf{11}, 021101 (2023).
 \bibitem{michl} J.~Michl \textit{et al.}, Appl. Phys. Lett. \textbf{104}, 102407 (2014).
 \bibitem{lesik} M.~Lesik \textit{et al.}, Appl. Phys. Lett. \textbf{104}, 113107 (2014), arXiv:1401.2795.
 \bibitem{fukui} T.~Fukui \textit{et al.}, Appl. Phys. Express \textbf{7}, 055201 (2014).
@@ -143,7 +143,7 @@ All device values are model outputs; no device has been fabricated or measured. 
 \bibitem{grotz} B.~Grotz \textit{et al.}, Nat. Commun. \textbf{3}, 729 (2012).
 \bibitem{schreyvogel} C.~Schreyvogel \textit{et al.}, Sci. Rep. \textbf{5}, 12160 (2015).
 \bibitem{shields} B.~J. Shields \textit{et al.}, Phys. Rev. Lett. \textbf{114}, 136402 (2015).
-\bibitem{orwa} J.~O. Orwa \textit{et al.}, arXiv:1608.07156.
+\bibitem{orwa} J.~O. Orwa \textit{et al.}, An upper limit on the lateral vacancy diffusion length in diamond, arXiv:1608.07156.
 \bibitem{ohno} K.~Ohno \textit{et al.}, Appl. Phys. Lett. \textbf{101}, 082413 (2012).
 \end{thebibliography}
 \end{document}

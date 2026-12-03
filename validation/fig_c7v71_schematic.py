@@ -100,6 +100,6 @@ T(mx + .05, 1.72, 'J = 0.045–0.25 MHz (kHz range)\norange 55 kHz · navy 82 kH
 # ---------- key values
 ax.add_patch(FancyBboxPatch((.35, .1), 13.3, .72, boxstyle='round,pad=0.02,rounding_size=0.06', fc='#f7f7f7', ec='#999', lw=.7))
 T(.5, .72, 'Key values (v7.1)', weight='bold', fontsize=9.2, va='top', color=NAVY)
-T(.5, .45, '¹⁴N I = 1 (2.16 MHz) · ¹⁵N I = 1/2 (3.03 MHz)  |  J ≥ 45 kHz; t_CZ ≤ 11 µs  |  orientation addressing ≈ 18 MHz/mT  |  NV⁻ > 99 % after charge pre-selection  |  ~500 sites → ~10 pairs with J > 45 kHz  |  12.6–36.1 k USD, 3–4 months',
+T(.5, .45, '¹⁴N I = 1 (2.16 MHz) · ¹⁵N I = 1/2 (3.03 MHz)  |  J ≥ 45 kHz; t_CZ ≤ 11 µs  |  orientation addressing ≈ 17–18 MHz/mT  |  NV⁻ > 99 % after charge pre-selection  |  ~500 sites → ~10 pairs with J > 45 kHz  |  12.6–36.1 k USD, 3–4 months',
   fontsize=8.1, va='top')
 for ext in ('svg', 'png'): fig.savefig(OUT / f'fig-c7v71-schematic.{ext}', dpi=150, facecolor='white')
