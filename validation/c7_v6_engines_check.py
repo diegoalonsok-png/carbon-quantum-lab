@@ -9,6 +9,7 @@ Engine 2 (Simulaciones-C7-V6-Orientacion.py): addressing by NV orientation class
   The engine uses 2*gamma*B*(2/3) = 37.33 MHz/mT. Check: exact ground-state Hamiltonian,
   H = D Sz^2 + gamma B (cos(th) Sz + sin(th) Sx); the addressing margin is the closest pair of lines
   of an aligned (th = 0) and a misaligned (th = 109.47 deg) NV.
+Engine 3 (Simulaciones-C7-V6-Carga.py): logistic charge model; reproduced, plus lever-arm sensitivity.
 Trade-off: collinear coupling needs parallel NV axes; orientation addressing needs different axes.
 All MODEL. Run: python3 validation/c7_v6_engines_check.py
 """
@@ -66,5 +67,42 @@ for route in ('V1_random_axes', 'V2_aligned_97pct'):
     for lo in (150, 45):
         ok = (J >= lo) & (J <= 400)
         res['tradeoff'][f'{route}_sigma2.5_J{lo}-400'] = {'P_J': round(float(ok.mean()), 3), 'P_J_and_orientation_addressable': round(float((ok & diff).mean()), 3)}
+
+# Sensitivity to the delta-layer width (suggestion: sigma_z 0.5-1 nm). Aligned collinear pair and mixed-orientation pair.
+res['sigma_layer_sensitivity'] = []
+for sl in (0.5, 1.0, SIG_LAYER):
+    for s in (1.0, 2.0, 2.5, 3.0):
+        rng = np.random.default_rng(20261203)
+        dz = 7.5 + rng.normal(0, sl, N) - rng.normal(0, sl, N)
+        rv = np.column_stack([rng.normal(0, s, (N, 2)), dz]); d = np.linalg.norm(rv, axis=1); rh = rv / d[:, None]
+        Jal = np.abs(D0 / d ** 3 * (1 - 3 * (rh @ n1) ** 2)) * 1e3
+        Jmx = np.abs(D0 / d ** 3 * (n1 @ n2 - 3 * (rh @ n1) * (rh @ n2))) * 1e3
+        w = lambda J, lo: round(float(((J >= lo) & (J <= 400)).mean()), 3)
+        res['sigma_layer_sensitivity'].append({'sigma_layer_nm': round(sl, 2), 'sigma_lat_nm': s,
+            'aligned_J150_400': w(Jal, 150), 'aligned_J45_400': w(Jal, 45), 'mixed_J45_400': w(Jmx, 45),
+            'mixed_J_median_kHz': round(float(np.median(Jmx)), 1)})
+
+# Engine 3 (Simulaciones-C7-V6-Carga.py): logistic NV- fraction vs Fermi level, Ef = Ef0 + alpha*Vg + N(0, 80 meV).
+# Reproduce its medians and test the sensitivity to the gate lever arm alpha (a free parameter of the model).
+def nv3(Ef0, cap, Vg, alpha=0.25, seed=20261203, n=500_000):
+    r = np.random.default_rng(seed)
+    return float(np.median(cap / (1 + np.exp(-(Ef0 + alpha * Vg + r.normal(0, 0.08, n)) / 0.18))))
+DOP = {'intrinsic': (0.10, 0.96), 'P': (0.55, 0.99), 'B': (-0.45, 0.95)}
+res['engine3'] = {'median_NV_minus_pct': {k: {f'{v:+d}V': round(100 * nv3(*DOP[k], v), 1) for v in (-2, 0, 1, 2)} for k in DOP},
+                  'P_doped_lever_arm_sensitivity_pct': {f'alpha={a}': {f'{v:+d}V': round(100 * nv3(*DOP['P'], v, a), 1) for v in (0, 1, 2)} for a in (0.05, 0.10, 0.25)},
+                  'intrinsic_Ef0_for_75pct_at_0V_eV': round(float(0.18 * math.log(0.75 / (0.96 - 0.75))), 3)}
+
+# Author's Monte Carlo for vertical delta-doped pairs (sent 3 Dec 2026): relative z ~ N(7.5, sigma_z),
+# lateral offset per axis ~ N(0, 2 sigma_lat^2), collinear NV axes. Reproduced with the author's code path.
+res['author_mc_vertical'] = []
+for sz, sl in ((0.5, 1.5), (0.8, 2.5), (1.0, 3.5)):
+    r = np.random.default_rng(20261203); n = 2_000_000
+    z = np.clip(r.normal(7.5, sz, n), 0.5, None)
+    dx = r.normal(0, math.sqrt(2) * sl, n); dy = r.normal(0, math.sqrt(2) * sl, n)
+    d2 = z ** 2 + dx ** 2 + dy ** 2; J = 52.07e3 * np.abs(1 - 3 * z ** 2 / d2) / d2 ** 1.5
+    w = lambda lo: round(float(((J >= lo) & (J <= 400)).mean()), 3)
+    res['author_mc_vertical'].append({'sigma_z_nm': sz, 'sigma_lat_nm_per_NV': sl, 'J_median_kHz': round(float(np.median(J)), 1),
+        'pass_150_400': w(150), 'P_cell_0.834x': round(0.834 * w(150), 3), 'pass_45_400': w(45),
+        'author_table_pass_150_400': {(0.5, 1.5): 0.684, (0.8, 2.5): 0.512, (1.0, 3.5): 0.385}[(sz, sl)]})
 (OUT / 'c7-v6-engines-check.json').write_text(json.dumps(res, indent=2))
 print(json.dumps(res, indent=1))
