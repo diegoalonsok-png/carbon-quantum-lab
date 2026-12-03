@@ -1,0 +1,67 @@
+{
+  "id": "CQ-C7V2-AUDIT01",
+  "torch": "2.10.0+cpu",
+  "n": 32,
+  "charge_sweep": [
+    {
+      "joint_NVminus": 0.92,
+      "per_NV_if_independent": 0.9591663046625439,
+      "mean_score": 0.8932563051853448,
+      "pass90": 0,
+      "pass95": 0,
+      "pass99": 0
+    },
+    {
+      "joint_NVminus": 0.95,
+      "per_NV_if_independent": 0.9746794344808963,
+      "mean_score": 0.922384228180519,
+      "pass90": 32,
+      "pass95": 0,
+      "pass99": 0
+    },
+    {
+      "joint_NVminus": 0.97,
+      "per_NV_if_independent": 0.9848857801796105,
+      "mean_score": 0.9418028435106351,
+      "pass90": 32,
+      "pass95": 0,
+      "pass99": 0
+    },
+    {
+      "joint_NVminus": 0.99,
+      "per_NV_if_independent": 0.99498743710662,
+      "mean_score": 0.9612214588407514,
+      "pass90": 32,
+      "pass95": 31,
+      "pass99": 0
+    },
+    {
+      "joint_NVminus": 0.999,
+      "per_NV_if_independent": 0.999499874937461,
+      "mean_score": 0.9699598357393038,
+      "pass90": 32,
+      "pass95": 32,
+      "pass99": 0
+    },
+    {
+      "joint_NVminus": 1,
+      "per_NV_if_independent": 1,
+      "mean_score": 0.9709307665058095,
+      "pass90": 32,
+      "pass95": 32,
+      "pass99": 0
+    }
+  ],
+  "conditional_proxy_mean": 0.9709307665058095,
+  "graph_state_fidelity_mean": 0.9907728975142267,
+  "graph_state_fidelity_min": 0.9777886667460646,
+  "geometry": {
+    "cell_pitch_nm": 20,
+    "pair_spacing_nm": 7.5,
+    "axial_J_Hz": 246708.14814814815,
+    "max_intercell_J_Hz": 53288.96,
+    "max_intercell_to_intrapair": 0.216,
+    "max_sum_abs_intercell_Hz": 144680.83000057662
+  },
+  "limitations": "Original 0.98 factor and joint charge probabilities are assumptions. Rounded CSV inputs. Graph state fidelity is not gate fidelity. Geometry assumes identical axial pairs, no positional uncertainty or control pulses. No boron confinement, phonon suppression, yield or hardware validation."
+}
