@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C7-Angle: The Magic Angle as a Fabrication-Defined Coupling Selector — Carbon Quantum Lab</title>
+<meta name="description" content="C7-Angle: using the dipolar magic angle to choose which NV neighbours couple (proposal, model only).">
+<meta name="author" content="Diego A. Kurilo">
+<link rel="canonical" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/c7-angle.html">
+<link rel="stylesheet" href="cql-journal.css">
+</head>
+<body>
+<div class="top"><div class="in">
+ <a class="brand" href="index.html">Carbon Quantum Lab</a>
+ <nav><a href="index.html#synthesis">C7 v7.1 (main page)</a><a href="c7-64.html">C7-64</a><a href="c7-ring.html">C7-Ring</a><a href="c7-engines.html">C7-Compute</a></nav>
+</div></div>
+<main id="top">
+<header class="paper">
+ <div class="kicker">Proposal · not a Zenodo record</div>
+ <h1>C7-Angle: The Magic Angle as a Fabrication-Defined Coupling Selector</h1>
+ <div class="meta">Diego A. Kurilo · Carbon Quantum Lab, independent researcher, Buenos Aires, Argentina<br>Proposal, not peer reviewed · 3 December 2026</div>
+</header>
+<p class="note"><b>Evidence boundary.</b> MODEL / DESIGN only. 0 prototypes; no device of this kind has been fabricated or measured. Values marked as measured are published measurements of single components by other groups. Phononic protection is a HYPOTHESIS and is excluded from every prediction on this page.</p>
+<h2>Abstract</h2>
+<p>The dipolar coupling between two NV electron spins with parallel axes is J = D₀(1 − 3cos²θ)/r³, where θ is the angle between the NV axis and the line joining the two NVs. It is −2D₀/r³ at θ = 0, D₀/r³ at 90° and zero at the magic angle of 54.7°. C7-Angle proposes to use this angle as a design variable: neighbours placed at 54.7° do not couple even when they are close. The angle is fixed by the crystal and by where the NVs are written; it is not switched by rotating an external field at millitesla strength. All values are MODEL.</p>
+<h2>1. The angle as a design variable</h2>
+<figure><img src="../validation/results/proposals/plate-sensor.svg" alt="Two NVs to scale, coupling versus distance for four axis configurations, and CZ fidelity."><figcaption><b>Fig. A1.</b> Panel (b): |J| versus distance for parallel axes at θ = 0, 90° and 54.7°, and for a mixed-axis vertical pair. At 8 nm, θ = 0 gives about 203 kHz and θ = 54.7° gives zero. MODEL.</figcaption></figure>
+<table>
+ <tr><th>θ (parallel axes)</th><th>Factor 1 − 3cos²θ</th><th>J at 8 nm</th><th>J at 20 nm</th></tr>
+ <tr><td>0°</td><td class="num">−2</td><td class="num">−203 kHz</td><td class="num">-13.02 kHz</td></tr>
+ <tr><td>30°</td><td class="num">−1.25</td><td class="num">−127 kHz</td><td class="num">−8.1 kHz</td></tr>
+ <tr><td>54.7°</td><td class="num">0</td><td class="num">0</td><td class="num">0</td></tr>
+ <tr><td>90°</td><td class="num">+1</td><td class="num">+102 kHz</td><td class="num">+6.51 kHz</td></tr>
+</table>
+<h2>2. What switches a coupling, and what does not</h2>
+<p>Each NV's quantization axis is set by its 2.87 GHz zero-field splitting, equivalent to about 100 mT. A field of a few millitesla, in any direction, barely tilts it, so rotating B does not move a pair from θ = 0 to 54.7°. Rotating the quantization axis would need fields well above 100 mT, which mix the spin states and degrade optical readout. In practice couplings are switched by detuning the two NVs (equal frequencies give exchange, detuned ones a ZZ term) and by dynamical decoupling of selected spins. The angle remains useful as a static, fabrication-defined selector of which neighbours couple.</p>
+<h2>3. Precision required</h2>
+<p>Near the magic angle the factor changes by about 2.8 per radian: a placement error of ±2° leaves |J| ≈ 10 kHz at 8 nm, and ±10° leaves about 49 kHz. Demonstrated single-NV placement is 4 nm in depth and 46–102 nm laterally, so a fabrication-defined angle at 8 nm requires placement precision that has not been demonstrated; at 20 nm the same angular error costs proportionally less.</p>
+<h2>4. Falsifiable prediction</h2>
+<table>
+ <tr><th></th><th>Prediction</th><th>Threshold</th></tr>
+ <tr><td>PA1 (= PE1)</td><td>Two pairs at equal distance with parallel axes, one near θ = 0 and one near 54.7°, by DEER</td><td>|J| ratio &gt; 10, with the 0° value within 20% of 2D₀/r³</td></tr>
+</table>
+<h2>Corrections to the draft</h2>
+<ul>
+ <li>“Rotating B by 54.7° in 1 µs switches pairs on and off” is not physical for NVs at millitesla fields and was removed.</li>
+ <li>Claims of T₂/t<sub>CZ</sub> ≈ 1,000, fidelity 0.99 and 1,000 qubits “by angle” depended on that switch and on bulk T₂ values; they are not made.</li>
+</ul>
+<p>Related: <a href="c7-engines.html">Engines</a> · <a href="c7-harmony.html">C7-Harmony</a> · <a href="c7-roadmap.html">Roadmap</a>.</p>
+<p class="note"><b>Editorial note.</b> This page reproduces the author's proposal after an independent check with the scripts in <a href="../validation/proposals/proposals_model.py">validation/proposals/proposals_model.py</a> (output: <a href="../validation/results/proposals/proposals-model.json">proposals-model.json</a>) and the v7 engines. Statements that did not survive the check are corrected in place and listed under “Corrections to the draft”. Computations and text were prepared with the assistance of an AI system (Claude, Anthropic) and reviewed by the author.</p>
+</main>
+</body>
+</html>

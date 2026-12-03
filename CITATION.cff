@@ -26,6 +26,9 @@ identifiers:
     value: 10.5281/zenodo.24779842
     description: "v6 — C7 v2.2, corrected: vertical pairs, n-type charge, orientation addressing"
   - type: doi
+    value: 10.5281/zenodo.24783183
+    description: "v7 — C7-64 supplement and C7 v7.1 manuscripts (vertical pairs, hybrid sensor, technical note), engines"
+  - type: doi
     value: 10.5281/zenodo.24736371
     description: "Concept DOI (all versions)"
 preferred-citation:
@@ -46,6 +49,7 @@ references:
       - family-names: Kurilo
         given-names: Diego A.
     year: 2026
+    doi: 10.5281/zenodo.24783183
     url: "https://github.com/diegoalonsok-png/carbon-quantum-lab/blob/main/publications/manuscripts/B-c7-vertical-pairs/C7-vertical-pairs.pdf"
   - type: report
     title: "Feasibility bounds for a hybrid NV-diamond sensor of a gate-tunable ABC-trilayer graphene channel (preprint)"
@@ -53,6 +57,7 @@ references:
       - family-names: Kurilo
         given-names: Diego A.
     year: 2026
+    doi: 10.5281/zenodo.24783183
     url: "https://github.com/diegoalonsok-png/carbon-quantum-lab/blob/main/publications/manuscripts/A-hybrid-sensor/hybrid-NV-graphene-sensor.pdf"
   - type: report
     title: "Independent quantitative validation of two NV-diamond device designs (CQL-TN-2026-01)"
@@ -60,4 +65,5 @@ references:
       - family-names: Kurilo
         given-names: Diego A.
     year: 2026
+    doi: 10.5281/zenodo.24783183
     url: "https://github.com/diegoalonsok-png/carbon-quantum-lab/blob/main/publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf"
