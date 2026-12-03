@@ -64,11 +64,11 @@
   <li>The Track A coherence model, which gives T₂ = 1.6 ns at 300 K, contradicts measured values of hundreds of microseconds to milliseconds.</li>
  </ul>
  <p>Corrected, dimensionally consistent reference drawings replace the earlier conceptual illustrations.</p>
- <p><b>Current state (C7 v7.1).</b> Zenodo v6 adopted these corrections, and the current design is summarised in <a href="#synthesis">Section 5.6</a>. Coupling, orientation addressing and charge state are recomputed with explicit NV axes, the measured δ-layer widths and the exact ground-state Hamiltonian. The window becomes J ≥ 45 kHz, addressing works from B ≈ 2 mT along [111], and phosphorus doping with charge pre-selection meets P3. The yield is 0.29–0.33 per occupied site. The first demonstration uses molecular implantation, with about ten coupled pairs expected from about 500 sites. Two manuscripts (preprints, not peer reviewed) present these results.</p>
+ <p><b>Current state (C7 v7.1).</b> Zenodo v6 adopted these corrections, and the current design is summarised in <a href="#synthesis">Section 5.6</a>. Coupling, orientation addressing and charge state are recomputed with explicit NV axes, the measured δ-layer widths and the exact ground-state Hamiltonian. The window becomes J ≥ 45 kHz, addressing works from B ≈ 2 mT along [111], and phosphorus doping with charge pre-selection meets P3. The yield is 0.29–0.33 per occupied site. The first demonstration uses molecular implantation, with about ten coupled pairs expected from about 500 sites. Two manuscripts (preprints, not peer reviewed) and the <a href="c7-v8.html">C7 v8 supplement</a> (<a href="https://doi.org/10.5281/zenodo.24788459">10.5281/zenodo.24788459</a>) present these results.</p>
 </section>
 
 <h2 id="cite">What to cite</h2>
-<div class="box"><p>All five records are open access under CC BY 4.0. The v4 and v5 records were checked on Zenodo, and v6 and v7 (C7-64) through DataCite, on 3 December 2026; v1.1 is listed in v4–v6 as the canonical earlier version. Later versions supplement and do not overwrite earlier ones.</p>
+<div class="box"><p>All six records are open access under CC BY 4.0. The v4 and v5 records were checked on Zenodo, v6 and v7 (C7-64) through DataCite, and v8 on Zenodo after publication, on 3 December 2026; v1.1 is listed in v4–v6 as the canonical earlier version. Later versions supplement and do not overwrite earlier ones.</p>
 <table>
  <tr><th>Version</th><th>Content</th><th>DOI</th></tr>
  <tr><td class="num">v1.1</td><td>Track A — hybrid NV / ABC-trilayer graphene chip in a three-plate architecture (Spanish). Canonical design reference.</td><td><a href="https://doi.org/10.5281/zenodo.24736372">10.5281/zenodo.24736372</a></td></tr>
@@ -321,10 +321,10 @@
  <tr><td>Same orientation, no detuning</td><td class="num">247</td><td class="num">2.0</td><td class="num">0.40</td><td class="num">0.40</td></tr>
  <tr><td>Same orientation, detuning 0.645 MHz (worst ¹⁴N/¹⁵N case)</td><td class="num">247</td><td class="num">2.0</td><td class="num">0.953</td><td class="num">0.951</td></tr>
  <tr><td>Same orientation, detuning 1.5 MHz</td><td class="num">247</td><td class="num">2.0</td><td class="num">0.999</td><td class="num">0.996</td></tr>
- <tr><td>Mixed orientation, B = 2 mT</td><td class="num">69</td><td class="num">7.2</td><td class="num">1.000</td><td class="num">0.991</td></tr>
- <tr><td>Mixed orientation, B = 3 mT</td><td class="num">63</td><td class="num">7.9</td><td class="num">1.000</td><td class="num">0.990</td></tr>
- <tr><td>Mixed orientation, B = 5 mT</td><td class="num">50</td><td class="num">9.9</td><td class="num">1.000</td><td class="num">0.988</td></tr>
- <tr><td>Molecular pair, distinct axes, 10.9 nm (J as measured [20])</td><td class="num">55</td><td class="num">9.1</td><td class="num">1.000</td><td class="num">0.989</td></tr>
+ <tr><td>Mixed orientation, B = 2 mT</td><td class="num">69</td><td class="num">7.2</td><td class="num">&gt;0.99999</td><td class="num">0.991</td></tr>
+ <tr><td>Mixed orientation, B = 3 mT</td><td class="num">63</td><td class="num">7.9</td><td class="num">&gt;0.99999</td><td class="num">0.990</td></tr>
+ <tr><td>Mixed orientation, B = 5 mT</td><td class="num">50</td><td class="num">9.9</td><td class="num">&gt;0.99999</td><td class="num">0.988</td></tr>
+ <tr><td>Molecular pair, distinct axes, 10.9 nm (J as measured [20])</td><td class="num">55</td><td class="num">9.1</td><td class="num">&gt;0.99999</td><td class="num">0.989</td></tr>
 </table>
 <p>The answer is yes, under two conditions. A pair of NVs in different orientation classes behaves as two qubits with a pure ZZ coupling. Leakage stays below 10<sup>−6</sup>, and the modelled CZ fidelity is about 0.99 with the measured T₂ = 0.65 ms, well above P5 (0.80). The secular value of 82 kHz overestimates the mixed-pair coupling by 15–40%, and the field window is therefore 2–3 mT rather than 3–5 mT. Two NVs with the same orientation and the same transition frequency instead exchange excitations, and the evolution is not a CZ gate (F = 0.40). They need a detuning of at least about 1 MHz, for example different ¹⁵N nuclear states. Selective single-qubit pulses at 3 mT with a 2 MHz Rabi frequency have a cross-talk error of 1.4 × 10⁻³. The model also reproduces the measured pair of Neumann et al. [1]: 42 kHz at 9.8 ± 0.3 nm requires an angular factor of 0.69–0.83, inside the allowed range. Initialisation by optical pumping and single-shot readout [28] are demonstrated components; together with these results, the pair satisfies the DiVincenzo criteria for a two-qubit register, but not for a scalable processor.</p>
 <h3 id="build">5.8 Probability of building the first demonstration</h3>
