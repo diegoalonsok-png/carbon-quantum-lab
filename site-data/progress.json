@@ -4,6 +4,15 @@
   "execution_status": "archived_ai03_design02_metrics_reviewed",
   "entries": [
     {
+      "id": "CQ-C7-SCREEN01",
+      "date": "2026-12-02",
+      "title_en": "C7 three-dimensional defect-grid hypothesis",
+      "title_es": "C7 hipótesis de grilla tridimensional de defectos",
+      "summary_en": "36 conditional cases; 7–8 nm NV pair candidates inside 20 nm cells. Charge occupation separated from active entanglement. No demonstrated phononic protection or fabrication.",
+      "summary_es": "36 casos condicionales; pares NV a 7–8 nm en celdas de 20 nm. Ocupación de carga separada del entrelazamiento activo. Sin protección fonónica ni fabricación demostradas.",
+      "source": "site/diamond-c7.html"
+    },
+    {
       "id": "CQ-25NV-REVIEW01",
       "date": "2026-12-02",
       "title_en": "Ambient 25 NV model — original data audit",
