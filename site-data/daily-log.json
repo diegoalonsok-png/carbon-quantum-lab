@@ -4,9 +4,10 @@
     {
       "date": "2026-12-02",
       "kind": "automated_inventory_check",
-      "results": 26,
+      "results": 27,
       "errata": 10,
       "changed": [
+        "CQ-25NV-REVIEW01",
         "CQL-WEB-B6",
         "CQ-C5-IDEAL01",
         "CQ-C4-VIAB01",
@@ -48,9 +49,16 @@
       "records": [
         {
           "kind": "result",
+          "id": "CQ-25NV-REVIEW01",
+          "source": "site/diamond-25nv.html",
+          "sha256": "7c3756a3631dadf52cf485b2ee912fcd3ea174769ce6147a3a23694b6483ff82",
+          "entry_sha256": "8c985ac0bd1c6351230f063bb5dfe7836d5ae4dab4ac9ba5573b6cd73826ff43"
+        },
+        {
+          "kind": "result",
           "id": "CQL-WEB-B6",
           "source": "site/index-en.html",
-          "sha256": "6150cb75f1792ba5ac8453afa0360ab729775999555a685760ded1c45b63d3be",
+          "sha256": "24e9b7ba57a961bbf946af6e55630be2d92d305015fc35f4ae75a5af37eaf473",
           "entry_sha256": "b0170564659b81fea748a747127fd59b930998e8049f240faa1b3253a51bb5be"
         },
         {
