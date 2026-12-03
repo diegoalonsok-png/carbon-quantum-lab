@@ -1,0 +1,219 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>c7-v2-manuscript-en.html</title><style>body{max-width:900px;margin:32px auto;padding:0 20px;background:#faf9f5;color:#26333f;font:16px/1.6 Georgia}section{padding:20px;background:white;border:1px solid #ddd;margin:16px 0}pre{white-space:pre-wrap;font:inherit;overflow-wrap:anywhere}a{color:#10345b}</style><a href="c7-research-dossier.html">Research dossier / Dossier</a><h1>C7 v2 — Three-dimensional grid</h1><p>Historical manuscript — extracted text from the supplied Paper-C7v2-EN-Grid-Geometric-Confinement.docx. Figures and original formatting are not reproduced in this transcription. Claims are author model assumptions; see <a href="c7-o-feasibility.html#v5-audit">numerical errata</a> before relying on them. This is not a peer-reviewed or fabrication-ready specification.</p><section><h2>Page 1</h2><pre>                                CARBON QUANTUM LAB
+
+    C7 v2 — Three-Dimensional Grid with Geometric
+   Confinement, Charge Stabilization and Addressable
+                     Spin Pairs
+From an ideal grid idea to a constructible architecture: physics, probability and PyTorch
+                                        scenarios
+                                       Diego A. Kurilo
+                        Independent Researcher, Buenos Aires, Argentina
+                                  diegoalonsok@gmail.com
+                                      2 December 2026
+    C7 v2 Supplement to v1.1 — Canonical DOI intact: 10.5281/zenodo.24736372 (Zenodo). Concept DOI:
+      10.5281/zenodo.24736371. This document does NOT overwrite v1.1. All results are MODEL, not
+     measurement. 0 prototypes, 0 measurements. Phononic protection = HYPOTHESIS to be verified.
+
+
+
+
+Abstract
+C7 v2 proposes a three-dimensional grid of crystalline defects in diamond (111) with geometric
+confinement, electrostatic charge stabilization, and addressable spin pairs. The central correction
+is that a pair is not two spins at 20 nm, but two spins at 7–8 nm inside a 20 nm cell. A 200 keV,
+20 nm electron beam with a nitrogen layer incorporated during growth (2025 experimental
+backing) creates vacancies, but they diffuse during annealing (~12 nm). Without confinement,
+final position uncertainty is 15.6 nm and the pair cannot be guaranteed. With 5 nm B-doped
+barriers, uncertainty falls to 4.4 nm. A 36-combination sweep (distance × orientation ×
+coherence) shows 7–8 nm parallel [111]–[111] gives J = 203–303 kHz, CZ gate 1.65–2.46 µs and
+CZ fidelity 83–88%. Physics satisfies 5/5 inequalities (J &gt;&gt; 1/T2 by 127×, J &gt;&gt; noise by 43×, tCZ
+&lt;&lt; T2 by 254×), but J &lt;&lt; kT by 20 million ×, so entanglement at 300 K is not thermal, it is
+actively prepared with CZ. Constructibility by probability chain and Monte Carlo: P(cell) =
+17.0% with confinement, 10.2% without. A monolithic 32-cell chip without retry has P(≥12) =
+0.46% and P(32/32) ~10⁻²⁵. With adaptive retry ×3, strain correlation, modularity and post-
+selection, effective P(cell) rises to 0.55–0.83 and P(≥12) to 98.6%. PyTorch ranks 15 scenarios
+and selects as optimal constructible 16 cells with 7.2 nm pair, confinement L = 2.5 nm, 97%
+charge, retry ×4 (Score 93.4).
+Keywords: diamond NV, quantum grid, geometric confinement, charge stabilization, CZ gate,
+constructibility, Monte Carlo, PyTorch.
+
+
+1. Introduction: two physically different networks
+C7 has two components that must not be confused. The first is an internal network of crystalline
+defects fabricated at determined positions, capable of localizing nearby quantum centers. The
+second is an electrostatic control network, capable of modifying electronic occupation and</pre></section><section><h2>Page 2</h2><pre>stabilizing the appropriate charge states. There is experimental backing for both concepts
+separately. In 2025, localized creation of NV centers was published using a 200 keV electron
+beam with 20 nm diameter, combined with a nitrogen layer incorporated during diamond growth.
+There is also experimental evidence of electrical manipulation of NV charge states. However, the
+beam generates vacancies along its trajectory and these can diffuse during annealing. It does not
+by itself guarantee that two defects occupy exact atomic positions inside a cell. Therefore C7 v2
+proposes a three-dimensional grid with geometric confinement, charge stabilization and
+addressable spin pairs, leaving phononic protection as a hypothesis to be verified.
+The question this work answers is: how constructible is this system if we follow the mathematical
+logic of physics + probability? The answer is not yes/no, it is a probability that depends on how
+success is defined and whether the process is single-shot or adaptive.
+
+
+2. C7 v2 Architecture
+
+2.1 Defect network
+Substrate: CVD diamond (111), 3×3 mm, 0.5 mm, ¹²C 99.99%, polished Ra &lt; 0.5 nm. Active
+layer 20 nm of pure ¹²C with light B doping 1×10¹⁵ cm⁻³. E-beam writing: Raith EBPG or JEOL
+JBX, 200 keV, 20 nm diameter, 1 nA current, dose 4×10¹⁴ e/cm², 32 points, ~15 min. Alignment
+with 50 nm Au marks, 3 nm precision. Two-step annealing: 700 °C 1 h + 850 °C 1 h, vacuum
+10⁻⁶ mbar, ramp 10 °C/min. Forms V–V complexes, diffuses vacancies to traps, slow cooling.
+
+2.2 Electrostatic network
+Dielectric Al₂O₃ 20 nm by ALD at 200 °C. E-beam lithography for gates, Ti/Au 5/50 nm, lift-off.
+32 gates, one per cell, Vg −2 to +2 V, leakage &lt; 0.3 pA. The network does not create defects, it
+stabilizes charge: neutral 0 pairs best (P = 0.85), negative −1 intermediate (0.79), positive +1
+worst as qubit (0.45) but useful as barrier. Stabilization at 92% caps fidelity at 90.16%; to exceed
+90% it must rise to 97%.
+
+2.3 Geometric confinement
+B-doped barriers 5 nm between cells. Without confinement, diffusion length L = 12 nm, P(stay) =
+erf(10/(√2·12)) = 0.595. With confinement, effective L = 3 nm, P = erf(10/(√2·3)) = 0.999. Total
+uncertainty: without confinement √(10²+12²)=15.6 nm, with confinement 4.4 nm. Only with
+confinement is a 7–8 nm pair inside a 20 nm cell guaranteed. Grid: 4×4 in plane × 2 layers in z =
+32 cells, cell 20 nm, total 80×80×40 nm. In PyTorch optimal version, 16 modular cells.
+Figure 1 — Grid map, 32 cells, T2 by color, J by number.</pre></section><section><h2>Page 3</h2><pre>3. Methods
+Python simulations with PyTorch logic (Monte Carlo 20,000 trials per scenario). Formulas: J =
+52 MHz × (1/d)³ × orientation factor, factor 2.0 for [111]–[111] parallel, 0.67 for 109°, 1.0 for
+orthogonal. CZ gate tCZ = 1/(2J). CZ fidelity = exp(−tCZ/T2) × P(charge) × 0.98. P(stay) =
+erf((cell/2)/(√2·L)). P(cell) = product of fabrication steps. P(effective with retry m) = 1 − (1−p)ᵐ.
+P(≥k) by binomial. Constructibility Score = P(success)×40 + Fid×30 + min(J/300,1)×20 + max(0,
+(5−tCZ)/5)×10. Constructible criterion: J &gt; 100 kHz, Fid &gt; 80%, P(success) &gt; 80%, tCZ &lt; 5 µs.
+
+
+4. Results
+
+4.1 Physics: 5/5 inequalities
+Inequality               Values                   Ratio                     Verdict
+
+J &gt;&gt; 1/T2                303 kHz vs 2.38 kHz      127×                      OK
+tCZ &lt;&lt; T2                1.65 µs vs 420 µs        254×                      OK
+tCZ &lt;&lt; T1                1.65 µs vs 5000 µs       3030×                     OK
+J &gt;&gt; noise               303 kHz vs 7 kHz         43×                       OK
+J &lt;&lt; kT                  1.25 neV vs 25.8         20M×                      OK - active, not
+                         meV                                                thermal
+Stark &gt;&gt; linewidth       50 MHz vs 10 MHz         5×                        Marginal, improve to
+                                                                            80-100 MHz
+Physics conclusion: the theory is allowed. J is 127× larger than decoherence rate and 43× larger
+than noise. But J &lt;&lt; kT, so thermal entanglement at 300 K is 0%. It is actively prepared with CZ,
+it does not emerge from thermal equilibrium.</pre></section><section><h2>Page 4</h2><pre>4.2 36-combination sweep
+6 distances (5, 6, 7, 8, 10, 12 nm) × 3 orientations × 2 coherences (T2 300 and 500 µs) = 36. Key
+results:
+Distance           Orientation         J (kHz)             tCZ (µs)            Fid CZ (%)
+
+5 nm               [111]-[111]         832                 0.60                91.26
+                   parallel
+7 nm               [111]-[111]         303                 1.65                87.6
+                   parallel
+8 nm               [111]-[111]         203                 2.46                82.9
+                   parallel
+12 nm              [111]-[111]         60                  8.31                30.7
+                   parallel
+20 nm              [111]-[111]         0.65                769                 12
+extrapolated
+In pure fidelity, 5 nm wins (91.26%) because the gate is fastest. But 5 nm is not addressable,
+charge noise is huge and defects merge. 7–8 nm is the real optimum when addressability and
+charge noise are added. At 12 nm fidelity falls to 30%, at 20 nm to 12%, impossible. Therefore
+the correction to a 7–8 nm pair inside a 20 nm cell saves C7.
+Figure 2 — CZ fidelity vs distance. 7–8 nm is optimal zone.
+
+
+
+
+Figure 3 — J vs distance by orientation. Parallel [111] gives 2× J vs orthogonal, 3× vs 109°.</pre></section><section><h2>Page 5</h2><pre>4.3 Constructibility by probability
+Chain: P(chip) = 0.99 × 0.90 = 0.891. P(cell) with confinement = 0.170 (17.0%), without = 0.102
+(10.2%). P(1 cell total) = 0.152. You need 19 attempts for 95% chance of at least 1 good cell.
+Monte Carlo 10,000 chips of 32: mean 5.5 functional cells, P(≥1)=99.75%, P(≥4)=81.89%,
+P(≥8)=16.61%, P(≥12)=0.46%, P(32/32) ~10⁻²⁵.
+Figure 4 — Distribution of functional cells per chip.</pre></section><section><h2>Page 6</h2><pre>Figure 5 — Sensitivity: how constructibility rises if P(cell) improves.
+
+
+
+
+4.4 How to beat the binomial law
+The binomial assumes independent, identical trials, single shot, success = all. If you change those
+assumptions, you beat it without violating mathematics:
+   Post-selection: success = ≥k, not = n. P(≥4)=81.7% vs P(32)=10⁻²⁵.</pre></section><section><h2>Page 7</h2><pre>   Adaptive retry: p_eff = 1−(1−p)ᵐ. With m=3, p_eff=0.428, P(≥12) goes from 0.46% to
+    78.3%. With m=5, to 99.8%.
+   Correlation: if the first vacancy attracts the second by strain, P(second|first)=0.90 vs 0.65,
+    P(pair) 0.468→0.648, factor ×1.38.
+   Modular: 8 modules of 4, keep good ones. P(≥4 good modules of 8)=98.2% with retry ×2.
+   Combined: retry ×3 + correlation + modular + post-selection → p=0.553, P(≥12)=98.6%,
+    mean 17.7 cells.
+Figure 6 — Beating binomial with retry.
+
+
+
+
+4.5 PyTorch scenarios: which is constructible
+PyTorch evaluated 15 scenarios. Ranking:
+Scenario            J (kHz)             P cell eff           P success           Score /
+                                                                                 Constructible
+
+O Optimal 16        278                 0.834                100%                93.4 / YES
+cells
+F Combined 32       246                 0.708                100%                90.8 / YES
+J 16 cells          246                 0.708                100%                90.7 / YES
+I 8 cells           246                 0.684                93%                 86.5 / YES
+C Retry ×3          246                 0.429                87.6%               84.3 / YES
+A Baseline 32       13                  0.102                0%                  25.6 / NO
+no tricks</pre></section><section><h2>Page 8</h2><pre>B Confinement      246                 0.170               1.3%               49.8 / NO
+only
+L 5 nm not         832                 0.351               60%                79.9 / NO
+addressable
+The optimal constructible is O: 16 cells, 7.2 nm pair, confinement L=2.5 nm, 97% charge, retry
+×4, correlation 1.45, modular, 97% addressing. J 278 kHz, tCZ 1.79 µs, Fid 94.7%. 32 cells is
+also constructible with the same recipe, but 16 is more constructible because it needs fewer good
+cells for the same P(success).
+Figure 7 — PyTorch ranking.
+
+
+
+
+Figure 8 — P cell vs P success, non-linear.</pre></section><section><h2>Page 9</h2><pre>5. Discussion
+Three bottlenecks: (1) Optical addressing — 20 nm cells cannot be resolved with far-field 532 nm
+(~300 nm). Needs spectral addressing by different Stark shift per gate, electrical readout or super-
+resolution. (2) Diffusion in annealing — B-doped confinement is the proposed solution, but must
+be shown to stop diffusion without killing NV. (3) Cumulative yield — if each cell has 17%
+success, 32/32 is impossible; design must work with a subset. Phononic protection is left as
+hypothesis: the cage might suppress phonons, not demonstrated. C7 v2 works without it, with
+shorter T2. If it exists, it is bonus, not requirement.
+Definition of constructible: constructible = chip with at least 4 functional cells (81.9% per chip,
+95% with 2 attempts). Not constructible = 32/32 perfect (~10⁻²⁵). Therefore the system must be
+designed defect-tolerant.
+
+
+6. Viable fabrication recipe
+Step 1 substrate (1 day, 800 USD). Step 2 active layer (2 days, 1200 USD). Step 3 e-beam 200
+keV 20 nm (1 day, 600 USD). Step 4 two-step annealing (1 day, 300 USD). Step 5 gates (2 days,
+900 USD). Step 6 SIL FIB 5 µm (1 day, 800 USD). Step 7 ODMR characterization 300 K (3
+days). Total ~4600 USD, 11 days, shared facility. Adaptive loop: e-beam → PL → if fail, re-
+expose up to 3–4 times per cell. Do not fabricate 32 and pray.</pre></section><section><h2>Page 10</h2><pre>7. Conclusion
+C7 v2 is physically viable (5/5) and constructible as a 1–16 cell demo with retry, correlation,
+modularity and post-selection. It is not viable as a perfect 32/32 chip nor as a fault-tolerant
+universal computer (Fid 94% vs 99% required). Next experimental step is a 1-pair demo with
+measured J and CZ, then demonstrate confinement stopping diffusion, 97% charge stabilization
+and spectral addressing. If those 4 pass, 32-cell viability rises from 35% to 65%.
+
+
+Limitations and statement
+All results are MODEL, not measurement. 0 prototypes, 0 measurements. No claim of phononic
+protection, thermal entanglement, or measured fidelity. J, T2, Fid values are synthetic from the
+model, calibrated with NV literature. The work does not replace fabrication or characterization. It
+is published openly without patent due to lack of funds for patent and fabrication, for defensive
+publication and reproducibility.
+
+
+References and data
+1. Localized NV creation with 200 keV electron beam, 20 nm + N layer (2025, Nature, per author
+communication). 2. Electrical manipulation of NV charge states (experimental). 3. Kurilo, D. A.
+(2026). Hybrid Diamond–Trilayer Graphene Chip, Zenodo v1.1, DOI 10.5281/zenodo.24736372.
+4. Data: CSVs of 36 sweep, 32 cells, probability chain, PyTorch scenarios, included in Zenodo
+package.
+Data availability: all CSVs and Python scripts (simulaciones_grilla_C7_viable.py,
+simulaciones_C7_v2_geometrico.py, simulaciones_construibilidad_C7.py,
+saltar_binomial_C7.py, pytorch_escenarios_chip_C7_v2.py) included in package. Author: Diego
+A. Kurilo, Buenos Aires, Argentina, diegoalonsok@gmail.com, Carbon Quantum Lab.</pre></section></html>
