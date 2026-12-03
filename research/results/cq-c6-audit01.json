@@ -1,0 +1,117 @@
+{
+  "id": "CQ-C6-AUDIT01",
+  "date": "2026-12-02",
+  "method": "Independent JavaScript arithmetic reproduction of checked-in diamond_c6.py formulas; not a fresh PyTorch run",
+  "cases": 108,
+  "reference": [
+    {
+      "C13_pct": 0.01,
+      "strain_pct": 0.1,
+      "clearance_nm": 150,
+      "scenario": 0,
+      "T1_ms": 6,
+      "T2_us": 1395.160451791991,
+      "T2star_us": 12.51493269168501,
+      "no_conductor_T2_us": 1460.3583465286674,
+      "I_nA": 43.63748813450542
+    },
+    {
+      "C13_pct": 0.01,
+      "strain_pct": 0.1,
+      "clearance_nm": 150,
+      "scenario": 1,
+      "T1_ms": 3,
+      "T2_us": 323.824049085636,
+      "T2star_us": 5.140355998811582,
+      "no_conductor_T2_us": 361.25904660229935,
+      "I_nA": 6.015037593984964
+    },
+    {
+      "C13_pct": 0.01,
+      "strain_pct": 0.1,
+      "clearance_nm": 150,
+      "scenario": 2,
+      "T1_ms": 1,
+      "T2_us": 98.02547190733887,
+      "T2star_us": 2.2451848270418613,
+      "no_conductor_T2_us": 116.25973681087302,
+      "I_nA": 0.7390497400049123
+    }
+  ],
+  "coupling": [
+    {
+      "distance_nm": 5,
+      "J_Hz": 416320,
+      "CZ_us": 1.200999231360492,
+      "Favg_min": 0.9774647342640421,
+      "Favg_max": 0.999311778537719
+    },
+    {
+      "distance_nm": 10,
+      "J_Hz": 52040,
+      "CZ_us": 9.607993850883936,
+      "Favg_min": 0.8439309670292954,
+      "Favg_max": 0.9945190201552971
+    },
+    {
+      "distance_nm": 15,
+      "J_Hz": 15419.25925925926,
+      "CZ_us": 32.42697924673328,
+      "Favg_min": 0.6261736136222052,
+      "Favg_max": 0.9817260071679179
+    },
+    {
+      "distance_nm": 20,
+      "J_Hz": 6505,
+      "CZ_us": 76.86395080707149,
+      "Favg_min": 0.4684279561255398,
+      "Favg_max": 0.957692158103524
+    },
+    {
+      "distance_nm": 25,
+      "J_Hz": 3330.56,
+      "CZ_us": 150.12490392006148,
+      "Favg_min": 0.4111061880469597,
+      "Favg_max": 0.9204679616736093
+    },
+    {
+      "distance_nm": 50,
+      "J_Hz": 416.32,
+      "CZ_us": 1200.9992313604919,
+      "Favg_min": 0.40000000000012675,
+      "Favg_max": 0.6048776681298547
+    },
+    {
+      "distance_nm": 150,
+      "J_Hz": 15.41925925925926,
+      "CZ_us": 32426.97924673328,
+      "Favg_min": 0.4,
+      "Favg_max": 0.40000000003220937
+    },
+    {
+      "distance_nm": 2000,
+      "J_Hz": 0.006505,
+      "CZ_us": 76863950.80707148,
+      "Favg_min": 0.4,
+      "Favg_max": 0.4
+    }
+  ],
+  "delta_vs_archived_reference": [
+    {
+      "T2": 0,
+      "Tstar": 1.7763568394002505e-15,
+      "I": -7.105427357601002e-15
+    },
+    {
+      "T2": -5.684341886080802e-14,
+      "Tstar": 0,
+      "I": 0
+    },
+    {
+      "T2": 1.4210854715202004e-14,
+      "Tstar": 0,
+      "I": 0
+    }
+  ],
+  "limitations": "Same uncalibrated inputs, no physical validation. T2star is an effective splitting proxy, not full Ramsey simulation. CZ fidelity uses independent Markov pure dephasing and fixed angular factor, not actual gate fidelity."
+}
