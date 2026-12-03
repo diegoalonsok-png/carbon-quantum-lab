@@ -29,6 +29,9 @@ identifiers:
     value: 10.5281/zenodo.24783183
     description: "v7 — C7-64 supplement and C7 v7.1 manuscripts (vertical pairs, hybrid sensor, technical note), engines"
   - type: doi
+    value: 10.5281/zenodo.24788459
+    description: "v8 — C7 v8: engines, masked parallel implantation, scalability and costs (supplement to v7)"
+  - type: doi
     value: 10.5281/zenodo.24736371
     description: "Concept DOI (all versions)"
 preferred-citation:
