@@ -4,6 +4,15 @@
   "execution_status": "archived_ai03_design02_metrics_reviewed",
   "entries": [
     {
+      "id": "CQ-25NV-REVIEW01",
+      "date": "2026-12-02",
+      "title_en": "Ambient 25 NV model — original data audit",
+      "title_es": "Modelo de 25 NV a temperatura ambiente — auditoría de datos originales",
+      "summary_en": "25 synthetic sites; Hahn mean 357.64 µs, Ramsey 0.6116 µs. Five inline figures. Assumed creation probability 53.55%, not measured yield. Separate C6-G nanometric register.",
+      "summary_es": "25 sitios sintéticos; Hahn medio 357,64 µs, Ramsey 0,6116 µs. Cinco figuras integradas. Probabilidad de creación supuesta 53,55%, no yield medido. Registro nanométrico C6-G separado.",
+      "source": "site/diamond-25nv.html"
+    },
+    {
       "id": "CQL-WEB-B6",
       "date": "2026-12-02",
       "title_en": "B.6 editorial consolidation",
