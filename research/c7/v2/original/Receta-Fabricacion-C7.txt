@@ -1,0 +1,45 @@
+Carbon Quantum Lab - GRILLA C7 VIABLE - Receta de fabricacion
+DOI v1.1 intacto: 10.5281/zenodo.24736372 - Suplemento C7
+
+PASO 1 - Sustrato (1 dia, 800 USD)
+- Diamante CVD (111), 3x3 mm, 0.5 mm, 12C 99.99%, pulido Ra <0.5 nm
+- Proveedor: Element Six o similar, ya existe, no hay que inventar
+- Limpieza: acido sulfurico + peroxido, 2h, luego plasma O2
+
+PASO 2 - Crecimiento capa activa (2 dias, 1200 USD, en facility)
+- CVD homoepitaxial, 20 nm capa 12C puro, 800C, CH4/H2
+- Dopaje ligero B 1e15 cm-3 para control carga
+
+PASO 3 - Escritura e-beam grilla (1 dia, 600 USD)
+- Equipo: Raith EBPG o JEOL JBX, 100 keV, spot 8 nm, corriente 1 nA
+- Patron: 4x4x2, celda 25 nm, total 100x100x50 nm
+- Dosis: 5e14 e/cm2, 32 puntos, tiempo total ~15 min
+- Alineacion: marcas Au 50 nm, precision 3 nm
+
+PASO 4 - Annealing (1 dia, 300 USD)
+- 850C, 2h, vacio 1e-6 mbar, rampa 10C/min
+- Forma complejos V-V, difunde vacantes a trampas
+- Enfriamiento lento a 300K
+
+PASO 5 - Gates C5 (2 dias, 900 USD)
+- Dielectrico: Al2O3 20 nm por ALD, 200C
+- Litografia e-beam para gates, Ti/Au 5/50 nm, lift-off
+- 32 gates, uno por celda, Vg -2 a +2 V, leakage <0.3 pA
+
+PASO 6 - SIL y optica (1 dia, 800 USD)
+- FIB: SIL 5 um diametro, alineado a grilla, Ga+ 30 keV
+- Lente: NA 0.9, laser 532 nm, 1 mW por celda
+
+PASO 7 - Caracterizacion 300K (3 dias, 0 USD si tenes setup)
+- ODMR: buscar resonancia 2.87 GHz, Stark shift con Vg
+- Rabi: B1 1.5 mT, pi 12 ns
+- Ramsey: T2* esperado 1.8 us, Hahn: T2 350-570 us
+- Pareja: medir J por Ramsey 2 qubits, puerta CNOT
+
+COSTO TOTAL ESTIMADO: ~4600 USD en facility compartida, sin contar tu tiempo
+TIEMPO TOTAL: ~11 dias de proceso
+YIELD ESPERADO: 32 celdas -> ~19 viables (59%), suficiente para demo 4x4
+RIESGO MAYOR: e-beam crea dano extra, annealing no forma V-V en 28% casos
+MITIGACION: dosis baja, annealing en 2 pasos 700C + 850C, verificar con PL antes de gates
+
+Todo MODELO, no fabricado. 0 prototipos.
