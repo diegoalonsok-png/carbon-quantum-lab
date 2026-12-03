@@ -1,4 +1,4 @@
-# Zenodo v7 — paquete listo para subir (lo sube el autor)
+# Zenodo v7.1 — paquete listo para subir (lo sube el autor)
 
 Zenodo → registro v6 (10.5281/zenodo.24779842) → **New version**. Subir estos archivos **sueltos, no en ZIP**:
 
@@ -15,7 +15,7 @@ Zenodo → registro v6 (10.5281/zenodo.24779842) → **New version**. Subir esto
 - **Creators:** Kurilo, Diego A. — Carbon Quantum Lab (independent researcher, Buenos Aires)
 - **License:** CC BY 4.0
 - **Keywords:** nitrogen-vacancy centre; diamond; dipolar coupling; delta doping; two-qubit gate; orientation addressing; charge state; graphene; hBN; quantum sensing
-- **Version:** v7 (C7 v2.3)
+- **Version:** v7.1 (C7 v2.3)
 - **Related identifiers:**
   - is new version of → 10.5281/zenodo.24779842
   - is supplemented by → https://github.com/diegoalonsok-png/carbon-quantum-lab
@@ -31,7 +31,8 @@ This version contains two manuscripts in REVTeX format and the corrected simulat
 - A coupling window J ≥ 45 kHz (supported by a measured pair at 55 kHz with T2 = 0.65 ms) admits 80% of aligned pairs at 2.5 nm lateral offset.
 - Orientation addressing reaches 30 MHz from about 2 mT. Pairs with one aligned and one misaligned NV are coupled (J = 82 kHz) and individually addressable.
 - Phosphorus doping with single-shot charge pre-selection gives NV⁻ > 99% at 0.90–0.93 acceptance.
-- The yield is 0.29 per occupied site and 0.04 per written site.
+- The yield is 0.29 per occupied site and 0.04 per written site; molecular implantation (route M) on a 23 × 23 array at 1 µm pitch (about 500 sites) gives about ten pairs with J > 45 kHz.
+- The measured δ-layer width (σ = 1.51 nm per layer, 2.13 nm for the pair separation) is used, not an assumed sub-nanometre spread.
 - The first falsifiable prediction is the 2.5 nm lateral offset.
 
 (2) Feasibility bounds for the hybrid NV/ABC-trilayer graphene sensor of v1.1: field at the NV, integration time, gate-field margin, cryogenic requirement, shallow-NV coherence, optical quenching, fabrication order and synchronised AC readout.
