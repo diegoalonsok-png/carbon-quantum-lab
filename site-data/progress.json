@@ -4,6 +4,15 @@
   "execution_status": "archived_ai03_design02_metrics_reviewed",
   "entries": [
     {
+      "id": "CQL-WEB-B6",
+      "date": "2026-12-02",
+      "title_en": "B.6 editorial consolidation",
+      "title_es": "Consolidación editorial B.6",
+      "summary_en": "Citation guide, nominal common-reference table, C5 48-case capacitance summary (SNR not evaluated), actual CPU commands, cost sensitivity and laboratory collaboration. No new experiment or Zenodo change.",
+      "summary_es": "Guía de citas, tabla nominal de referencia común, resumen de los 48 casos capacitivos C5 (SNR no evaluada), comandos CPU existentes, sensibilidad de costos y colaboración. Sin nuevo experimento ni cambio de Zenodo.",
+      "source": "site/index-en.html"
+    },
+    {
       "id": "CQ-C5-IDEAL01",
       "date": "2026-12-02",
       "title_en": "C5 capacitive diamond architecture proposal",
