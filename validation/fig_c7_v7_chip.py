@@ -12,7 +12,7 @@ fig.text(.5, .975, 'C7 v7 — one coupled NV pair in diamond at 300 K: process, 
 fig.text(.5, .952, 'Theoretical design (MODEL). 0 prototypes. Literature values are measurements by other groups. δ-layer depths illustrative. Source: validation/fig_c7_v7_chip.py', ha='center', fontsize=8.5, color='#555')
 
 # ---- process strip
-steps = [('1  Substrate + epilayer', 'CVD (111) plate, Ra < 0.5 nm\nPECVD ¹²C 99.99 %, ~100 nm\nP-doped n-type; ¹⁴N/¹⁵N δ-layers\n7.5 nm apart along [111]; SIMS'),
+steps = [('1  Substrate + epilayer', 'CVD (111) plate, Ra < 0.5 nm\nPECVD ¹²C 99.99 %, ~100 nm\nP-doped n-type; δ-layers (SIMS):\n¹⁴N; + ¹⁵N 7.5 nm above (route V)'),
          ('2  Nanohole mask', '100 kV EBL, Ti/Au marks\nPMMA holes 20–50 nm\n1 µm pitch, 23 × 23 sites'),
          ('3  Molecular implant', '¹⁵N₂⁺ at a few keV\n(+ ¹²C⁺ co-implant)\n~4 % pairs per molecule'),
          ('4  Vacancy column', '200 keV e-beam, ~20 nm spot\nregistered to each hole\ndose set on test fields'),
@@ -35,7 +35,9 @@ def section(rect, title, mode):
     ax.axhline(0, color='k', lw=.9)
     if mode == 'V': ax.text(-19.5, -1.2, 'O-terminated surface', fontsize=7.3)
     sig = 3.55 / (2 * math.sqrt(2 * math.log(2)))
-    for zc, col, lab in ((10, TEAL, '¹⁵N δ-layer (FWHM 3.55 nm)'), (17.5, PURPLE, '¹⁴N δ-layer (FWHM 3.55 nm)')):
+    layers = ((10, TEAL, '¹⁵N δ-layer (FWHM 3.55 nm)'), (17.5, PURPLE, '¹⁴N δ-layer (FWHM 3.55 nm)'))
+    if mode == 'M': layers = ((17.5, PURPLE, '¹⁴N δ-layer only (depth reference)'),)
+    for zc, col, lab in layers:
         zz = np.linspace(zc - 4, zc + 4, 60)
         for z0, z1, a in zip(zz[:-1], zz[1:], np.exp(-((zz[:-1] - zc) ** 2) / (2 * sig ** 2))):
             ax.add_patch(Rectangle((-20, z0), 40, z1 - z0, fc=col, alpha=.22 * a, ec='none'))
@@ -57,7 +59,7 @@ def section(rect, title, mode):
         ax.plot(*zip(p1, p2), color='k', lw=.8)
         for p in (p1, p2): ax.add_patch(Circle(p, .55, fc=TEAL, ec='k', lw=.5))
         ax.text(3.2, 8.5, 'two ¹⁵NV⁻ from one ¹⁵N₂⁺\nspacing: straggling, few nm\nrandom axes: 3/4 addressable', fontsize=7, va='center')
-        ax.text(-19.5, 22.5, 'Measured: ~4 % pairs per molecule, half with\nJ > 45 kHz; one pair at 55 kHz, T₂ = 0.65 ms\n(Yamamoto 2013). δ-layers kept as depth reference.', fontsize=7, va='top', color='#333')
+        ax.text(-19.5, 22.5, 'Measured: ~4 % pairs per molecule, half with\nJ > 45 kHz; one pair at 55 kHz, T₂ = 0.65 ms\n(Yamamoto 2013). No ¹⁵N δ-layer here: ¹⁵N\nhyperfine must identify the implanted pair.', fontsize=7, va='top', color='#333')
     ax.set_xlabel('lateral position (nm)'); ax.set_ylabel('depth (nm)'); ax.tick_params(labelsize=7)
     ax.plot([8, 18], [28.4, 28.4], color='k', lw=1.4); ax.text(13, 27.6, '10 nm', ha='center', fontsize=7)
 section([.035, .27, .30, .48], '(a) Route V — vertical pair from δ-layers (to scale)', 'V')
