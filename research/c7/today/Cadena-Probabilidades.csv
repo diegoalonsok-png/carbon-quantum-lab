@@ -1,0 +1,12 @@
+Paso,P,Nivel
+Sustrato CVD (111) 12C,0.99,Chip
+Crecimiento capa activa + B,0.9,Chip
+E-beam posicion en celda 20nm,0.85,Celda
+E-beam crea vacante util,0.72,Celda
+Anneal forma V-V,0.88,Celda
+Pareja 7-8nm se forma,0.65,Celda
+Carga estabilizada 92%,0.92,Celda
+CZ fid >85%,0.89,Celda
+Direccionamiento espectral,0.7,Celda
+Lectura ODMR,0.85,Celda
+Confinamiento B-doped,0.9991418793336063,Celda
