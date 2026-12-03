@@ -1,0 +1,6 @@
+Device,Sites that must be good (k),Per-site probability,P(device good),Attempts or sites for P >= 0.9,Readout,Tier (roadmap),Bottleneck
+Sensor: one pair (route M),1 pair site,0.014 (pair per site),0.014,164 sites for >= 1 pair; 1013 sites for >= 10 pairs,Confocal + ODMR,A,Poisson occupancy of molecular implantation
+C7-64 sensor array,64 independent pair sites,0.014,binomial,5312 sites for >= 64 pairs (mean 64.7 from 4624),Confocal (parallel or automated),B,Characterisation time of ~5000 sites
+Ring of 4 NVs (d = 15 nm),4,0.05 / 0.10 / 0.25,6.3e-6 / 1.0e-4 / 3.9e-3,368413 / 23025 / 589 ring attempts,Confocal (all four within one spot),B (if S1 gives p_site >= 0.2),Single-NV occupancy per aperture
+Ring of 8 NVs (d = 19.1 nm),8,0.05 / 0.10 / 0.25,3.9e-11 / 1.0e-8 / 1.5e-5,5.9e10 / 2.3e8 / 150902 ring attempts,Confocal + super-resolution,C,Occupancy p^8
+Grid 4x4x2 (pitch 20 nm),32,0.05 / 0.10 / 0.25,2.3e-42 / 1.0e-32 / 5.4e-20,not achievable by post-selection,Super-resolution or PDMR (225 sites per confocal spot per layer),C,Deterministic placement and layer alignment < 5 nm
