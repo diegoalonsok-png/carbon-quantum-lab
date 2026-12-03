@@ -1,0 +1,49 @@
+{
+  "id": "CQ-25NV-ORIGINAL01",
+  "status": "author-supplied phenomenological model, not measurement",
+  "n": 25,
+  "T2": {
+    "mean": 357.64399999999995,
+    "median": 361.8,
+    "min": 243.8,
+    "max": 471.4,
+    "sd": 64.63852102268429
+  },
+  "T2star": {
+    "mean": 0.6115999999999999,
+    "median": 0.58,
+    "min": 0.47,
+    "max": 1.12,
+    "sd": 0.1355138369318794
+  },
+  "T1": {
+    "mean": 3.885600000000001,
+    "median": 3.88,
+    "min": 3.44,
+    "max": 4.48,
+    "sd": 0.28612468144732534
+  },
+  "sensitivity": {
+    "mean": 11.314400000000001,
+    "median": 11.06,
+    "min": 8.15,
+    "max": 17.45,
+    "sd": 2.2209327620018877
+  },
+  "Tlocal": {
+    "mean": 315.72,
+    "median": 315.6,
+    "min": 306.7,
+    "max": 323.4,
+    "sd": 4.616907334280534
+  },
+  "passing": 25,
+  "common_field_eta": 2.155450878086296,
+  "limitations": [
+    "One synthetic array, not manufacturing yield.",
+    "Position errors are drawn but not used in per-site physics.",
+    "T2star is a phenomenological rate assumption, not a Ramsey measurement.",
+    "Sensitivity formula is idealized; common-field averaging assumes independent noise, not imaging gain.",
+    "2 µm spacing does not support useful direct dipolar quantum gates."
+  ]
+}
