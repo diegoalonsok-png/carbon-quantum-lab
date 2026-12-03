@@ -70,9 +70,11 @@
  <tr><td class="num">v7 · C7-64</td><td>C7-64: de un par entrelazado a 64 pares — escalado, viabilidad y usos industriales (suplemento de C7 v7.1). Matriz lógica de 8 × 8 con 64 pares (128 qubits), paso de 1,0 µm, campo físico de 68 × 68 = 4.624 sitios, rendimiento de la ruta M de 0,014 por sitio. Costos de planificación: un par, 12.600–36.100 USD en 3–4 meses; 64 pares, 25.000–55.000 USD en 5–7 meses. Publicado el 3/12/2026.</td><td><a href="https://doi.org/10.5281/zenodo.24783183">10.5281/zenodo.24783183</a> · <a href="c7-64.html">página</a></td></tr>
  <tr><td class="num">Propuesta</td><td><a href="c7-ring.html">C7-Ring</a>: ocho NV en anillo para magnetometría GHZ y caminatas cuánticas (todavía no es un registro de Zenodo; página en inglés).</td><td>—</td></tr>
  <tr><td class="num">Propuesta</td><td><a href="c7-compute.html">C7-Compute</a>: dos pares conectados como registro de cuatro qubits, con escalado a 16 (todavía no es un registro de Zenodo; página en inglés).</td><td>—</td></tr>
+ <tr><td class="num">Propuesta</td><td><a href="c7-harmony.html">C7-Harmony</a>: campo, desacople y memoria nuclear para compuertas entre pares (todavía no es un registro de Zenodo; página en inglés).</td><td>—</td></tr>
+ <tr><td class="num">Propuesta</td><td><a href="c7-angle.html">C7-Angle</a>: el ángulo mágico como selector de acoplamiento definido en la fabricación (todavía no es un registro de Zenodo; página en inglés).</td><td>—</td></tr>
 </table>
 <p class="note">Todas las versiones juntas: DOI conceptual <a href="https://doi.org/10.5281/zenodo.24736371">10.5281/zenodo.24736371</a> (según DataCite).</p>
-<p class="note">En el registro v5, el manuscrito v5 está dentro de <code>Zenodo_v5_FINAL_Para_Subir.zip</code> (MD5 557e1929…, verificado) y no figura como PDF independiente. Conviene que una versión futura lo liste directamente, para que lo encuentren indexadores y lectores.</p>
+<p class="note">En el registro v5, el manuscrito v5 está dentro de <code>Zenodo_v5_FINAL_Para_Subir.zip</code> (MD5 557e1929…, verificado) y no figura como PDF independiente. Zenodo v7 lista los manuscritos vigentes como PDF de primer nivel (C7-vertical-pairs, hybrid-NV-graphene-sensor, CQL-TN-2026-01), así que indexadores y lectores los encuentran directamente.</p>
 <p class="note"><a href="#formatos">BibTeX</a> · <a href="../CITATION.cff">CITATION.cff</a> · <a href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf">Nota técnica CQL-TN-2026-01 (PDF)</a></p></div>
 
 <h2 id="arquitectura">1. Arquitectura</h2>
@@ -300,7 +302,7 @@
  <li><b>De un par a 64 pares (<a href="c7-64.html">C7-64</a>, ver página nueva).</b> Un par es un dispositivo de dos qubits, no un procesador. Escalar exige medir T₂ a 10–20 nm de profundidad con ruido de superficie, y reproducibilidad en unos 500 sitios.</li>
 </ol>
 <p><b>Parámetros consolidados (v7.1).</b> Rendimiento de 0,29–0,33 por sitio ocupado (FWHM de la capa δ entre 3,55 y 1,6 nm); ventana J ≥ 45 kHz; direccionamiento por orientación de unos 17–18 MHz/mT con B = 2–3 mT a lo largo de [111] (un compromiso: el direccionamiento crece con B y el acoplamiento del par mixto baja); ruta M para la primera demostración, donde unos 500 sitios dan unos 10 pares con J &gt; 45 kHz (unos 730 si además los dos NV deben ser direccionables por orientación). A J = 55 kHz, t<sub>CZ</sub> = 9,1 µs y el factor de decoherencia es 0,972. Costo estimado: 12.600–36.100 USD y 3–4 meses con un laboratorio colaborador. La cifra anterior de 4.600 USD y 11 días contaba solo el tiempo de equipo, y el rendimiento anterior de 0,478 combinaba factores incompatibles.</p>
-<p><b>Más allá de un par (propuestas, solo MODELO; páginas en inglés).</b> <a href="c7-64.html">C7-64</a>: 64 pares independientes como matriz de sensores (Zenodo v7). <a href="c7-ring.html">C7-Ring</a>: NV cerrados en anillo para magnetometría GHZ y caminatas cuánticas. <a href="c7-compute.html">C7-Compute</a>: dos pares a unos 20 nm como registro de cuatro qubits. <a href="c7-engines.html">Motores</a>: teoría de los motores de sensor, anillo y grilla. <a href="c7-roadmap.html"><b>Hoja de ruta</b></a>: qué diseños se pueden probar hoy, cuáles necesitan desarrollo y cuáles son ciencia de frontera, con costos, materiales, procesos, tiempos, pruebas y certificación. Cada página enumera las correcciones hechas a su borrador.</p>
+<p><b>Más allá de un par (propuestas, solo MODELO; páginas en inglés).</b> <a href="c7-64.html">C7-64</a>: 64 pares independientes como matriz de sensores (Zenodo v7). <a href="c7-ring.html">C7-Ring</a>: NV cerrados en anillo para magnetometría GHZ y caminatas cuánticas. <a href="c7-compute.html">C7-Compute</a>: dos pares a unos 20 nm como registro de cuatro qubits. <a href="c7-engines.html">Motores</a>: teoría de los motores de sensor, anillo y grilla. <a href="c7-harmony.html">C7-Harmony</a>: desacople y memoria nuclear para compuertas entre pares. <a href="c7-angle.html">C7-Angle</a>: el ángulo mágico como selector de acoplamiento definido en la fabricación. <a href="c7-roadmap.html"><b>Hoja de ruta</b></a>: qué diseños se pueden probar hoy, cuáles necesitan desarrollo y cuáles son ciencia de frontera, con costos, materiales, procesos, tiempos, pruebas y certificación. Cada página enumera las correcciones hechas a su borrador.</p>
 
 <h3 id="qubits">5.7 Verificación teórica: ¿el par es un registro de dos qubits?</h3>
 <p class="note"><b>Frontera de evidencia.</b> MODELO. Hamiltoniano de espín completo de dos centros NV; decoherencia como desfase puro conservador con valores medidos de T₂.</p>
@@ -413,19 +415,19 @@ python3 validation/hybrid_validation.py</pre>
   title  = {C7 v2.2 -- Corrected: Vertical Pairs, N-type Charge, and Orientation Addressing},
   doi    = {10.5281/zenodo.24779842}}
 @misc{kurilo2026verticalpairs,
-  author = {Kurilo, Diego A.}, year = {2026}, note = {Preprint, C7 v7.1, not peer reviewed},
+  author = {Kurilo, Diego A.}, year = {2026}, note = {Preprint, C7 v7.1, not peer reviewed}, doi = {10.5281/zenodo.24783183},
   title  = {Vertical nitrogen-vacancy pairs from $\delta$-doped diamond for a room-temperature
             dipolar two-qubit gate: a constructive yield analysis},
   url    = {https://github.com/diegoalonsok-png/carbon-quantum-lab/blob/main/publications/manuscripts/B-c7-vertical-pairs/C7-vertical-pairs.pdf}}
 @misc{kurilo2026hybridbounds,
-  author = {Kurilo, Diego A.}, year = {2026}, note = {Preprint, not peer reviewed},
+  author = {Kurilo, Diego A.}, year = {2026}, note = {Preprint, not peer reviewed}, doi = {10.5281/zenodo.24783183},
   title  = {Feasibility bounds for a hybrid NV-diamond sensor of a gate-tunable ABC-trilayer graphene channel},
   url    = {https://github.com/diegoalonsok-png/carbon-quantum-lab/blob/main/publications/manuscripts/A-hybrid-sensor/hybrid-NV-graphene-sensor.pdf}}
 @techreport{kurilo2026tn01,
-  author = {Kurilo, Diego A.}, year = {2026}, institution = {Carbon Quantum Lab}, number = {CQL-TN-2026-01},
+  author = {Kurilo, Diego A.}, year = {2026}, institution = {Carbon Quantum Lab}, number = {CQL-TN-2026-01}, doi = {10.5281/zenodo.24783183},
   title  = {Independent quantitative validation of two NV-diamond device designs},
   url    = {https://github.com/diegoalonsok-png/carbon-quantum-lab/blob/main/publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf}}</pre>
-<p class="note">Los dos preprints y la nota técnica todavía no tienen DOI; lo recibirán al depositarse como Zenodo v7. Mientras tanto, se citan con la URL del repositorio y la fecha de acceso.</p>
+<p class="note">Los dos preprints y la nota técnica están depositados como PDF de primer nivel en Zenodo v7, <a href="https://doi.org/10.5281/zenodo.24783183">10.5281/zenodo.24783183</a> (verificado en Zenodo el 3 de diciembre de 2026); se citan con ese DOI.</p>
 <p class="note">Citación legible por máquina: <a href="../CITATION.cff">CITATION.cff</a>.</p>
 
 <h2 id="referencias">9. Referencias</h2>

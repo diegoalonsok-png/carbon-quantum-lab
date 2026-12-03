@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C7-Harmony: Harmonised Coherence for Inter-Pair Gates at 300 K — Carbon Quantum Lab</title>
+<meta name="description" content="C7-Harmony: field, dynamical decoupling and nuclear memory for inter-pair gates (proposal, model only).">
+<meta name="author" content="Diego A. Kurilo">
+<link rel="canonical" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/c7-harmony.html">
+<link rel="stylesheet" href="cql-journal.css">
+</head>
+<body>
+<div class="top"><div class="in">
+ <a class="brand" href="index.html">Carbon Quantum Lab</a>
+ <nav><a href="index.html#synthesis">C7 v7.1 (main page)</a><a href="c7-64.html">C7-64</a><a href="c7-ring.html">C7-Ring</a><a href="c7-engines.html">C7-Compute</a></nav>
+</div></div>
+<main id="top">
+<header class="paper">
+ <div class="kicker">Proposal · not a Zenodo record</div>
+ <h1>C7-Harmony: Harmonised Coherence for Inter-Pair Gates at 300 K</h1>
+ <div class="meta">Diego A. Kurilo · Carbon Quantum Lab, independent researcher, Buenos Aires, Argentina<br>Proposal, not peer reviewed · 3 December 2026</div>
+</header>
+<p class="note"><b>Evidence boundary.</b> MODEL / DESIGN only. 0 prototypes; no device of this kind has been fabricated or measured. Values marked as measured are published measurements of single components by other groups. Phononic protection is a HYPOTHESIS and is excluded from every prediction on this page.</p>
+<h2>Abstract</h2>
+<p>C7-Compute needs inter-pair CZ gates at 300 K. At 20 nm one inter-pair CZ takes 38 µs (collinear) or 77 µs (perpendicular), 6–12% of the measured Hahn T₂ of 0.65 ms; eight such gates leave a dephasing factor of exp(−308/650) = 0.62. C7-Harmony combines three known mechanisms to extend the usable time: a static field at 2–3 mT along [111], dynamical decoupling that is compatible with the dipolar gate, and storage of idle qubits in nuclear spins. The gain depends on the decoupled T₂ of NVs 5–10 nm below the surface, which has not been measured for this process. All values are MODEL.</p>
+<h2>1. The problem</h2>
+<p>The number of inter-pair gates that keep the dephasing factor above 0.8 is 1 at T₂ = 0.3 ms, 3 at 0.65 ms and 11 at 2 ms (<a href="c7-compute.html">C7-Compute</a>, Fig. 14c).</p>
+<figure><img src="../validation/results/proposals/fig-c7-compute.svg" alt="Compute-4 layout, coupling versus distance and dephasing factor versus number of inter-pair gates."><figcaption><b>Fig. H1.</b> Panel (c): dephasing factor after k inter-pair gates of 38.5 µs for T₂ = 0.3, 0.65 and 2 ms. The 2 ms curve is a bulk ¹²C value with decoupling, not established at 5–10 nm depth. MODEL.</figcaption></figure>
+<h2>2. Three mechanisms</h2>
+<ol>
+ <li><b>Field.</b> B = 2–3 mT along [111] gives orientation addressing above 30 MHz and keeps the mixed-pair coupling at 63–69 kHz (C7 v7.1, Section 5.7). A field does not switch couplings and does not by itself extend T₂.</li>
+ <li><b>Dynamical decoupling compatible with the gate.</b> Simultaneous π pulses on both qubits of a gate (CPMG or XY8) refocus static detunings and low-frequency noise while preserving the ZZ coupling; π pulses applied only to idle neighbours suppress their couplings to the gate (Plate C of <a href="c7-engines.html">Engines</a>: spectator error 1–2 × 10⁻³ at 99% suppression). In bulk ¹²C diamond, decoupled coherence reaches milliseconds; for shallow NVs, surface noise limits it, and the value must be measured.</li>
+ <li><b>Nuclear memory.</b> The electron state of an idle NV can be swapped into its ¹⁵N or ¹⁴N nuclear spin, whose coherence is much longer, and swapped back before the next gate. Each swap costs time and fidelity; it pays off when the idle time exceeds a few swap durations.</li>
+</ol>
+<h2>3. Calibration loop</h2>
+<p>Measure each line by ODMR; correct drifts of the static field by Ramsey reference measurements every few gates; measure J for each gate pair by DEER and set t<sub>CZ</sub> = 1/(2|J|); repeat when the measured phase error exceeds a set threshold.</p>
+<h2>4. Falsifiable predictions</h2>
+<table>
+ <tr><th></th><th>Prediction</th><th>Threshold</th></tr>
+ <tr><td>PH1</td><td>Decoupled T₂ (XY8-8) of route-M NVs 5–10 nm deep</td><td>&gt; 1 ms</td></tr>
+ <tr><td>PH2</td><td>Inter-pair CZ with simultaneous decoupling, J<sub>inter</sub> 6–13 kHz</td><td>fidelity &gt; 0.85</td></tr>
+ <tr><td>PH3</td><td>Nuclear-memory round trip (swap in, wait 1 ms, swap out)</td><td>state fidelity &gt; 0.90</td></tr>
+</table>
+<h2>Corrections to the draft</h2>
+<ul>
+ <li>The draft text was received incomplete (it ends in its first table); this page states only what the received text and the models support.</li>
+ <li>Decoupled T₂ of 2.0–3.3 ms is a bulk value and is not assumed for shallow NVs; it is a prediction (PH1).</li>
+ <li>The field at 2–3 mT is not a coherence mechanism by itself; its role is addressing.</li>
+</ul>
+<p>Related: <a href="c7-compute.html">C7-Compute</a> · <a href="c7-angle.html">C7-Angle</a> · <a href="c7-roadmap.html">Roadmap</a>.</p>
+<p class="note"><b>Editorial note.</b> This page reproduces the author's proposal after an independent check with the scripts in <a href="../validation/proposals/proposals_model.py">validation/proposals/proposals_model.py</a> (output: <a href="../validation/results/proposals/proposals-model.json">proposals-model.json</a>) and the v7 engines. Statements that did not survive the check are corrected in place and listed under “Corrections to the draft”. Computations and text were prepared with the assistance of an AI system (Claude, Anthropic) and reviewed by the author.</p>
+</main>
+</body>
+</html>
