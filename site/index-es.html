@@ -28,6 +28,7 @@
  Edición web C.1 · 3 de diciembre de 2026 · código e historial en <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab">GitHub</a></div>
  <div class="status"><b>Estado de la evidencia.</b> Estudio teórico de diseño. El proyecto no tiene laboratorio: no se fabricó ni se midió ningún dispositivo, y los experimentos de esta página son pruebas propuestas para grupos experimentales. Todo número del dispositivo es <b>resultado de modelo</b>; los marcados como <i>literatura</i> son mediciones publicadas de componentes individuales por otros grupos, citadas en las <a href="#referencias">referencias</a>.</div>
 <div class="box"><b>Novedades</b><ul>
+ <li>3/12/2026 — Nota técnica CQL-TN-2026-01: <a href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf">validación cuantitativa independiente (PDF en inglés, 3 págs.)</a>.</li>
  <li>3/12/2026 — Edición web C.1: reorganización académica y validación independiente (scripts reproducibles, integridad de datos frente a Zenodo, planos de referencia corregidos).</li>
  <li>3/12/2026 — B.7: C7 v2.1 publicada como Zenodo v5, <a href="https://doi.org/10.5281/zenodo.24776619">10.5281/zenodo.24776619</a>.</li>
  <li>3/12/2026 — C7 v2 publicada como Zenodo v4, <a href="https://doi.org/10.5281/zenodo.24767587">10.5281/zenodo.24767587</a>.</li>
@@ -56,7 +57,7 @@
  <tr><td class="num">v5 · C7 v2.1</td><td>Carril B — incertidumbre, comparación con la literatura, presupuesto de error, cinco predicciones falsables, protocolo de un par (EN). Publicado el 3/12/2026.</td><td><a href="https://doi.org/10.5281/zenodo.24776619">10.5281/zenodo.24776619</a></td></tr>
 </table>
 <p class="note">En el registro v5, el manuscrito v5 está dentro de <code>Zenodo_v5_FINAL_Para_Subir.zip</code> (MD5 557e1929…, verificado) y no figura como PDF independiente. Conviene que una versión futura lo liste directamente, para que lo encuentren indexadores y lectores.</p>
-<p class="note"><a href="#formatos">BibTeX</a> · <a href="../CITATION.cff">CITATION.cff</a></p></div>
+<p class="note"><a href="#formatos">BibTeX</a> · <a href="../CITATION.cff">CITATION.cff</a> · <a href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf">Nota técnica CQL-TN-2026-01 (PDF)</a></p></div>
 
 <h2 id="arquitectura">1. Arquitectura</h2>
 <p class="note"><b>Frontera de evidencia.</b> Los valores de diseño son MODELO. Las capacidades de los componentes están MEDIDAS por otros grupos (literatura). 0 prototipos. La protección fonónica es una HIPÓTESIS y no se usa en ninguna parte de esta página.</p>
@@ -220,6 +221,7 @@
 <table>
  <tr><th>Elemento</th><th>Ubicación</th></tr>
  <tr><td>Scripts de validación (Python ≥ 3.10; numpy, scipy, matplotlib)</td><td><a href="../validation/c7_validation.py">validation/c7_validation.py</a> · <a href="../validation/hybrid_validation.py">validation/hybrid_validation.py</a></td></tr>
+ <tr><td>Nota técnica (fuente LaTeX y PDF)</td><td><a href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf">CQL-TN-2026-01-validation.pdf</a> · <a href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.tex">.tex</a></td></tr>
  <tr><td>Resultados de la validación</td><td><a href="../validation/results/c7-validation.json">c7-validation.json</a> · <a href="../validation/results/hybrid-validation.json">hybrid-validation.json</a> · figuras SVG en <code>validation/results/</code></td></tr>
  <tr><td>Datos de C7 (idénticos a Zenodo; MD5 en el script)</td><td><a href="../research/c7/today/">research/c7/today/</a> · <a href="../research/c7/v2/original/">research/c7/v2/original/</a></td></tr>
  <tr><td>Revisión de ingeniería de la pila híbrida</td><td><a href="../engineering/CQ-006-revD-review.md">CQ-006 rev D</a></td></tr>
