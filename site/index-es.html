@@ -20,12 +20,14 @@
 </div></div>
 
 <main id="top">
+<aside class="toc"><b>Contenido</b><a href="#top">Resumen</a><a href="#citar">Qué citar</a><a href="#arquitectura">1. Arquitectura</a><a href="#metodos">2. Métodos</a><a href="#resultados">3. Resultados</a><a href="#incertidumbre">4. Incertidumbre</a><a href="#construccion">5. Ruta constructiva</a><a class="sub" href="#motores">5.5 Motores del autor</a><a href="#predicciones">6. Predicciones P1–P5</a><a href="#limitaciones">7. Limitaciones</a><a href="#datos">8. Datos y motores</a><a href="#referencias">9. Referencias</a></aside>
 <header class="paper">
  <div class="kicker">Estudio teórico de diseño · Investigación computacional abierta</div>
  <h1>Estudios de diseño de dispositivos cuánticos con centros NV en diamante: un sensor híbrido diamante–grafeno y una grilla de pares NV en diamante</h1>
  <div class="authors">Diego A. Kurilo</div>
  <div class="meta">Investigador independiente, Buenos Aires, Argentina · Carbon Quantum Lab<br>
  Edición web C.1 · 3 de diciembre de 2026 · código e historial en <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab">GitHub</a></div>
+ <div class="actions"><a class="primary" href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf">Nota técnica (PDF)</a><a href="https://doi.org/10.5281/zenodo.24779842">Zenodo v6</a><a href="https://github.com/diegoalonsok-png/carbon-quantum-lab">Código en GitHub</a><a href="#formatos">Citar (BibTeX)</a><a href="index.html">English</a></div>
  <div class="status"><b>Estado de la evidencia.</b> Estudio teórico de diseño. El proyecto no tiene laboratorio: no se fabricó ni se midió ningún dispositivo, y los experimentos de esta página son pruebas propuestas para grupos experimentales. Todo número del dispositivo es <b>resultado de modelo</b>; los marcados como <i>literatura</i> son mediciones publicadas de componentes individuales por otros grupos, citadas en las <a href="#referencias">referencias</a>.</div>
 <div class="box"><b>Novedades</b><ul>
  <li>3/12/2026 — Zenodo v6, C7 v2.2 (pares verticales, carga tipo n, direccionamiento por orientación): <a href="https://doi.org/10.5281/zenodo.24779842">10.5281/zenodo.24779842</a>. Adopta las correcciones de esta validación; esta edición agrega la ruta constructiva, el proceso, el costo y la geometría del haz de electrones (Sección 5).</li>
@@ -125,7 +127,7 @@
  <tr><td>Campo de compuerta de 0,3 V/nm en hBN de 10 nm</td><td>Ruptura del hBN ≈ 12 MV/cm = 1,2 V/nm [17] → margen de 4× (geometría ideal; poros y fugas requieren medición)</td><td><span class="tag ok">consistente</span></td></tr>
  <tr><td>E<sub>g</sub> = 88,3 meV</td><td>En tricapa ABC se observan gaps inducidos por campo de hasta ≈ 120 meV [16]; la relación entre tensión de compuerta y gap no está calibrada</td><td><span class="tag ok">consistente</span></td></tr>
  <tr><td>Se requiere operación criogénica</td><td>E<sub>g</sub>/k<sub>B</sub>T = 3,4 a 300 K: la activación térmica exp(−E<sub>g</sub>/2k<sub>B</sub>T) = 0,18, así que el canal no se puede apagar. A 4 K el factor es despreciable. El frío se justifica <i>por el grafeno</i>, no por los NV</td><td><span class="tag ok">consistente</span></td></tr>
- <tr><td>Modelo de T₂(T) del NV: 1,6 ns a 300 K (v1.4)</td><td>El T₂ Hahn medido en NV individuales a 300 K supera los 600 µs en diamante natural [7], llega a 1,8–2,4 ms en diamante enriquecido en ¹²C [5, 6] y a 3,3 ms con CPMG [8]. El modelo queda corto por un factor de unos 4 × 10⁵ y contradice los 300–500 µs que usa el propio carril B</td><td><span class="tag bad">requiere revisión</span></td></tr>
+ <tr><td>Modelo de T₂(T) del NV: 1,6 ns a 300 K (v1.4)</td><td>El T₂ Hahn medido en NV individuales a 300 K supera los 600 µs en diamante natural [7], llega a 1,8–2,4 ms en diamante enriquecido en ¹²C [5, 6] y a 3,3 ms con CPMG [8]. En NV someros δ-dopados en películas de ¹²C, T₂ supera los 100 µs a unos 5 nm de profundidad y los 600 µs a 52 nm [24]; los NV a 10 nm del carril A deben modelarse con ese rango de ruido de superficie. El modelo queda corto por un factor de unos 4 × 10⁵ y contradice los 300–500 µs que usa el propio carril B</td><td><span class="tag bad">requiere revisión</span></td></tr>
  <tr><td>T₂ disminuye con el número de NV a paso de 2 µm</td><td>El acoplamiento dipolar NV–NV máximo a 2 µm es de 0,013 Hz, frente a 5 kHz en el script V12 (TEST 6). Cualquier efecto de densidad debe venir del daño de implantación o del fondo paramagnético, modelado explícitamente</td><td><span class="tag bad">requiere revisión</span></td></tr>
  <tr><td>El NV lee la corriente del canal</td><td>B en el NV (30,9 nm) = 1,76 nT (10 × 5 µm) o 0,74 nT (12 × 12 µm). Con 4,9 nT/√Hz, llegar a SNR 5 lleva 190 s o 1100 s. Factible con modulación AC, pero lento</td><td><span class="tag warn">condicional</span></td></tr>
  <tr><td>Lectura óptica a través del grafeno</td><td>La transferencia de energía NV–grafeno escala como d⁻⁴ [18]. A 20 nm, la extinción es del 3–24 %; cinco monocapas de grafeno absorben cerca del 11 % por pasada óptica</td><td><span class="tag warn">condicional</span></td></tr>
@@ -238,6 +240,33 @@
 </table>
 <p class="note">La estimación de v5, de unos 4600 USD y 11 días, contaba solo el tiempo de equipos. Las cifras de arriba suman materiales, la corrida de crecimiento y la caracterización. Con una colaboración académica, el costo en efectivo puede reducirse a sustratos y consumibles.</p>
 
+<h3 id="motores">5.5 Motores v6 del autor y verificación independiente</h3>
+<p>Los dos motores v6 del autor se publican sin cambios en <a href="../research/c7/v6/">research/c7/v6/</a>. Los verifica <a href="../validation/c7_v6_engines_check.py">validation/c7_v6_engines_check.py</a>; la salida está en <a href="../validation/results/c7-v6-engines-check.json">c7-v6-engines-check.json</a>.</p>
+<p><b>Motor 1 (pares verticales).</b> El motor mantiene el factor colineal 2 para todos los pares y una separación fija de 7,5 nm. Pero un desvío lateral también inclina el vector del par, y las capas δ tienen un ancho medido.</p>
+<table>
+ <tr><th>σ<sub>lat</sub> (nm)</th><th>Motor tal cual</th><th>+ factor angular</th><th>+ ancho de capa δ (modelo completo)</th><th>J mediana, modelo completo</th></tr>
+ <tr><td class="num">1,0</td><td class="num">1,000</td><td class="num">0,993</td><td class="num">0,450</td><td class="num">221 kHz</td></tr>
+ <tr><td class="num">2,0</td><td class="num">0,937</td><td class="num">0,710</td><td class="num">0,391</td><td class="num">157 kHz</td></tr>
+ <tr><td class="num">2,5</td><td class="num">0,829</td><td class="num">0,546</td><td class="num">0,325</td><td class="num">129 kHz</td></tr>
+ <tr><td class="num">3,0</td><td class="num">0,707</td><td class="num">0,422</td><td class="num">0,264</td><td class="num">105 kHz</td></tr>
+ <tr><td class="num">4,4</td><td class="num">0,435</td><td class="num">0,225</td><td class="num">0,150</td><td class="num">57 kHz</td></tr>
+</table>
+<p class="note">Fracción de pares con J entre 150 y 400 kHz. El diseño vertical mejora a v5 (0,22) solo si σ<sub>lat</sub> ≲ 2 nm. Con la ventana ampliada J ≥ 45 kHz (Sección 5.2), califica alrededor del 80 % de los pares alineados con σ<sub>lat</sub> = 2,5 nm.</p>
+<p><b>Motor 2 (direccionamiento por orientación).</b> El principio es correcto: con B ∥ [111], una clase de NV queda alineada y tres a 109,47°. El motor usa 2γB(2/3) = 37,3 MHz/mT, que es la diferencia entre los desdoblamientos ±1 de ambas clases. Para excitar selectivamente importa la separación entre las líneas más cercanas de las dos clases. Con el hamiltoniano exacto del estado fundamental da unos 18 MHz/mT.</p>
+<table>
+ <tr><th>B (mT)</th><th>1</th><th>1,5</th><th>2</th><th>3</th><th>5</th><th>10</th></tr>
+ <tr><td>Separación entre líneas más cercanas (MHz)</td><td class="num">18,3</td><td class="num">27,2</td><td class="num">35,9</td><td class="num">52,8</td><td class="num">84,3</td><td class="num">150,2</td></tr>
+ <tr><td>Valor del motor (MHz)</td><td class="num">37,3</td><td class="num">56,0</td><td class="num">74,7</td><td class="num">112,0</td><td class="num">186,6</td><td class="num">373,3</td></tr>
+</table>
+<p class="note">P4 (&gt; 30 MHz) se cumple desde B ≈ 2 mT, y con margen a 3–5 mT. Las etiquetas hiperfinas (¹⁴N 2,16 MHz, ¹⁵N 3,03 MHz) y los gradientes de campo sirven solo para la selección fina, como señala el motor.</p>
+<p><b>Compromiso de diseño.</b> El acoplamiento colineal necesita los dos ejes NV paralelos al vector del par; el direccionamiento por orientación, en cambio, necesita ejes distintos:</p>
+<ul>
+ <li>Un par vertical con un NV alineado y otro desalineado tiene factor dipolar 0,667: J = 82 kHz a 7,5 nm y t<sub>CZ</sub> ≈ 6 µs. Queda acoplado y direccionable por separado.</li>
+ <li>Con ejes al azar (ruta por haz) y σ<sub>lat</sub> = 2,5 nm, el 54 % de los pares tiene J entre 45 y 400 kHz, y el 38 % además es direccionable por orientación.</li>
+ <li>Con crecimiento alineado (ruta V2), solo el 3 % es direccionable por orientación.</li>
+</ul>
+<p>La elección constructiva para v7 es entonces la siguiente: <b>pares verticales de orientación mixta, B = 3–5 mT a lo largo de [111] y ventana de acoplamiento J ≥ 45 kHz</b>. Por sitio ocupado, el rendimiento de pares es 0,834 (cadena) × 0,38 × 0,90 (carga) ≈ 0,29. Ese valor hay que multiplicarlo por la probabilidad de ocupación (como máximo 0,135) o reemplazarlo por la ruta M de implantación molecular.</p>
+
 <h2 id="predicciones">6. Predicciones falsables P1–P5: pruebas propuestas</h2>
 <p class="note"><b>Frontera de evidencia.</b> Ninguna predicción está probada. Cada umbral está elegido para que una medición pueda confirmar o refutar el modelo.</p>
 
@@ -254,7 +283,7 @@
 <ul>
  <li><b>H1.</b> Medir el T₂ de los NV a 10 nm antes y después de cada transferencia.</li>
  <li><b>H2.</b> Medir el tiempo de vida y la intensidad de fotoluminiscencia del NV bajo la pila completa de grafeno.</li>
- <li><b>H3.</b> Detectar la corriente del canal, modulada a la frecuencia del eco, en los 0,7–1,8 nT esperados.</li>
+ <li><b>H3.</b> Detectar la corriente del canal en los 0,7–1,8 nT esperados, modulando V<sub>sd</sub> en sincronía con una secuencia de desacople dinámico (XY8-N o CPMG-N) sintonizada a la frecuencia de modulación.</li>
 </ul>
 
 <h2 id="limitaciones">7. Limitaciones</h2>
@@ -279,7 +308,7 @@
  <li><b>Carga.</b> Usar una capa tipo n (fósforo) o una compuerta electrostática en lugar de la barrera dopada con boro, y agregar preselección del estado de carga por lectura de carga en un solo disparo.</li>
  <li><b>Estadística.</b> Informar la distribución de J con cuantiles, la fracción que pasa el filtro derivada de σ<sub>d</sub> y un modelo de fidelidad en el que la post-selección actúe sobre un término explícito de error en J.</li>
  <li><b>Coherencia del carril A.</b> Reemplazar el modelo de T₂(T) por valores medidos de NV. Basar la necesidad criogénica en el gap del grafeno (E<sub>g</sub>/k<sub>B</sub>T) y en el espectro de ruido.</li>
- <li><b>Flujo de fabricación.</b> Insertar la transferencia del grafeno G⁻ y del segundo hBN antes de la tricapa ABC. Mantener todo paso posterior a la transferencia de la ABC por debajo de 300 °C, como ya exige el documento de litografía.</li>
+ <li><b>Flujo de fabricación.</b> Seguir el orden estricto de transferencia diamante → hBN inferior (10 nm) → grafeno G⁻ → hBN medio (10 nm) → tricapa ABC → hBN superior (10 nm) → grafeno G⁺ → hBN de cubierta, insertando G⁻ y el hBN medio antes de la tricapa ABC. Mantener todo paso posterior a la transferencia de la ABC por debajo de 300 °C, como ya exige el documento de litografía.</li>
 </ol>
 
 <h2 id="datos">8. Disponibilidad de datos</h2>
@@ -287,6 +316,10 @@
  <tr><th>Elemento</th><th>Ubicación</th></tr>
  <tr><td>Scripts de validación (Python ≥ 3.10; numpy, scipy, matplotlib)</td><td><a href="../validation/c7_validation.py">validation/c7_validation.py</a> · <a href="../validation/hybrid_validation.py">validation/hybrid_validation.py</a></td></tr>
  <tr><td>Nota técnica (fuente LaTeX y PDF)</td><td><a href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf">CQL-TN-2026-01-validation.pdf</a> · <a href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.tex">.tex</a></td></tr>
+ <tr><td>Motores Python — validación (esta edición)</td><td><a href="../validation/c7_validation.py">c7_validation.py</a> · <a href="../validation/hybrid_validation.py">hybrid_validation.py</a> · <a href="../validation/c7_v22_vertical_pairs.py">c7_v22_vertical_pairs.py</a> · <a href="../validation/c7_v6_engines_check.py">c7_v6_engines_check.py</a></td></tr>
+ <tr><td>Motores Python — autor, v6</td><td><a href="../research/c7/v6/Simulaciones-C7-V6-Vertical.py">Vertical</a> (<a href="../research/c7/v6/Simulaciones-C7-V6-Vertical.csv">CSV</a>) · <a href="../research/c7/v6/Simulaciones-C7-V6-Orientacion.py">Orientación</a> (<a href="../research/c7/v6/Simulaciones-C7-V6-Orientacion.csv">CSV</a>)</td></tr>
+ <tr><td>Motores Python — autor, versiones anteriores</td><td><a href="../research/c7/today/Pytorch-Escenarios-Chip-C7-V2.py">Escenarios PyTorch C7 v2</a> · <a href="../research/c7/v2/original/Simulaciones-C7-V2-Geometrico.py">C7 v2 geométrico</a> · <a href="../research/c7_v6_robust.py">C7 robusto</a> · <a href="../simulaciones_torch_v14.py">Chip híbrido, PyTorch v1.4</a> · <a href="../research/">todo research/</a></td></tr>
+ <tr><td>Diccionario de datos (nombres de archivos y columnas en castellano)</td><td><a href="../research/c7/today/DATA-DICTIONARY.md">DATA-DICTIONARY.md</a></td></tr>
  <tr><td>Resultados de la validación</td><td><a href="../validation/results/c7-validation.json">c7-validation.json</a> · <a href="../validation/results/hybrid-validation.json">hybrid-validation.json</a> · figuras SVG en <code>validation/results/</code></td></tr>
  <tr><td>Datos de C7 (idénticos a Zenodo; MD5 en el script)</td><td><a href="../research/c7/today/">research/c7/today/</a> · <a href="../research/c7/v2/original/">research/c7/v2/original/</a></td></tr>
  <tr><td>Revisión de ingeniería de la pila híbrida</td><td><a href="../engineering/CQ-006-revD-review.md">CQ-006 rev D</a></td></tr>

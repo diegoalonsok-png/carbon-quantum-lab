@@ -1,0 +1,97 @@
+{
+  "engine1": [
+    {
+      "sigma_lat_nm": 1.0,
+      "pass_engine_as_written": 1.0,
+      "pass_with_angular_factor": 0.993,
+      "pass_with_angular_factor_and_layer_width": 0.45,
+      "J_median_kHz_full_model": 220.9
+    },
+    {
+      "sigma_lat_nm": 2.0,
+      "pass_engine_as_written": 0.937,
+      "pass_with_angular_factor": 0.71,
+      "pass_with_angular_factor_and_layer_width": 0.391,
+      "J_median_kHz_full_model": 157.4
+    },
+    {
+      "sigma_lat_nm": 2.5,
+      "pass_engine_as_written": 0.829,
+      "pass_with_angular_factor": 0.546,
+      "pass_with_angular_factor_and_layer_width": 0.325,
+      "J_median_kHz_full_model": 128.8
+    },
+    {
+      "sigma_lat_nm": 3.0,
+      "pass_engine_as_written": 0.707,
+      "pass_with_angular_factor": 0.422,
+      "pass_with_angular_factor_and_layer_width": 0.264,
+      "J_median_kHz_full_model": 104.9
+    },
+    {
+      "sigma_lat_nm": 4.4,
+      "pass_engine_as_written": 0.435,
+      "pass_with_angular_factor": 0.225,
+      "pass_with_angular_factor_and_layer_width": 0.15,
+      "J_median_kHz_full_model": 57.4
+    }
+  ],
+  "engine2": [
+    {
+      "B_mT": 1,
+      "closest_line_separation_MHz": 18.3,
+      "engine_value_MHz": 37.3,
+      "passes_P4_30MHz": false
+    },
+    {
+      "B_mT": 1.5,
+      "closest_line_separation_MHz": 27.2,
+      "engine_value_MHz": 56.0,
+      "passes_P4_30MHz": false
+    },
+    {
+      "B_mT": 2,
+      "closest_line_separation_MHz": 35.9,
+      "engine_value_MHz": 74.7,
+      "passes_P4_30MHz": true
+    },
+    {
+      "B_mT": 3,
+      "closest_line_separation_MHz": 52.8,
+      "engine_value_MHz": 112.0,
+      "passes_P4_30MHz": true
+    },
+    {
+      "B_mT": 5,
+      "closest_line_separation_MHz": 84.3,
+      "engine_value_MHz": 186.6,
+      "passes_P4_30MHz": true
+    },
+    {
+      "B_mT": 10,
+      "closest_line_separation_MHz": 150.2,
+      "engine_value_MHz": 373.3,
+      "passes_P4_30MHz": true
+    }
+  ],
+  "tradeoff": {
+    "factor_mixed_orientation_vertical_pair": 0.667,
+    "J_mixed_orientation_7p5nm_kHz": 82.3,
+    "V1_random_axes_sigma2.5_J150-400": {
+      "P_J": 0.131,
+      "P_J_and_orientation_addressable": 0.088
+    },
+    "V1_random_axes_sigma2.5_J45-400": {
+      "P_J": 0.536,
+      "P_J_and_orientation_addressable": 0.38
+    },
+    "V2_aligned_97pct_sigma2.5_J150-400": {
+      "P_J": 0.314,
+      "P_J_and_orientation_addressable": 0.009
+    },
+    "V2_aligned_97pct_sigma2.5_J45-400": {
+      "P_J": 0.802,
+      "P_J_and_orientation_addressable": 0.032
+    }
+  }
+}

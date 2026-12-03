@@ -29,12 +29,14 @@
 </div></div>
 
 <main id="top">
+<aside class="toc"><b>Contents</b><a href="#top">Abstract</a><a href="#cite">What to cite</a><a href="#architecture">1. Architecture</a><a href="#methods">2. Methods</a><a href="#results">3. Results</a><a href="#uncertainty">4. Uncertainty</a><a href="#construction">5. Constructive route</a><a class="sub" href="#engines">5.5 Author engines</a><a href="#predictions">6. Predictions P1–P5</a><a href="#limitations">7. Limitations</a><a href="#data">8. Data and engines</a><a href="#references">9. References</a></aside>
 <header class="paper">
  <div class="kicker">Theoretical design study · Open computational research</div>
  <h1>Design studies of NV-diamond quantum devices: a hybrid diamond–graphene sensor and an all-diamond NV-pair grid</h1>
  <div class="authors">Diego A. Kurilo</div>
  <div class="meta">Independent researcher, Buenos Aires, Argentina · Carbon Quantum Lab<br>
  Web edition C.1 · 3 December 2026 · source and history on <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab">GitHub</a></div>
+ <div class="actions"><a class="primary" href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf">Technical note (PDF)</a><a href="https://doi.org/10.5281/zenodo.24779842">Zenodo v6</a><a href="https://github.com/diegoalonsok-png/carbon-quantum-lab">Code on GitHub</a><a href="#citation">Cite (BibTeX)</a><a href="index-es.html">Español</a></div>
  <div class="status"><b>Evidence status.</b> Theoretical design study. The project has no laboratory: no device has been fabricated or measured, and the experiments below are proposed tests for experimental groups. Every device number on this page is a <b>model output</b>; numbers marked <i>literature</i> are published measurements of individual components by other groups, cited in the <a href="#references">references</a>.</div>
 <div class="box"><b>What's new</b><ul>
  <li>3 Dec 2026 — Zenodo v6, C7 v2.2 (vertical pairs, n-type charge, orientation addressing): <a href="https://doi.org/10.5281/zenodo.24779842">10.5281/zenodo.24779842</a>. It adopts the corrections of this validation; this edition adds the constructive route, process, cost and electron-beam geometry (Section 5).</li>
@@ -134,7 +136,7 @@
  <tr><td>Gate field 0.3 V/nm in 10 nm hBN</td><td>hBN breakdown ≈ 12 MV/cm = 1.2 V/nm [17] → 4× margin (ideal geometry; pinholes and leakage need measurement)</td><td><span class="tag ok">consistent</span></td></tr>
  <tr><td>E<sub>g</sub> = 88.3 meV</td><td>Field-induced gaps up to ≈ 120 meV are observed in ABC trilayer [16]; the gate-voltage-to-gap mapping is not calibrated</td><td><span class="tag ok">consistent</span></td></tr>
  <tr><td>Cryogenic operation required</td><td>E<sub>g</sub>/k<sub>B</sub>T = 3.4 at 300 K: thermal activation exp(−E<sub>g</sub>/2k<sub>B</sub>T) = 0.18, so the channel cannot be switched off. At 4 K the factor is negligible. Cooling is justified <i>by the graphene</i>, not by the NVs</td><td><span class="tag ok">consistent</span></td></tr>
- <tr><td>NV T₂(T) model: 1.6 ns at 300 K (v1.4)</td><td>Measured single-NV Hahn T₂ at 300 K is above 600 µs in natural diamond [7], 1.8–2.4 ms in ¹²C-enriched diamond [5, 6], and 3.3 ms with CPMG [8]. The model is low by a factor of about 4 × 10⁵ and contradicts Track B's own 300–500 µs</td><td><span class="tag bad">requires revision</span></td></tr>
+ <tr><td>NV T₂(T) model: 1.6 ns at 300 K (v1.4)</td><td>Measured single-NV Hahn T₂ at 300 K is above 600 µs in natural diamond [7], 1.8–2.4 ms in ¹²C-enriched diamond [5, 6], and 3.3 ms with CPMG [8]. For shallow δ-doped NVs in ¹²C films, T₂ exceeds 100 µs at about 5 nm depth and 600 µs at 52 nm [24], so the 10 nm NVs of Track A should be modelled with this surface-noise range. The model is low by a factor of about 4 × 10⁵ and contradicts Track B's own 300–500 µs</td><td><span class="tag bad">requires revision</span></td></tr>
  <tr><td>T₂ decreases with the number of NVs at 2 µm pitch</td><td>The maximum NV–NV dipolar coupling at 2 µm is 0.013 Hz, against 5 kHz in script V12 (TEST 6). Any density effect must come from implantation damage or paramagnetic background, modelled explicitly</td><td><span class="tag bad">requires revision</span></td></tr>
  <tr><td>NV reads the channel current</td><td>B at the NV (30.9 nm) = 1.76 nT (10 × 5 µm) or 0.74 nT (12 × 12 µm). At 4.9 nT/√Hz, SNR 5 takes 190 s or 1100 s. Feasible with AC modulation, but slow</td><td><span class="tag warn">conditional</span></td></tr>
  <tr><td>Optical readout through graphene</td><td>NV–graphene energy transfer scales as d⁻⁴ [18]. At 20 nm, quenching is 3–24%; five graphene monolayers absorb about 11% per optical pass</td><td><span class="tag warn">conditional</span></td></tr>
@@ -247,6 +249,33 @@
 </table>
 <p class="note">The v5 estimate of about 4,600 USD and 11 days counted tool time only. The figures above add materials, the growth run and characterisation. With an academic collaboration, the cash cost can fall to substrates and consumables.</p>
 
+<h3 id="engines">5.5 Author's v6 engines and independent check</h3>
+<p>The author's two v6 engines are published unchanged in <a href="../research/c7/v6/">research/c7/v6/</a>. They are checked by <a href="../validation/c7_v6_engines_check.py">validation/c7_v6_engines_check.py</a>; the output is in <a href="../validation/results/c7-v6-engines-check.json">c7-v6-engines-check.json</a>.</p>
+<p><b>Engine 1 (vertical pairs).</b> The engine keeps the collinear factor 2 for every pair and a fixed spacing of 7.5 nm. A lateral offset, however, also tilts the pair vector, and the δ-layers have a measured width.</p>
+<table>
+ <tr><th>σ<sub>lat</sub> (nm)</th><th>Engine as written</th><th>+ angular factor</th><th>+ δ-layer width (full model)</th><th>Median J, full model</th></tr>
+ <tr><td class="num">1.0</td><td class="num">1.000</td><td class="num">0.993</td><td class="num">0.450</td><td class="num">221 kHz</td></tr>
+ <tr><td class="num">2.0</td><td class="num">0.937</td><td class="num">0.710</td><td class="num">0.391</td><td class="num">157 kHz</td></tr>
+ <tr><td class="num">2.5</td><td class="num">0.829</td><td class="num">0.546</td><td class="num">0.325</td><td class="num">129 kHz</td></tr>
+ <tr><td class="num">3.0</td><td class="num">0.707</td><td class="num">0.422</td><td class="num">0.264</td><td class="num">105 kHz</td></tr>
+ <tr><td class="num">4.4</td><td class="num">0.435</td><td class="num">0.225</td><td class="num">0.150</td><td class="num">57 kHz</td></tr>
+</table>
+<p class="note">Fraction of pairs with J in 150–400 kHz. The vertical design improves on v5 (0.22) only if σ<sub>lat</sub> ≲ 2 nm. With the relaxed window J ≥ 45 kHz (Section 5.2), about 80% of aligned pairs qualify at σ<sub>lat</sub> = 2.5 nm.</p>
+<p><b>Engine 2 (orientation addressing).</b> The principle is correct: with B ∥ [111], one NV class is aligned and three lie at 109.47°. The engine uses 2γB(2/3) = 37.3 MHz/mT, which is the difference between the ±1 splittings of the two classes. For selective driving, what matters is the separation between the closest lines of the two classes. From the exact ground-state Hamiltonian this is about 18 MHz/mT.</p>
+<table>
+ <tr><th>B (mT)</th><th>1</th><th>1.5</th><th>2</th><th>3</th><th>5</th><th>10</th></tr>
+ <tr><td>Closest-line separation (MHz)</td><td class="num">18.3</td><td class="num">27.2</td><td class="num">35.9</td><td class="num">52.8</td><td class="num">84.3</td><td class="num">150.2</td></tr>
+ <tr><td>Engine value (MHz)</td><td class="num">37.3</td><td class="num">56.0</td><td class="num">74.7</td><td class="num">112.0</td><td class="num">186.6</td><td class="num">373.3</td></tr>
+</table>
+<p class="note">P4 (&gt; 30 MHz) is met from B ≈ 2 mT and comfortably at 3–5 mT. Hyperfine labels (¹⁴N 2.16 MHz, ¹⁵N 3.03 MHz) and field gradients serve only for fine selection, as the engine notes.</p>
+<p><b>Design trade-off.</b> The collinear coupling needs both NV axes parallel to the pair vector, whereas orientation addressing needs different axes:</p>
+<ul>
+ <li>A vertical pair with one aligned and one misaligned NV has a dipolar factor of 0.667, so J = 82 kHz at 7.5 nm and t<sub>CZ</sub> ≈ 6 µs. It is coupled and individually addressable.</li>
+ <li>With random axes (e-beam route) and σ<sub>lat</sub> = 2.5 nm, 54% of pairs have J in 45–400 kHz, and 38% are also orientation-addressable.</li>
+ <li>With aligned growth (route V2), only 3% are orientation-addressable.</li>
+</ul>
+<p>The constructive choice for v7 is therefore the following: <b>mixed-orientation vertical pairs, B = 3–5 mT along [111], and a coupling window J ≥ 45 kHz</b>. Per occupied site, the pair yield is 0.834 (chain) × 0.38 × 0.90 (charge) ≈ 0.29. This has to be multiplied by the occupancy probability (at most 0.135) or replaced by the molecular-implantation route M.</p>
+
 <h2 id="predictions">6. Falsifiable predictions P1–P5: proposed tests</h2>
 <p class="note"><b>Evidence boundary.</b> All predictions are untested. Each threshold is chosen so that a measurement can confirm or refute the model.</p>
 
@@ -263,7 +292,7 @@
 <ul>
  <li><b>H1.</b> Measure T₂ of the 10 nm NVs before and after each transfer.</li>
  <li><b>H2.</b> Measure the NV photoluminescence lifetime and intensity under the full graphene stack.</li>
- <li><b>H3.</b> Detect the channel current, modulated at the echo frequency, at the expected 0.7–1.8 nT.</li>
+ <li><b>H3.</b> Detect the channel current at the expected 0.7–1.8 nT by modulating V<sub>sd</sub> in synchrony with a dynamical-decoupling sequence (XY8-N or CPMG-N) tuned to the modulation frequency.</li>
 </ul>
 
 <h2 id="limitations">7. Limitations</h2>
@@ -288,7 +317,7 @@
  <li><b>Charge.</b> Use an n-type (phosphorus) layer, or electrostatic gating, instead of a boron-doped barrier, and add charge-state pre-selection by single-shot charge readout.</li>
  <li><b>Statistics.</b> Report the J distribution with quantiles, the pass fraction derived from σ<sub>d</sub>, and a fidelity model in which post-selection acts on an explicit J-error term.</li>
  <li><b>Track A coherence.</b> Replace the T₂(T) model with measured NV values. Base the cryogenic requirement on the graphene gap (E<sub>g</sub>/k<sub>B</sub>T) and on the noise spectrum.</li>
- <li><b>Fabrication flow.</b> Insert the G⁻ graphene and the second hBN transfer before the ABC trilayer. Keep every step after the ABC transfer below 300 °C, as the lithography document already requires.</li>
+ <li><b>Fabrication flow.</b> Use the strict transfer order diamond → bottom hBN (10 nm) → graphene G⁻ → middle hBN (10 nm) → ABC trilayer → top hBN (10 nm) → graphene G⁺ → cap hBN, inserting G⁻ and the middle hBN before the ABC trilayer. Keep every step after the ABC transfer below 300 °C, as the lithography document already requires.</li>
 </ol>
 
 <h2 id="data">8. Data availability</h2>
@@ -296,6 +325,10 @@
  <tr><th>Item</th><th>Location</th></tr>
  <tr><td>Validation scripts (Python ≥ 3.10; numpy, scipy, matplotlib)</td><td><a href="../validation/c7_validation.py">validation/c7_validation.py</a> · <a href="../validation/hybrid_validation.py">validation/hybrid_validation.py</a></td></tr>
  <tr><td>Technical note (LaTeX source and PDF)</td><td><a href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf">CQL-TN-2026-01-validation.pdf</a> · <a href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.tex">.tex</a></td></tr>
+ <tr><td>Python engines — validation (this edition)</td><td><a href="../validation/c7_validation.py">c7_validation.py</a> · <a href="../validation/hybrid_validation.py">hybrid_validation.py</a> · <a href="../validation/c7_v22_vertical_pairs.py">c7_v22_vertical_pairs.py</a> · <a href="../validation/c7_v6_engines_check.py">c7_v6_engines_check.py</a></td></tr>
+ <tr><td>Python engines — author, v6</td><td><a href="../research/c7/v6/Simulaciones-C7-V6-Vertical.py">Vertical</a> (<a href="../research/c7/v6/Simulaciones-C7-V6-Vertical.csv">CSV</a>) · <a href="../research/c7/v6/Simulaciones-C7-V6-Orientacion.py">Orientation</a> (<a href="../research/c7/v6/Simulaciones-C7-V6-Orientacion.csv">CSV</a>)</td></tr>
+ <tr><td>Python engines — author, earlier versions</td><td><a href="../research/c7/today/Pytorch-Escenarios-Chip-C7-V2.py">C7 v2 PyTorch scenarios</a> · <a href="../research/c7/v2/original/Simulaciones-C7-V2-Geometrico.py">C7 v2 geometric</a> · <a href="../research/c7_v6_robust.py">C7 robust</a> · <a href="../simulaciones_torch_v14.py">Hybrid chip, PyTorch v1.4</a> · <a href="../research/">all of research/</a></td></tr>
+ <tr><td>Data dictionary (Spanish file and column names)</td><td><a href="../research/c7/today/DATA-DICTIONARY.md">DATA-DICTIONARY.md</a></td></tr>
  <tr><td>Validation outputs</td><td><a href="../validation/results/c7-validation.json">c7-validation.json</a> · <a href="../validation/results/hybrid-validation.json">hybrid-validation.json</a> · SVG figures in <code>validation/results/</code></td></tr>
  <tr><td>C7 data (identical to Zenodo, MD5 listed in the script)</td><td><a href="../research/c7/today/">research/c7/today/</a> · <a href="../research/c7/v2/original/">research/c7/v2/original/</a></td></tr>
  <tr><td>Engineering review of the hybrid stack</td><td><a href="../engineering/CQ-006-revD-review.md">CQ-006 rev D</a></td></tr>
