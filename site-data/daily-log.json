@@ -32,7 +32,7 @@
           "kind": "result",
           "id": "CQL-WEB-B7",
           "source": "site/c7-research-dossier.html",
-          "sha256": "5c4b7e5b0017fbc475150117a8d6c8d7b75ee161ac448efa159ccb23ce129c56",
+          "sha256": "77174e8c3e58ac94c96a19efea1f19f2512663e61c543fa9b97c0999128e11bf",
           "entry_sha256": "357e53c0949e6ca2af7590324209c4564051ecc3f41d3331c1b687af560ae077"
         },
         {
@@ -60,7 +60,7 @@
           "kind": "result",
           "id": "CQL-WEB-B6",
           "source": "site/index-en.html",
-          "sha256": "07cf91d817e477d2b8734b147be5e06cfe73a8b70e2248a7ea1ab9aac7828ba0",
+          "sha256": "8693ca18efad819fd2e78e9dc308f67dcc4058cd3732d1b54a46c77473f1ab5f",
           "entry_sha256": "b0170564659b81fea748a747127fd59b930998e8049f240faa1b3253a51bb5be"
         },
         {
