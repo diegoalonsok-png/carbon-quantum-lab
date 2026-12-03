@@ -1,0 +1,93 @@
+{
+ "sensor": {
+  "same axes, collinear (θ = 0)": {
+   "7.5 nm": -246.85,
+   "10 nm": -104.14,
+   "15 nm": -30.86,
+   "20 nm": -13.02
+  },
+  "same axes, perpendicular (θ = 90°)": {
+   "7.5 nm": 123.43,
+   "10 nm": 52.07,
+   "15 nm": 15.43,
+   "20 nm": 6.51
+  },
+  "same axes, magic angle (θ = 54.7°)": {
+   "7.5 nm": -0.0,
+   "10 nm": -0.0,
+   "15 nm": -0.0,
+   "20 nm": -0.0
+  },
+  "mixed axes, vertical pair": {
+   "7.5 nm": 82.28,
+   "10 nm": 34.71,
+   "15 nm": 10.29,
+   "20 nm": 4.34
+  },
+  "F_CZ_collinear": {
+   "r=10 nm, T2=300 us": 0.987,
+   "r=10 nm, T2=650 us": 0.994,
+   "r=20 nm, T2=300 us": 0.907,
+   "r=20 nm, T2=650 us": 0.955
+  },
+  "lattice_constants_between_NVs_at_20nm": 56.1
+ },
+ "ring": {
+  "gain_GHZ_over_independent": {
+   "N=4": {
+    "p=1": 1.0,
+    "p=3": 1.59
+   },
+   "N=8": {
+    "p=1": 1.0,
+    "p=3": 2.0
+   },
+   "N=16": {
+    "p=1": 1.0,
+    "p=3": 2.52
+   },
+   "N=32": {
+    "p=1": 1.0,
+    "p=3": 3.17
+   }
+  },
+  "GHZ_fidelity_d15": {
+   "N=4": 0.845,
+   "N=8": 0.581,
+   "N=12": 0.464,
+   "N=16": 0.431
+  }
+ },
+ "grid": {
+  "sites": 32,
+  "pitch_nm": 20.0,
+  "max_abs_J_kHz": 8.68,
+  "median_nn_abs_J_kHz": 4.09,
+  "spectator_infidelity_median": {
+   "1 layers": {
+    "no decoupling": 1.0,
+    "selective decoupling (99 % suppression)": 0.00107
+   },
+   "2 layers": {
+    "no decoupling": 1.0,
+    "selective decoupling (99 % suppression)": 0.00144
+   },
+   "3 layers": {
+    "no decoupling": 1.0,
+    "selective decoupling (99 % suppression)": 0.00211
+   },
+   "4 layers": {
+    "no decoupling": 1.0,
+    "selective decoupling (99 % suppression)": 0.00207
+   },
+   "5 layers": {
+    "no decoupling": 1.0,
+    "selective decoupling (99 % suppression)": 0.00216
+   },
+   "6 layers": {
+    "no decoupling": 1.0,
+    "selective decoupling (99 % suppression)": 0.00217
+   }
+  }
+ }
+}

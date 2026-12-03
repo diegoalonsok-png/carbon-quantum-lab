@@ -1,0 +1,70 @@
+{
+ "c7_64": {
+  "mean_pairs_4624_fixed": 64.7,
+  "P_ge64_4624_fixed": 0.55,
+  "p_site_with_uncertainty_mean": 0.0095,
+  "mean_pairs_4624_uncertain": 43.9,
+  "P_ge64_4624_uncertain": 0.11,
+  "sites_for_P90_fixed": 5400,
+  "sites_for_P90_uncertain": 11400,
+  "J_between_pairs_1um_Hz": 0.104
+ },
+ "c7_ring": {
+  "N": 8,
+  "neighbour_distance_nm": 15.0,
+  "J_neighbour_kHz_factor1": 15.4,
+  "J_neighbour_kHz_collinear": 30.9,
+  "radius_nm": 19.6,
+  "tCZ_neighbour_us": 32.4,
+  "antipode_peak": {
+   "time_us": 133.5,
+   "population_site4": 0.929
+  },
+  "GHZ_fidelity": {
+   "N=4, Fg=0.99, T2=300 us": 0.739,
+   "N=4, Fg=0.99, T2=650 us": 0.845,
+   "N=4, Fg=0.95, T2=300 us": 0.653,
+   "N=4, Fg=0.95, T2=650 us": 0.747,
+   "N=8, Fg=0.99, T2=300 us": 0.489,
+   "N=8, Fg=0.99, T2=650 us": 0.581,
+   "N=8, Fg=0.95, T2=300 us": 0.366,
+   "N=8, Fg=0.95, T2=650 us": 0.436
+  }
+ },
+ "c7_compute": {
+  "d=7.5 nm": {
+   "J_collinear_kHz": 246.9,
+   "J_perp_kHz": 123.4,
+   "tCZ_collinear_us": 2.0,
+   "tCZ_perp_us": 4.1
+  },
+  "d=10.9 nm": {
+   "J_collinear_kHz": 80.4,
+   "J_perp_kHz": 40.2,
+   "tCZ_collinear_us": 6.2,
+   "tCZ_perp_us": 12.4
+  },
+  "d=20 nm": {
+   "J_collinear_kHz": 13.0,
+   "J_perp_kHz": 6.5,
+   "tCZ_collinear_us": 38.4,
+   "tCZ_perp_us": 76.8
+  },
+  "d=25 nm": {
+   "J_collinear_kHz": 6.7,
+   "J_perp_kHz": 3.3,
+   "tCZ_collinear_us": 75.0,
+   "tCZ_perp_us": 150.0
+  },
+  "yield": {
+   "p_usable_pair_per_hole": 0.02,
+   "p_two_holes_both_usable": 0.0004,
+   "attempts_for_one_success_without_inter_window": 2500
+  },
+  "depth_to_0p8": {
+   "T2=300 us": 1,
+   "T2=650 us": 3,
+   "T2=2000 us": 11
+  }
+ }
+}

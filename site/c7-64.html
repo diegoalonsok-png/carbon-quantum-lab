@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C7-64: From One Entangled Pair to 64 Pairs — Scaling, Viability, and Industrial Uses — Carbon Quantum Lab</title>
+<meta name="description" content="C7-64: a 64-pair room-temperature NV sensor array (design study, model only).">
+<meta name="author" content="Diego A. Kurilo">
+<link rel="canonical" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/c7-64.html">
+<link rel="stylesheet" href="cql-journal.css">
+</head>
+<body>
+<div class="top"><div class="in">
+ <a class="brand" href="index.html">Carbon Quantum Lab</a>
+ <nav><a href="index.html#synthesis">C7 v7.1 (main page)</a><a href="c7-64.html">C7-64</a><a href="c7-ring.html">C7-Ring</a><a href="c7-compute.html">C7-Compute</a><a href="c7-engines.html">Engines</a></nav>
+</div></div>
+<main id="top">
+<header class="paper">
+ <div class="kicker">Supplement to C7 v7.1 · Zenodo v7</div>
+ <h1>C7-64: From One Entangled Pair to 64 Pairs — Scaling, Viability, and Industrial Uses</h1>
+ <div class="meta">Diego A. Kurilo · Carbon Quantum Lab, independent researcher, Buenos Aires, Argentina<br>Zenodo v7 · <a href="https://doi.org/10.5281/zenodo.24783183">10.5281/zenodo.24783183</a> · 3 December 2026</div>
+</header>
+<p class="note"><b>Evidence boundary.</b> MODEL / DESIGN only. 0 prototypes; no device of this kind has been fabricated or measured. Values marked as measured are published measurements of single components by other groups. Phononic protection is a HYPOTHESIS and is excluded from every prediction on this page.</p>
+<h2>Abstract</h2>
+<p>C7-64 replicates the one-pair design of C7 v7.1 into a sensor array of 64 independent NV pairs (128 electron-spin qubits) on an 8 × 8 logical grid with 1.0 µm pitch. The pairs are written by route M (molecular ¹⁵N₂⁺ implantation through a nanohole mask with a registered 200 keV vacancy column) in a physical field of 68 × 68 = 4,624 sites. The pairs do not interact with each other, so the array is a room-temperature quantum sensor with 64 pixels, not a 128-qubit processor. The record is Zenodo v7, <a href="https://doi.org/10.5281/zenodo.24783183">10.5281/zenodo.24783183</a>.</p>
+
+<h2>1. The C7-64 model</h2>
+<p>Each cell is one route-M pair: two ¹⁵NV⁻ centres a few nanometres apart, with J ≥ 45 kHz, distinct orientation classes and NV⁻ after charge pre-selection (C7 v7.1, Sections 5.5–5.8 of the main page). Neighbouring cells are 1.0 µm apart; at that distance the dipolar coupling is at most 0.104 Hz, so each pair is an independent two-qubit device.</p>
+<figure><img src="../validation/results/proposals/fig-c7-64.svg" alt="Logical 8 by 8 array of pairs and the probability of obtaining 64 usable pairs versus the number of written sites."><figcaption><b>Fig. 12.</b> C7-64 model. (a) Logical 8 × 8 array, 64 pairs, 128 qubits, pitch 1.0 µm. (b) Probability of at least 64 usable pairs versus the number of written sites, for the measured-factor yield of 0.014 per site and with the uncertainties of engine 6 (T₂ at 5–10 nm depth, charge acceptance, pair formation). Each cell is one pair with J = 45–250 kHz. MODEL.</figcaption></figure>
+
+<h2>2. How many sites are needed</h2>
+<p>With the measured-factor yield of 0.014 per site, 4,624 sites give a mean of 64.7 usable pairs. A mean of 64 is not a guarantee: the probability of at least 64 is 0.55. Including the uncertainty of each factor, the per-site yield is about 0.0095, the mean drops to 43.9 pairs and P(≥ 64) to 0.11. A probability of 0.9 requires about 5,400 sites with the measured factors and about 11,400 with the uncertainties included. The 8 × 8 logical array is then assembled from the usable pairs found in the field, not from fixed positions.</p>
+
+<h2>3. Addressing</h2>
+<p>Within a pair, the two NVs are addressed by orientation class at B = 2–3 mT along [111] (closest-line separation about 17–18 MHz/mT). Different pairs share the same four orientation classes, so pair-by-pair selection needs either optical selection (each pair is 1 µm from its neighbours, above the confocal resolution) or a magnetic-field gradient that shifts each pair's lines. Optical selection is the baseline; gradient addressing is an option to be measured.</p>
+
+<h2>4. Readout and cross-talk</h2>
+<p>Each pair is read by confocal ODMR and single-shot charge readout. Sequential confocal readout of 64 pairs takes 64 times longer than one pair; parallel wide-field readout is the scaling step. Microwave cross-talk within a pair is 1.4 × 10⁻³ for a 2 MHz Rabi frequency at 3 mT (engine 5). Optical cross-talk between pairs 1 µm apart is limited by the point-spread function and must be measured.</p>
+
+<h2>5. Construction possibility</h2>
+<p>The process is the route-M process of C7 v7.1, repeated over a larger written field; no new fabrication step is introduced. The limiting quantities are the per-site yield and the readout time, not new physics.</p>
+
+<h2>6. Viability, electronic mechanisation and cost</h2>
+<p>Mechanisation means automated stage scanning, automated ODMR/DEER per site, and pair classification by software (J, orientation classes, T₂, charge). Planning costs from public facility rates, not quotations: one pair 12,600–36,100 USD in 3–4 months; 64 pairs 25,000–55,000 USD in 5–7 months, with a partner laboratory. If 10,000 or more sites are needed (Section 2), lithography and characterisation time scale accordingly.</p>
+
+<h2>7. What one pair already gives</h2>
+<p>A single pair that passes P1–P5 is a demonstrated two-qubit register at 300 K: entanglement, a CZ gate and a sensor whose two spins can be read differentially. It is the first experiment and the prerequisite for C7-64.</p>
+
+<h2>8. Uses</h2>
+<p>As a sensor array: imaging of current flow and magnetic domains in materials and microelectronic devices, and magnetic imaging of biological samples placed on the diamond, as already done with NV ensembles and single NVs. Sensitivity claims for specific medical applications (for example magnetoencephalography at the femtotesla level) are not supported by a 64-pixel single-pair array and are not made here.</p>
+
+<h2>9. Falsifiable predictions</h2>
+<table>
+ <tr><th></th><th>Prediction</th><th>Threshold</th></tr>
+ <tr><td>P6</td><td>Per-site yield of usable route-M pairs over at least 2,000 sites</td><td>≥ 0.009 (engine 6 lower central value)</td></tr>
+ <tr><td>P7</td><td>Independence of neighbouring pairs at 1 µm</td><td>no measurable DEER coupling between pairs (&lt; 1 kHz)</td></tr>
+ <tr><td>P8</td><td>Parallel readout of at least 16 pairs</td><td>per-pair readout fidelity within 5% of sequential confocal readout</td></tr>
+</table>
+
+<h2>Corrections to the draft</h2>
+<ul>
+ <li>4,624 × 0.014 = 64.7 is the mean number of pairs, not a guaranteed 64; P(≥ 64) is 0.55 (Section 2).</li>
+ <li>Medical sensitivity figures were removed (Section 8).</li>
+</ul>
+<p>Related proposals: <a href="c7-ring.html">C7-Ring</a> (pairs closed into a ring) · <a href="c7-compute.html">C7-Compute</a> (connected pairs).</p>
+
+<p class="note"><b>Editorial note.</b> This page reproduces the author's proposal after an independent check with the scripts in <a href="../validation/proposals/proposals_model.py">validation/proposals/proposals_model.py</a> (output: <a href="../validation/results/proposals/proposals-model.json">proposals-model.json</a>) and the v7 engines. Statements that did not survive the check are corrected in place and listed under “Corrections to the draft”. Computations and text were prepared with the assistance of an AI system (Claude, Anthropic) and reviewed by the author.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C7-Ring: Ring Entanglement and Quantum Walk for an Expanded Room-Temperature NV Sensor — Carbon Quantum Lab</title>
+<meta name="description" content="C7-Ring: eight NVs in a ring for GHZ magnetometry and quantum walks (proposal, model only).">
+<meta name="author" content="Diego A. Kurilo">
+<link rel="canonical" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/c7-ring.html">
+<link rel="stylesheet" href="cql-journal.css">
+</head>
+<body>
+<div class="top"><div class="in">
+ <a class="brand" href="index.html">Carbon Quantum Lab</a>
+ <nav><a href="index.html#synthesis">C7 v7.1 (main page)</a><a href="c7-64.html">C7-64</a><a href="c7-ring.html">C7-Ring</a><a href="c7-compute.html">C7-Compute</a><a href="c7-engines.html">Engines</a></nav>
+</div></div>
+<main id="top">
+<header class="paper">
+ <div class="kicker">Proposal · not a Zenodo record</div>
+ <h1>C7-Ring: Ring Entanglement and Quantum Walk for an Expanded Room-Temperature NV Sensor</h1>
+ <div class="meta">Diego A. Kurilo · Carbon Quantum Lab, independent researcher, Buenos Aires, Argentina<br>Proposal, not peer reviewed · 3 December 2026</div>
+</header>
+<p class="note"><b>Evidence boundary.</b> MODEL / DESIGN only. 0 prototypes; no device of this kind has been fabricated or measured. Values marked as measured are published measurements of single components by other groups. Phononic protection is a HYPOTHESIS and is excluded from every prediction on this page.</p>
+<h2>Abstract</h2>
+<p>C7 models one entangled NV pair at 300 K as a two-qubit register. C7-Ring closes NV centres into a ring: eight NVs on a circle, each coupled to its two neighbours. The NVs are fixed in the lattice; what moves is the quantum state, by exchange (flip-flop) between neighbours or by SWAP gates. Three ring states are compared: GHZ for phase-sensitive magnetometry, cluster states for measurement-based protocols and W states for loss-robust sensing. A single excitation on the ring spreads ballistically, as t rather than √t. With 15 nm between neighbours, the coupling is 15.4–30.9 kHz and an excitation reaches the opposite site in about 134 µs, within the measured T₂ of a molecular pair. All values are MODEL.</p>
+
+<h2>1. From one pair to a ring</h2>
+<p>Eight NVs with neighbour spacing d = 15 nm lie on a circle of radius 19.6 nm (circumference 120 nm). The neighbour coupling is J = D₀·f/d³ with D₀ = 52.07 MHz nm³: 15.4 kHz for an angular factor f = 1 (NV axes perpendicular to the ring plane) and up to 30.9 kHz for f = 2. A ring has no ends: every site has two neighbours, which removes edge effects and allows a parity check around the loop.</p>
+<p>The physics of the coupling decides what the ring does (engine 5). NVs of the same orientation class with equal transition frequencies <em>exchange</em> excitations: this is the natural Hamiltonian of a quantum walk. NVs detuned by at least about 1 MHz see a pure ZZ coupling, which gives CZ gates and is needed to prepare GHZ and cluster states. A ring therefore uses both regimes, switched by detuning.</p>
+<figure><img src="../validation/results/proposals/fig-c7-ring.svg" alt="Ring of eight NVs, quantum versus classical spreading, and site populations versus time."><figcaption><b>Fig. 13.</b> C7-Ring (MODEL). (a) Eight NVs, d = 15 nm, R = 19.6 nm. (b) Root-mean-square distance on the ring of a single excitation under exchange coupling (quantum walk) and under classical hopping at the same rate. (c) Site populations: the excitation reaches the opposite site (4) with population 0.929 at t ≈ 134 µs. Coupling 15.4 kHz, no decoherence.</figcaption></figure>
+
+<h2>2. Three ring states</h2>
+<table>
+ <tr><th>State</th><th>Phase sensitivity</th><th>Robustness to loss of one qubit</th><th>Use</th></tr>
+ <tr><td>GHZ</td><td>scales as N (Heisenberg), but dephases N times faster</td><td>low</td><td>magnetometry over short times</td></tr>
+ <tr><td>Cluster</td><td>depends on protocol</td><td>medium</td><td>measurement-based protocols, error detection</td></tr>
+ <tr><td>W</td><td>√N</td><td>high (7/8 of the state survives)</td><td>robust sensing</td></tr>
+</table>
+<p>Modelled GHZ fidelity after preparation with N − 1 CZ gates (t<sub>CZ</sub> = 32.4 µs) and collective dephasing: N = 4: 0.845 (gate fidelity 0.99, T₂ = 0.65 ms) to 0.653 (0.95, 0.3 ms); N = 8: 0.581 to 0.366. The Heisenberg gain of GHZ magnetometry is real only for sensing times short compared with T₂/N.</p>
+
+<h2>3. Quantum walk</h2>
+<p>A classical walker on a ring spreads diffusively, as √t; a quantum walker spreads ballistically, as t, because amplitudes interfere (Fig. 13b). On an 8-site ring with exchange coupling the excitation refocuses on the opposite site at about 134 µs with population 0.929 (Fig. 13c). Site-resolved readout of this transfer is the signature of a coherent walk.</p>
+
+<h2>4. What the ring does not do</h2>
+<p>An earlier draft proposed a Berry-phase gyroscope: a phase proportional to a solid angle after the information circles the ring. This is not supported. Passing a state between fixed spins by SWAP or exchange does not rotate any spin's quantization axis, so no geometric phase of that kind accumulates; an NV gyroscope requires physical rotation of the sensor relative to the spin axis. The ring is a magnetometer (by Ramsey phase), not a gyroscope.</p>
+
+<h2>5. Ring versus grid</h2>
+<p>C7-64 has 64 independent pairs and wins on pixel count. A ring wins on sensitivity per pixel for short sensing times and on error detection by parity. They are complementary. The roadmap is: one pair → one ring of 4, then 8 → rings connected by photonic links or dipolar chains.</p>
+
+<h2>6. Protocol for one ring</h2>
+<ol>
+ <li>(111) diamond, ¹²C 99.99% epilayer, phosphorus-doped n-type region.</li>
+ <li>Eight sites on a circle (R = 19.6 nm, d = 15 nm). Spacing below the 20–50 nm hole size of route M requires a single shaped aperture or a molecular source with several nitrogen atoms (C₅N₄Hₙ⁺ forms coupled triples); placing eight NVs 15 nm apart is not demonstrated and is the first fabrication risk.</li>
+ <li>200 keV vacancy column, short anneal at about 850 °C, O-termination.</li>
+ <li>Optical initialisation; GHZ by neighbour CZ gates (7 gates) after a Hadamard on site 0.</li>
+ <li>Walk by exchange or SWAP chain; read populations and Ramsey phase.</li>
+ <li>DEER for J, Hahn T₂, single-shot charge readout, tomography.</li>
+</ol>
+
+<h2>7. Falsifiable predictions</h2>
+<table>
+ <tr><th></th><th>Prediction</th><th>Threshold</th></tr>
+ <tr><td>PR1</td><td>Ring GHZ fidelity by tomography at 300 K</td><td>&gt; 0.70 for 4 NVs; &gt; 0.50 for 8 NVs (model: 0.366–0.581, marginal)</td></tr>
+ <tr><td>PR2</td><td>Ballistic spreading of one excitation</td><td>rms distance growing linearly in t over the first ~50 µs, and transfer to the opposite site with population &gt; 0.5</td></tr>
+ <tr><td>PR3</td><td>GHZ phase sensitivity</td><td>Ramsey phase per unit field ≥ 3× that of a single NV for 4 NVs</td></tr>
+</table>
+<p>PR3 replaces the Berry-phase prediction of the draft (Section 4). Failing PR1–PR3 refutes the ring as an enhanced sensor, even if one pair passes P1–P5.</p>
+
+<h2>8. Cost and time</h2>
+<p>Planning estimates from public facility rates, not quotations: one ring, 13,000–38,000 USD in 3–4 months; eight rings, 28,000–60,000 USD in 5–7 months, with a partner laboratory.</p>
+
+<h2>9. Limitations</h2>
+<p>No ring has been fabricated. The neighbour coupling is calculated, not measured for this geometry, and depends on the orientation classes. GHZ states are fragile to dephasing and charge instability. The ring is not a universal processor; connecting rings needs photonic links or dipolar chains.</p>
+
+<h2>Corrections to the draft</h2>
+<ul>
+ <li>The Berry-phase gyroscope and prediction were removed (Section 4).</li>
+ <li>The roles of exchange (walk) and ZZ (gates) were separated; they require equal or detuned NV frequencies respectively.</li>
+ <li>The fabrication of 15 nm spacing is flagged as not demonstrated.</li>
+</ul>
+<p>Related: <a href="c7-64.html">C7-64</a> · <a href="c7-compute.html">C7-Compute</a>.</p>
+
+<p class="note"><b>Editorial note.</b> This page reproduces the author's proposal after an independent check with the scripts in <a href="../validation/proposals/proposals_model.py">validation/proposals/proposals_model.py</a> (output: <a href="../validation/results/proposals/proposals-model.json">proposals-model.json</a>) and the v7 engines. Statements that did not survive the check are corrected in place and listed under “Corrections to the draft”. Computations and text were prepared with the assistance of an AI system (Claude, Anthropic) and reviewed by the author.</p>
+</main>
+</body>
+</html>

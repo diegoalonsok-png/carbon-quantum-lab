@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C7 engines: theory of the sensor, ring and grid engines — Carbon Quantum Lab</title>
+<meta name="description" content="Theory and corrected formulation of three predictive engines for NV pairs, rings and 3D grids (model only).">
+<meta name="author" content="Diego A. Kurilo">
+<link rel="canonical" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/c7-engines.html">
+<link rel="stylesheet" href="cql-journal.css">
+</head>
+<body>
+<div class="top"><div class="in">
+ <a class="brand" href="index.html">Carbon Quantum Lab</a>
+ <nav><a href="index.html#synthesis">C7 v7.1 (main page)</a><a href="c7-64.html">C7-64</a><a href="c7-ring.html">C7-Ring</a><a href="c7-engines.html">C7-Compute</a></nav>
+</div></div>
+<main id="top">
+<header class="paper">
+ <div class="kicker">Theory note · proposal, not a Zenodo record</div>
+ <h1>Three predictive engines for NV pairs, rings and grids: theory and corrected formulation</h1>
+ <div class="meta">Diego A. Kurilo · Carbon Quantum Lab, independent researcher, Buenos Aires, Argentina<br>Not peer reviewed · 3 December 2026</div>
+</header>
+<p class="note"><b>Evidence boundary.</b> MODEL / DESIGN only. 0 prototypes; no device of this kind has been fabricated or measured. Values marked as measured are published measurements of single components by other groups. Phononic protection is a HYPOTHESIS and is excluded from every prediction on this page.</p>
+<h2>Abstract</h2>
+<p>Three predictive engines describe the machines of the C7 roadmap: a two-qubit sensor, a ring of NVs and a three-dimensional grid. All three use one physical law, the secular dipolar coupling between NV electron spins written with their real axes, J = D₀/r³ [n̂₁·n̂₂ − 3(n̂₁·r̂)(n̂₂·r̂)], with D₀ = 52.07 MHz nm³. The angle in this law is set by the crystal and by fabrication, not by the external field. The reformulated engines give three results. A two-NV sensor at 20 nm has J = 6.5–13 kHz and a modelled CZ fidelity of 0.91–0.96. Entangling a ring improves magnetometric sensitivity only when decoherence is non-Markovian: a factor of 2.0 for 8 NVs with Hahn-type decay, and none for exponential decay. A dense grid cannot run a gate unless all spectators are decoupled; with 99% spectator suppression the cross-talk error is 1–2 × 10⁻³ per gate. All values are MODEL.</p>
+
+<h2>1. Common physics and what the angle can do</h2>
+<p>Each NV axis lies along one of the four ⟨111⟩ directions. At the fields used here (2–3 mT) the quantization axis is fixed by the 2.87 GHz zero-field splitting, which is equivalent to about 100 mT; an external field of a few millitesla does not rotate it. The factor 1 − 3cos²θ is therefore a property of the written geometry: it vanishes at θ = 54.7° for parallel axes and can be used to place neighbours that do not couple. It cannot be switched by rotating B. Couplings are switched on and off in practice by detuning (equal transition frequencies give exchange, detuned ones a pure ZZ term; engine 5 of C7 v7.1) and by dynamical decoupling applied selectively to one spin. The CZ time is t = 1/(2|J|). Dephasing is modelled as a per-qubit coherence exp[−(t/T₂)<sup>p</sup>], with p = 1 as a conservative bound and p = 3 for Hahn decay in a nuclear-spin bath.</p>
+
+<h2>2. Engine A — two-qubit sensor</h2>
+<figure><img src="../validation/results/proposals/plate-sensor.svg" alt="Two NVs to scale, coupling versus distance for four axis configurations, and CZ fidelity versus distance."><figcaption><b>Plate A.</b> (a) Two NVs 20 nm apart drawn to scale; the distance spans 56.1 cubic lattice constants. (b) |J| versus distance for parallel axes at θ = 0, 90° and 54.7°, and for a mixed-axis vertical pair (secular value). (c) CZ fidelity from dephasing alone for T₂ = 0.30 and 0.65 ms. MODEL.</figcaption></figure>
+<table>
+ <tr><th>Configuration</th><th>7.5 nm</th><th>10 nm</th><th>15 nm</th><th>20 nm</th></tr>
+ <tr><td>Parallel axes, θ = 0</td><td class="num">246.85</td><td class="num">104.14</td><td class="num">30.86</td><td class="num">13.02</td></tr>
+ <tr><td>Parallel axes, θ = 90°</td><td class="num">123.43</td><td class="num">52.07</td><td class="num">15.43</td><td class="num">6.51</td></tr>
+ <tr><td>Parallel axes, θ = 54.7°</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td></tr>
+ <tr><td>Mixed axes, vertical (secular)</td><td class="num">82.28</td><td class="num">34.71</td><td class="num">10.29</td><td class="num">4.34</td></tr>
+</table>
+<p class="note">|J| in kHz. For mixed axes the full spin Hamiltonian lowers the secular value at 2–3 mT (63–69 kHz at 7.5 nm; C7 v7.1, Section 5.7).</p>
+<p>At 20 nm with parallel axes along the pair vector, J = 13 kHz and t<sub>CZ</sub> = 38 µs; the CZ fidelity from dephasing is 0.907–0.955 for T₂ = 0.30–0.65 ms. At 10 nm it rises to 0.987–0.994. As a magnetometer, a single pair is limited by single-NV sensitivity; magnetic detection of single-neuron action potentials has been demonstrated with NV ensembles (J. F. Barry et al., <i>Proc. Natl. Acad. Sci. USA</i> 113, 14133 (2016)), and no such claim is made for one pair.</p>
+
+<h2>3. Engine B — ring</h2>
+<figure><img src="../validation/results/proposals/plate-ring.svg" alt="Ring of eight NVs, GHZ fidelity versus N and the optimal gain of GHZ sensing over independent NVs."><figcaption><b>Plate B.</b> (a) Eight NVs on a ring of 50 nm diameter (neighbour distance 19.1 nm). (b) GHZ fidelity after preparation with N − 1 CZ gates at d = 15 nm. (c) Optimal sensitivity gain of an N-qubit GHZ state over N independent NVs at equal total time, for exponential (p = 1) and Hahn-type (p = 3) decay, compared with the ideal √N. MODEL.</figcaption></figure>
+<p>For GHZ magnetometry the phase grows N times faster, but so does dephasing. With independent exponential dephasing the two effects cancel at the optimal interrogation time and entanglement gives no gain (S. F. Huelga et al., <i>Phys. Rev. Lett.</i> 79, 3865 (1997)). With Hahn-type decay (p = 3) the optimal gain is 1.59 for N = 4, 2.0 for N = 8 and 2.52 for N = 16, below the ideal √N. GHZ preparation fidelity falls with N (0.845 for N = 4, 0.581 for N = 8, 0.431 for N = 16 at gate fidelity 0.99 and T₂ = 0.65 ms). The useful ring size is therefore set by the measured noise spectrum, not by a universal optimum; a measured gain above 1 for N = 4 under Hahn-type decay is the decisive test.</p>
+
+<h2>4. Engine C — three-dimensional grid</h2>
+<figure><img src="../validation/results/proposals/plate-grid.svg" alt="A 4 by 4 by 2 grid of NVs with random orientation classes, its coupling matrix and the spectator infidelity versus number of layers."><figcaption><b>Plate C.</b> (a) 4 × 4 × 2 grid, pitch 20 nm, NV orientation classes drawn at random. (b) Coupling matrix with real axes; maximum |J| = 8.68 kHz. (c) Median spectator infidelity per CZ between two neighbours, summed over all other sites, without decoupling and with 99% suppression of spectator couplings by selective decoupling. MODEL.</figcaption></figure>
+<p>In a uniform grid the target pair and its spectators are at comparable distances, so during one CZ every neighbour acquires a conditional phase of the same order as the gate itself. Without decoupling the accumulated spectator phase destroys the gate for any number of layers. With selective decoupling that suppresses spectator couplings by 99%, the spectator error is 1.1e-03 for one layer and 2.2e-03 for six. Adding layers adds neighbours but the error saturates, because distant layers couple weakly. The engineering requirements of a grid are therefore selective decoupling of all idle spins and site-resolved addressing at 20 nm, not a geometric switch.</p>
+
+<h2>5. Corrections to the draft engines</h2>
+<ul>
+ <li>The angle between B and the NV axis does not switch the coupling at millitesla fields; ON/OFF by rotating B was removed from all three engines.</li>
+ <li>The CZ time is 1/(2|J|), not 1/|J|.</li>
+ <li>The draft ring figure gave a 200 nm diameter in the caption and 50 nm on the scale bar and repeated NV₆; the plate uses 50 nm and eight labelled sites.</li>
+ <li>The draft cross-section drew about five lattice sites between NVs 20 nm apart; the distance spans 56 lattice constants.</li>
+ <li>“Entanglement versus N” and “fidelity versus layers” curves in arbitrary units were replaced by quantities derived from the model (GHZ fidelity, optimal sensing gain, spectator infidelity).</li>
+ <li>The neuron-detection claim for a single pair was removed.</li>
+</ul>
+
+<h2>6. Falsifiable predictions</h2>
+<table>
+ <tr><th></th><th>Prediction</th><th>Threshold</th></tr>
+ <tr><td>PE1</td><td>Two pairs at equal distance, parallel axes, at θ ≈ 0 and θ ≈ 54.7°, measured by DEER</td><td>|J| ratio &gt; 10, with the 0° value within 20% of D₀·2/r³</td></tr>
+ <tr><td>PE2</td><td>GHZ versus independent sensing for 4 NVs</td><td>optimal phase-sensitivity gain &gt; 1.2 under Hahn-type decay</td></tr>
+ <tr><td>PE3</td><td>CZ between two neighbours in a cluster of ≥ 4 NVs at 20 nm with selective decoupling</td><td>process fidelity &gt; 0.80</td></tr>
+</table>
+<p>Code: <a href="../validation/proposals/three_engines.py">validation/proposals/three_engines.py</a> (NumPy; the same tensor expressions run unchanged in PyTorch). Output: <a href="../validation/results/proposals/three-engines.json">three-engines.json</a>. Related: <a href="c7-ring.html">C7-Ring</a> · <a href="c7-compute.html">C7-Compute</a> · <a href="c7-64.html">C7-64</a>.</p>
+<p class="note"><b>Editorial note.</b> This page reproduces the author's proposal after an independent check with the scripts in <a href="../validation/proposals/proposals_model.py">validation/proposals/proposals_model.py</a> (output: <a href="../validation/results/proposals/proposals-model.json">proposals-model.json</a>) and the v7 engines. Statements that did not survive the check are corrected in place and listed under “Corrections to the draft”. Computations and text were prepared with the assistance of an AI system (Claude, Anthropic) and reviewed by the author.</p>
+</main>
+</body>
+</html>
