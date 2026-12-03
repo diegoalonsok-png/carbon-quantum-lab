@@ -1,0 +1,366 @@
+{
+  "id": "CQ-C7-SCREEN01",
+  "date": "2026-12-02",
+  "torch": "2.10.0+cpu",
+  "cases": 36,
+  "pair_rows": [
+    {
+      "r_nm": 7,
+      "angular_abs": 1,
+      "J_Hz": 151720.1166180758,
+      "CZ_us": 3.2955418908531904,
+      "T2_us": 80,
+      "graph_state_fidelity": 0.9600498569133397
+    },
+    {
+      "r_nm": 7,
+      "angular_abs": 1,
+      "J_Hz": 151720.1166180758,
+      "CZ_us": 3.2955418908531904,
+      "T2_us": 306.83,
+      "graph_state_fidelity": 0.9893453950617984
+    },
+    {
+      "r_nm": 7,
+      "angular_abs": 1,
+      "J_Hz": 151720.1166180758,
+      "CZ_us": 3.2955418908531904,
+      "T2_us": 500,
+      "graph_state_fidelity": 0.9934413790551677
+    },
+    {
+      "r_nm": 7,
+      "angular_abs": 2,
+      "J_Hz": 303440.2332361516,
+      "CZ_us": 1.6477709454265952,
+      "T2_us": 80,
+      "graph_state_fidelity": 0.9797174372968672
+    },
+    {
+      "r_nm": 7,
+      "angular_abs": 2,
+      "J_Hz": 303440.2332361516,
+      "CZ_us": 1.6477709454265952,
+      "T2_us": 306.83,
+      "graph_state_fidelity": 0.9946512599059854
+    },
+    {
+      "r_nm": 7,
+      "angular_abs": 2,
+      "J_Hz": 303440.2332361516,
+      "CZ_us": 1.6477709454265952,
+      "T2_us": 500,
+      "graph_state_fidelity": 0.9967125886653553
+    },
+    {
+      "r_nm": 8,
+      "angular_abs": 1,
+      "J_Hz": 101640.625,
+      "CZ_us": 4.919292851652575,
+      "T2_us": 80,
+      "graph_state_fidelity": 0.9412504527792042
+    },
+    {
+      "r_nm": 8,
+      "angular_abs": 1,
+      "J_Hz": 101640.625,
+      "CZ_us": 4.919292851652575,
+      "T2_us": 306.83,
+      "graph_state_fidelity": 0.9841584459568564
+    },
+    {
+      "r_nm": 8,
+      "angular_abs": 1,
+      "J_Hz": 101640.625,
+      "CZ_us": 4.919292851652575,
+      "T2_us": 500,
+      "graph_state_fidelity": 0.9902336175596962
+    },
+    {
+      "r_nm": 8,
+      "angular_abs": 2,
+      "J_Hz": 203281.25,
+      "CZ_us": 2.4596464258262873,
+      "T2_us": 80,
+      "graph_state_fidelity": 0.9699514435311586
+    },
+    {
+      "r_nm": 8,
+      "angular_abs": 2,
+      "J_Hz": 203281.25,
+      "CZ_us": 2.4596464258262873,
+      "T2_us": 306.83,
+      "graph_state_fidelity": 0.99203166551839
+    },
+    {
+      "r_nm": 8,
+      "angular_abs": 2,
+      "J_Hz": 203281.25,
+      "CZ_us": 2.4596464258262873,
+      "T2_us": 500,
+      "graph_state_fidelity": 0.9950988072378402
+    },
+    {
+      "r_nm": 12,
+      "angular_abs": 1,
+      "J_Hz": 30115.74074074074,
+      "CZ_us": 16.60261337432744,
+      "T2_us": 80,
+      "graph_state_fidelity": 0.8213676330136607
+    },
+    {
+      "r_nm": 12,
+      "angular_abs": 1,
+      "J_Hz": 30115.74074074074,
+      "CZ_us": 16.60261337432744,
+      "T2_us": 306.83,
+      "graph_state_fidelity": 0.9480213558889699
+    },
+    {
+      "r_nm": 12,
+      "angular_abs": 1,
+      "J_Hz": 30115.74074074074,
+      "CZ_us": 16.60261337432744,
+      "T2_us": 500,
+      "graph_state_fidelity": 0.9676066838225287
+    },
+    {
+      "r_nm": 12,
+      "angular_abs": 2,
+      "J_Hz": 60231.48148148148,
+      "CZ_us": 8.30130668716372,
+      "T2_us": 80,
+      "graph_state_fidelity": 0.9038646281595079
+    },
+    {
+      "r_nm": 12,
+      "angular_abs": 2,
+      "J_Hz": 60231.48148148148,
+      "CZ_us": 8.30130668716372,
+      "T2_us": 306.83,
+      "graph_state_fidelity": 0.9734857618973781
+    },
+    {
+      "r_nm": 12,
+      "angular_abs": 2,
+      "J_Hz": 60231.48148148148,
+      "CZ_us": 8.30130668716372,
+      "T2_us": 500,
+      "graph_state_fidelity": 0.9836022290044171
+    },
+    {
+      "r_nm": 20,
+      "angular_abs": 1,
+      "J_Hz": 6505,
+      "CZ_us": 76.86395080707149,
+      "T2_us": 80,
+      "graph_state_fidelity": 0.47788665434830846
+    },
+    {
+      "r_nm": 20,
+      "angular_abs": 1,
+      "J_Hz": 6505,
+      "CZ_us": 76.86395080707149,
+      "T2_us": 306.83,
+      "graph_state_fidelity": 0.7906799997300711
+    },
+    {
+      "r_nm": 20,
+      "angular_abs": 1,
+      "J_Hz": 6505,
+      "CZ_us": 76.86395080707149,
+      "T2_us": 500,
+      "graph_state_fidelity": 0.8625814988900697
+    },
+    {
+      "r_nm": 20,
+      "angular_abs": 2,
+      "J_Hz": 13010,
+      "CZ_us": 38.431975403535745,
+      "T2_us": 80,
+      "graph_state_fidelity": 0.6549147914131048
+    },
+    {
+      "r_nm": 20,
+      "angular_abs": 2,
+      "J_Hz": 13010,
+      "CZ_us": 38.431975403535745,
+      "T2_us": 306.83,
+      "graph_state_fidelity": 0.8857369152324446
+    },
+    {
+      "r_nm": 20,
+      "angular_abs": 2,
+      "J_Hz": 13010,
+      "CZ_us": 38.431975403535745,
+      "T2_us": 500,
+      "graph_state_fidelity": 0.9273842431421779
+    },
+    {
+      "r_nm": 30,
+      "angular_abs": 1,
+      "J_Hz": 1927.4074074074074,
+      "CZ_us": 259.41583397386626,
+      "T2_us": 80,
+      "graph_state_fidelity": 0.2699105773216317
+    },
+    {
+      "r_nm": 30,
+      "angular_abs": 1,
+      "J_Hz": 1927.4074074074074,
+      "CZ_us": 259.41583397386626,
+      "T2_us": 306.83,
+      "graph_state_fidelity": 0.5107640222363804
+    },
+    {
+      "r_nm": 30,
+      "angular_abs": 1,
+      "J_Hz": 1927.4074074074074,
+      "CZ_us": 259.41583397386626,
+      "T2_us": 500,
+      "graph_state_fidelity": 0.636178163777657
+    },
+    {
+      "r_nm": 30,
+      "angular_abs": 2,
+      "J_Hz": 3854.814814814815,
+      "CZ_us": 129.70791698693313,
+      "T2_us": 80,
+      "graph_state_fidelity": 0.3585805546508633
+    },
+    {
+      "r_nm": 30,
+      "angular_abs": 2,
+      "J_Hz": 3854.814814814815,
+      "CZ_us": 129.70791698693313,
+      "T2_us": 306.83,
+      "graph_state_fidelity": 0.684964762371063
+    },
+    {
+      "r_nm": 30,
+      "angular_abs": 2,
+      "J_Hz": 3854.814814814815,
+      "CZ_us": 129.70791698693313,
+      "T2_us": 500,
+      "graph_state_fidelity": 0.7845549575904326
+    },
+    {
+      "r_nm": 2000,
+      "angular_abs": 1,
+      "J_Hz": 0.006505,
+      "CZ_us": 76863950.80707148,
+      "T2_us": 80,
+      "graph_state_fidelity": 0.25
+    },
+    {
+      "r_nm": 2000,
+      "angular_abs": 1,
+      "J_Hz": 0.006505,
+      "CZ_us": 76863950.80707148,
+      "T2_us": 306.83,
+      "graph_state_fidelity": 0.25
+    },
+    {
+      "r_nm": 2000,
+      "angular_abs": 1,
+      "J_Hz": 0.006505,
+      "CZ_us": 76863950.80707148,
+      "T2_us": 500,
+      "graph_state_fidelity": 0.25
+    },
+    {
+      "r_nm": 2000,
+      "angular_abs": 2,
+      "J_Hz": 0.01301,
+      "CZ_us": 38431975.40353574,
+      "T2_us": 80,
+      "graph_state_fidelity": 0.25
+    },
+    {
+      "r_nm": 2000,
+      "angular_abs": 2,
+      "J_Hz": 0.01301,
+      "CZ_us": 38431975.40353574,
+      "T2_us": 306.83,
+      "graph_state_fidelity": 0.25
+    },
+    {
+      "r_nm": 2000,
+      "angular_abs": 2,
+      "J_Hz": 0.01301,
+      "CZ_us": 38431975.40353574,
+      "T2_us": 500,
+      "graph_state_fidelity": 0.25
+    }
+  ],
+  "charge_model": {
+    "temperature_K": [
+      300,
+      315,
+      340
+    ],
+    "offset_eV": [
+      -0.1,
+      -0.05,
+      0,
+      0.05,
+      0.1,
+      0.15
+    ],
+    "p_negative": [
+      [
+        0.020468792121107807,
+        0.1262989720344026,
+        0.5,
+        0.8737010279655975,
+        0.9795312078788923,
+        0.9969883742528244
+      ],
+      [
+        0.02450724351898724,
+        0.13681646261475516,
+        0.5,
+        0.8631835373852449,
+        0.9754927564810127,
+        0.9960337536807664
+      ],
+      [
+        0.03188875494339783,
+        0.15361215056279984,
+        0.5,
+        0.8463878494372001,
+        0.9681112450566021,
+        0.9940573535945818
+      ]
+    ],
+    "p_both_independent": [
+      [
+        0.00041897145089712505,
+        0.01595143033694681,
+        0.25,
+        0.7633534862681417,
+        0.9594813872086816,
+        0.9939858183952898
+      ],
+      [
+        0.000600604984898942,
+        0.018718744442414698,
+        0.25,
+        0.7450858192129045,
+        0.9515861179469244,
+        0.9920832384713977
+      ],
+      [
+        0.0010168926918400795,
+        0.023596692800528285,
+        0.25,
+        0.7163723916749286,
+        0.9372393828050443,
+        0.9881500222354634
+      ]
+    ]
+  },
+  "kBT_300K_meV": 25.851999786,
+  "cell_density_20nm_cm3": 125000000000000000,
+  "limitations": "Pair CSV from executed local PyTorch/Python screen. Charge occupation cross-checked arithmetically; hypothetical two-state energy offsets, not actual charge-transition levels. No thermal binding, atomistic simulation, phonon suppression, fabricated device or measured fidelity. Graph-state fidelity under ideal CZ with independent exponential pure dephasing only."
+}
