@@ -1,4 +1,34 @@
 # Carbon Quantum Lab
+### Design studies of NV-diamond quantum devices — hybrid diamond–graphene sensor and all-diamond NV-pair grid (C7)
+
+**Diego A. Kurilo · Independent researcher · Buenos Aires, Argentina**
+
+> **Theoretical design study.** The project has no laboratory: no device has been fabricated or measured. Device numbers are model outputs; component values are published measurements by other groups, cited on the site.
+
+**Academic site:** [English](https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index.html) · [Español](https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index-es.html)
+
+| Version | Content | DOI |
+|---|---|---|
+| v1.1 | Hybrid NV / ABC-trilayer graphene chip (canonical design reference) | [10.5281/zenodo.24736372](https://doi.org/10.5281/zenodo.24736372) |
+| v4 · C7 v2 | NV-pair grid with geometric confinement | [10.5281/zenodo.24767587](https://doi.org/10.5281/zenodo.24767587) |
+| v5 · C7 v2.1 | Uncertainty, benchmarks, falsifiable predictions | [10.5281/zenodo.24776619](https://doi.org/10.5281/zenodo.24776619) |
+
+## Independent validation (3 December 2026)
+
+Every quantitative claim is recomputed from physical constants and the deposited data, and compared with published measurements:
+
+```bash
+python3 validation/c7_validation.py       # C7: dipolar coupling, CZ time, error budget, J post-selection Monte Carlo, Stark, charge
+python3 validation/hybrid_validation.py   # hybrid chip: stack, gate field, band gap vs kT, T2 vs literature, current field at the NV, drawings
+```
+
+Results: `validation/results/` (JSON and SVG). The C7 CSV files in `research/c7/today/` are byte-identical to the Zenodo v4/v5 files (MD5 checked by the script). Citation metadata: [`CITATION.cff`](CITATION.cff).
+
+---
+
+## Historical README (web edition B.7)
+
+# Carbon Quantum Lab
 ### Computational Research on Diamond–Graphene Hybrid Quantum Devices
 
 **Diego A. Kurilo · Buenos Aires, Argentina · Diciembre 2026**
