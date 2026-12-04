@@ -47,6 +47,9 @@ identifiers:
     value: 10.5281/zenodo.24826984
     description: "v10.0–v10.1 — one-by-one system and rotating the crystal (proposals; supplement to v9.4–v9.9)"
   - type: doi
+    value: 10.5281/zenodo.24827985
+    description: "v11 — the subtle wall (proposal; supplement to v10.0–v10.1)"
+  - type: doi
     value: 10.5281/zenodo.24736371
     description: "Concept DOI (all versions)"
 preferred-citation:
