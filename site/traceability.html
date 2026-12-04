@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Traceability matrix — Carbon Quantum Lab</title>
+<meta name="description" content="Sixteen-row traceability matrix of the C7 fabrication requirements (model only).">
+<meta name="author" content="Diego A. Kurilo">
+<link rel="canonical" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/traceability.html">
+<link rel="stylesheet" href="cql-journal.css">
+<link rel="stylesheet" href="cql-fabrication.css">
+</head>
+<body>
+<div class="top"><div class="in">
+ <a class="brand" href="index.html">Carbon Quantum Lab</a>
+ <nav class="fabnav"><a href="index.html">Home</a><a href="object-c7-1.html">C7-1</a><a href="object-c7-ring.html">C7-Ring</a><a href="object-c7-64.html">C7-64</a><a href="industrial-pathway.html">Industrial pathway</a><a href="d1-validation.html">D.1 Validation</a><a href="d2-uses.html">D.2 Uses</a><a href="traceability.html" aria-current="page">Traceability</a><a href="traveler.html">Traveler</a><a href="../publications/2026-12-03-c7-fabrication/C7-Spec-Sheet-1Pair.pdf">Spec sheet (PDF)</a><a href="c7-v9.html">C7 v9</a></nav>
+</div></div>
+<main id="top">
+<header class="paper">
+ <div class="kicker">Traceability</div>
+ <h1>Master traceability matrix — requirement → mathematics → spec → process → supplier → test</h1>
+ <div class="meta">Diego A. Kurilo · Carbon Quantum Lab, independent researcher, Buenos Aires, Argentina<br>
+ Web edition C.3 · 4 December 2026 · design state C7 v8 (<a href="https://doi.org/10.5281/zenodo.24788459">10.5281/zenodo.24788459</a>) with supplements v9 (<a href="https://doi.org/10.5281/zenodo.24803661">10.5281/zenodo.24803661</a>) and v9.1 (<a href="https://doi.org/10.5281/zenodo.24804506">10.5281/zenodo.24804506</a>)</div>
+</header>
+<p class="note"><b>Evidence boundary.</b> All values are MODEL unless marked MEASURED. 0 prototypes. TRL 2 / MRL 1–2. Phononic protection is a HYPOTHESIS, excluded from success criteria. Companies named on this page are <b>candidates, not partners</b>: no contact, endorsement or partnership is implied. This page does not claim 100%: 100% means peer-reviewed, independently replicated and experimentally confirmed.</p>
+
+<p class="note"><b>Legend.</b> All values MODEL unless marked MEASURED. 0 prototypes. TRL 2 / MRL 1–2. Candidates are not partners; no partnership implied.</p>
+<table class="trace">
+<tr><th>ID</th><th>Requirement</th><th>Engineering mathematics</th><th>Spec / tolerance</th><th>Process / with what</th><th>With whom (candidate)</th><th>Acceptance test</th><th>Object</th></tr>
+<tr><td>TR-01</td><td>Substrate (111)</td><td>NV projection on [111] = 1 (aligned), −1/3 (misaligned)</td><td>(111) single-crystal CVD, ¹²C ≥ 99.99 %, Ra &lt; 0.5 nm, 3 × 3 mm or 5 × 5 mm</td><td>CVD growth + polishing</td><td>Element Six / Diamond Foundry</td><td>AFM + XRD</td><td>C7-1, Ring, 64</td></tr>
+<tr><td>TR-02</td><td>¹²C epilayer</td><td>T₂ limited by the ¹³C bath, hence pure ¹²C</td><td>¹²C epilayer, no graphitisation</td><td>PECVD</td><td>Element Six / Diatope</td><td>PL + SIMS witness</td><td>All</td></tr>
+<tr><td>TR-03</td><td>δ-layer FWHM</td><td>σ<sub>layer</sub> = FWHM/2.355, σ<sub>d</sub> = √2·σ<sub>layer</sub></td><td>FWHM 1.6 nm target, 3.55 nm max</td><td>δ-doping growth + SIMS witness</td><td>Diatope</td><td>SIMS</td><td>All</td></tr>
+<tr><td>TR-04</td><td>Vertical spacing 7.5 nm</td><td>J<sub>signed</sub> = D₀(1 − 3cos²θ)/d³, D₀ = 52,070 kHz·nm³; at 7.5 nm |J| = 246.9 kHz, d|J|/dd = −98.7 kHz/nm</td><td>d = 7.5 nm; P(6 ≤ d ≤ 9) = 0.881 at 1.6 nm / 0.518 at 3.55 nm</td><td>2 δ-layers 7.5 nm apart</td><td>Diatope</td><td>SIMS + DEER</td><td>All</td></tr>
+<tr><td>TR-05</td><td>Mask / pitch / alignment</td><td>Lateral coincidence = Poisson per site</td><td>Aperture 20–50 nm, pitch 1.0 µm, alignment ≤ 40 nm, field ≥ 164 sites (C7-1) / 12 sites ring (Ring) / 89 × 89 (64)</td><td>EBL + registration</td><td>EBL lab / Diatope</td><td>SEM + alignment</td><td>All</td></tr>
+<tr><td>TR-06</td><td>Molecular implantation</td><td>1 NV per δ-layer per site</td><td>¹⁵N₂⁺ low keV 2–5 keV, dose to be agreed</td><td>Implanter</td><td>Diatope (option A)</td><td>Dose + PL</td><td>All</td></tr>
+<tr><td>TR-07</td><td>Anneal</td><td>Vacancy → NV conversion, run success 0.85</td><td>800 °C / 2 h vacuum (or supplier standard)</td><td>Vacuum furnace</td><td>Diatope / lab</td><td>PL</td><td>All</td></tr>
+<tr><td>TR-08</td><td>Coherence T₂</td><td>Hahn echo, T₂ &gt; 100 µs required</td><td>T₂ &gt; 100 µs for both NVs</td><td>Hahn measurement</td><td>ODMR lab</td><td>Hahn echo</td><td>All</td></tr>
+<tr><td>TR-09</td><td>Coupling J</td><td>Threshold |J| ≥ 45 kHz ⇔ d ≤ 13.23 nm at θ = 0</td><td>|J| ≥ 45 kHz, signed J = D₀(1 − 3cos²θ)/d³</td><td>DEER</td><td>ODMR/DEER lab</td><td>DEER</td><td>All</td></tr>
+<tr><td>TR-10</td><td>Addressable orientation</td><td>P<sub>aligned</sub> = 1/4. Pair: P(0) = 0.5625, P(1) = 0.3750, P(2) = 0.0625, P(≥ 1) = 0.4375</td><td>≥ 1 NV aligned under B ∥ [111], or gradient / ¹⁴N/¹⁵N label</td><td>B ∥ [111] + ODMR</td><td>Lab</td><td>ODMR splitting</td><td>All</td></tr>
+<tr><td>TR-11</td><td>Charge NV⁻</td><td>d[NV⁻]/dt = k<sub>rec</sub>[NV⁰] − k<sub>ion</sub>[NV⁻]; steady state k<sub>rec</sub>/(k<sub>rec</sub> + k<sub>ion</sub>)</td><td>NV⁻ ≥ 97 % after post-selection, requires k<sub>rec</sub>/k<sub>ion</sub> ≥ 32.3</td><td>Charge pre-selection</td><td>Lab</td><td>PL + ODMR</td><td>All</td></tr>
+<tr><td>TR-12</td><td>Yield, one pair</td><td>P<sub>pair</sub> = 0.014/site, P<sub>usable</sub> = 0.0081/site. 164 sites: expected 2.30 ± 1.50, P(≥ 1) = 0.901 cond. / 0.766 total</td><td>≥ 1 pair in 164 sites</td><td>PL + ODMR mapping</td><td>Lab</td><td>P1 count</td><td>C7-1</td></tr>
+<tr><td>TR-13</td><td>Ring circulation</td><td>Phase φ = γ·B·t, γ = 28 GHz/T; B = 1.76 nT, t = 100 µs → φ = 0.031 rad</td><td>Ring of 12 sites, circumference 12 µm, diameter 3.8 µm, expected 5.25 addressable pairs</td><td>Ring mask + Ramsey/Hahn/DEER sequences</td><td>Lab + Qnami / QZabre / QuantumDiamonds (validators)</td><td>Survival over one turn*</td><td>Ring</td></tr>
+<tr><td>TR-14</td><td>Scale to 64</td><td>N<sub>sites</sub> = N<sub>pairs</sub>/P<sub>usable</sub>. For 64 at 0.0081 = 7,901 sites = 89 × 89 µm = 7,921 µm². With 4,624 sites expected only 37.5 ± 6.1</td><td>Field 89 × 89, not 68 × 68, if the goal is 64 usable pairs</td><td>Serigraphy = masked parallel implantation + automated mapping</td><td>Diamond Foundry (wafer) + Diatope (implantation)</td><td>Wafer yield map</td><td>C7-64</td></tr>
+<tr><td>TR-15</td><td>Sensitivity / detection</td><td>t = (5·sens/B)², B = 1.76 nT, SNR 5</td><td>4.9 = 3.2 min, 10 = 13.5 min, 25 = 1.40 h, 50 = 5.60 h, 100 = 22.42 h. Sensitivity 4.9 assumed, not measured</td><td>Sequence according to use</td><td>Lab</td><td>SNR measurement</td><td>C7-1, Ring, 64</td></tr>
+<tr><td>TR-16</td><td>Cost / time / BOM</td><td>Cost per usable pair = total cost / usable pairs</td><td>C7-1: 12.6–36.1 k USD, 3–4 months. C7-64: 25–55 k USD, 5–7 months. BOM: substrate + epilayer + mask + tool time + characterisation</td><td>Quotation for option A or B</td><td>Supplier + lab</td><td>Quotation + traveler</td><td>All</td></tr>
+</table>
+<p class="note"><b>TR-14.</b> 4,624 sites give 37.5 ± 6.1 usable pairs; 7,901 sites are needed for 64 usable pairs. <b>TR-03/TR-04.</b> The vertical straggle alone does not explain 0.44 / 0.32; those are combined probabilities. <b>TR-13*.</b> At 1.0 µm pitch the pairs do not interact (|J| ≈ 0.1 Hz); the one-turn survival test applies only with nanometre spacing or a mediated link (see the <a href="object-c7-ring.html">C7-Ring object</a>).</p>
+<p>Objects: <a href="object-c7-1.html">C7-1</a> · <a href="object-c7-ring.html">C7-Ring</a> · <a href="object-c7-64.html">C7-64</a> · <a href="d1-validation.html">D.1</a> · <a href="d2-uses.html">D.2</a> · <a href="traveler.html">Traveler</a></p>
+
+<footer class="fabfoot"><p>Traceability rows TR-01 to TR-16: <a href="traceability.html">traceability matrix</a>. Numbers recomputed by <a href="../validation/d1_validation.py">validation/d1_validation.py</a>. Source and history on <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab">GitHub</a>. CC BY 4.0.</p></footer>
+</main>
+</body>
+</html>

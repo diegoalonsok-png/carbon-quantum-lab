@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite the Zenodo version that contains the result you use."
 title: "Carbon Quantum Lab: design studies of NV-diamond quantum devices"
-abstract: "Theoretical design studies of a hybrid NV-diamond / ABC-trilayer-graphene sensor and an all-diamond NV-pair design (C7, current version v7.1), with an independent validation against published measurements, corrected simulation engines and two preprints. No device has been fabricated or measured."
+abstract: "Theoretical design studies of a hybrid NV-diamond / ABC-trilayer-graphene sensor and an all-diamond NV-pair design (C7, current version v7.1), with a computational verification and literature-based benchmarking against published measurements, corrected simulation engines and two preprints. No device has been fabricated or measured."
 type: software
 authors:
   - family-names: Kurilo
@@ -10,7 +10,7 @@ authors:
     email: diegoalonsok@gmail.com
 repository-code: "https://github.com/diegoalonsok-png/carbon-quantum-lab"
 url: "https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index.html"
-date-released: 2026-12-03
+date-released: 2026-12-04
 keywords: [NV centres, diamond, ABC trilayer graphene, hBN, quantum sensing, spin qubits, design study]
 identifiers:
   - type: doi
@@ -32,19 +32,25 @@ identifiers:
     value: 10.5281/zenodo.24788459
     description: "v8 — C7 v8: engines, masked parallel implantation, scalability and costs (supplement to v7)"
   - type: doi
+    value: 10.5281/zenodo.24803661
+    description: "v9 — C7 v9: Vertex Polarization Machine and 3D Electron-Beam Stereostructure (supplement to v8)"
+  - type: doi
+    value: 10.5281/zenodo.24804506
+    description: "v9.1 — C7 v9.1: Failure Probabilities (supplement to v9)"
+  - type: doi
     value: 10.5281/zenodo.24736371
     description: "Concept DOI (all versions)"
 preferred-citation:
   type: generic
-  title: "C7 v2.2 — Corrected: Vertical Pairs, N-type Charge, and Orientation Addressing"
+  title: "C7 v8: Engines, Masked Parallel Implantation (\"Serigraphy\"), Scalability and Costs"
   authors:
     - family-names: Kurilo
       given-names: Diego A.
   publisher:
     name: Zenodo
-  version: "v6"
+  version: "v8"
   year: 2026
-  doi: 10.5281/zenodo.24779842
+  doi: 10.5281/zenodo.24788459
 references:
   - type: report
     title: "Vertical nitrogen-vacancy pairs from δ-doped diamond for a room-temperature dipolar two-qubit gate: a constructive yield analysis (C7 v7.1, preprint)"
@@ -63,7 +69,7 @@ references:
     doi: 10.5281/zenodo.24783183
     url: "https://github.com/diegoalonsok-png/carbon-quantum-lab/blob/main/publications/manuscripts/A-hybrid-sensor/hybrid-NV-graphene-sensor.pdf"
   - type: report
-    title: "Independent quantitative validation of two NV-diamond device designs (CQL-TN-2026-01)"
+    title: "Computational verification and literature-based benchmarking of two NV-diamond device designs (CQL-TN-2026-01)"
     authors:
       - family-names: Kurilo
         given-names: Diego A.

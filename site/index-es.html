@@ -4,13 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Carbon Quantum Lab — Estudios de diseño de dispositivos cuánticos con centros NV en diamante</title>
-<meta name="description" content="Estudio teórico abierto de un sensor híbrido diamante NV / grafeno ABC y de una grilla de pares NV en diamante (C7), con validación independiente frente a mediciones publicadas. Sin dispositivo fabricado.">
+<meta name="description" content="Estudio teórico abierto de un sensor híbrido diamante NV / grafeno ABC y de una grilla de pares NV en diamante (C7), con verificación computacional y contraste con la literatura frente a mediciones publicadas. Sin dispositivo fabricado.">
 <meta name="author" content="Diego A. Kurilo">
 <link rel="canonical" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index-es.html">
 <link rel="alternate" hreflang="en" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index.html">
 <link rel="alternate" hreflang="es" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index-es.html">
 <link rel="alternate" hreflang="x-default" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index.html">
 <link rel="stylesheet" href="cql-journal.css">
+<link rel="stylesheet" href="cql-fabrication.css">
 </head>
 <body>
 <div class="top"><div class="in">
@@ -20,6 +21,7 @@
  </nav>
  <a class="lang" href="index.html" hreflang="en">English</a>
 </div></div>
+<div class="fabbar"><div class="in"><span class="fablabel">Fabricación (páginas en inglés):</span><a href="object-c7-1.html">C7-1</a><a href="object-c7-ring.html">C7-Ring</a><a href="object-c7-64.html">C7-64</a><a href="industrial-pathway.html">Industrial pathway</a><a href="d1-validation.html">D.1 Validation</a><a href="d2-uses.html">D.2 Uses</a><a href="traceability.html">Traceability</a><a href="traveler.html">Traveler</a><a href="../publications/2026-12-03-c7-fabrication/C7-Spec-Sheet-1Pair.pdf">Spec sheet (PDF)</a><a href="c7-v9.html">C7 v9</a></div></div>
 
 <main id="top">
 <aside class="toc"><b>Contenido</b><a href="#top">Resumen</a><a href="#citar">Qué citar</a><a href="#arquitectura">1. Arquitectura</a><a href="#metodos">2. Métodos</a><a href="#resultados">3. Resultados</a><a href="#incertidumbre">4. Incertidumbre</a><a href="#construccion">5. Ruta constructiva</a><a class="sub" href="#motores">5.5 Motores del autor</a><a class="sub" href="#sintesis">5.6 Cuatro cuellos</a><a class="sub" href="#qubits">5.7 Verificación de qubits</a><a class="sub" href="#construir">5.8 Probabilidad de construcción</a><a href="c7-roadmap.html">Hoja de ruta y propuestas</a><a href="#predicciones">6. Predicciones P1–P5</a><a href="#limitaciones">7. Limitaciones</a><a href="#datos">8. Datos y motores</a><a href="#referencias">9. Referencias</a></aside>
@@ -39,7 +41,7 @@
  <li>3/12/2026 — Dos manuscritos en REVTeX (preprints, sin revisión por pares): <a href="../publications/manuscripts/B-c7-vertical-pairs/C7-vertical-pairs.pdf">pares NV verticales en diamante δ-dopado, C7 v7.1 (PDF en inglés, 5 págs.)</a> y <a href="../publications/manuscripts/A-hybrid-sensor/hybrid-NV-graphene-sensor.pdf">límites de factibilidad del sensor híbrido (PDF en inglés, 3 págs.)</a>; motores corregidos v7 (Sección 5.5).</li>
  <li>3/12/2026 — Zenodo v6, C7 v2.2 (pares verticales, carga tipo n, direccionamiento por orientación): <a href="https://doi.org/10.5281/zenodo.24779842">10.5281/zenodo.24779842</a>. Adopta las correcciones de esta validación; esta edición agrega la ruta constructiva, el proceso, el costo y la geometría del haz de electrones (Sección 5).</li>
  <li>3/12/2026 — Nota técnica CQL-TN-2026-01: <a href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf">validación cuantitativa independiente (PDF en inglés, 3 págs.)</a>.</li>
- <li>3/12/2026 — Edición web C.1: reorganización académica y validación independiente (scripts reproducibles, integridad de datos frente a Zenodo, planos de referencia corregidos).</li>
+ <li>3/12/2026 — Edición web C.1: reorganización académica y verificación computacional (scripts reproducibles, integridad de datos frente a Zenodo, planos de referencia corregidos).</li>
  <li>3/12/2026 — B.7: C7 v2.1 publicada como Zenodo v5, <a href="https://doi.org/10.5281/zenodo.24776619">10.5281/zenodo.24776619</a>.</li>
  <li>3/12/2026 — C7 v2 publicada como Zenodo v4, <a href="https://doi.org/10.5281/zenodo.24767587">10.5281/zenodo.24767587</a>.</li>
 </ul></div>
@@ -48,7 +50,7 @@
 <section class="abstract">
  <h2>Resumen</h2>
  <p>El programa explora dos caminos hacia dispositivos de espín en estado sólido basados en centros nitrógeno-vacante (NV) del diamante. El <b>carril A</b> es un sensor híbrido criogénico: una matriz de 5 × 5 NV a 10 nm de la superficie, bajo un canal de grafeno tricapa ABC con doble compuerta, aislado con nitruro de boro hexagonal (hBN); la pila nominal mide 41,70 nm (Zenodo v1.1). El <b>carril B</b> (C7) elimina el grafeno: pares NV separados 7–8 nm se escriben en celdas de 20 nm con un haz de electrones de 200 keV y se acoplan por interacción dipolar magnética para una compuerta de dos qubits a 300 K (Zenodo v4 y v5).</p>
- <p>Esta edición agrega una <a href="#validacion">validación independiente</a>. Cada afirmación cuantitativa se recalcula a partir de constantes físicas y de los datos depositados, y se compara con mediciones publicadas. Los archivos de datos depositados son idénticos byte a byte a los de Zenodo. El acoplamiento dipolar, los tiempos de compuerta, los márgenes de campo y el rango de gap son consistentes con la literatura. Cuatro resultados requieren revisión antes de la evaluación por pares:</p>
+ <p>Esta edición agrega una <a href="#validacion">verificación computacional y contraste con la literatura</a> (recálculo interno del autor con asistencia de IA, no autoría independiente). Cada afirmación cuantitativa se recalcula a partir de constantes físicas y de los datos depositados, y se compara con mediciones publicadas. Los archivos de datos depositados son idénticos byte a byte a los de Zenodo. El acoplamiento dipolar, los tiempos de compuerta, los márgenes de campo y el rango de gap son consistentes con la literatura. Cuatro resultados requieren revisión antes de la evaluación por pares:</p>
  <ul>
   <li>El rendimiento de la post-selección en J es del 22 %, no del 35–40 %.</li>
   <li>El direccionamiento por efecto Stark a 30–50 MHz no está sustentado para el espín del estado fundamental del NV.</li>
@@ -66,12 +68,15 @@
  <tr><td class="num">v1.1</td><td>Carril A — chip híbrido NV / grafeno tricapa ABC en arquitectura de tres placas (castellano). Referencia canónica del diseño.</td><td><a href="https://doi.org/10.5281/zenodo.24736372">10.5281/zenodo.24736372</a></td></tr>
  <tr><td class="num">v4 · C7 v2</td><td>Carril B — grilla 3D con confinamiento geométrico, barrido de 36 casos, cadena de probabilidades, 15 escenarios PyTorch (EN/ES).</td><td><a href="https://doi.org/10.5281/zenodo.24767587">10.5281/zenodo.24767587</a></td></tr>
  <tr><td class="num">v5 · C7 v2.1</td><td>Carril B — incertidumbre, comparación con la literatura, presupuesto de error, cinco predicciones falsables, protocolo de un par (EN). Publicado el 3/12/2026.</td><td><a href="https://doi.org/10.5281/zenodo.24776619">10.5281/zenodo.24776619</a></td></tr>
- <tr><td class="num">v6 · C7 v2.2</td><td>Carril B — diseño corregido: pares verticales a partir de dos capas δ-dopadas a lo largo de [111], control de carga tipo n (fósforo), direccionamiento por orientación; adopta las seis correcciones de la validación independiente. Publicado el 3/12/2026.</td><td><a href="https://doi.org/10.5281/zenodo.24779842">10.5281/zenodo.24779842</a></td></tr>
+ <tr><td class="num">v6 · C7 v2.2</td><td>Carril B — diseño corregido: pares verticales a partir de dos capas δ-dopadas a lo largo de [111], control de carga tipo n (fósforo), direccionamiento por orientación; adopta las seis correcciones de la verificación computacional. Publicado el 3/12/2026.</td><td><a href="https://doi.org/10.5281/zenodo.24779842">10.5281/zenodo.24779842</a></td></tr>
  <tr><td class="num">v7 · C7-64</td><td>C7-64: de un par entrelazado a 64 pares — escalado, viabilidad y usos industriales (suplemento de C7 v7.1). Matriz lógica de 8 × 8 con 64 pares (128 qubits), paso de 1,0 µm, campo físico de 68 × 68 = 4.624 sitios, rendimiento de la ruta M de 0,014 por sitio. Costos de planificación: un par, 12.600–36.100 USD en 3–4 meses; 64 pares, 25.000–55.000 USD en 5–7 meses. Publicado el 3/12/2026.</td><td><a href="https://doi.org/10.5281/zenodo.24783183">10.5281/zenodo.24783183</a> · <a href="c7-64.html">página</a></td></tr>
  <tr><td class="num">Propuesta</td><td><a href="c7-ring.html">C7-Ring</a>: ocho NV en anillo para magnetometría GHZ y caminatas cuánticas (todavía no es un registro de Zenodo; página en inglés).</td><td>—</td></tr>
  <tr><td class="num">Propuesta</td><td><a href="c7-compute.html">C7-Compute</a>: dos pares conectados como registro de cuatro qubits, con escalado a 16 (todavía no es un registro de Zenodo; página en inglés).</td><td>—</td></tr>
  <tr><td class="num">Propuesta</td><td><a href="c7-harmony.html">C7-Harmony</a>: campo, desacople y memoria nuclear para compuertas entre pares (todavía no es un registro de Zenodo; página en inglés).</td><td>—</td></tr>
  <tr><td class="num">v8</td><td><a href="c7-v8.html">C7 v8</a>: motores, implantación paralela con máscara, escalabilidad y costos (suplemento de v7; página en inglés). Publicado el 3 dic 2026.</td><td><a href="https://doi.org/10.5281/zenodo.24788459">10.5281/zenodo.24788459</a></td></tr>
+<tr><td class="num">v9</td><td><a href="c7-v9.html">C7 v9</a>: máquina de polarización de vértices y estereoestructura 3D por haz de electrones (suplemento de v8; página en inglés). 3 dic 2026.</td><td><a href="https://doi.org/10.5281/zenodo.24803661">10.5281/zenodo.24803661</a></td></tr>
+<tr><td class="num">v9.1</td><td><a href="c7-v9.html#v91">C7 v9.1</a>: probabilidades de falla (suplemento de v9). 4 dic 2026.</td><td><a href="https://doi.org/10.5281/zenodo.24804506">10.5281/zenodo.24804506</a></td></tr>
+<tr><td class="num">v9.2</td><td><a href="c7-v9.html#v92">C7 v9.2</a>: P0 corregido (reemplaza solo el primer P0 de v9/v9.1). Aún sin registro Zenodo.</td><td>—</td></tr>
  <tr><td class="num">Propuesta</td><td><a href="c7-angle.html">C7-Angle</a>: el ángulo mágico como selector de acoplamiento definido en la fabricación (todavía no es un registro de Zenodo; página en inglés).</td><td>—</td></tr>
 </table>
 <p class="note">Todas las versiones juntas: DOI conceptual <a href="https://doi.org/10.5281/zenodo.24736371">10.5281/zenodo.24736371</a> (según DataCite).</p>
@@ -318,7 +323,7 @@
  <tr><td>Orientación mixta, B = 5 mT</td><td class="num">50</td><td class="num">9,9</td><td class="num">&gt;0,99999</td><td class="num">0,988</td></tr>
  <tr><td>Par molecular, ejes distintos, 10,9 nm (J como el medido [20])</td><td class="num">55</td><td class="num">9,1</td><td class="num">&gt;0,99999</td><td class="num">0,989</td></tr>
 </table>
-<p>La respuesta es sí, con dos condiciones. Un par de NV en clases de orientación distintas se comporta como dos qubits con acoplamiento ZZ puro. La fuga queda por debajo de 10<sup>−6</sup>, y la fidelidad CZ modelada es de unos 0,99 con el T₂ medido de 0,65 ms, muy por encima de P5 (0,80). El valor secular de 82 kHz sobrestima el acoplamiento del par mixto entre un 15 y un 40 %, por lo que la ventana de campo es 2–3 mT y no 3–5 mT. Dos NV con la misma orientación y la misma frecuencia de transición, en cambio, intercambian excitaciones, y la evolución no es una compuerta CZ (F = 0,40). Necesitan una desintonía de al menos 1 MHz, por ejemplo estados nucleares de ¹⁵N distintos. Los pulsos selectivos de un qubit a 3 mT con frecuencia de Rabi de 2 MHz tienen un error de diafonía de 1,4 × 10⁻³. El modelo también reproduce el par medido por Neumann y colaboradores [1]: 42 kHz a 9,8 ± 0,3 nm requiere un factor angular de 0,69–0,83, dentro del rango permitido. La inicialización por bombeo óptico y la lectura single-shot [28] son componentes demostrados; junto con estos resultados, el par cumple los criterios de DiVincenzo para un registro de dos qubits, pero no para un procesador escalable.</p>
+<p>La respuesta es sí, con dos condiciones. Un par de NV en clases de orientación distintas se comporta como dos qubits con acoplamiento ZZ puro. La fuga queda por debajo de 10<sup>−6</sup>, y la fidelidad CZ modelada es de unos 0,99 con el T₂ medido de 0,65 ms, muy por encima de P5 (0,80). El valor secular de 82 kHz sobrestima el acoplamiento del par mixto entre un 15 y un 40 %, por lo que la ventana de campo es 2–3 mT y no 3–5 mT. Dos NV con la misma orientación y la misma frecuencia de transición, en cambio, intercambian excitaciones, y la evolución no es una compuerta CZ (F = 0,40). Necesitan una desintonía de al menos 1 MHz, por ejemplo estados nucleares de ¹⁵N distintos. Los pulsos selectivos de un qubit a 3 mT con frecuencia de Rabi de 2 MHz tienen un error de diafonía de 1,4 × 10⁻³. El modelo también reproduce el par medido por Neumann y colaboradores [1]: 42 kHz a 9,8 ± 0,3 nm requiere un factor angular de 0,69–0,83, dentro del rango permitido. La inicialización por bombeo óptico y la lectura single-shot [28] son componentes demostrados; junto con estos resultados, la arquitectura propuesta es compatible, en principio, con los requisitos de un registro de dos qubits, pendiente de validación integrada, pero no para un procesador escalable.</p>
 <h3 id="construir">5.8 Probabilidad de construir la primera demostración</h3>
 <p>El motor 6 (<a href="../research/c7/v7/Simulaciones-C7-V7-Construccion.py">Simulaciones-C7-V7-Construccion.py</a>) simula corridas de fabricación en las que cada probabilidad por sitio se toma de una distribución en lugar de fijarse. La formación de pares y la fracción con J ≥ 45 kHz están medidas [20]. La aceptación de carga sale del motor 3. La probabilidad de que T₂ supere 100 µs a 5–10 nm de profundidad [24] y un riesgo de recocido por corrida son supuestos.</p>
 <table>
@@ -426,7 +431,7 @@ python3 validation/hybrid_validation.py</pre>
   url    = {https://github.com/diegoalonsok-png/carbon-quantum-lab/blob/main/publications/manuscripts/A-hybrid-sensor/hybrid-NV-graphene-sensor.pdf}}
 @techreport{kurilo2026tn01,
   author = {Kurilo, Diego A.}, year = {2026}, institution = {Carbon Quantum Lab}, number = {CQL-TN-2026-01}, doi = {10.5281/zenodo.24783183},
-  title  = {Independent quantitative validation of two NV-diamond device designs},
+  title  = {Computational verification and literature-based benchmarking of two NV-diamond device designs},
   url    = {https://github.com/diegoalonsok-png/carbon-quantum-lab/blob/main/publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf}}</pre>
 <p class="note">Los dos preprints y la nota técnica están depositados como PDF de primer nivel en Zenodo v7, <a href="https://doi.org/10.5281/zenodo.24783183">10.5281/zenodo.24783183</a> (verificado en Zenodo el 3 de diciembre de 2026); se citan con ese DOI.</p>
 <p class="note">Citación legible por máquina: <a href="../CITATION.cff">CITATION.cff</a>.</p>

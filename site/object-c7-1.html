@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C7-1 — one entangled pair — Carbon Quantum Lab</title>
+<meta name="description" content="C7-1, one coupled NV pair at room temperature: idea, mathematics, specification, process, candidates, tests and cost.">
+<meta name="author" content="Diego A. Kurilo">
+<link rel="canonical" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/object-c7-1.html">
+<link rel="stylesheet" href="cql-journal.css">
+<link rel="stylesheet" href="cql-fabrication.css">
+</head>
+<body>
+<div class="top"><div class="in">
+ <a class="brand" href="index.html">Carbon Quantum Lab</a>
+ <nav class="fabnav"><a href="index.html">Home</a><a href="object-c7-1.html" aria-current="page">C7-1</a><a href="object-c7-ring.html">C7-Ring</a><a href="object-c7-64.html">C7-64</a><a href="industrial-pathway.html">Industrial pathway</a><a href="d1-validation.html">D.1 Validation</a><a href="d2-uses.html">D.2 Uses</a><a href="traceability.html">Traceability</a><a href="traveler.html">Traveler</a><a href="../publications/2026-12-03-c7-fabrication/C7-Spec-Sheet-1Pair.pdf">Spec sheet (PDF)</a><a href="c7-v9.html">C7 v9</a></nav>
+</div></div>
+<main id="top">
+<header class="paper">
+ <div class="kicker">Fabricable object 1 of 3</div>
+ <h1>C7-1: one coupled NV pair at 300 K</h1>
+ <div class="meta">Diego A. Kurilo · Carbon Quantum Lab, independent researcher, Buenos Aires, Argentina<br>
+ Web edition C.3 · 4 December 2026 · design state C7 v8 (<a href="https://doi.org/10.5281/zenodo.24788459">10.5281/zenodo.24788459</a>) with supplements v9 (<a href="https://doi.org/10.5281/zenodo.24803661">10.5281/zenodo.24803661</a>) and v9.1 (<a href="https://doi.org/10.5281/zenodo.24804506">10.5281/zenodo.24804506</a>)</div>
+</header>
+<p class="note"><b>Evidence boundary.</b> All values are MODEL unless marked MEASURED. 0 prototypes. TRL 2 / MRL 1–2. Phononic protection is a HYPOTHESIS, excluded from success criteria. Companies named on this page are <b>candidates, not partners</b>: no contact, endorsement or partnership is implied. This page does not claim 100%: 100% means peer-reviewed, independently replicated and experimentally confirmed.</p>
+
+<h2>1. Idea</h2>
+<p>Two NV centres 7.5 nm apart along [111], coupled by the magnetic dipolar interaction, as the demonstrator of a room-temperature two-qubit register. If C7-1 fails, nothing else follows.</p>
+<h2>2. Engineering mathematics</h2>
+<p class="eq">J<sub>signed</sub> = D₀(1 − 3cos²θ)/d³; at 7.5 nm |J| = 246.9 kHz, d|J|/dd = −98.7 kHz/nm; |J| ≥ 45 kHz ⇔ d ≤ 13.23 nm</p>
+<p>Model B: P<sub>pair</sub> = 0.014 per site; 164 sites → 2.30 ± 1.50 pairs, P(≥ 1) = 0.901 conditioned on a successful run, 0.766 including the anneal risk. Model A: P<sub>usable</sub> = 0.0081; 164 sites → 1.33 pairs, P(≥ 1) = 0.736. Requirements: T₂ &gt; 100 µs; NV⁻ ≥ 97 % with k<sub>rec</sub>/k<sub>ion</sub> ≥ 32.3. Entangling time t = 1/(2|J|) = 2.0 µs at 246.9 kHz and 11.1 µs at 45 kHz; T₂·|J| = 24.7 and 4.5 for T₂ = 100 µs. Full derivations: <a href="d1-validation.html">D.1</a>.</p>
+<h2>3. Specification — what is asked of the fab</h2>
+<table>
+<tr><th>Item</th><th>Tolerance</th></tr>
+<tr><td>Substrate</td><td>(111), ¹²C ≥ 99.99 %, Ra &lt; 0.5 nm</td></tr>
+<tr><td>δ-layers</td><td>2 layers 7.5 nm apart, FWHM 1.6 nm target / 3.55 nm max</td></tr>
+<tr><td>Mask</td><td>apertures 20–50 nm, pitch 1.0 µm, alignment ≤ 40 nm, ≥ 164 sites</td></tr>
+<tr><td>Implant</td><td>¹⁵N₂⁺, 2–5 keV</td></tr>
+<tr><td>Anneal</td><td>800 °C / 2 h</td></tr>
+</table>
+<h2>4. Process — with what</h2>
+<p>Substrate (111) → epilayer + 2 δ-layers 7.5 nm apart → EBL mask 20–50 nm → ¹⁵N₂⁺ implantation → anneal 800 °C / 2 h → ODMR + DEER. Equipment: CVD reactor with SIMS witness, EBL, low-energy implanter, vacuum furnace, confocal microscope with ODMR/DEER.</p>
+<h2>5. With whom (candidates, not partners)</h2>
+<p>Option A (full stack): Diatope. Option B (substrate + epilayer): Element Six, with a partner laboratory with ODMR/DEER for P1–P4.</p>
+<p class="note">Candidates are not partners; no partnership is implied.</p>
+<h2>6. Acceptance test (P1–P5)</h2>
+<table>
+<tr><th>Test</th><th>Measured with</th><th>Passes if</th></tr>
+<tr><td>P1 pair formed</td><td>confocal PL + ODMR</td><td>≥ 1 pair in the field</td></tr>
+<tr><td>P2 coherence</td><td>Hahn echo</td><td>T₂ &gt; 100 µs for both NVs</td></tr>
+<tr><td>P3 coupling</td><td>DEER</td><td>|J| ≥ 45 kHz</td></tr>
+<tr><td>P4 addressing</td><td>ODMR with B ∥ [111]</td><td>≥ 1 NV aligned, or label / gradient</td></tr>
+<tr><td>P5 entanglement (stretch)</td><td>full control</td><td>Bell fidelity &gt; 0.7</td></tr>
+</table>
+<h2>7. Cost / time / use</h2>
+<p>12,600–36,100 USD and 3–4 months with a partner laboratory (planning estimate). Use if it works: pair gradiometer and field sensor (<a href="d2-uses.html#a">D.2 A</a>).</p>
+<h2>Main risk</h2>
+<p>Occupancy: with 164 sites, 26.3 % of runs give no usable pair (Model A).</p>
+<p class="note">Process sheet for each lot: <a href="traveler.html">Traveler</a>. Requirement rows: <a href="traceability.html">traceability matrix</a>.</p>
+
+<footer class="fabfoot"><p>Traceability rows TR-01 to TR-16: <a href="traceability.html">traceability matrix</a>. Numbers recomputed by <a href="../validation/d1_validation.py">validation/d1_validation.py</a>. Source and history on <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab">GitHub</a>. CC BY 4.0.</p></footer>
+</main>
+</body>
+</html>

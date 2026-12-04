@@ -4,13 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Carbon Quantum Lab — Design studies of NV-diamond quantum devices</title>
-<meta name="description" content="Open computational design studies of a hybrid NV-diamond / ABC-graphene sensor and an all-diamond NV-pair grid (C7), with an independent validation against published measurements. Design and simulation only; no fabricated device.">
+<meta name="description" content="Open computational design studies of a hybrid NV-diamond / ABC-graphene sensor and an all-diamond NV-pair grid (C7), with a computational verification and literature-based benchmarking against published measurements. Design and simulation only; no fabricated device.">
 <meta name="author" content="Diego A. Kurilo">
 <link rel="canonical" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index.html">
 <link rel="alternate" hreflang="en" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index.html">
 <link rel="alternate" hreflang="es" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index-es.html">
 <link rel="alternate" hreflang="x-default" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index.html">
 <link rel="stylesheet" href="cql-journal.css">
+<link rel="stylesheet" href="cql-fabrication.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ResearchProject","name":"Carbon Quantum Lab","url":"https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index.html",
  "founder":{"@type":"Person","name":"Diego A. Kurilo","address":{"@type":"PostalAddress","addressLocality":"Buenos Aires","addressCountry":"AR"}},
@@ -29,6 +30,7 @@
  </nav>
  <a class="lang" href="index-es.html" hreflang="es">Español</a>
 </div></div>
+<div class="fabbar"><div class="in"><span class="fablabel">Fabrication (C.3–D.2):</span><a href="object-c7-1.html">C7-1</a><a href="object-c7-ring.html">C7-Ring</a><a href="object-c7-64.html">C7-64</a><a href="industrial-pathway.html">Industrial pathway</a><a href="d1-validation.html">D.1 Validation</a><a href="d2-uses.html">D.2 Uses</a><a href="traceability.html">Traceability</a><a href="traveler.html">Traveler</a><a href="../publications/2026-12-03-c7-fabrication/C7-Spec-Sheet-1Pair.pdf">Spec sheet (PDF)</a><a href="c7-v9.html">C7 v9</a></div></div>
 
 <main id="top">
 <aside class="toc"><b>Contents</b><a href="#top">Abstract</a><a href="#cite">What to cite</a><a href="#architecture">1. Architecture</a><a href="#methods">2. Methods</a><a href="#results">3. Results</a><a href="#uncertainty">4. Uncertainty</a><a href="#construction">5. Constructive route</a><a class="sub" href="#engines">5.5 Author engines</a><a class="sub" href="#synthesis">5.6 Four bottlenecks</a><a class="sub" href="#qubits">5.7 Qubit verification</a><a class="sub" href="#build">5.8 Build probability</a><a href="c7-roadmap.html">Roadmap &amp; proposals</a><a href="#predictions">6. Predictions P1–P5</a><a href="#limitations">7. Limitations</a><a href="#data">8. Data and engines</a><a href="#references">9. References</a></aside>
@@ -37,17 +39,18 @@
  <h1>Design studies of NV-diamond quantum devices: a hybrid diamond–graphene sensor and an all-diamond NV-pair grid</h1>
  <div class="authors">Diego A. Kurilo</div>
  <div class="meta">Independent researcher, Buenos Aires, Argentina · Carbon Quantum Lab<br>
- Web edition C.2 · 3 December 2026 · source and history on <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab">GitHub</a></div>
+ Web edition C.3 · 4 December 2026 · source and history on <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab">GitHub</a></div>
  <div class="actions"><a class="primary" href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf">Technical note (PDF)</a><a href="https://doi.org/10.5281/zenodo.24779842">Zenodo v6</a><a href="https://github.com/diegoalonsok-png/carbon-quantum-lab">Code on GitHub</a><a href="c7-roadmap.html">Roadmap &amp; costs</a><a href="#citation">Cite (BibTeX)</a><a href="index-es.html" hreflang="es">Español (translation)</a></div>
  <div class="status"><b>Evidence status.</b> Theoretical design study. The project has no laboratory: no device has been fabricated or measured, and the experiments below are proposed tests for experimental groups. Every device number on this page is a <b>model output</b>; numbers marked <i>literature</i> are published measurements of individual components by other groups, cited in the <a href="#references">references</a>.</div>
 <div class="box"><b>What's new</b><ul>
+ <li>4 Dec 2026 — Web edition C.3: two probability models separated (Model A / Model B), |J| reported as a magnitude, degeneracy of the misaligned classes stated, five references added (29–33), sensitivity of Track A stated as assumed, v8 as preferred citation. New pages: <a href="object-c7-1.html">C7-1</a>, <a href="object-c7-ring.html">C7-Ring object</a>, <a href="object-c7-64.html">C7-64 object</a>, <a href="industrial-pathway.html">Industrial pathway</a>, <a href="d1-validation.html">D.1 Validation</a>, <a href="d2-uses.html">D.2 Uses</a>, <a href="traceability.html">Traceability</a>, <a href="traveler.html">Traveler</a> and <a href="c7-v9.html">C7 v9 / v9.1 / v9.2</a>.</li>
  <li>3 Dec 2026 — Proposal pages <a href="c7-64.html">C7-64</a>, <a href="c7-ring.html">C7-Ring</a>, <a href="c7-compute.html">C7-Compute</a>, <a href="c7-engines.html">Engines</a> and the <a href="c7-roadmap.html">Roadmap</a> (testability tiers, costs, processes, certification).</li>
  <li>3 Dec 2026 — Web edition C.2: references verified against publishers and arXiv (full bibliographic data, three references added); both measured δ-layer widths (3.55 and 1.6 nm) used; demonstrated NV placement precision added; predictions restated as v7.1; Fig. 11 (schematic); English is the reference edition, Spanish a translation.</li>
  <li>3 Dec 2026 — Section 5.6: four bottlenecks of the one-pair chip and a corrected process figure to scale (Fig. 10).</li>
  <li>3 Dec 2026 — Two manuscripts in REVTeX (preprints, not yet peer reviewed): <a href="../publications/manuscripts/B-c7-vertical-pairs/C7-vertical-pairs.pdf">vertical NV pairs from δ-doped diamond, C7 v7.1 (PDF, 5 pp.)</a> and <a href="../publications/manuscripts/A-hybrid-sensor/hybrid-NV-graphene-sensor.pdf">feasibility bounds for the hybrid sensor (PDF, 3 pp.)</a>; corrected engines v7 (Section 5.5).</li>
  <li>3 Dec 2026 — Zenodo v6, C7 v2.2 (vertical pairs, n-type charge, orientation addressing): <a href="https://doi.org/10.5281/zenodo.24779842">10.5281/zenodo.24779842</a>. It adopts the corrections of this validation; this edition adds the constructive route, process, cost and electron-beam geometry (Section 5).</li>
- <li>3 Dec 2026 — Technical note CQL-TN-2026-01: <a href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf">independent quantitative validation (PDF, 3 pp.)</a>.</li>
- <li>3 Dec 2026 — Web edition C.1: academic reorganisation and independent validation (reproducible scripts, data integrity against Zenodo, corrected reference drawings).</li>
+ <li>3 Dec 2026 — Technical note CQL-TN-2026-01: <a href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf">computational verification and literature-based benchmarking (PDF, 3 pp.)</a>.</li>
+ <li>3 Dec 2026 — Web edition C.1: academic reorganisation and computational verification (reproducible scripts, data integrity against Zenodo, corrected reference drawings).</li>
  <li>3 Dec 2026 — B.7: C7 v2.1 published as Zenodo v5, <a href="https://doi.org/10.5281/zenodo.24776619">10.5281/zenodo.24776619</a>.</li>
  <li>3 Dec 2026 — C7 v2 published as Zenodo v4, <a href="https://doi.org/10.5281/zenodo.24767587">10.5281/zenodo.24767587</a>.</li>
 </ul></div>
@@ -56,7 +59,7 @@
 <section class="abstract">
  <h2>Abstract</h2>
  <p>The programme explores two routes to solid-state spin devices based on nitrogen-vacancy (NV) centres in diamond. <b>Track A</b> is a cryogenic hybrid sensor: a 5 × 5 NV array, 10 nm below the diamond surface, under a dual-gated ABC-trilayer graphene channel separated by hexagonal boron nitride (hBN), nominal stack thickness 41.70 nm (Zenodo v1.1). <b>Track B</b> (C7) removes the graphene: NV pairs 7–8 nm apart are written into 20 nm cells by a 200 keV electron beam and coupled through the magnetic dipolar interaction for a two-qubit gate at 300 K (Zenodo v4 and v5).</p>
- <p>This edition adds an <a href="#validation">independent validation</a>. Every quantitative claim is recomputed from physical constants and from the deposited data, and compared with published measurements. The deposited data files are byte-identical to the Zenodo records. The dipolar coupling, gate times, gate-field margins and band-gap range are consistent with the literature. Four results need revision before peer review:</p>
+ <p>This edition adds a <a href="#validation">computational verification and literature-based benchmarking</a> (an internal recomputation by the author with AI assistance, not independent authorship). Every quantitative claim is recomputed from physical constants and from the deposited data, and compared with published measurements. The deposited data files are byte-identical to the Zenodo records. The dipolar coupling, gate times, gate-field margins and band-gap range are consistent with the literature. Four results need revision before peer review:</p>
  <ul>
   <li>The J post-selection yield is 22% rather than 35–40%.</li>
   <li>Stark addressing at 30–50 MHz is not supported for the NV ground-state spin.</li>
@@ -64,22 +67,25 @@
   <li>The Track A coherence model, which gives T₂ = 1.6 ns at 300 K, contradicts measured values of hundreds of microseconds to milliseconds.</li>
  </ul>
  <p>Corrected, dimensionally consistent reference drawings replace the earlier conceptual illustrations.</p>
- <p><b>Current state (C7 v7.1).</b> Zenodo v6 adopted these corrections, and the current design is summarised in <a href="#synthesis">Section 5.6</a>. Coupling, orientation addressing and charge state are recomputed with explicit NV axes, the measured δ-layer widths and the exact ground-state Hamiltonian. The window becomes J ≥ 45 kHz, addressing works from B ≈ 2 mT along [111], and phosphorus doping with charge pre-selection meets P3. The yield is 0.29–0.33 per occupied site. The first demonstration uses molecular implantation, with about ten coupled pairs expected from about 500 sites. Two manuscripts (preprints, not peer reviewed) and the <a href="c7-v8.html">C7 v8 supplement</a> (<a href="https://doi.org/10.5281/zenodo.24788459">10.5281/zenodo.24788459</a>) present these results.</p>
+ <p><b>Current state (C7 v7.1).</b> Zenodo v6 adopted these corrections, v7 added C7-64, v8 adds engines, masked implantation, scalability and costs, and the current design is summarised in <a href="#synthesis">Section 5.6</a>. Coupling, orientation addressing and charge state are recomputed with explicit NV axes, the measured δ-layer widths and the exact ground-state Hamiltonian. The window becomes J ≥ 45 kHz, addressing works from B ≈ 2 mT along [111], and phosphorus doping with charge pre-selection meets P3. The yield is 0.29–0.33 per occupied site. The first demonstration uses molecular implantation, with about ten coupled pairs expected from about 500 sites. Two manuscripts (preprints, not peer reviewed) and the <a href="c7-v8.html">C7 v8 supplement</a> (<a href="https://doi.org/10.5281/zenodo.24788459">10.5281/zenodo.24788459</a>) present these results.</p>
 </section>
 
 <h2 id="cite">What to cite</h2>
-<div class="box"><p>All six records are open access under CC BY 4.0. The v4 and v5 records were checked on Zenodo, v6 and v7 (C7-64) through DataCite, and v8 on Zenodo after publication, on 3 December 2026; v1.1 is listed in v4–v6 as the canonical earlier version. Later versions supplement and do not overwrite earlier ones.</p>
+<div class="box"><p><b>Preferred citation: v8</b> (<a href="https://doi.org/10.5281/zenodo.24788459">10.5281/zenodo.24788459</a>); v9 and v9.1 are supplements. All records are open access under CC BY 4.0. The v4 and v5 records were checked on Zenodo, v6 and v7 (C7-64) through DataCite, and v8 on Zenodo after publication, on 3 December 2026; v1.1 is listed in v4–v6 as the canonical earlier version. Later versions supplement and do not overwrite earlier ones.</p>
 <table>
  <tr><th>Version</th><th>Content</th><th>DOI</th></tr>
  <tr><td class="num">v1.1</td><td>Track A — hybrid NV / ABC-trilayer graphene chip in a three-plate architecture (Spanish). Canonical design reference.</td><td><a href="https://doi.org/10.5281/zenodo.24736372">10.5281/zenodo.24736372</a></td></tr>
  <tr><td class="num">v4 · C7 v2</td><td>Track B — 3D grid with geometric confinement, 36-case sweep, probability chain, 15 PyTorch scenarios (EN/ES).</td><td><a href="https://doi.org/10.5281/zenodo.24767587">10.5281/zenodo.24767587</a></td></tr>
  <tr><td class="num">v5 · C7 v2.1</td><td>Track B — uncertainty, literature benchmark, error budget, five falsifiable predictions, one-pair protocol (EN). Published 3 Dec 2026.</td><td><a href="https://doi.org/10.5281/zenodo.24776619">10.5281/zenodo.24776619</a></td></tr>
- <tr><td class="num">v6 · C7 v2.2</td><td>Track B — corrected design: vertical pairs from two δ-doped layers along [111], n-type (phosphorus) charge control, orientation addressing; adopts the six corrections of the independent validation. Published 3 Dec 2026.</td><td><a href="https://doi.org/10.5281/zenodo.24779842">10.5281/zenodo.24779842</a></td></tr>
- <tr><td class="num">v7 · C7-64</td><td>C7-64: From One Entangled Pair to 64 Pairs — Scaling, Viability, and Industrial Uses (supplement to C7 v7.1). 8 × 8 logical array of 64 pairs (128 qubits), pitch 1.0 µm, physical field 68 × 68 = 4,624 sites, route M yield 0.014 per site. Planning costs: one pair 12,600–36,100 USD in 3–4 months; 64 pairs 25,000–55,000 USD in 5–7 months. Published 3 Dec 2026.</td><td><a href="https://doi.org/10.5281/zenodo.24783183">10.5281/zenodo.24783183</a> · <a href="c7-64.html">page</a></td></tr>
+ <tr><td class="num">v6 · C7 v2.2</td><td>Track B — corrected design: vertical pairs from two δ-doped layers along [111], n-type (phosphorus) charge control, orientation addressing; adopts the six corrections of the computational verification. Published 3 Dec 2026.</td><td><a href="https://doi.org/10.5281/zenodo.24779842">10.5281/zenodo.24779842</a></td></tr>
+ <tr><td class="num">v7 · C7-64</td><td>C7-64: From One Entangled Pair to 64 Pairs — Scaling, Viability, and Industrial Uses (supplement to design state v7.1). 8 × 8 logical array of 64 pairs (128 qubits), pitch 1.0 µm, physical field 68 × 68 = 4,624 sites, route M yield 0.014 per site. Planning costs: one pair 12,600–36,100 USD in 3–4 months; 64 pairs 25,000–55,000 USD in 5–7 months. Published 3 Dec 2026.</td><td><a href="https://doi.org/10.5281/zenodo.24783183">10.5281/zenodo.24783183</a> · <a href="c7-64.html">page</a></td></tr>
  <tr><td class="num">Proposal</td><td><a href="c7-ring.html">C7-Ring</a>: eight NVs in a ring for GHZ magnetometry and quantum walks (not a Zenodo record yet).</td><td>—</td></tr>
  <tr><td class="num">Proposal</td><td><a href="c7-compute.html">C7-Compute</a>: two connected pairs as a four-qubit register, scaling to 16 (not a Zenodo record yet).</td><td>—</td></tr>
  <tr><td class="num">Proposal</td><td><a href="c7-harmony.html">C7-Harmony</a>: field, decoupling and nuclear memory for inter-pair gates (not a Zenodo record yet).</td><td>—</td></tr>
  <tr><td class="num">v8</td><td><a href="c7-v8.html">C7 v8</a>: engines, masked parallel implantation, scalability and costs (supplement to v7). Published 3 Dec 2026.</td><td><a href="https://doi.org/10.5281/zenodo.24788459">10.5281/zenodo.24788459</a></td></tr>
+ <tr><td class="num">v9</td><td><a href="c7-v9.html">C7 v9</a> — Vertex Polarization Machine and 3D Electron-Beam Stereostructure (two papers and the chip-achievement engine; supplement to v8, does not overwrite it). 3 Dec 2026.</td><td><a href="https://doi.org/10.5281/zenodo.24803661">10.5281/zenodo.24803661</a></td></tr>
+ <tr><td class="num">v9.1</td><td><a href="c7-v9.html#v91">C7 v9.1</a> — Failure Probabilities (supplement to v9; engine with failure module). 4 Dec 2026.</td><td><a href="https://doi.org/10.5281/zenodo.24804506">10.5281/zenodo.24804506</a></td></tr>
+ <tr><td class="num">v9.2</td><td><a href="c7-v9.html#v92">C7 v9.2</a> — P0 corrected: gate → P(NV⁻) (supersedes the first P0 of v9/v9.1 for P0 only). Not yet a Zenodo record.</td><td>—</td></tr>
  <tr><td class="num">Proposal</td><td><a href="c7-angle.html">C7-Angle</a>: the magic angle as a fabrication-defined coupling selector (not a Zenodo record yet).</td><td>—</td></tr>
 </table>
 <p class="note">All versions together: concept DOI <a href="https://doi.org/10.5281/zenodo.24736371">10.5281/zenodo.24736371</a> (per DataCite).</p>
@@ -107,8 +113,9 @@
 </div>
 
 <h3 id="c7">1.2 Track B — C7 all-diamond NV-pair grid at 300 K</h3>
-<p>C7 removes the graphene and the cryostat. A ¹²C (111) diamond with a nitrogen-doped active layer is irradiated in 20 nm cells by a 200 keV electron beam with a 20 nm spot. Annealing forms NV pairs about 7–8 nm apart. Their dipolar coupling J drives a controlled-phase (CZ) gate in about 2 µs, well within T₂.</p>
-<p class="eq">J(d, θ) = D₀ (1 − 3 cos²θ) / d³ , &nbsp; D₀ = μ₀(g μ<sub>B</sub>)²/(4πh) = 52.07 MHz nm³ , &nbsp; t<sub>CZ</sub> = 1/(2J)</p>
+<p>C7 removes the graphene and the cryostat. A ¹²C (111) diamond with a nitrogen-doped active layer is irradiated in 20 nm cells by a 200 keV electron beam with a 20 nm spot. Annealing forms NV pairs about 7–8 nm apart. Their dipolar coupling J drives a controlled-phase (CZ) gate in about 2 µs, well within T₂. Couplings are reported as magnitudes |J| unless stated as signed.<sup><a href="#fn-signed">a</a></sup></p>
+<p class="note" id="fn-signed"><sup>a</sup> Signed coupling J<sub>signed</sub> = D₀(1 − 3cos²θ)/d³. For θ = 0, J<sub>signed</sub> = −247 kHz (d = 7.5 nm). We report |J| unless stated as signed. At θ = 54.7356° (the magic angle) J = 0, so the pair axis must be close to θ = 0° with respect to B, not at 54.7°; the crystallographic angle of the tetrahedral lattice and the dipolar angle θ are different angles.</p>
+<p class="eq">J(d, θ) = D₀ (1 − 3 cos²θ) / d³ , &nbsp; D₀ = μ₀(g μ<sub>B</sub>)²/(4πh) = 52.07 MHz nm³ , &nbsp; t<sub>CZ</sub> = 1/(2|J|)</p>
 <div class="grid2">
 <figure><img src="../validation/results/fig-J-vs-distance.svg" alt="Dipolar coupling versus distance with the author's 32 cells">
 <figcaption><b>Fig. 3.</b> |J| versus NV–NV distance for collinear (θ = 0) and perpendicular pairs, with the 32 cells of the deposited CSV. All 32 agree with the formula.</figcaption></figure>
@@ -145,13 +152,13 @@
 <p class="note"><b>Evidence boundary.</b> MODEL values recomputed and compared with MEASURED literature values. No result on this page is a measurement of the proposed devices. Zenodo v6 (C7 v2.2) adopts the Track B corrections marked "requires revision" below.</p>
 <h3>3.1 Track A — hybrid chip</h3>
 <table>
- <tr><th>Claim</th><th>Independent check</th><th>Result</th></tr>
+ <tr><th>Claim</th><th>Check</th><th>Result</th></tr>
  <tr><td>Gate field 0.3 V/nm in 10 nm hBN</td><td>hBN breakdown ≈ 12 MV/cm = 1.2 V/nm [17] → 4× margin (ideal geometry; pinholes and leakage need measurement)</td><td><span class="tag ok">consistent</span></td></tr>
  <tr><td>E<sub>g</sub> = 88.3 meV</td><td>Field-induced gaps up to ≈ 120 meV are observed in ABC trilayer [16]; the gate-voltage-to-gap mapping is not calibrated</td><td><span class="tag ok">consistent</span></td></tr>
  <tr><td>Cryogenic operation required</td><td>E<sub>g</sub>/k<sub>B</sub>T = 3.4 at 300 K: thermal activation exp(−E<sub>g</sub>/2k<sub>B</sub>T) = 0.18, so the channel cannot be switched off. At 4 K the factor is negligible. Cooling is justified <i>by the graphene</i>, not by the NVs</td><td><span class="tag ok">consistent</span></td></tr>
  <tr><td>NV T₂(T) model: 1.6 ns at 300 K (v1.4)</td><td>Measured single-NV Hahn T₂ at 300 K is above 600 µs in natural diamond [7], 1.8–2.4 ms in ¹²C-enriched diamond [5, 6], and 3.3 ms with CPMG [8]. For shallow δ-doped NVs in ¹²C films, T₂ exceeds 100 µs at about 5 nm depth and 600 µs at 52 nm [24], so the 10 nm NVs of Track A should be modelled with this surface-noise range. The model is low by a factor of about 4 × 10⁵ and contradicts Track B's own 300–500 µs</td><td><span class="tag bad">requires revision</span></td></tr>
  <tr><td>T₂ decreases with the number of NVs at 2 µm pitch</td><td>The maximum NV–NV dipolar coupling at 2 µm is 0.013 Hz, against 5 kHz in script V12 (TEST 6). Any density effect must come from implantation damage or paramagnetic background, modelled explicitly</td><td><span class="tag bad">requires revision</span></td></tr>
- <tr><td>NV reads the channel current</td><td>B at the NV (30.9 nm) = 1.76 nT (10 × 5 µm) or 0.74 nT (12 × 12 µm). At 4.9 nT/√Hz, SNR 5 takes 190 s or 1100 s. Feasible with AC modulation, but slow</td><td><span class="tag warn">conditional</span></td></tr>
+ <tr><td>NV reads the channel current</td><td>B at the NV (30.9 nm) = 1.76 nT (10 × 5 µm) or 0.74 nT (12 × 12 µm). At 4.9 nT/√Hz, SNR 5 takes 190 s or 1100 s. Feasible with AC modulation, but slow. <i>Sensitivity 4.9 nT/√Hz is an assumed design value, not derived from photon collection efficiency, ODMR contrast, optical losses of graphene, NV orientation or readout time. If sensitivity were 10 / 25 / 50 / 100 nT/√Hz, detection time for 1.76 nT at SNR 5 would be 13.5 min / 1.4 h / 5.6 h / 22.4 h.</i></td><td><span class="tag warn">conditional</span></td></tr>
  <tr><td>Optical readout through graphene</td><td>NV–graphene energy transfer scales as d⁻⁴ [18]. At 20 nm, quenching is 3–24%; five graphene monolayers absorb about 11% per optical pass</td><td><span class="tag warn">conditional</span></td></tr>
  <tr><td>Fabrication flow (lithography document, steps 3–4)</td><td>The flow transfers the bottom hBN and then the ABC layer directly. The stack needs G⁻ and a second hBN below the channel first</td><td><span class="tag bad">requires revision</span></td></tr>
 </table>
@@ -159,7 +166,7 @@
 <h3 id="validation">3.2 Track B — C7 grid</h3>
 <p>Every value below is reproduced by <code>validation/c7_validation.py</code> (fixed random seed). The full output is in <a href="../validation/results/c7-validation.json">c7-validation.json</a>.</p>
 <table>
- <tr><th>Claim (v4/v5)</th><th>Independent check</th><th>Result</th></tr>
+ <tr><th>Claim (v4/v5)</th><th>Check</th><th>Result</th></tr>
  <tr><td>Data files</td><td>All four CSVs in the repository are now byte-identical to the Zenodo v4/v5 files (MD5)</td><td><span class="tag ok">consistent</span></td></tr>
  <tr><td>J = 246 kHz at 7.5 nm</td><td>246.8 kHz for a collinear pair (θ = 0). For a pair lying in the (111) plane with NV axes along [111] (θ = 90°), J = 123 kHz. The geometry must be specified</td><td><span class="tag warn">conditional</span></td></tr>
  <tr><td>t<sub>CZ</sub> ≈ 2.0 µs</td><td>t<sub>CZ</sub> = 1/(2J) holds in all 32 cells of the grid CSV</td><td><span class="tag ok">consistent</span></td></tr>
@@ -262,7 +269,7 @@
 </table>
 <p class="note">The v5 estimate of about 4,600 USD and 11 days counted tool time only. The figures above add materials, the growth run and characterisation. With an academic collaboration, the cash cost can fall to substrates and consumables.</p>
 
-<h3 id="engines">5.5 Author's v6 engines and independent check</h3>
+<h3 id="engines">5.5 Author's v6 engines and computational check</h3>
 <p>The author's three v6 engines are published unchanged in <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab/tree/main/research/c7/v6">research/c7/v6/</a>. They are checked by <a href="../validation/c7_v6_engines_check.py">validation/c7_v6_engines_check.py</a>; the output is in <a href="../validation/results/c7-v6-engines-check.json">c7-v6-engines-check.json</a>.</p>
 <p><b>Engine 1 (vertical pairs).</b> The engine keeps the collinear factor 2 for every pair and a fixed spacing of 7.5 nm. A lateral offset, however, also tilts the pair vector, and the δ-layers have a measured width.</p>
 <table>
@@ -281,6 +288,7 @@
  <tr><td>Engine value (MHz)</td><td class="num">37.3</td><td class="num">56.0</td><td class="num">74.7</td><td class="num">112.0</td><td class="num">186.6</td><td class="num">373.3</td></tr>
 </table>
 <p class="note">P4 (&gt; 30 MHz) is met from B ≈ 2 mT; 2–3 mT is recommended because the mixed-pair coupling falls at higher field (Section 5.7). Hyperfine labels (¹⁴N 2.16 MHz, ¹⁵N 3.03 MHz [27]) and field gradients serve only for fine selection, as the engine notes.</p>
+<p class="note"><b>Addressing degeneracy.</b> Under B ∥ [111], the three misaligned NV classes are degenerate to first order (same projection −1/3). Orientation addressing distinguishes aligned vs misaligned, not misaligned vs misaligned. A pair is counted as orientation-addressable only if at least one NV is in the aligned class, or if a field gradient / ¹⁴N/¹⁵N hyperfine label lifts the degeneracy.</p>
 <p><b>Engine 3 (charge state).</b> A logistic model of the NV⁻ fraction against the Fermi level, Ef = Ef<sub>0</sub> + αV<sub>g</sub> with 80 meV disorder, is calibrated to the literature: intrinsic diamond reaches at most 75–80 % NV⁻ under green light [3, 4], and phosphorus-doped diamond gives near-pure NV⁻ [4]. The check reproduces its medians:</p>
 <table>
  <tr><th>Doping</th><th>V<sub>g</sub> = −2 V</th><th>0 V</th><th>+1 V</th><th>+2 V</th></tr>
@@ -310,6 +318,7 @@
  <li><b>Coupling versus addressing.</b> J = 247 kHz requires both NV axes parallel to the pair vector; orientation addressing requires different axes. A mixed-orientation pair has J = 69–63 kHz at 7.5 nm for B = 2–3 mT (82 kHz in the zero-field secular limit) and t<sub>CZ</sub> = 7–8 µs. It is coupled and addressable, and the window becomes J ≥ 45 kHz.</li>
  <li><b>From one pair to 64 pairs (<a href="c7-64.html">C7-64</a>, see new page).</b> One pair is a two-qubit device, not a processor. Scaling requires T₂ at 10–20 nm depth under surface noise and reproducibility over about 500 sites.</li>
 </ol>
+<p class="note"><b>Addressing degeneracy.</b> Under B ∥ [111], the three misaligned NV classes are degenerate to first order (same projection −1/3). Orientation addressing distinguishes aligned vs misaligned, not misaligned vs misaligned. A pair is counted as orientation-addressable only if at least one NV is in the aligned class, or if a field gradient / ¹⁴N/¹⁵N hyperfine label lifts the degeneracy.</p>
 <p><b>Consolidated parameters (v7.1).</b> Yield 0.29–0.33 per occupied site (δ-layer FWHM 3.55–1.6 nm); window J ≥ 45 kHz; orientation addressing at about 17–18 MHz/mT with B = 2–3 mT along [111] (a compromise: addressing grows with B, the mixed-pair coupling falls); route M for the first demonstration, with about 500 sites giving about 10 pairs with J &gt; 45 kHz (about 730 if both NVs must also be orientation-addressable). At J = 55 kHz, t<sub>CZ</sub> = 9.1 µs and the decoherence factor is 0.972. Estimated cost: 12,600–36,100 USD and 3–4 months with a partner laboratory. The earlier figure of 4,600 USD and 11 days counted tool time only, and the earlier yield of 0.478 combined incompatible factors.</p>
 <p><b>Beyond one pair (proposals, MODEL only).</b> <a href="c7-64.html">C7-64</a>: 64 independent pairs as a sensor array (Zenodo v7). <a href="c7-ring.html">C7-Ring</a>: NVs closed into a ring for GHZ magnetometry and quantum walks. <a href="c7-compute.html">C7-Compute</a>: two pairs about 20 nm apart as a four-qubit register. <a href="c7-engines.html">Engines</a>: theory of the sensor, ring and grid engines. <a href="c7-harmony.html">C7-Harmony</a>: decoupling and nuclear memory for inter-pair gates. <a href="c7-angle.html">C7-Angle</a>: the magic angle as a fabrication-defined coupling selector. <a href="c7-v8.html">C7 v8</a>: the four engines with real NV axes, build statistics, a gated plan and costs. <a href="c7-roadmap.html"><b>Roadmap</b></a>: which designs are testable now, which need development and which are frontier science, with costs, materials, processes, times, tests and certification. Each page lists the corrections made to its draft.</p>
 
@@ -326,8 +335,10 @@
  <tr><td>Mixed orientation, B = 5 mT</td><td class="num">50</td><td class="num">9.9</td><td class="num">&gt;0.99999</td><td class="num">0.988</td></tr>
  <tr><td>Molecular pair, distinct axes, 10.9 nm (J as measured [20])</td><td class="num">55</td><td class="num">9.1</td><td class="num">&gt;0.99999</td><td class="num">0.989</td></tr>
 </table>
-<p>The answer is yes, under two conditions. A pair of NVs in different orientation classes behaves as two qubits with a pure ZZ coupling. Leakage stays below 10<sup>−6</sup>, and the modelled CZ fidelity is about 0.99 with the measured T₂ = 0.65 ms, well above P5 (0.80). The secular value of 82 kHz overestimates the mixed-pair coupling by 15–40%, and the field window is therefore 2–3 mT rather than 3–5 mT. Two NVs with the same orientation and the same transition frequency instead exchange excitations, and the evolution is not a CZ gate (F = 0.40). They need a detuning of at least about 1 MHz, for example different ¹⁵N nuclear states. Selective single-qubit pulses at 3 mT with a 2 MHz Rabi frequency have a cross-talk error of 1.4 × 10⁻³. The model also reproduces the measured pair of Neumann et al. [1]: 42 kHz at 9.8 ± 0.3 nm requires an angular factor of 0.69–0.83, inside the allowed range. Initialisation by optical pumping and single-shot readout [28] are demonstrated components; together with these results, the pair satisfies the DiVincenzo criteria for a two-qubit register, but not for a scalable processor.</p>
+<p>The answer is yes, under two conditions. A pair of NVs in different orientation classes behaves as two qubits with a pure ZZ coupling. Leakage stays below 10<sup>−6</sup>, and the modelled CZ fidelity is about 0.99 with the measured T₂ = 0.65 ms, well above P5 (0.80). The secular value of 82 kHz overestimates the mixed-pair coupling by 15–40%, and the field window is therefore 2–3 mT rather than 3–5 mT. Two NVs with the same orientation and the same transition frequency instead exchange excitations, and the evolution is not a CZ gate (F = 0.40). They need a detuning of at least about 1 MHz, for example different ¹⁵N nuclear states. Selective single-qubit pulses at 3 mT with a 2 MHz Rabi frequency have a cross-talk error of 1.4 × 10⁻³. The model also reproduces the measured pair of Neumann et al. [1]: 42 kHz at 9.8 ± 0.3 nm requires an angular factor of 0.69–0.83, inside the allowed range. Initialisation by optical pumping and single-shot readout [28] are demonstrated components; together with these results, the proposed architecture is compatible, in principle, with the requirements of a two-qubit register, pending integrated validation, but not for a scalable processor.</p>
+<p class="note"><b>Model versus measurement.</b> Our modelled F ∼ 0.99 is a simulation with leakage + dephasing only. It is not superior to the measured 96.0 ± 2.5% of Joas et al. [29]. Initialization, readout, pulse, magnetic, charge and correlated noise are not included.</p>
 <h3 id="build">5.8 Probability of building the first demonstration</h3>
+<div class="box"><b>Two probabilities are reported.</b> <b>Model A</b> (Engine 6, full filters): P<sub>usable</sub> = 0.0081 per site after J ≥ 45 kHz + orientation + charge pre-selection + T₂ &gt; 100 µs, plus 0.85 run-level anneal success. <b>Model B</b> (v8, pair formation only): P<sub>pair</sub> = 0.014 per site for formation of a pair with J ≥ 45 kHz, conditioned on a successful fabrication run. Binomial with P<sub>pair</sub> gives 1 − (1 − 0.014)<sup>164</sup> = 0.90 for ≥ 1 pair in 164 sites conditioned on success; total including anneal risk is 0.90 × 0.85 = 0.765. Do not mix Model A and Model B in the same sentence. (With Model A, 164 sites give P(≥ 1 usable) = 0.736; see <a href="d1-validation.html">D.1</a>.)</div>
 <p>Engine 6 (<a href="../research/c7/v7/Simulaciones-C7-V7-Construccion.py">Simulaciones-C7-V7-Construccion.py</a>) simulates fabrication runs in which each per-site probability is drawn from a distribution rather than fixed. Pair formation and the J ≥ 45 kHz fraction are measured [20]. Charge acceptance comes from engine 3. The probability that T₂ exceeds 100 µs at 5–10 nm depth [24] and a run-level anneal risk are assumptions.</p>
 <table>
  <tr><th>Implanted sites</th><th>Mean usable pairs</th><th>90% interval</th><th>P(≥ 1)</th><th>P(≥ 5)</th><th>P(≥ 10)</th></tr>
@@ -434,8 +445,22 @@ python3 validation/hybrid_validation.py</pre>
   url    = {https://github.com/diegoalonsok-png/carbon-quantum-lab/blob/main/publications/manuscripts/A-hybrid-sensor/hybrid-NV-graphene-sensor.pdf}}
 @techreport{kurilo2026tn01,
   author = {Kurilo, Diego A.}, year = {2026}, institution = {Carbon Quantum Lab}, number = {CQL-TN-2026-01}, doi = {10.5281/zenodo.24783183},
-  title  = {Independent quantitative validation of two NV-diamond device designs},
-  url    = {https://github.com/diegoalonsok-png/carbon-quantum-lab/blob/main/publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf}}</pre>
+  title  = {Computational verification and literature-based benchmarking of two NV-diamond device designs},
+  url    = {https://github.com/diegoalonsok-png/carbon-quantum-lab/blob/main/publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf}}
+@misc{kurilo2026c7v8,
+  author = {Kurilo, Diego A.}, year = {2026}, publisher = {Zenodo}, version = {v8},
+  title  = {C7 v8: Engines, Masked Parallel Implantation ("Serigraphy"), Scalability and Costs},
+  doi    = {10.5281/zenodo.24788459}}
+@misc{kurilo2026c7v9,
+  author = {Kurilo, Diego A.}, year = {2026}, publisher = {Zenodo}, version = {v9},
+  title  = {C7 v9 -- Vertex Polarization Machine and 3D Electron-Beam Stereostructure: Attracting and Placing Qubits at Vertices},
+  doi    = {10.5281/zenodo.24803661},
+  note   = {v9 supplements v8, does not overwrite. MODEL, 0 prototypes.}}
+@misc{kurilo2026c7v91,
+  author = {Kurilo, Diego A.}, year = {2026}, publisher = {Zenodo}, version = {v9.1},
+  title  = {C7 v9.1 -- Failure Probabilities: Supplement to v9 Vertex Polarization Machine},
+  doi    = {10.5281/zenodo.24804506},
+  note   = {v9.1 supplements v9, does not overwrite. MODEL, 0 prototypes.}}</pre>
 <p class="note">The two preprints and the technical note are deposited as top-level PDFs in Zenodo v7, <a href="https://doi.org/10.5281/zenodo.24783183">10.5281/zenodo.24783183</a> (checked on Zenodo on 3 December 2026); cite them with that DOI.</p>
 <p class="note">Machine-readable citation: <a href="../CITATION.cff">CITATION.cff</a>.</p>
 
@@ -469,6 +494,11 @@ python3 validation/hybrid_validation.py</pre>
  <li>T. Fukui et al., Perfect selective alignment of nitrogen-vacancy centers in diamond, <i>Appl. Phys. Express</i> 7, 055201 (2014). <a href="https://arxiv.org/abs/1403.5057">arXiv:1403.5057</a></li>
  <li>S. Felton et al., Hyperfine interaction in the ground state of the negatively charged nitrogen vacancy center in diamond, <i>Phys. Rev. B</i> 79, 075203 (2009). <a href="https://doi.org/10.1103/PhysRevB.79.075203">doi:10.1103/PhysRevB.79.075203</a></li>
  <li>B. J. Shields et al., Efficient readout of a single spin state in diamond via spin-to-charge conversion, <i>Phys. Rev. Lett.</i> 114, 136402 (2015). <a href="https://doi.org/10.1103/PhysRevLett.114.136402">doi:10.1103/PhysRevLett.114.136402</a></li>
+ <li>T. Joas et al., High-fidelity electron spin gates for scaling diamond quantum registers, <i>Phys. Rev. X</i> 15, 021069 (2025). <a href="https://doi.org/10.1103/PhysRevX.15.021069">doi:10.1103/PhysRevX.15.021069</a> (experimental F<sub>2q</sub> = (96.0 ± 2.5)% under ambient conditions)</li>
+ <li>L. Oberg et al., Bottom-up fabrication of scalable room-temperature diamond quantum computing and sensing technologies, <i>Mater. Quantum Technol.</i> 5 (3) (2025). <a href="https://www.osti.gov/biblio/2586657">OSTI 2586657</a></li>
+ <li>N. Y. Yao et al., Scalable architecture for a room temperature solid-state quantum information processor, <i>Nat. Commun.</i> 3, 800 (2012). <a href="https://doi.org/10.1038/ncomms1788">doi:10.1038/ncomms1788</a></li>
+ <li>F. Dolde et al., High-fidelity spin entanglement using optimal control, <i>Nat. Commun.</i> 5, 4371 (2014). <a href="https://doi.org/10.1038/ncomms4371">doi:10.1038/ncomms4371</a></li>
+ <li>S. Tyler et al., Extended T<sub>2</sub> times of shallow implanted NV in chemically mechanically polished diamond, <i>Appl. Phys. Lett.</i> 126, 054001 (2025). <a href="https://doi.org/10.1063/5.0244913">doi:10.1063/5.0244913</a>; <a href="https://arxiv.org/abs/2405.11119">arXiv:2405.11119</a> (median T<sub>2</sub> ≈ 355 µs for shallow ¹⁵NV, ≤ 34 nm, in CMP-processed samples, per the arXiv abstract)</li>
 </ol>
 
 <h2 id="archive">Archive and working notes</h2>
