@@ -1,0 +1,116 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,tabularx,float}
+\usepackage{geometry}
+\geometry{margin=2.1cm}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\usepackage{siunitx}
+\sisetup{group-separator={,},group-minimum-digits=4}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalfont\normalsize\bfseries}{\thesubsection}{0.6em}{}
+\setlength{\parskip}{3pt}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\title{\textbf{Deterministic Fabrication of Proximate Nitrogen-Vacancy Pairs in Diamond}\\[2pt]
+\large A consolidated design proposal with corrections to prior specifications (C7 v13.1)}
+\author{Diego A. Kurilo\\[2pt]
+\small Carbon Quantum Lab, independent researcher, Buenos Aires, Argentina --- \href{mailto:diegoalonsok@gmail.com}{diegoalonsok@gmail.com}}
+\date{\small 4 December 2026 --- Design proposal only --- not peer reviewed --- no prototypes --- no experimental results claimed.\\
+Supplements C7 v13 (\href{https://doi.org/10.5281/zenodo.24829129}{10.5281/zenodo.24829129}); preferred citation of the design state: C7 v8 (\href{https://doi.org/10.5281/zenodo.24788459}{10.5281/zenodo.24788459}).}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent This manuscript consolidates a series of design notes on the fabrication of proximate nitrogen-vacancy (NV) pairs in single-crystal diamond for room-temperature quantum applications. It retains only elements supported by calculation or by published fabrication methods, and it withdraws prior specifications that do not withstand physical scrutiny: mechanical retention of an NV centre by cavity geometry, a nanometre-scale surface notch as a thermal insulator, dipolar coupling across vertices as a design constraint, a crystallographic wall angle as the determinant of the pair axis, and rotational effects other than dose uniformity. The remaining proposal is a sequential protocol --- fabricate one vertex, verify, stabilise, proceed --- in which thermal isolation is obtained by pulse duration rather than geometry, verification is by optically detected magnetic resonance (ODMR) and double electron--electron resonance (DEER), and unrepairable vertices are replaced by spares. The central open problem is stated explicitly: deterministic laser writing has been demonstrated for single NV centres, not for coupled pairs 7.5 nm apart with a lateral offset below 3 nm. Two routes to the pair are proposed, and falsification criteria are given for a two-vertex test.
+\end{abstract}
+
+\section{Introduction}
+The NV centre in diamond is a point defect formed by a substitutional nitrogen atom adjacent to a lattice vacancy. Its electron spin can be initialised and read out optically at room temperature, with coherence sufficient for sensing and elementary quantum operations. The difficulty in scaling from isolated centres to arrays is not the physics of a single centre but the reproducibility of fabrication: each centre must be placed at a specified location, with a specified orientation and charge state, without degrading its neighbours.
+
+Prior C7 design notes proposed vertices, each holding a vertical pair of NV centres about 7.5 nm apart, with a lateral vertex spacing of about \SI{1}{\micro m}. This manuscript examines those notes, keeps what is defensible and withdraws what is not, so that a minimal, falsifiable design can be evaluated by fabrication specialists.
+
+\section{Background: methods with published support}
+\subsection{Laser writing with feedback}
+Deterministic writing of individual NV centres by ultrashort-pulse laser processing with online fluorescence feedback has been demonstrated with near-unity yield and high positioning accuracy; the pulses create vacancies and diffuse them by local annealing, and the feedback stops processing once a centre forms \cite{chen}. A granted patent claims laser-activated NV centres in predetermined three-dimensional locations using sub-50 fs pulses, nitrogen-doped CVD layers thinner than 10 nm grown by switching the nitrogen flow, and a target pitch below 30 nm \cite{msu}. Positioning accuracy in the demonstrated work is set by the laser focus, of order hundreds of nanometres, not by the nanometre scale of a pair.
+
+\subsection{Electron-beam-induced etching}
+Gas-mediated electron-beam-induced etching (EBIE) with water vapour etches diamond without a mask at room temperature, with features down to about 10 nm \cite{dergianlis,martin}; a 2026 preprint reports EBIE in air with depths up to 212 nm and about 200 nm lateral resolution \cite{ebieair}. EBIE is a plausible method for surface topography where topography has a function (alignment marks, apertures, optical access), not as a thermal barrier.
+
+\subsection{Material and conversion routes}
+Industrial patents describe single-crystal CVD diamond of high chemical and isotopic purity, with total nitrogen of about 5 ppb or less \cite{e6ca}, and synthetic diamond engineered for quantum and optical applications \cite{e6us}. A documented conversion recipe uses electronic-grade [100] crystals ($2\times2\times\SI{0.5}{mm^3}$), 2.8 MeV proton irradiation and annealing at \SI{800}{\celsius} in an inert atmosphere \cite{hansen}, in one variant with a \SI{20}{\micro m} CVD overgrowth doped with about 5 ppm $^{14}$N \cite{webb}. An older patented route grows HPHT crystals, irradiates and anneals, and notes that irradiation damage shortens qubit lifetime \cite{apollo}. These are cited as reference routes, not results of this work. For orientation, NV centres formed during CVD growth on (111) show near-complete preferential alignment along [111] \cite{lesik,michl}.
+
+\section{Geometry under consideration}
+A vertex contains two NV centres aligned vertically, 7.5 nm apart; vertices are about \SI{1}{\micro m} apart. The pair is the functional unit. The dipolar coupling is $J = D_0(1-3\cos^2\theta)/d^3$ with $D_0 = \SI{52.07}{MHz\,nm^3}$: $|J| = \SI{246.9}{kHz}$ at $d = \SI{7.5}{nm}$ and $\theta = 0$, and $J = 0$ at the magic angle $\theta = 54.7356^\circ$. The pair axis must therefore lie near $0^\circ$ to the field $B$; at $20^\circ$ the coupling is still \SI{203.5}{kHz}, which corresponds to a lateral offset $\Delta x \leq \SI{2.7}{nm}$ between the two centres. At least one centre must be aligned with $B \parallel [111]$ for addressing; with random orientation this holds for 43.75\,\% of pairs. The charge state must be NV$^-$ with probability $\geq 0.97$, which a gate provides only if its efficiency $\alpha \geq 0.018$ at 5 V.
+
+An NV centre is a point defect in the lattice, not an inclusion seated in a cavity; a cavity cannot retain it, and proximity to an etched surface degrades coherence and charge stability. Centres must be kept away from etched surfaces.
+
+\subsection{The pair problem}
+Laser writing with feedback places single centres within a focal volume of order hundreds of nanometres. Within that volume the lateral position of each centre is random, so writing two centres, one in each $\delta$-layer, with $\Delta x \leq \SI{2.7}{nm}$ is not demonstrated and would occur only by chance. Two routes are proposed:
+\begin{enumerate}
+\item \textbf{$\delta$-layers with laser activation and selection.} Grow two nitrogen $\delta$-layers 7.5 nm apart by CVD \cite{msu}, activate locally by ultrashort pulses with feedback, and accept a vertex only if DEER shows $|J| \geq \SI{45}{kHz}$; otherwise discard it.
+\item \textbf{Molecular implantation with local activation.} Implant $^{15}$N$_2^+$ through apertures so that both nitrogen atoms of a pair arrive together, then activate and verify each site as above.
+\end{enumerate}
+Both routes rely on selection, so the design requires spare vertices.
+
+\section{Corrections to prior specifications}
+\begin{table}[H]\centering\small
+\begin{tabularx}{\linewidth}{@{}l Y@{}}\toprule
+Prior specification & Assessment\\\midrule
+Mechanical retention of an NV by cavity geometry & Withdrawn. An NV is a lattice point defect; cavity form provides no retention; near-wall placement is detrimental.\\
+Surface notch as thermal insulator & Withdrawn. Heat flows through the bulk substrate, hundreds of micrometres thick; a 15--20 nm notch does not materially alter transport.\\
+Dipolar coupling across vertices as a constraint & Withdrawn. At \SI{1}{\micro m}, $|J| \approx \SI{0.1}{Hz}$; the relevant coupling is within the vertex.\\
+Wall angle as determinant of the pair axis; diamond grown on silicon & Withdrawn. An etch angle does not set the NV pair axis; CVD diamond on silicon is polycrystalline and unsuitable.\\
+Pair axis at $54.7^\circ$ & Withdrawn. $J = 0$ at the magic angle; the axis must lie near $0^\circ$ to $B$.\\
+Centrifugal and vibrational effects of rotation & Withdrawn except for dose uniformity; centrifugal work over 80 nm is about $2\times10^{-12}\,kT$ at \SI{900}{\celsius}.\\\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Thermal diffusion: pulse duration, not geometry}
+With a thermal diffusivity of about \SI{1.1e-3}{m^2/s}, the diffusion length $L = \sqrt{D\tau}$ is about \SI{1}{\micro m} for $\tau = \SI{1}{ns}$, \SI{0.33}{\micro m} for 100 ps and 33 nm for 1 ps, while 30 s of continuous heating reaches about 18 cm. Thermal isolation of a neighbouring vertex is obtained by short pulses; the temperature of the neighbour must be measured, not inferred from geometry.
+
+\subsection{Yield: sequential logic with spares}
+If $N$ vertices are fabricated independently with success probability $p$, all succeed with probability $p^N$: 0.14 for $N = 64$, $p = 0.97$, and 0.53 for $p = 0.99$. In the sequential protocol a vertex is verified before the next is attempted and repaired if possible, so that the expected number of attempts is about $N/p$. Not every failure is repairable --- a centre with the wrong orientation or pair axis cannot be corrected by annealing --- so such vertices are replaced by spares; with $p = 0.714$, 102 formed vertices give 64 good ones with 97.8\,\% probability (exact binomial).
+
+\section{Proposed fabrication protocol (not yet performed)}
+\textbf{Step 1 --- Substrate.} Electronic-grade single-crystal CVD diamond, isotopically purified $^{12}$C, preferably grown on (111) for orientation; two nitrogen $\delta$-layers 7.5 nm apart (route 1) or apertures for $^{15}$N$_2^+$ implantation (route 2). No polycrystalline material.\\
+\textbf{Step 2 --- Activation.} Ultrashort-pulse laser processing with fluorescence feedback at the first vertex, stopped when fluorescence indicates the formation of NV centres.\\
+\textbf{Step 3 --- Verification.} ODMR (orientation, charge), Hahn echo ($T_2 > \SI{100}{\micro s}$) and DEER ($|J| \geq \SI{45}{kHz}$), at temperatures below about \SI{300}{\celsius}, where ODMR contrast is retained. If the vertex fails and the failure is repairable (for example, missing vacancy or charge), repeat Step 2 with adjusted pulses; otherwise mark it as failed and use a spare.\\
+\textbf{Step 4 --- Thermal constraint.} Monitor the temperature of the neighbouring vertex by ODMR thermometry (about $-74$ kHz/K) and choose pulse durations whose diffusion length is well below \SI{1}{\micro m}; compare long and short pulses explicitly.\\
+\textbf{Step 5 --- Second vertex.} Repeat Steps 2--4; confirm that the first vertex keeps its ODMR contrast, $T_2$ and $J$.\\
+\textbf{Step 6 --- Topography (optional).} Define alignment marks or optical structures by EBIE; topography is not claimed to isolate heat.
+
+\section{Falsification criteria}
+The design is falsified, in whole or in part, if under the conditions above:
+(a) short-pulse processing raises the neighbouring vertex above the ODMR contrast limit;
+(b) the first vertex loses ODMR contrast, $T_2$ or coupling after the second is fabricated, despite the thermal constraint;
+(c) neither route yields a vertex with $|J| \geq \SI{45}{kHz}$ and an addressable orientation in repeated trials, showing that the pair cannot be formed at useful yield.
+Non-observation supports only the two-vertex test, not scalability.
+
+\section{Limitations}
+No experimental data, prototypes or measurements by the author are presented; all estimates are order-of-magnitude calculations from published parameters. Phononic protection is a hypothesis and is excluded. Charge-state stability under sequential processing, coherence after repeated laser exposure and integration with control electronics are not evaluated. The recomputation of the underlying notes was done by the author with AI assistance.
+
+\section{Conclusion}
+The design retains deterministic laser processing with feedback, sequential verification with spares, and thermal control by pulse duration. It withdraws cavity retention, notch-based isolation, inter-vertex constraints, wall-angle and $54.7^\circ$ targets, and rotational effects other than uniformity. Its central open problem is forming the coupled pair; the next step is a two-vertex test by one of the two routes in Section 3.1.
+
+\small
+\begin{thebibliography}{99}
+\bibitem{chen} Y.-C. Chen, B. Griffiths, L. Weng et al., Laser writing of individual nitrogen-vacancy defects in diamond with near-unity yield, \emph{Optica} 6, 662 (2019), \href{https://doi.org/10.1364/OPTICA.6.000662}{10.1364/OPTICA.6.000662}.
+\bibitem{msu} M. Dantus and T.\,A. Grotjohn (Michigan State University), Laser activated luminescence system, US 2023/0062860 A1; granted as US 12,392,028 B2 (2025).
+\bibitem{dergianlis} V. Dergianlis, M. Geller, D. Oing, N. Wöhrl and A. Lorke, Patterning of diamond with 10 nm resolution by electron-beam-induced etching, \emph{Nanotechnology} (2019), \href{https://doi.org/10.1088/1361-6528/ab25fe}{10.1088/1361-6528/ab25fe}.
+\bibitem{martin} A.\,A. Martin et al., Subtractive 3D printing of optically active diamond structures, \emph{Sci. Rep.} 4, 5022 (2014), \href{https://doi.org/10.1038/srep05022}{10.1038/srep05022}.
+\bibitem{ebieair} Maskless electron beam-induced etching of diamond in air: a secondary electron-driven mechanism, \href{https://arxiv.org/abs/2603.28180}{arXiv:2603.28180} (2026).
+\bibitem{e6us} Element Six Ltd and Harvard University, Synthetic diamond materials for quantum and optical applications and methods of making the same, US 9,518,336 B2.
+\bibitem{e6ca} Element Six Ltd, Diamond material of high chemical and isotopic purity (claims: total nitrogen $\leq$ 5 ppb, $^{13}$C $\leq$ 0.9\,\%), CA 2,725,084.
+\bibitem{hansen} N.\,W. Hansen, J.\,L. Webb, L. Troise et al., Microscopic-scale magnetic recording of brain neuronal electrical activity using a diamond quantum sensor, \emph{Sci. Rep.} 13, 12407 (2023), \href{https://doi.org/10.1038/s41598-023-39539-y}{10.1038/s41598-023-39539-y}.
+\bibitem{webb} J.\,L. Webb et al., Laser stimulation of muscle activity with simultaneous detection using a diamond colour centre biosensor, \href{https://arxiv.org/abs/2112.09516}{arXiv:2112.09516}.
+\bibitem{apollo} R.\,C. Linares et al. (Apollo Diamond), Structures formed in diamond, US 2006/0157713 A1; US 7,122,837 B2 (2006).
+\bibitem{lesik} M. Lesik et al., Perfect preferential orientation of nitrogen-vacancy defects in a synthetic diamond sample, \href{https://arxiv.org/abs/1401.2795}{arXiv:1401.2795} (2014).
+\bibitem{michl} J. Michl et al., Perfect alignment and preferential orientation of nitrogen-vacancy centers during CVD growth of diamond on (111) surfaces, \emph{Appl. Phys. Lett.} 104, 102407 (2014), \href{https://doi.org/10.1063/1.4868128}{10.1063/1.4868128}.
+\end{thebibliography}
+\end{document}
