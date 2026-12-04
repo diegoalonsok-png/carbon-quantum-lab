@@ -22,10 +22,10 @@
  <div class="meta">Diego A. Kurilo · Carbon Quantum Lab, independent researcher, Buenos Aires, Argentina<br>
  Web edition C.3 · 4 December 2026 · design state C7 v8 (<a href="https://doi.org/10.5281/zenodo.24788459">10.5281/zenodo.24788459</a>) with supplements v9 (<a href="https://doi.org/10.5281/zenodo.24803661">10.5281/zenodo.24803661</a>) and v9.1 (<a href="https://doi.org/10.5281/zenodo.24804506">10.5281/zenodo.24804506</a>)</div>
 </header>
-<p class="note"><b>Evidence boundary.</b> All values are MODEL unless marked MEASURED. 0 prototypes. TRL 2 / MRL 1–2. Phononic protection is a HYPOTHESIS, excluded from success criteria. Companies named on this page are <b>candidates, not partners</b>: no contact, endorsement or partnership is implied. This page does not claim 100%: 100% means peer-reviewed, independently replicated and experimentally confirmed.</p>
+<p class="note"><b>Evidence boundary.</b> All values are MODEL unless marked MEASURED. 0 prototypes. TRL 2 / MRL 1–2. Phononic protection is a HYPOTHESIS, excluded from success criteria. Companies named on this page are <b>candidates, not partners</b>: no contact, endorsement or partnership is implied. No result on this page has been validated: validation requires peer review, independent replication and experimental confirmation.</p>
 
 <h2>1. Idea</h2>
-<p>Serigraphy — masked parallel implantation — writes thousands of sites at once, as a PCB is printed, but in diamond. The goal is 64 post-selected pairs (128 qubits) on one chip, usable as a multi-purpose sensor array at 300 K.</p>
+<p>Serigraphy — masked parallel implantation — writes thousands of sites at once, in the manner of printed-circuit fabrication, but in diamond. The goal is 64 post-selected pairs (128 qubits) on one chip, usable as a multi-purpose sensor array at 300 K.</p>
 <h2>2. Engineering mathematics</h2>
 <p class="eq">N<sub>sites</sub> = N<sub>pairs</sub>/P<sub>usable</sub></p>
 <p>At P<sub>usable</sub> = 0.0081, 64 usable pairs require about 7,901 sites, a field of 89 × 89 µm (7,921 µm²) at 1.0 µm pitch. With 4,624 sites (68 × 68 µm) the expectation is only 37.5 ± 6.1 pairs. At 7,901 sites, P(≥ 64) = 0.525. The field occupies 0.008 mm², so hundreds of fields fit on a 3 × 3 mm chip. Cost per usable pair = run cost / usable pairs (<a href="industrial-pathway.html#cost">table</a>).</p>
@@ -39,7 +39,7 @@
 </table>
 <h2>4. Process — with what</h2>
 <p>Wafer → wafer-scale epilayer → serigraphed mask 89 × 89 → parallel implantation → anneal → automated PL + ODMR mapping.</p>
-<h2>5. With whom (candidates, not partners)</h2>
+<h2>5. Candidate suppliers and collaborators (no partnership implied)</h2>
 <p>Diamond Foundry (wafer), Diatope (implantation), Quantum Brilliance (integration) — all candidates — plus a metrology laboratory.</p>
 <p class="note">Candidates are not partners; no partnership is implied.</p>
 <h2>6. Acceptance test (P1–P5)</h2>
@@ -49,7 +49,7 @@
 <tr><td>P2 coherence</td><td>Hahn echo</td><td>T₂ &gt; 100 µs for both NVs</td></tr>
 <tr><td>P3 coupling</td><td>DEER</td><td>|J| ≥ 45 kHz</td></tr>
 <tr><td>P4 addressing</td><td>ODMR with B ∥ [111]</td><td>≥ 1 NV aligned, or label / gradient</td></tr>
-<tr><td>P5 entanglement (stretch)</td><td>full control</td><td>Bell fidelity &gt; 0.7</td></tr>
+<tr><td>P5 entanglement (optional target)</td><td>full control</td><td>Bell fidelity &gt; 0.7</td></tr>
 </table><p>On a statistical sample, plus a yield map per wafer.</p>
 <h2>7. Cost / time / use</h2>
 <p>25,000–55,000 USD and 5–7 months (model, for the 4,624-site field). Uses: hybrid computing at the edge, GPS-free magnetic navigation, semiconductor inspection, magnetic medical imaging, timing (<a href="d2-uses.html#c">D.2 C</a>) — all proposals.</p>
