@@ -58,6 +58,7 @@
  <li><b>P3 failure from straggle</b> is computed exactly: 1.2 × 10⁻⁹ at FWHM 1.6 nm and 0.0036 at FWHM 3.55 nm (v9.1: 0 and 0.0035).</li>
  <li><b>Stated assumptions.</b> P0 assumes P(NV⁻) = 0.5 without a gate (Fermi level at the charge transition); under laser illumination NV⁻ is typically near 0.7 because of photo-ionisation. In the failure module, P0 is the binary risk that the gate technology works, not a per-site fraction: P<sub>usable</sub> (Model A) already contains a charge filter, so P0 must not be read as a second per-site charge factor.</li>
 </ul>
+<p><b>Fact sheet (Spanish, 1 page): how an NV⁻ qubit is built in C7</b> — <a href="../publications/2026-12-04-c7-v9.3/C7-v9.3-Como-Se-Construye-Un-Qubit-NV-En-C7.pdf">PDF</a> · <a href="../publications/2026-12-04-c7-v9.3/C7-v9.3-Como-Se-Construye-Un-Qubit-NV-En-C7.docx">DOCX</a>. Six laboratory steps (substrate, implantation, anneal, surface, gate + microwaves, laser readout), the pair in C7 with its axis near θ = 0° to B (J = 0 at the magic angle 54.7°), and the P0 test. The stereostructure grid is stated as a hypothesis.</p>
 <p>All other engine values were recomputed and are unchanged: |J| = 246.9 kHz at 7.5 nm, 45.0 kHz at 13.23 nm, t = 2.03 µs, P(≥ 1 | 164 sites) = 0.7365, the v9.1 failure table, and the v9.2 P0 table. The v9.2 PyTorch file runs as published (tensor and float paths agree), and the automatic-differentiation check gives d|J|/dd = −98.7 kHz/nm, equal to the analytic value.</p>
 
 <h2 id="v92">C7 v9.2 — P0 corrected</h2>
