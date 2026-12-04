@@ -44,6 +44,9 @@ identifiers:
     value: 10.5281/zenodo.24809850
     description: "v9.4–v9.9 — failure per machine, 97 % recipe, cost of spares, six lotteries, trap and 3D mesh (proposals; supplement to v9.3)"
   - type: doi
+    value: 10.5281/zenodo.24826984
+    description: "v10.0–v10.1 — one-by-one system and rotating the crystal (proposals; supplement to v9.4–v9.9)"
+  - type: doi
     value: 10.5281/zenodo.24736371
     description: "Concept DOI (all versions)"
 preferred-citation:
