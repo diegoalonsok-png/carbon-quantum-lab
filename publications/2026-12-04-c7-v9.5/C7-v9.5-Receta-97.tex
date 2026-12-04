@@ -1,0 +1,49 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{lmodern}
+\usepackage{amsmath,booktabs,geometry,xurl}\geometry{margin=2cm}\usepackage[hidelinks]{hyperref}
+\setlength{\parskip}{3pt}\setlength{\parindent}{0pt}\pagestyle{empty}
+\begin{document}
+\begin{center}
+{\Large\bfseries C7 v9.5 --- Receta para 97\,\%: fabricar de más y elegir}\\[2pt]
+{\large 2 qubits --- anillo de 8 --- malla de 64}\\[4pt]
+\small Diego A. Kurilo --- Carbon Quantum Lab --- diegoalonsok@gmail.com --- 4 dic 2026\\
+Suplemento de v9.4; v9.3 DOI \href{https://doi.org/10.5281/zenodo.24808893}{10.5281/zenodo.24808893} --- MODEL, 0 prototipos, TRL 2
+\end{center}
+
+\textbf{Resumen.} Si se exige que todos los vértices salgan bien a la primera, el 97\,\% es inalcanzable para el anillo y la malla. Con repuesto y selección, los tres llegan al 97\,\%: con tecnología de hoy hacen falta 3 / 16 / 102 vértices formados; con tecnología mejorada, 2 / 10 / 72. Un vértice formado no es un sitio escrito: en C7, 72 pares formados requieren unos 5{,}100 sitios escritos.
+
+\section*{1. Sin repuesto: 97\,\% es imposible}
+Éxito $= P_\text{vértice}^{\,N}$, por lo que $P_\text{vértice} = 0.97^{1/N}$:
+\begin{center}\begin{tabular}{lcc}\toprule
+Máquina & Vértices & $P_\text{vértice}$ necesario\\\midrule
+2 qubits & 1 & 0.9700\\
+Anillo & 8 & 0.9962\\
+Malla & 64 & 0.99952\\\bottomrule\end{tabular}\end{center}
+Con $P_{P0} = P_\text{eje} = 0.99$, el anillo exigiría $P_{NV} > 1$.
+
+\section*{2. Con repuesto: se fabrica $N$, se usan $k$ buenos}
+$P_\text{vértice} = P_{NV}^2\,P_{P0}\,P_\text{eje}$; éxito $= P(X \geq k)$ con $X \sim \text{Binomial}(N, P_\text{vértice})$.
+\begin{center}\begin{tabular}{lcccc}\toprule
+& \multicolumn{2}{c}{Hoy: $P_\text{vértice}=0.714$} & \multicolumn{2}{c}{Mejorado: $P_\text{vértice}=0.941$}\\
+Máquina & $N$ mínimo & Éxito & $N$ mínimo & Éxito\\\midrule
+2 qubits ($k=1$) & 3 & 97.7\,\% & 2 & 99.6\,\%\\
+Anillo ($k=8$) & 16 (100\,\% repuesto) & 98.1\,\% & 10 (25\,\%) & 98.2\,\%\\
+Malla ($k=64$) & 102 (59\,\%) & 97.8\,\% & 72 (12\,\%) & 97.4\,\%\\\bottomrule\end{tabular}\end{center}
+Hoy: $P_{NV}=0.90$, $\alpha=0.01$ a 10\,V ($P_{P0}=0.980$), $P_\text{eje}=0.90$. Mejorado: $P_{NV}=0.98$, $\alpha=0.02$ a 10\,V ($P_{P0}=1.000$), $P_\text{eje}=0.98$.
+
+\section*{3. Vértice formado no es sitio escrito}
+$P_\text{vértice}$ supone que el par ya se formó. En C7 el cuello de botella es la formación del par (ocupación y coincidencia lateral): $P_\text{pair} = 0.014$ por sitio escrito (Modelo B). Para 72 pares formados hacen falta unos \textbf{5{,}143 sitios}; para 102, unos 7{,}286. Con todos los filtros (Modelo A, $P_\text{usable} = 0.0081$), 64 pares usables requieren unos \textbf{7{,}901 sitios} ($89\times89\,\mu$m). La receta vale sobre pares formados, no sobre sitios.
+
+\section*{4. Receta}
+\textbf{A. Subir el vértice a 0.94.} $P_{NV}$: implantación controlada (en C7, $^{15}$N$_2^+$ a 2--5 keV para formar el par), recocido 800--1000\,°C, superficie terminada en O (la terminación en H favorece NV$^0$). $\alpha$: gate a menos de 100\,nm, capa fina o membrana, dieléctrico high-k; para $P_{P0}=0.99$ hace falta $\alpha \geq 0.024$ a 5\,V o $\alpha \geq 0.012$ a 10\,V. $P_\text{eje}$: el eje del par debe quedar cerca de $\theta = 0^\circ$ respecto de $B$; a $54.7^\circ$ (ángulo mágico) $J = 0$. En C7 el eje lo fija el apilado de las dos capas $\delta$ a lo largo de [111]; lo desvía el corrimiento lateral $\Delta x$, con $\theta \approx \arctan(\Delta x/7.5\,\text{nm})$. La tolerancia útil es $\theta \leq 20^\circ$ ($|J| = 203.5$\,kHz), es decir $\Delta x \leq 2.7$\,nm; exigir $1^\circ$ equivaldría a $\Delta x < 0.13$\,nm, imposible.
+
+\textbf{B. Fabricar de más y medir.} Mapear con láser y fluorescencia (PL, ODMR, DEER) qué vértices son NV$^-$, con $T_2 > 100\,\mu$s y $|J| \geq 45$\,kHz; usar solo esos y dejar los demás apagados con el gate.
+
+\textbf{C. Modular.} Malla de 64 = 8 módulos de 8: un módulo malo se descarta sin perder la malla.
+
+\section*{5. Límite físico}
+Elegir no crea acoplamiento. Pares a 1\,$\mu$m no interactúan ($|J| \approx 0.1$\,Hz): con selección, el anillo y la malla son arreglos de sensores independientes, no procesadores conectados. Conectar pares exige NV a pocos nanómetros o un enlace mediado (fotónico o de espín), que C7 no contiene.
+
+\vspace{4pt}\hrule\vspace{2pt}
+{\footnotesize v9.5 suplementa v9.4 y v9.3 (10.5281/zenodo.24808893), no los pisa. MODEL / DESIGN only, 0 prototipos. Protección fonónica = HIPÓTESIS, excluida. Números recalculados con binomial exacta.}
+\end{document}
