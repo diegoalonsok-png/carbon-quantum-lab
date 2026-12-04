@@ -1,0 +1,43 @@
+\input{pre}
+\renewcommand\abstractname{Resumen}\renewcommand\refname{Referencias}\renewcommand\tablename{Tabla}\sisetup{output-decimal-marker={,}}
+\hypersetup{pdftitle={C7 v10.0 — Fabricación secuencial vértice por vértice},pdfauthor={Diego A. Kurilo}}
+\title{\textbf{C7 v10.0 --- Fabricación secuencial vértice por vértice con verificación, reparación y vértices de repuesto}\\[4pt]\large Edición revisada}
+\author{Diego A. Kurilo\\\small Carbon Quantum Lab, investigador independiente, Buenos Aires, Argentina\\\small\texttt{diegoalonsok@gmail.com}}
+\date{\small Edición revisada, 4 de diciembre de 2026. Registro original: Zenodo, \href{https://doi.org/10.5281/zenodo.24826984}{10.5281/zenodo.24826984}; reemplazado como referencia por C7 v13 (\href{https://doi.org/10.5281/zenodo.24829129}{10.5281/zenodo.24829129}). Estudio de modelo; no se ha fabricado ningún dispositivo.}
+\begin{document}\maketitle
+\begin{abstract}\noindent
+Cuando $N$ vértices de pares NV se fabrican simultáneamente, la probabilidad de que todos resulten utilizables es $P^N$, que se anula para valores realistas de $P$ y $N$. Se analiza una alternativa secuencial: cada vértice se fabrica, se verifica, se repara o se reemplaza por un vértice de repuesto y se estabiliza antes de pasar al siguiente. El costo deja de ser el rendimiento y pasa a ser el tiempo, que crece linealmente con $N$: el número esperado de intentos es $N/P$. Se identifican las técnicas demostradas más cercanas, los límites de la reparación y una prueba falsable con un demostrador de ocho vértices.
+\end{abstract}
+
+\section{Fabricación simultánea y secuencial}
+Si cada vértice resulta utilizable con probabilidad $P$ de manera independiente, la probabilidad de que $N$ vértices fabricados a la vez sean todos utilizables es $P^N$: $0{,}71^{64} \approx 3\times10^{-10}$ y $0{,}976^{64} \approx 0{,}21$. En el esquema secuencial no se avanza hasta que el vértice en curso cumple los criterios de aceptación; si un vértice no puede repararse, se sustituye por uno de repuesto. Con intentos independientes, el número esperado de intentos por vértice es $1/P$, unos 1,4 para $P = 0{,}71$.
+
+\begin{table}[H]\centering\small
+\caption{Intentos esperados con $P = 0{,}71$ (modelo).}
+\begin{tabular}{lll}\toprule
+Vértices $N$ & Intentos esperados $N/P$ & Aplicación\\\midrule
+8 & 11 & sensor o demostrador\\
+64 & 90 & red de pares\\
+1.000 & 1.408 & red extendida, con automatización\\\bottomrule
+\end{tabular}\end{table}
+
+\section{Etapas del protocolo}
+\begin{enumerate}
+\item \textbf{Implantación controlada.} Implantación de iones individuales con detección de llegada, o de iones moleculares $^{15}$N$_2^+$. El par de C7 requiere dos nitrógenos separados \SI{7,5}{nm} en vertical, con un desplazamiento lateral de a lo sumo \SI{2,7}{nm}, para que el eje del par forme un ángulo $\theta \leq 20^\circ$ con el campo B.
+\item \textbf{Creación de vacancias y recocido local.} El recocido debe ser local y por pulsos: la longitud de difusión térmica en diamante, $\sqrt{Dt}$ con $D \approx \SI{1,1e-3}{m^2/s}$, es de unos \SI{18}{cm} para \SI{30}{s} de calentamiento continuo y de \SI{1}{\micro m} para \SI{1}{ns}. La escritura láser de NV individuales con pulsos de femtosegundos y retroalimentación de fluorescencia está demostrada con rendimiento cercano a la unidad~\cite{chen}.
+\item \textbf{Verificación.} ODMR, eco de Hahn y DEER: NV$^-$ $\geq 97\,\%$, eje del par próximo a $\theta = 0^\circ$ respecto de B ($J = 0$ en el ángulo mágico de $54{,}7^\circ$) y $|J| \geq \SI{45}{kHz}$.
+\item \textbf{Estabilización.} Compuerta electrostática y pasivación superficial para fijar NV$^-$; la iluminación verde sola conduce a una fracción de NV$^-$ cercana a 0,7.
+\end{enumerate}
+
+\section{Límites}
+La reparación no corrige todos los defectos: un NV formado con orientación o eje de par incorrectos no se corrige por recocido, de modo que el resultado de $N/N$ vértices utilizables exige vértices de repuesto además de reintentos. La técnica demostrada más cercana es la escritura de NV individuales~\cite{chen}; la escritura de pares acoplados separados \SI{7,5}{nm} no está demostrada. Los tiempos indicados suponen equipos automatizados y son estimaciones.
+
+\section{Prueba falsable}
+Un demostrador de ocho vértices debe alcanzar 8/8 vértices utilizables en no más de 20 intentos. Con $P = 0{,}71$ se esperan unos 11 intentos, y la probabilidad de lograr al menos ocho éxitos en 20 intentos independientes es 0,999; un resultado negativo refutaría el modelo de intentos independientes o el valor supuesto de $P$.
+
+\paragraph{Nota.} Esta edición reemplaza la redacción informal de la hoja original. Todos los valores son resultados de modelo; no hay prototipos. Recálculo del autor con asistencia de IA. La cita preferida del proyecto es C7 v8 (\href{https://doi.org/10.5281/zenodo.24788459}{10.5281/zenodo.24788459}). Licencia CC BY 4.0.
+
+\begin{thebibliography}{9}\small
+\bibitem{chen} Y.-C.~Chen \emph{et al.}, Optica \textbf{6}, 662 (2019).
+\end{thebibliography}
+\end{document}

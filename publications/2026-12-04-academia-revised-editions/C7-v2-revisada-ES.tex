@@ -1,0 +1,48 @@
+\input{pre}
+\renewcommand\abstractname{Resumen}\renewcommand\refname{Referencias}\renewcommand\tablename{Tabla}\sisetup{output-decimal-marker={,}}
+\hypersetup{pdftitle={C7 v2 — Edición revisada},pdfauthor={Diego A. Kurilo}}
+\title{\textbf{C7 v2 --- Grilla tridimensional de pares NV en diamante con confinamiento geométrico, estabilización de carga y pares de espines direccionables}\\[4pt]\large Edición revisada con valores recalculados y correcciones}
+\author{Diego A. Kurilo\\\small Carbon Quantum Lab, investigador independiente, Buenos Aires, Argentina\\\small\texttt{diegoalonsok@gmail.com}}
+\date{\small Edición revisada, 4 de diciembre de 2026. Registro original: Zenodo v4, \href{https://doi.org/10.5281/zenodo.24767587}{10.5281/zenodo.24767587} (2 de diciembre de 2026). Estudio de modelo; no se ha fabricado ningún dispositivo.}
+\begin{document}\maketitle
+\begin{abstract}\noindent
+C7 v2 propuso una grilla tridimensional de pares de centros nitrógeno-vacante (NV) en diamante (111): 32 celdas de \SI{20}{nm}, cada una destinada a contener un par NV separado 7--\SI{8}{nm}, una compuerta electrostática por celda para el control de carga y barreras dopadas con boro entre celdas. Esta edición revisada reformula el estudio en registro académico, informa los valores que se sostienen tras el recálculo a partir de expresiones cerradas y corrige los enunciados que no se sostienen. Los acoplamientos dipolares (\SI{304}{kHz} y \SI{203}{kHz} a 7 y \SI{8}{nm} para un par colineal) y el análisis binomial de la grilla se mantienen; se corrigen las barreras de boro, la supuesta certeza en la colocación de pares, el direccionamiento por efecto Stark y el puntaje compuesto de construibilidad. El diseño fue reemplazado por C7 v2.2 y C7 v8.
+\end{abstract}
+
+\section{Diseño}
+La grilla consta de $4\times4$ celdas en el plano y dos capas en profundidad sobre una placa de diamante CVD (111) enriquecida al 99,99\,\% en $^{12}$C. Cada celda debe contener un par NV formado a partir de una capa de nitrógeno incorporada durante el crecimiento y de vacancias creadas por un haz de electrones de \SI{200}{keV}. Un dieléctrico de Al$_2$O$_3$ y una compuerta de Ti/Au por celda controlan el estado de carga. El acoplamiento, el tiempo de compuerta y la fidelidad se estimaron con un modelo dipolar; la construibilidad, con una cadena de probabilidades de fabricación, estadística binomial y muestreo de Monte Carlo; y se compararon quince escenarios de fabricación.
+
+\section{Resultados que se sostienen}
+\begin{table}[H]\centering\small
+\caption{Valores recalculados (modelo).}
+\begin{tabular}{L{0.42\textwidth}L{0.30\textwidth}L{0.18\textwidth}}\toprule
+Magnitud & Valor & Expresión\\\midrule
+Acoplamiento dipolar, par colineal según [111] & 833, 304, 203 y \SI{60}{kHz} a 5, 7, 8 y \SI{12}{nm} & $|J| = 2D_0/d^3$\\
+Tiempo de la compuerta Z controlada & \SI{1,65}{\micro s} a \SI{7}{nm}; \SI{2,46}{\micro s} a \SI{8}{nm} & $t_\mathrm{CZ} = 1/(2|J|)$\\
+Acoplamiento frente a la tasa de decoherencia & $|J|\,T_2 \approx 128$ a \SI{7}{nm} ($T_2 = \SI{420}{\micro s}$) & \\
+Acoplamiento frente a la energía térmica & $k_BT/(h|J|) \approx 2\times10^7$ a \SI{300}{K} & \\
+Grilla de 32 celdas, $P(\text{celda}) = 0{,}17$ & media 5,4; $P(\geq4) = 0{,}82$; $P(\geq12) = 0{,}0045$; $P(32/32) \approx 2\times10^{-25}$ & binomial\\\bottomrule
+\end{tabular}\end{table}
+\noindent Aquí $D_0 = \SI{52,07}{MHz\,nm^3}$. Como $h|J| \ll k_BT$, el entrelazamiento debe prepararse de forma coherente y no surge térmicamente. Con estos rendimientos no puede construirse una grilla en la que todas las celdas deban funcionar; un dispositivo útil debe tolerar defectos mediante redundancia y post-selección.
+
+\section{Correcciones}
+\begin{enumerate}
+\item \textbf{Barreras dopadas con boro.} Los aceptores de boro bajan el nivel de Fermi y actúan en contra de NV$^-$; se obtiene NV$^-$ casi puro en diamante tipo n dopado con fósforo~\cite{doi} o mediante compuertas. El confinamiento de la difusión de vacancias por estas barreras no está demostrado.
+\item \textbf{Colocación de pares.} Se retira el enunciado de que el confinamiento asegura un par de 7--\SI{8}{nm} en cada celda. Con la incertidumbre de posición supuesta, $\sigma_d = \SI{4,4}{nm}$, alrededor del 22\,\% de los pares cae en la ventana de acoplamiento de 150--\SI{400}{kHz}, y la colocación con $\sigma_d < \SI{5}{nm}$ no está demostrada.
+\item \textbf{Direccionamiento.} Los coeficientes Stark medidos del estado fundamental son $d_\parallel = 0{,}35$ y $d_\perp = \SI{17}{Hz\,cm/V}$~\cite{dolde11}; un corrimiento de 30--\SI{50}{MHz} exigiría campos transversales de 1,8--\SI{2,9}{MV/cm}. Se propone en cambio direccionar mediante las clases de orientación del NV, un gradiente de campo magnético o etiquetas hiperfinas $^{14}$N/$^{15}$N.
+\item \textbf{Clasificación de escenarios.} El puntaje compuesto y las probabilidades de éxito del 100\,\% derivan de reintentos, correlaciones y modularidad supuestos; la clasificación se conserva solo como estudio de sensibilidad, no como predicción de construibilidad.
+\item \textbf{Referencia sobre creación localizada de NV.} El trabajo con haz de \SI{200}{keV} es Kim et al.~\cite{kim25}: centros NV individuales registrados en nanopilares, con unos \SI{4}{nm} de precisión en profundidad y 46--\SI{102}{nm} en el plano; la colocación de pares a 7--\SI{8}{nm} no forma parte de ese trabajo.
+\end{enumerate}
+La protección fonónica sigue siendo una hipótesis y se excluye de todas las predicciones.
+
+\section{Formulación vigente}
+C7 v2.2 (Zenodo v6, \href{https://doi.org/10.5281/zenodo.24779842}{10.5281/zenodo.24779842}) fija la separación por crecimiento con dos capas de nitrógeno con dopaje $\delta$ separadas \SI{7,5}{nm} según [111] ($|J| = \SI{246,9}{kHz}$), utiliza capas tipo n o compuertas para el control de carga y direccionamiento por orientación. El estado de diseño vigente es C7 v8 (\href{https://doi.org/10.5281/zenodo.24788459}{10.5281/zenodo.24788459}), la cita preferida.
+
+\paragraph{Nota.} El recálculo fue realizado por el autor con asistencia de IA. Scripts: \url{https://github.com/diegoalonsok-png/carbon-quantum-lab}. Licencia CC BY 4.0.
+
+\begin{thebibliography}{9}\small
+\bibitem{doi} Y.~Doi \emph{et al.}, Phys. Rev. B \textbf{93}, 081203 (2016).
+\bibitem{dolde11} F.~Dolde \emph{et al.}, Nat. Phys. \textbf{7}, 459 (2011).
+\bibitem{kim25} S.~Kim \emph{et al.}, Nat. Commun. \textbf{16} (2025), doi:10.1038/s41467-025-64758-4.
+\end{thebibliography}
+\end{document}
