@@ -1,0 +1,44 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{lmodern}
+\usepackage{amsmath,booktabs,geometry,graphicx,xurl}\geometry{margin=1.9cm}\usepackage[hidelinks]{hyperref}
+\setlength{\parskip}{3pt}\setlength{\parindent}{0pt}\pagestyle{empty}
+\begin{document}
+\begin{center}
+{\Large\bfseries C7 v9.6 --- Costo del repuesto: por qué el repuesto abarata el chip}\\[4pt]
+\small Diego A. Kurilo --- Carbon Quantum Lab --- diegoalonsok@gmail.com --- 4 dic 2026\\
+Suplemento de v9.5; v9.3 DOI \href{https://doi.org/10.5281/zenodo.24808893}{10.5281/zenodo.24808893} --- MODEL, 0 prototipos --- costos: orden de magnitud, no cotización
+\end{center}
+
+\textbf{Resumen.} El repuesto cuesta poco por corrida y baja mucho el costo por chip bueno, porque evita tirar corridas enteras. Con el modelo de la ficha (por vértice formado), la malla de 64 mejorada pasa de unos \$340\,000 a \$7\,516 por chip bueno (45 veces menos). Contando sitios escritos, que es lo que se fabrica en C7, pasa de unos \$13{,}8 millones a unos \$320\,000: la conclusión se mantiene, pero los montos son unas 40 veces mayores.
+
+\section*{Modelo de costo (supuesto del autor)}
+Costo fijo por corrida $\approx$ \$3\,000 (sustrato 3$\times$3 mm, limpieza, recocido, preparación) más \$60 por unidad (\$45 de fabricación por e-beam e implantación y \$15 de prueba confocal y ODMR). Costo por chip bueno = costo de la corrida / probabilidad de éxito. El éxito se calcula con la binomial exacta: $P_\text{vértice} = 0.714$ hoy y $0.941$ mejorado (v9.5); el anillo sin repuesto incluye $P_\text{cierre} \approx 0.95$. Estos valores no están conciliados con las estimaciones de planificación del sitio (\$12\,600--36\,100 para un par; \$25\,000--55\,000 para el campo de 64 pares).
+
+\section*{Cuánto cuesta el repuesto en sí}
+\begin{center}\begin{tabular}{lccc}\toprule
+Máquina & Sin repuesto & Con repuesto & Extra por corrida\\\midrule
+2 qubits & 1 vértice & 3 vértices & +\$120 (+4\,\%)\\
+Anillo 8 & 8 & 16 & +\$480 (+14\,\%)\\
+Malla 64 mejorada & 64 & 72 & +\$480 (+7\,\%)\\
+Malla 64 realista & 64 & 102 & +\$2\,280 (+33\,\%)\\\bottomrule\end{tabular}\end{center}
+
+\section*{Costo por chip bueno: dos bases}
+Un vértice formado no se fabrica directamente: se escriben sitios y solo una fracción $P_\text{pair} = 0.014$ forma un par (Modelo B). Para $N$ vértices formados hacen falta unos $N/0.014$ sitios escritos.
+\begin{center}\begin{tabular}{lcccc}\toprule
+Máquina & $P$(éxito) & Por vértice formado & Sitios escritos & Por sitio escrito\\\midrule
+Anillo 8 sin repuesto & 6.4\,\% & \$54\,186 & 572 & \$581\,101\\
+Anillo 8 con repuesto (16) & 98.1\,\% & \$4\,036 & 1\,143 & \$72\,945\\
+Malla 64 mejorada sin repuesto & 2.0\,\% & \$340\,239 & 4\,572 & \$13.8 M\\
+Malla 64 mejorada con repuesto (72) & 97.4\,\% & \$7\,516 & 5\,143 & \$319\,918\\
+Malla 64 realista con repuesto (102) & 97.8\,\% & \$9\,330 & 7\,286 & \$450\,291\\
+Malla 64 realista sin repuesto & $4\times10^{-10}$ & impagable & --- & impagable\\\bottomrule\end{tabular}\end{center}
+
+\begin{center}\includegraphics[width=0.95\linewidth]{C7-v9.6-costo-por-chip.png}\\[-2pt]
+{\small Figura 1. Costo por chip bueno en las dos bases (escala logarítmica). MODEL, no cotización.}\end{center}
+
+\section*{Lo que sí cuesta más}
+No es el área sino el tiempo de prueba: medir cada vértice con confocal, ODMR, eco de Hahn y DEER para elegir los buenos (unas 25 h para 102 vértices formados, más el mapeo de los sitios escritos) y la electrónica para apagar los malos con el gate. Aun así, el repuesto es lo que vuelve pagable el anillo y la malla: sin repuesto, la malla realista es impagable.
+
+\vspace{4pt}\hrule\vspace{2pt}
+{\footnotesize v9.6 suplementa v9.5 y v9.3 (10.5281/zenodo.24808893), no los pisa. MODEL / DESIGN only, 0 prototipos. Costos: orden de magnitud, supuestos del autor, no cotización. Protección fonónica = HIPÓTESIS, excluida.}
+\end{document}

@@ -1,0 +1,47 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{lmodern}
+\usepackage{amsmath,booktabs,geometry,graphicx,xurl,tabularx}\geometry{margin=1.9cm}\usepackage[hidelinks]{hyperref}
+\setlength{\parskip}{3pt}\setlength{\parindent}{0pt}\pagestyle{empty}
+\begin{document}
+\begin{center}
+{\Large\bfseries C7 v9.7 --- Las 6 loterías de un vértice: el spin no elige la calle}\\[4pt]
+\small Diego A. Kurilo --- Carbon Quantum Lab --- diegoalonsok@gmail.com --- 4 dic 2026\\
+Suplemento de v9.6; v9.3 DOI \href{https://doi.org/10.5281/zenodo.24808893}{10.5281/zenodo.24808893} --- MODEL, 0 prototipos
+\end{center}
+
+\textbf{Sembrar, no poner ladrillos.} En obra el ladrillo queda donde se lo pone. En el diamante el átomo no se coloca: se lo dispara y después el calor termina de armar el defecto. Con la misma receta, unos vértices salen buenos y otros no. Es estadística, no carpintería; por eso C7 fabrica de más, mide y elige (v9.5).
+
+\section*{Las 6 loterías}
+Un vértice es bueno solo si gana las seis; si pierde una, es malo.
+\begin{center}\small\begin{tabularx}{\linewidth}{@{}l X X@{}}\toprule
+Lotería & Qué se sortea & Qué cuenta como ganar en C7\\\midrule
+1. El dardo (implantación) & Cuántos iones caen en el agujero de la máscara (Poisson) y dónde & Una molécula $^{15}$N$_2^+$ deja los dos N del par, a unos 7.5\,nm; 0 o 3 o más N, o una separación lejana, pierden\\
+2. El borracho (vacancia) & Si la vacancia, que camina al azar en el recocido, llega al N o escapa & La vacancia se pega a cada N y nace el NV\\
+3. La calle (orientación) & Por cuál de los 4 vecinos entra la vacancia: fija el eje N--V & Al menos un NV del par alineado con $B \parallel [111]$: 43.75\,\% al azar\\
+4. La superficie (carga) & NV$^-$ o NV$^0$ según la superficie y las cargas cercanas & NV$^-$ (terminación en O; la de H favorece NV$^0$)\\
+5. El gate (P0) & Si el campo del gate llega ($\alpha$) & $P(\text{NV}^-) \geq 0.97$: $\alpha \geq 0.018$ a 5\,V\\
+6. El eje del par (acople) & El corrimiento lateral $\Delta x$ entre los dos NV & Eje cerca de $\theta = 0^\circ$ de $B$: $\theta \leq 20^\circ$ ($\Delta x \leq 2.7$\,nm); a $54.7^\circ$, $J = 0$; a $48^\circ$, $|J| \approx 42$\,kHz\\\bottomrule
+\end{tabularx}\end{center}
+Además, el vértice debe tener $T_2 > 100\,\mu$s. Brillar en rojo solo dice que hay un NV$^-$: para saber si el vértice es bueno hay que medir ODMR (orientación), eco de Hahn ($T_2$) y DEER ($|J|$).
+
+\begin{center}\includegraphics[width=0.92\linewidth]{C7-v9.7-10-vertices.png}\\[-2pt]
+{\small Figura 1. Misma receta, diez vértices: tres buenos y siete malos, cada uno por una lotería perdida. Esquema ilustrativo, no medición; el modelo realista de v9.4 espera unos 7 buenos de 10 vértices formados.}\end{center}
+
+\section*{El spin no elige la calle}
+El nitrógeno queda fijo en un sitio de la red. Durante el recocido la vacancia llega desde uno de los 4 vecinos, y esa calle fija el eje N--V; el eje de cuantización del spin queda atado a ese eje. A 900\,°C la energía térmica supera por órdenes de magnitud a la del spin, así que el spin no influye en la captura: primero se forma el defecto, después el spin hereda el eje.
+
+\textbf{Dos ángulos distintos, que no hay que confundir.} (a) La \emph{orientación} de cada NV: los ejes de dos NV forman $0^\circ$ (misma clase) o $109.47^\circ$ ($\cos = -1/3$), nunca $54.7^\circ$ ni $70^\circ$; decide el direccionamiento (lotería 3). (b) El \emph{eje del par}, la recta que une los dos NV, respecto de $B$: decide el acople $J = D_0(1-3\cos^2\theta)/d^3$ (lotería 6). $54.7^\circ$ es el ángulo entre [111] y [100] y, para el eje del par, el ángulo mágico donde $J = 0$: el que hay que evitar.
+
+\textbf{Cómo mejorar la calle.} Para NV formados \emph{durante} el crecimiento CVD sobre (111), se han medido orientaciones preferenciales casi completas a lo largo de [111]: alrededor de 97\,\% (Lesik et al.) y alineación perfecta en el trabajo de Michl et al. Para NV hechos por implantación y recocido, la orientación queda al azar (25\,\% por clase). En C7 las capas $\delta$ se crecen por CVD sobre (111): si los NV se formaran durante el crecimiento, la lotería 3 casi se ganaría siempre. Guiar la vacancia con deformación o campo eléctrico durante el recocido es una HIPÓTESIS sin demostración.
+
+\section*{¿Y la trampa?}
+La idea de controlar la calle con una trampa perfecta tiene una parte demostrada y una parte que sigue siendo hipótesis. \textbf{Demostrado:} la profundidad la fija el dopaje $\delta$ durante el crecimiento (FWHM de 1.6\,nm), y la orientación la puede fijar el crecimiento CVD sobre (111) si el NV se forma durante el crecimiento; esa es la trampa que hoy funciona, y es del cristal, no del e-beam. \textbf{Hipótesis (v9):} una grilla escrita con e-beam con carga $+/-/$neutra o con rugosidad diseñada que guíe a la vacancia. Las máscaras de EBL tienen agujeros de 20--50\,nm y alineación de unos 40\,nm, no precisión de 1\,nm ni de átomo por átomo; la polarización sola no atrapa (0.001\,eV = 0.04\,$kT$, v9), y la superficie y la rugosidad actúan como sumidero de vacancias y degradan $T_2$ y la carga. Además, la trampa no debe buscar $54.7^\circ$: el eje del par tiene que quedar cerca de $0^\circ$ de $B$.
+
+\section*{Referencias}
+\small
+1. M. Lesik et al., Perfect preferential orientation of nitrogen-vacancy defects in a synthetic diamond sample, \href{https://arxiv.org/abs/1401.2795}{arXiv:1401.2795} (2014).\\
+2. J. Michl et al., Perfect alignment and preferential orientation of nitrogen-vacancy centers during CVD growth of diamond on (111) surfaces, \emph{Appl. Phys. Lett.} 104, 102407 (2014), \href{https://doi.org/10.1063/1.4868128}{doi:10.1063/1.4868128}.
+
+\vspace{4pt}\hrule\vspace{2pt}
+{\footnotesize v9.7 suplementa v9.6 y v9.3 (10.5281/zenodo.24808893), no los pisa. MODEL / DESIGN only, 0 prototipos. Protección fonónica = HIPÓTESIS, excluida.}
+\end{document}
