@@ -51,7 +51,7 @@
 <p>Per pair: orientation fails in 56.2 % without a label; P3 fails in 0 % (FWHM 1.6 nm) and 0.35 % (3.55 nm); P2 fails in 63.2 % / 39.3 % / 28.3 % for a mean T₂ of 100 / 200 / 300 µs (exponential T₂ distribution); charge without a gate fails in 50 % and with an ideal 97 % gate in 3 %. Levers: raise P0 and raise the number of sites. P(≥ 64) is 0.525 with the normal approximation used in the engine and 0.517 with the exact Poisson sum.</p>
 
 <h2 id="v93">C7 v9.3 — engine correction</h2>
-<p>4 December 2026 · correction of the v9.1 engine; the v9 and v9.1 Zenodo records are not changed. <b>Not yet a Zenodo record.</b> <a href="../publications/2026-12-04-c7-v9.3/C7-v9.3-Engine-Correction.pdf">Paper (PDF)</a> · <a href="../publications/2026-12-04-c7-v9.3/C7-v9.3-Engine-Correction.docx">DOCX</a> · <a href="../publications/2026-12-04-c7-v9.3/C7-Chip-Achievement-Engine-v9.3.py">Engine v9.3 (Python)</a>.</p>
+<p>4 December 2026 · correction of the v9.1 engine; the v9 and v9.1 Zenodo records are not changed. Zenodo <a href="https://doi.org/10.5281/zenodo.24808893">10.5281/zenodo.24808893</a> (deposited together with v9.2). <a href="../publications/2026-12-04-c7-v9.3/C7-v9.3-Engine-Correction.pdf">Paper (PDF)</a> · <a href="../publications/2026-12-04-c7-v9.3/C7-v9.3-Engine-Correction.docx">DOCX</a> · <a href="../publications/2026-12-04-c7-v9.3/C7-Chip-Achievement-Engine-v9.3.py">Engine v9.3 (Python)</a>.</p>
 <ul>
  <li><b>Steering (motor 4).</b> v9.1 used a mass of 28 amu and a charge of 2e for N₂⁺. The ion used in the process is ¹⁵N₂⁺: 30 amu and a single charge (+1e). The field needed to deflect a 5 keV ion by 40 nm over a 1 mm gap is <b>800 V/m</b>, not 400 V/m. The qualitative conclusion is unchanged.</li>
  <li><b>C7-64.</b> P(≥ 64 | 7,901 sites) is now given both ways: 0.525 (normal approximation) and 0.517 (exact Poisson).</li>
@@ -62,7 +62,7 @@
 <p>All other engine values were recomputed and are unchanged: |J| = 246.9 kHz at 7.5 nm, 45.0 kHz at 13.23 nm, t = 2.03 µs, P(≥ 1 | 164 sites) = 0.7365, the v9.1 failure table, and the v9.2 P0 table. The v9.2 PyTorch file runs as published (tensor and float paths agree), and the automatic-differentiation check gives d|J|/dd = −98.7 kHz/nm, equal to the analytic value.</p>
 
 <h2 id="v92">C7 v9.2 — P0 corrected</h2>
-<p>4 December 2026 · supplements v9.1; supersedes the first P0 of v9/v9.1 for P0 only. <b>Not yet a Zenodo record.</b> <a href="../publications/2026-12-04-c7-v9.2/C7-v9.2-P0-Corrected.pdf">PDF</a> · <a href="../publications/2026-12-04-c7-v9.2/C7-v9.2-P0-Corrected.docx">DOCX</a> · <a href="../publications/2026-12-04-c7-v9.2/C7-P0-PyTorch.py">PyTorch code</a>.</p>
+<p>4 December 2026 · supplements v9.1; supersedes the first P0 of v9/v9.1 for P0 only. Deposited in Zenodo v9.3, <a href="https://doi.org/10.5281/zenodo.24808893">10.5281/zenodo.24808893</a>. <a href="../publications/2026-12-04-c7-v9.2/C7-v9.2-P0-Corrected.pdf">PDF</a> · <a href="../publications/2026-12-04-c7-v9.2/C7-v9.2-P0-Corrected.docx">DOCX</a> · <a href="../publications/2026-12-04-c7-v9.2/C7-P0-PyTorch.py">PyTorch code</a>.</p>
 <p>The first P0 model used R = exp(2βV<sub>g</sub>) with α = 0.1–0.5, which double-counted the gate effect and used an unrealistic lever arm for thick diamond (V<sub>g,97</sub> = 0.15 V). The corrected model is Fermi–Dirac:</p>
 <p class="eq">P(NV⁻) = 1/(1 + exp(−α q V<sub>g</sub>/kT)), &nbsp; V<sub>g,97</sub> = ln(32.3)·kT/α = 0.0898 V/α</p>
 <table>

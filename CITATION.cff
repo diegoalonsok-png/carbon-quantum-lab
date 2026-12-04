@@ -38,6 +38,9 @@ identifiers:
     value: 10.5281/zenodo.24804506
     description: "v9.1 — C7 v9.1: Failure Probabilities (supplement to v9)"
   - type: doi
+    value: 10.5281/zenodo.24808893
+    description: "v9.3 — C7 v9.3: Correction and verification of the chip-achievement engine and the P0 gate model; includes v9.2 P0 corrected (supplement to v9.1)"
+  - type: doi
     value: 10.5281/zenodo.24736371
     description: "Concept DOI (all versions)"
 preferred-citation:
