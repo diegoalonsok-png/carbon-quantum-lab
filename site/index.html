@@ -33,7 +33,7 @@
 <div class="fabbar"><div class="in"><span class="fablabel">Fabrication (C.3–D.2):</span><a href="object-c7-1.html">C7-1</a><a href="object-c7-ring.html">C7-Ring</a><a href="object-c7-64.html">C7-64</a><a href="industrial-pathway.html">Industrial pathway</a><a href="d1-validation.html">D.1 Validation</a><a href="d2-uses.html">D.2 Uses</a><a href="traceability.html">Traceability</a><a href="traveler.html">Traveler</a><a href="../publications/2026-12-03-c7-fabrication/C7-Spec-Sheet-1Pair.pdf">Spec sheet (PDF)</a><a href="c7-v9.html">C7 v9</a></div></div>
 
 <main id="top">
-<aside class="toc"><b>Contents</b><a href="#top">Abstract</a><a href="#cite">What to cite</a><a href="#architecture">1. Architecture</a><a href="#methods">2. Methods</a><a href="#results">3. Results</a><a href="#uncertainty">4. Uncertainty</a><a href="#construction">5. Constructive route</a><a class="sub" href="#engines">5.5 Author engines</a><a class="sub" href="#synthesis">5.6 Four bottlenecks</a><a class="sub" href="#qubits">5.7 Qubit verification</a><a class="sub" href="#build">5.8 Build probability</a><a href="c7-roadmap.html">Roadmap &amp; proposals</a><a href="#predictions">6. Predictions P1–P5</a><a href="#limitations">7. Limitations</a><a href="#data">8. Data and engines</a><a href="#references">9. References</a></aside>
+<aside class="toc"><b>Contents</b><a href="#top">Abstract</a><a href="#keyresults">Key results</a><a href="#guide">Reading guide</a><a href="#cite">What to cite</a><a href="#architecture">1. Architecture</a><a href="#methods">2. Methods</a><a href="#results">3. Results</a><a href="#uncertainty">4. Uncertainty</a><a href="#construction">5. Constructive route</a><a class="sub" href="#engines">5.5 Author engines</a><a class="sub" href="#synthesis">5.6 Four bottlenecks</a><a class="sub" href="#qubits">5.7 Qubit verification</a><a class="sub" href="#build">5.8 Build probability</a><a href="c7-roadmap.html">Roadmap &amp; proposals</a><a href="#predictions">6. Predictions P1–P5</a><a href="#limitations">7. Limitations</a><a href="#data">8. Data and engines</a><a href="#references">9. References</a><a href="#history">Revision history</a></aside>
 <header class="paper">
  <div class="kicker">Theoretical design study · Open computational research</div>
  <h1>Design studies of NV-diamond quantum devices: a hybrid diamond–graphene sensor and an all-diamond NV-pair grid</h1>
@@ -42,19 +42,32 @@
  Web edition C.3 · 4 December 2026 · source and history on <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab">GitHub</a></div>
  <div class="actions"><a class="primary" href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf">Technical note (PDF)</a><a href="https://doi.org/10.5281/zenodo.24779842">Zenodo v6</a><a href="https://github.com/diegoalonsok-png/carbon-quantum-lab">Code on GitHub</a><a href="c7-roadmap.html">Roadmap &amp; costs</a><a href="#citation">Cite (BibTeX)</a><a href="index-es.html" hreflang="es">Español (translation)</a></div>
  <div class="status"><b>Evidence status.</b> Theoretical design study. The project has no laboratory: no device has been fabricated or measured, and the experiments below are proposed tests for experimental groups. Every device number on this page is a <b>model output</b>; numbers marked <i>literature</i> are published measurements of individual components by other groups, cited in the <a href="#references">references</a>.</div>
-<div class="box"><b>What's new</b><ul>
- <li>4 Dec 2026 — Web edition C.3: two probability models separated (Model A / Model B), |J| reported as a magnitude, degeneracy of the misaligned classes stated, five references added (29–33), sensitivity of Track A stated as assumed, v8 as preferred citation. New pages: <a href="object-c7-1.html">C7-1</a>, <a href="object-c7-ring.html">C7-Ring object</a>, <a href="object-c7-64.html">C7-64 object</a>, <a href="industrial-pathway.html">Industrial pathway</a>, <a href="d1-validation.html">D.1 Validation</a>, <a href="d2-uses.html">D.2 Uses</a>, <a href="traceability.html">Traceability</a>, <a href="traveler.html">Traveler</a> and <a href="c7-v9.html">C7 v9 / v9.1 / v9.2</a>.</li>
- <li>3 Dec 2026 — Proposal pages <a href="c7-64.html">C7-64</a>, <a href="c7-ring.html">C7-Ring</a>, <a href="c7-compute.html">C7-Compute</a>, <a href="c7-engines.html">Engines</a> and the <a href="c7-roadmap.html">Roadmap</a> (testability tiers, costs, processes, certification).</li>
- <li>3 Dec 2026 — Web edition C.2: references verified against publishers and arXiv (full bibliographic data, three references added); both measured δ-layer widths (3.55 and 1.6 nm) used; demonstrated NV placement precision added; predictions restated as v7.1; Fig. 11 (schematic); English is the reference edition, Spanish a translation.</li>
- <li>3 Dec 2026 — Section 5.6: four bottlenecks of the one-pair chip and a corrected process figure to scale (Fig. 10).</li>
- <li>3 Dec 2026 — Two manuscripts in REVTeX (preprints, not yet peer reviewed): <a href="../publications/manuscripts/B-c7-vertical-pairs/C7-vertical-pairs.pdf">vertical NV pairs from δ-doped diamond, C7 v7.1 (PDF, 5 pp.)</a> and <a href="../publications/manuscripts/A-hybrid-sensor/hybrid-NV-graphene-sensor.pdf">feasibility bounds for the hybrid sensor (PDF, 3 pp.)</a>; corrected engines v7 (Section 5.5).</li>
- <li>3 Dec 2026 — Zenodo v6, C7 v2.2 (vertical pairs, n-type charge, orientation addressing): <a href="https://doi.org/10.5281/zenodo.24779842">10.5281/zenodo.24779842</a>. It adopts the corrections of this validation; this edition adds the constructive route, process, cost and electron-beam geometry (Section 5).</li>
- <li>3 Dec 2026 — Technical note CQL-TN-2026-01: <a href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf">computational verification and literature-based benchmarking (PDF, 3 pp.)</a>.</li>
- <li>3 Dec 2026 — Web edition C.1: academic reorganisation and computational verification (reproducible scripts, data integrity against Zenodo, corrected reference drawings).</li>
- <li>3 Dec 2026 — B.7: C7 v2.1 published as Zenodo v5, <a href="https://doi.org/10.5281/zenodo.24776619">10.5281/zenodo.24776619</a>.</li>
- <li>3 Dec 2026 — C7 v2 published as Zenodo v4, <a href="https://doi.org/10.5281/zenodo.24767587">10.5281/zenodo.24767587</a>.</li>
-</ul></div>
 </header>
+
+<section id="keyresults" class="box">
+<h2>Key results at a glance (C7, current design state)</h2>
+<p class="note">All values are MODEL unless marked otherwise. 0 prototypes. TRL 2 / MRL 1–2.</p>
+<table>
+ <tr><th>Question</th><th>Answer (model)</th><th>Where</th></tr>
+ <tr><td>What is proposed?</td><td>Two NV centres 7.5 nm apart in diamond, coupled by the magnetic dipolar interaction, as a two-qubit register at 300 K.</td><td><a href="object-c7-1.html">C7-1</a></td></tr>
+ <tr><td>How strong is the coupling?</td><td>|J| = 246.9 kHz at 7.5 nm; the threshold |J| ≥ 45 kHz holds for d ≤ 13.23 nm.</td><td><a href="#c7">§1.2</a> · <a href="d1-validation.html#m1">D.1</a></td></tr>
+ <tr><td>How likely is a usable pair?</td><td>Model A (all filters): P<sub>usable</sub> = 0.0081 per site, 164 sites → P(≥ 1) = 0.736. Model B (pair formation only): P<sub>pair</sub> = 0.014 per site, P(≥ 1) = 0.901 conditioned on a successful run.</td><td><a href="#build">§5.8</a></td></tr>
+ <tr><td>What must be true for it to work?</td><td>T₂ &gt; 100 µs; at least one NV aligned with B ∥ [111]; NV⁻ ≥ 97 %, which needs k<sub>rec</sub>/k<sub>ion</sub> ≥ 32.3.</td><td><a href="#predictions">§6</a> · <a href="d1-validation.html#m3">D.1</a></td></tr>
+ <tr><td>What would a first demonstration cost?</td><td>12,600–36,100 USD and 3–4 months (planning estimate).</td><td><a href="industrial-pathway.html#cost">Industrial pathway</a></td></tr>
+ <tr><td>How can it be falsified?</td><td>Five tests P1–P5; if P1 (pair formed) fails, the design fails.</td><td><a href="#predictions">§6</a></td></tr>
+</table>
+</section>
+
+<section id="guide" class="box">
+<h2>Reading guide — how this site is organised</h2>
+<ol>
+ <li><b>Core paper (this page).</b> Abstract → What to cite → 1 Architecture → 2 Methods → 3 Results → 4 Uncertainty → 5 Constructive route → 6 Predictions → 7 Limitations → 8 Data → 9 References.</li>
+ <li><b>Fabrication dossier</b> (for laboratories and fabs): <a href="object-c7-1.html">C7-1</a> · <a href="object-c7-ring.html">C7-Ring object</a> · <a href="object-c7-64.html">C7-64 object</a> · <a href="industrial-pathway.html">Industrial pathway</a> · <a href="traceability.html">Traceability matrix</a> · <a href="traveler.html">Traveler</a> · <a href="../publications/2026-12-03-c7-fabrication/C7-Spec-Sheet-1Pair.pdf">Spec sheet (PDF)</a>.</li>
+ <li><b>Validation and uses:</b> <a href="d1-validation.html">D.1 Mathematical validation</a> · <a href="d2-uses.html">D.2 Uses</a> · <a href="../validation/d1_validation.py">reproducibility script</a>.</li>
+ <li><b>Supplements and proposals:</b> <a href="c7-v8.html">C7 v8</a> · <a href="c7-v9.html">C7 v9 / v9.1 / v9.2</a> · <a href="c7-64.html">C7-64</a> · <a href="c7-ring.html">C7-Ring</a> · <a href="c7-compute.html">C7-Compute</a> · <a href="c7-harmony.html">C7-Harmony</a> · <a href="c7-angle.html">C7-Angle</a> · <a href="c7-engines.html">Engines</a> · <a href="c7-roadmap.html">Roadmap</a>.</li>
+ <li><b>Manuscripts (preprints, not peer reviewed):</b> <a href="../publications/manuscripts/B-c7-vertical-pairs/C7-vertical-pairs.pdf">C7 vertical pairs (PDF)</a> · <a href="../publications/manuscripts/A-hybrid-sensor/hybrid-NV-graphene-sensor.pdf">hybrid sensor (PDF)</a> · <a href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf">technical note CQL-TN-2026-01 (PDF)</a>.</li>
+</ol>
+</section>
 
 <section class="abstract">
  <h2>Abstract</h2>
@@ -72,6 +85,7 @@
 
 <h2 id="cite">What to cite</h2>
 <div class="box"><p><b>Preferred citation: v8</b> (<a href="https://doi.org/10.5281/zenodo.24788459">10.5281/zenodo.24788459</a>); v9 and v9.1 are supplements. All records are open access under CC BY 4.0. The v4 and v5 records were checked on Zenodo, v6 and v7 (C7-64) through DataCite, and v8 on Zenodo after publication, on 3 December 2026; v1.1 is listed in v4–v6 as the canonical earlier version. Later versions supplement and do not overwrite earlier ones.</p>
+<h3>Published Zenodo records (citable, in order)</h3>
 <table>
  <tr><th>Version</th><th>Content</th><th>DOI</th></tr>
  <tr><td class="num">v1.1</td><td>Track A — hybrid NV / ABC-trilayer graphene chip in a three-plate architecture (Spanish). Canonical design reference.</td><td><a href="https://doi.org/10.5281/zenodo.24736372">10.5281/zenodo.24736372</a></td></tr>
@@ -79,13 +93,21 @@
  <tr><td class="num">v5 · C7 v2.1</td><td>Track B — uncertainty, literature benchmark, error budget, five falsifiable predictions, one-pair protocol (EN). Published 3 Dec 2026.</td><td><a href="https://doi.org/10.5281/zenodo.24776619">10.5281/zenodo.24776619</a></td></tr>
  <tr><td class="num">v6 · C7 v2.2</td><td>Track B — corrected design: vertical pairs from two δ-doped layers along [111], n-type (phosphorus) charge control, orientation addressing; adopts the six corrections of the computational verification. Published 3 Dec 2026.</td><td><a href="https://doi.org/10.5281/zenodo.24779842">10.5281/zenodo.24779842</a></td></tr>
  <tr><td class="num">v7 · C7-64</td><td>C7-64: From One Entangled Pair to 64 Pairs — Scaling, Viability, and Industrial Uses (supplement to design state v7.1). 8 × 8 logical array of 64 pairs (128 qubits), pitch 1.0 µm, physical field 68 × 68 = 4,624 sites, route M yield 0.014 per site. Planning costs: one pair 12,600–36,100 USD in 3–4 months; 64 pairs 25,000–55,000 USD in 5–7 months. Published 3 Dec 2026.</td><td><a href="https://doi.org/10.5281/zenodo.24783183">10.5281/zenodo.24783183</a> · <a href="c7-64.html">page</a></td></tr>
- <tr><td class="num">Proposal</td><td><a href="c7-ring.html">C7-Ring</a>: eight NVs in a ring for GHZ magnetometry and quantum walks (not a Zenodo record yet).</td><td>—</td></tr>
- <tr><td class="num">Proposal</td><td><a href="c7-compute.html">C7-Compute</a>: two connected pairs as a four-qubit register, scaling to 16 (not a Zenodo record yet).</td><td>—</td></tr>
- <tr><td class="num">Proposal</td><td><a href="c7-harmony.html">C7-Harmony</a>: field, decoupling and nuclear memory for inter-pair gates (not a Zenodo record yet).</td><td>—</td></tr>
  <tr><td class="num">v8</td><td><a href="c7-v8.html">C7 v8</a>: engines, masked parallel implantation, scalability and costs (supplement to v7). Published 3 Dec 2026.</td><td><a href="https://doi.org/10.5281/zenodo.24788459">10.5281/zenodo.24788459</a></td></tr>
  <tr><td class="num">v9</td><td><a href="c7-v9.html">C7 v9</a> — Vertex Polarization Machine and 3D Electron-Beam Stereostructure (two papers and the chip-achievement engine; supplement to v8, does not overwrite it). 3 Dec 2026.</td><td><a href="https://doi.org/10.5281/zenodo.24803661">10.5281/zenodo.24803661</a></td></tr>
  <tr><td class="num">v9.1</td><td><a href="c7-v9.html#v91">C7 v9.1</a> — Failure Probabilities (supplement to v9; engine with failure module). 4 Dec 2026.</td><td><a href="https://doi.org/10.5281/zenodo.24804506">10.5281/zenodo.24804506</a></td></tr>
+</table>
+<h3>Versions without a DOI yet</h3>
+<table>
+ <tr><th>Version</th><th>Content</th><th>DOI</th></tr>
  <tr><td class="num">v9.2</td><td><a href="c7-v9.html#v92">C7 v9.2</a> — P0 corrected: gate → P(NV⁻) (supersedes the first P0 of v9/v9.1 for P0 only). Not yet a Zenodo record.</td><td>—</td></tr>
+</table>
+<h3>Proposals (not Zenodo records)</h3>
+<table>
+ <tr><th>Version</th><th>Content</th><th>DOI</th></tr>
+ <tr><td class="num">Proposal</td><td><a href="c7-ring.html">C7-Ring</a>: eight NVs in a ring for GHZ magnetometry and quantum walks (not a Zenodo record yet).</td><td>—</td></tr>
+ <tr><td class="num">Proposal</td><td><a href="c7-compute.html">C7-Compute</a>: two connected pairs as a four-qubit register, scaling to 16 (not a Zenodo record yet).</td><td>—</td></tr>
+ <tr><td class="num">Proposal</td><td><a href="c7-harmony.html">C7-Harmony</a>: field, decoupling and nuclear memory for inter-pair gates (not a Zenodo record yet).</td><td>—</td></tr>
  <tr><td class="num">Proposal</td><td><a href="c7-angle.html">C7-Angle</a>: the magic angle as a fabrication-defined coupling selector (not a Zenodo record yet).</td><td>—</td></tr>
 </table>
 <p class="note">All versions together: concept DOI <a href="https://doi.org/10.5281/zenodo.24736371">10.5281/zenodo.24736371</a> (per DataCite).</p>
@@ -500,6 +522,22 @@ python3 validation/hybrid_validation.py</pre>
  <li>F. Dolde et al., High-fidelity spin entanglement using optimal control, <i>Nat. Commun.</i> 5, 4371 (2014). <a href="https://doi.org/10.1038/ncomms4371">doi:10.1038/ncomms4371</a></li>
  <li>S. Tyler et al., Extended T<sub>2</sub> times of shallow implanted NV in chemically mechanically polished diamond, <i>Appl. Phys. Lett.</i> 126, 054001 (2025). <a href="https://doi.org/10.1063/5.0244913">doi:10.1063/5.0244913</a>; <a href="https://arxiv.org/abs/2405.11119">arXiv:2405.11119</a> (median T<sub>2</sub> ≈ 355 µs for shallow ¹⁵NV, ≤ 34 nm, in CMP-processed samples, per the arXiv abstract)</li>
 </ol>
+
+<h2 id="history">Revision history</h2>
+<details><summary>Show all revisions of this page (newest first)</summary>
+<ul>
+ <li>4 Dec 2026 — Web edition C.3: two probability models separated (Model A / Model B), |J| reported as a magnitude, degeneracy of the misaligned classes stated, five references added (29–33), sensitivity of Track A stated as assumed, v8 as preferred citation. New pages: <a href="object-c7-1.html">C7-1</a>, <a href="object-c7-ring.html">C7-Ring object</a>, <a href="object-c7-64.html">C7-64 object</a>, <a href="industrial-pathway.html">Industrial pathway</a>, <a href="d1-validation.html">D.1 Validation</a>, <a href="d2-uses.html">D.2 Uses</a>, <a href="traceability.html">Traceability</a>, <a href="traveler.html">Traveler</a> and <a href="c7-v9.html">C7 v9 / v9.1 / v9.2</a>.</li>
+ <li>3 Dec 2026 — Proposal pages <a href="c7-64.html">C7-64</a>, <a href="c7-ring.html">C7-Ring</a>, <a href="c7-compute.html">C7-Compute</a>, <a href="c7-engines.html">Engines</a> and the <a href="c7-roadmap.html">Roadmap</a> (testability tiers, costs, processes, certification).</li>
+ <li>3 Dec 2026 — Web edition C.2: references verified against publishers and arXiv (full bibliographic data, three references added); both measured δ-layer widths (3.55 and 1.6 nm) used; demonstrated NV placement precision added; predictions restated as v7.1; Fig. 11 (schematic); English is the reference edition, Spanish a translation.</li>
+ <li>3 Dec 2026 — Section 5.6: four bottlenecks of the one-pair chip and a corrected process figure to scale (Fig. 10).</li>
+ <li>3 Dec 2026 — Two manuscripts in REVTeX (preprints, not yet peer reviewed): <a href="../publications/manuscripts/B-c7-vertical-pairs/C7-vertical-pairs.pdf">vertical NV pairs from δ-doped diamond, C7 v7.1 (PDF, 5 pp.)</a> and <a href="../publications/manuscripts/A-hybrid-sensor/hybrid-NV-graphene-sensor.pdf">feasibility bounds for the hybrid sensor (PDF, 3 pp.)</a>; corrected engines v7 (Section 5.5).</li>
+ <li>3 Dec 2026 — Zenodo v6, C7 v2.2 (vertical pairs, n-type charge, orientation addressing): <a href="https://doi.org/10.5281/zenodo.24779842">10.5281/zenodo.24779842</a>. It adopts the corrections of this validation; this edition adds the constructive route, process, cost and electron-beam geometry (Section 5).</li>
+ <li>3 Dec 2026 — Technical note CQL-TN-2026-01: <a href="../publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf">computational verification and literature-based benchmarking (PDF, 3 pp.)</a>.</li>
+ <li>3 Dec 2026 — Web edition C.1: academic reorganisation and computational verification (reproducible scripts, data integrity against Zenodo, corrected reference drawings).</li>
+ <li>3 Dec 2026 — B.7: C7 v2.1 published as Zenodo v5, <a href="https://doi.org/10.5281/zenodo.24776619">10.5281/zenodo.24776619</a>.</li>
+ <li>3 Dec 2026 — C7 v2 published as Zenodo v4, <a href="https://doi.org/10.5281/zenodo.24767587">10.5281/zenodo.24767587</a>.</li>
+</ul>
+</details>
 
 <h2 id="archive">Archive and working notes</h2>
 <p>Earlier web editions and working documents are kept unchanged for traceability. They predate this validation and include superseded statements.</p>
