@@ -1,0 +1,33 @@
+\input{pre}
+\hypersetup{pdftitle={C7 v2.2 — Revised edition},pdfauthor={Diego A. Kurilo}}
+\title{\textbf{C7 v2.2 --- Corrections to v2.1: vertical NV pairs, n-type charge stabilisation and orientation-based addressing}\\[4pt]\large Revised edition}
+\author{Diego A. Kurilo\\\small Carbon Quantum Lab, independent researcher, Buenos Aires, Argentina\\\small\texttt{diegoalonsok@gmail.com}}
+\date{\small Revised edition, 4 December 2026. Original record: Zenodo v6, \href{https://doi.org/10.5281/zenodo.24779842}{10.5281/zenodo.24779842} (3 December 2026). Model study; no device has been fabricated.}
+\begin{document}\maketitle
+\begin{abstract}\noindent
+C7 v2.2 corrects the uncertainty analysis and the constructive assumptions of C7 v2.1 after an independent recomputation (technical note CQL-TN-2026-01). Six corrections are stated, and the design is revised so that the spacing of each nitrogen-vacancy (NV) pair is fixed by crystal growth rather than by stochastic placement: two nitrogen $\delta$-doped layers \SI{7.5}{nm} apart along [111] give a collinear dipolar coupling of about \SI{247}{kHz}. Charge control is moved to n-type doping and gating, and addressing to NV orientation classes, field gradients and hyperfine labels.
+\end{abstract}
+
+\section{Corrections}
+\begin{enumerate}
+\item \textbf{Coupling window and yield.} With a spacing uncertainty $\sigma_d = \SI{4.4}{nm}$, about 22\,\% of collinear pairs (not 35--40\,\%) fall in the 150--\SI{400}{kHz} window, and the effective cell yield is 0.18 (not 0.317). A 38\,\% pass fraction would require $\sigma_d \approx \SI{2.5}{nm}$.
+\item \textbf{Addressing.} Ground-state Stark shifts of 30--\SI{50}{MHz} are not supported by measured coefficients ($d_\perp = \SI{17}{Hz\,cm/V}$~\cite{dolde11}). Prediction P4 is restated with NV orientation classes, a magnetic-field gradient and $^{14}$N/$^{15}$N hyperfine labels.
+\item \textbf{Charge state.} A boron-doped barrier lowers the Fermi level and works against NV$^-$. Prediction P3 is restated with phosphorus n-type doping~\cite{doi}, gating and single-shot charge pre-selection.
+\item \textbf{Coherence model of the hybrid design (Track A).} The model giving $T_2 = \SI{1.6}{ns}$ at \SI{300}{K} is withdrawn and replaced by measured values: above \SI{600}{\micro s} in natural diamond~\cite{stanwix}, 1.8--\SI{2.4}{ms} in $^{12}$C-enriched diamond~\cite{bala}, and \SI{3.3}{ms} with dynamical decoupling~\cite{bargill}. The cryogenic requirement follows from the graphene band gap ($E_g/k_BT = 3.4$ at \SI{300}{K}).
+\item \textbf{Error budget.} The five-factor product is 89.64\,\%; post-selection on $J$ cannot raise it to 94.7\,\% because no factor depends on $J$. The revised baseline is 89.6\,\%, or 87.0\,\% when a $J$-calibration error term is included.
+\item \textbf{Data files.} The maximum grid fidelity in the deposited files, 89.82\,\%, is consistent with this baseline.
+\end{enumerate}
+
+\section{Revised design}
+Two nitrogen $\delta$-doped layers ($^{14}$N below, $^{15}$N above) are grown \SI{7.5}{nm} apart along [111] in a $^{12}$C epilayer on a (111) plate; a phosphorus-doped layer stabilises NV$^-$. Vacancies supplied locally (by a focused electron beam or molecular implantation) form the NV centres on annealing. The pair vector is then parallel to [111], giving $|J| = 2D_0/d^3 \approx \SI{247}{kHz}$ with $D_0 = \SI{52.07}{MHz\,nm^3}$, and the two nitrogen isotopes label the qubits through their hyperfine splittings. The yield is limited by lateral coincidence rather than depth; this is analysed in C7 v7.1 and C7 v8 (\href{https://doi.org/10.5281/zenodo.24788459}{10.5281/zenodo.24788459}, the preferred citation).
+
+\paragraph{Note.} No result of C7 has been peer reviewed, independently replicated or experimentally confirmed. All values are model outputs unless marked as measured. Phononic protection is a hypothesis and is excluded. The record supplements v1.1, v4 and v5 without replacing them. Licence CC BY 4.0.
+
+\begin{thebibliography}{9}\small
+\bibitem{dolde11} F.~Dolde \emph{et al.}, Nat. Phys. \textbf{7}, 459 (2011).
+\bibitem{doi} Y.~Doi \emph{et al.}, Phys. Rev. B \textbf{93}, 081203 (2016).
+\bibitem{stanwix} P.~L. Stanwix \emph{et al.}, Phys. Rev. B \textbf{82}, 201201 (2010).
+\bibitem{bala} G.~Balasubramanian \emph{et al.}, Nat. Mater. \textbf{8}, 383 (2009).
+\bibitem{bargill} N.~Bar-Gill \emph{et al.}, Nat. Commun. \textbf{4}, 1743 (2013).
+\end{thebibliography}
+\end{document}

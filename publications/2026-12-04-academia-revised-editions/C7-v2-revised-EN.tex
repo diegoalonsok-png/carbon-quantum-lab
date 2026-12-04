@@ -1,0 +1,47 @@
+\input{pre}
+\hypersetup{pdftitle={C7 v2 — Revised edition},pdfauthor={Diego A. Kurilo}}
+\title{\textbf{C7 v2 --- A three-dimensional grid of NV pairs in diamond with geometric confinement, charge stabilisation and addressable spin pairs}\\[4pt]\large Revised edition with recomputed values and corrections}
+\author{Diego A. Kurilo\\\small Carbon Quantum Lab, independent researcher, Buenos Aires, Argentina\\\small\texttt{diegoalonsok@gmail.com}}
+\date{\small Revised edition, 4 December 2026. Original record: Zenodo v4, \href{https://doi.org/10.5281/zenodo.24767587}{10.5281/zenodo.24767587} (2 December 2026). Model study; no device has been fabricated.}
+\begin{document}\maketitle
+\begin{abstract}\noindent
+C7 v2 proposed a three-dimensional grid of nitrogen-vacancy (NV) pairs in (111) diamond: 32 cells of \SI{20}{nm}, each intended to hold one NV pair with a spacing of 7--\SI{8}{nm}, an electrostatic gate per cell for charge control, and boron-doped barriers between cells. This revised edition restates the study in a formal register, reports the values that hold after recomputation from closed-form expressions, and corrects the statements that do not. The dipolar couplings (\SI{304}{kHz} and \SI{203}{kHz} at 7 and \SI{8}{nm} for a collinear pair) and the binomial analysis of the grid hold; the boron barriers, the claimed certainty of pair placement, the Stark-based addressing and the composite constructibility score are corrected. The design has been superseded by C7 v2.2 and C7 v8.
+\end{abstract}
+
+\section{Design}
+The grid consists of $4\times4$ cells in the plane and two layers in depth on a (111) CVD diamond plate enriched to 99.99\,\% $^{12}$C. Each cell is to contain an NV pair formed from a nitrogen layer incorporated during growth and vacancies created by a focused \SI{200}{keV} electron beam. An Al$_2$O$_3$ dielectric and one Ti/Au gate per cell control the charge state. Coupling, gate time and fidelity were estimated with a dipolar model; constructibility with a chain of fabrication probabilities, binomial statistics and Monte Carlo sampling; and fifteen fabrication scenarios were compared.
+
+\section{Results that hold}
+\begin{table}[H]\centering\small
+\caption{Recomputed values (model).}
+\begin{tabular}{L{0.42\textwidth}L{0.30\textwidth}L{0.18\textwidth}}\toprule
+Quantity & Value & Expression\\\midrule
+Dipolar coupling, collinear pair along [111] & 833, 304, 203 and \SI{60}{kHz} at 5, 7, 8 and \SI{12}{nm} & $|J| = 2D_0/d^3$\\
+Controlled-Z time & \SI{1.65}{\micro s} at \SI{7}{nm}; \SI{2.46}{\micro s} at \SI{8}{nm} & $t_\mathrm{CZ} = 1/(2|J|)$\\
+Coupling relative to decoherence rate & $|J|\,T_2 \approx 128$ at \SI{7}{nm} ($T_2 = \SI{420}{\micro s}$) & \\
+Coupling relative to thermal energy & $k_BT/(h|J|) \approx 2\times10^7$ at \SI{300}{K} & \\
+Grid of 32 cells, $P(\text{cell}) = 0.17$ & mean 5.4; $P(\geq4) = 0.82$; $P(\geq12) = 0.0045$; $P(32/32) \approx 2\times10^{-25}$ & binomial\\\bottomrule
+\end{tabular}\end{table}
+\noindent Here $D_0 = \SI{52.07}{MHz\,nm^3}$. Because $h|J| \ll k_BT$, entanglement must be prepared coherently and does not arise thermally. A grid in which every cell must function cannot be built at these yields; a useful device must tolerate defects through redundancy and post-selection.
+
+\section{Corrections}
+\begin{enumerate}
+\item \textbf{Boron-doped barriers.} Boron acceptors lower the Fermi level and work against NV$^-$; near-pure NV$^-$ is obtained in phosphorus-doped n-type diamond~\cite{doi} or by gating. Confinement of vacancy diffusion by such barriers has not been demonstrated.
+\item \textbf{Pair placement.} The statement that confinement ensures a 7--\SI{8}{nm} pair inside each cell is withdrawn. With the assumed position uncertainty $\sigma_d = \SI{4.4}{nm}$, about 22\,\% of pairs fall in the 150--\SI{400}{kHz} coupling window, and placement with $\sigma_d < \SI{5}{nm}$ has not been demonstrated.
+\item \textbf{Addressing.} The measured ground-state Stark coefficients are $d_\parallel = 0.35$ and $d_\perp = \SI{17}{Hz\,cm/V}$~\cite{dolde11}; a shift of 30--\SI{50}{MHz} would require transverse fields of 1.8--\SI{2.9}{MV/cm}. Addressing is proposed instead through NV orientation classes, a magnetic-field gradient or $^{14}$N/$^{15}$N hyperfine labels.
+\item \textbf{Scenario ranking.} The composite score and the success probabilities of 100\,\% follow from assumed retries, correlations and modularity; the ranking is retained only as a sensitivity study, not as a prediction of constructibility.
+\item \textbf{Reference for localized NV creation.} The \SI{200}{keV} electron-beam work is Kim et al.~\cite{kim25}: single NV centres registered to nanopillars with about \SI{4}{nm} depth precision and 46--\SI{102}{nm} lateral precision; pair placement at 7--\SI{8}{nm} is not part of that work.
+\end{enumerate}
+Phononic protection remains a hypothesis and is excluded from all predictions.
+
+\section{Current formulation}
+C7 v2.2 (Zenodo v6, \href{https://doi.org/10.5281/zenodo.24779842}{10.5281/zenodo.24779842}) fixes the spacing by growth with two nitrogen $\delta$-doped layers \SI{7.5}{nm} apart along [111] ($|J| = \SI{246.9}{kHz}$), uses n-type layers or gates for charge control and orientation-based addressing. The present design state is C7 v8 (\href{https://doi.org/10.5281/zenodo.24788459}{10.5281/zenodo.24788459}), the preferred citation.
+
+\paragraph{Note.} The recomputation was carried out by the author with AI assistance. Scripts: \url{https://github.com/diegoalonsok-png/carbon-quantum-lab}. Licence CC BY 4.0.
+
+\begin{thebibliography}{9}\small
+\bibitem{doi} Y.~Doi \emph{et al.}, Phys. Rev. B \textbf{93}, 081203 (2016).
+\bibitem{dolde11} F.~Dolde \emph{et al.}, Nat. Phys. \textbf{7}, 459 (2011).
+\bibitem{kim25} S.~Kim \emph{et al.}, Nat. Commun. \textbf{16} (2025), doi:10.1038/s41467-025-64758-4.
+\end{thebibliography}
+\end{document}

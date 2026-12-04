@@ -1,0 +1,98 @@
+\documentclass[10pt,a4paper,twocolumn]{article}
+\usepackage[margin=18mm,columnsep=7mm]{geometry}
+\usepackage{mathpazo,booktabs,microtype}
+\usepackage{caption}\captionsetup{font=small,labelfont=bf}
+\renewcommand\abstractname{Resumen}\renewcommand\refname{Referencias}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx,amsmath,amssymb}
+\usepackage[separate-uncertainty,range-phrase={--},range-units=single,output-decimal-marker={,}]{siunitx}
+\usepackage{xcolor}
+\usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
+\renewcommand{\figurename}{Fig.}
+\renewcommand{\tablename}{Tabla}
+\begin{document}
+
+\twocolumn[
+\begin{center}{\Large\bfseries Cotas de factibilidad para un sensor híbrido NV-diamante de un canal de grafeno tricapa ABC con compuertas\par}\vspace{6pt}
+Diego A. Kurilo\\\small Carbon Quantum Lab, investigador independiente, Buenos Aires, Argentina · \texttt{diegoalonsok@gmail.com}\\\small 3 de diciembre de 2026 (edición en español, 4 de diciembre de 2026)\end{center}
+\begin{abstract}
+Se derivan cotas de factibilidad para un dispositivo híbrido en el que centros nitrógeno-vacante (NV) superficiales en diamante miden la corriente de un canal de grafeno tricapa ABC con doble compuerta, encapsulado en nitruro de boro hexagonal (hBN). Cada cota se obtiene de física en forma cerrada y de mediciones publicadas de los componentes individuales. La pila de \SI{41,7}{nm} sitúa los NV a \SI{30,9}{nm} por debajo del canal. Para la corriente de diseño de \SI{14,1}{nA}, el campo en el NV es de \SI{1,76}{nT} para un canal de $10\times5$\,\si{\micro m} y de \SI{0,74}{nT} para $12\times12$\,\si{\micro m}; con la sensibilidad de diseño de \SI{4,9}{nT/\sqrt{Hz}}, una relación señal-ruido de 5 requiere 190 y 1100\,s. El campo de compuerta de \SI{0,3}{V/nm} es un cuarto del campo de ruptura del hBN, y la brecha de modelo de \SI{88}{meV} se encuentra dentro del intervalo medido en tricapas ABC. La operación criogénica la exige el grafeno ($E_g/k_BT = 3{,}4$ a \SI{300}{K}), no los NV, cuya coherencia medida a \SI{300}{K} es de \SIrange{0,1}{2,4}{ms} según la profundidad y la pureza isotópica. La transferencia de energía al grafeno extingue entre el 3 y el 24\,\% de la emisión del NV a \SI{20}{nm}. Se especifican el orden de fabricación, una lectura con amplificador lock-in sincronizada con desacoplamiento dinámico y tres mediciones que deciden el diseño. No se ha fabricado ningún dispositivo; todos los valores del dispositivo son resultados de modelo.
+\end{abstract}\vspace{8pt}]
+
+\section{Introducción}
+Los centros NV permiten obtener imágenes del flujo de corriente en grafeno depositado sobre diamante~\cite{tetienne}. El grafeno tricapa con apilamiento ABC abre una brecha de hasta unos \SI{120}{meV} bajo un campo de desplazamiento perpendicular~\cite{lui}. La combinación de ambos da un sensor cuyo canal puede conmutarse mediante compuertas mientras los NV leen su corriente de manera no invasiva. El diseño estudiado se depositó como Zenodo v1.1~\cite{zenodo_v11}. Aquí se contrasta cada uno de sus supuestos cuantitativos con la física y con datos publicados de los componentes, y se establecen las condiciones en las que el dispositivo integrado debería funcionar. Los scripts y resultados son públicos~\cite{repo}.
+
+\section{Diseño}
+De abajo hacia arriba, la pila sobre el diamante es: hBN \SI{10}{nm}, grafeno $G^-$ \SI{0,34}{nm}, hBN \SI{10}{nm}, tricapa ABC \SI{1,02}{nm}, hBN \SI{10}{nm}, grafeno $G^+$ \SI{0,34}{nm} y hBN \SI{10}{nm}; en total \SI{41,70}{nm} (Fig.~\ref{fig:stack}). Las compuertas se polarizan a $G^+=+3$\,V y $G^-=-3$\,V con el canal a 0\,V y $V_{sd}=\SI{10}{mV}$. Una matriz de $5\times5$ NV con paso de \SI{2}{\micro m} se encuentra \SI{10}{nm} por debajo de la superficie. Los valores de modelo son $E_g=\SI{88,3}{meV}$ e $I_{sd}=\SI{14,1}{nA}$ a \SI{0,3}{K}.
+
+\begin{figure}[t]
+\includegraphics[width=\columnwidth]{fig-hybrid-cross-section.pdf}\\[2pt]
+\includegraphics[width=\columnwidth]{fig-hybrid-top-view.pdf}
+\caption{Arriba: pila, con escala vertical real; el campo de compuerta queda confinado entre $G^+$ y $G^-$, por encima de los NV. Abajo: vista superior a escala; un canal de $10\times5$\,\si{\micro m} cubre 15 de los 25 sitios NV, y uno de $12\times12$\,\si{\micro m}, los 25.}\label{fig:stack}
+\end{figure}
+
+\section{Cotas}
+\paragraph{Campo de compuerta y brecha.} Con \SI{3}{V} sobre \SI{10}{nm} de hBN el campo es de \SI{0,3}{V/nm}, frente a un campo de ruptura de alrededor de \SI{1,2}{V/nm}~\cite{hattori}: un margen de cuatro en una capa ideal, antes de considerar poros y fugas. La brecha de modelo de \SI{88,3}{meV} está dentro del intervalo medido~\cite{lui}; la relación entre tensión de compuerta y brecha no se ha calibrado para esta pila.
+
+\paragraph{Temperatura.} El cociente $E_g/k_BT$ vale 3,4 a \SI{300}{K}, 13 a \SI{77}{K} y 256 a \SI{4}{K}; el factor de activación intrínseca $e^{-E_g/2k_BT}$ vale 0,18, $1{,}3\times10^{-3}$ y es despreciable, respectivamente. El canal puede apagarse a \SI{4}{K} y marginalmente a \SI{77}{K}, pero no a temperatura ambiente. El criostato lo exige el grafeno.
+
+\paragraph{Coherencia de los NV.} El $T_2$ de Hahn medido en NV individuales a \SI{300}{K} supera \SI{0,6}{ms} en diamante natural~\cite{stanwix} y alcanza \SIrange{1,8}{2,4}{ms} en diamante enriquecido en $^{12}$C~\cite{bala,herbschleb}, y se extiende con desacoplamiento dinámico~\cite{bargill}. Los NV superficiales están limitados por el ruido de superficie: en películas de $^{12}$C con dopaje $\delta$, $T_2$ supera \SI{100}{\micro s} a unos \SI{5}{nm} y \SI{600}{\micro s} a \SI{52}{nm}~\cite{ohno}. Los NV a \SI{10}{nm} de este diseño deben modelarse entonces dentro de \SIrange{0,1}{0,6}{ms}. Un modelo que da $T_2=\SI{1,6}{ns}$ a \SI{300}{K}, utilizado en una versión anterior, no es sostenible. Con un paso de \SI{2}{\micro m}, el acoplamiento dipolar NV--NV es como máximo de \SI{0,013}{Hz}, de modo que cualquier dependencia de $T_2$ con el número de NV debe provenir del daño de implantación o de un fondo paramagnético.
+
+\paragraph{Señal.} Para una franja de canal de ancho $w$ que transporta una corriente $I$, el campo a una profundidad $z$ bajo su centro es
+\begin{equation}
+B=\frac{\mu_0 I}{\pi w}\arctan\frac{w}{2z}.
+\end{equation}
+Con $z=\SI{30,9}{nm}$ e $I=\SI{14,1}{nA}$, $B=\SI{1,76}{nT}$ para $w=\SI{5}{\micro m}$ y \SI{0,74}{nT} para $w=\SI{12}{\micro m}$, dentro del 1\,\% del límite de lámina infinita $\mu_0 I/2w$. Con la sensibilidad de diseño de \SI{4,9}{nT/\sqrt{Hz}}, una relación señal-ruido de 5 requiere \SI{190}{s} o \SI{1100}{s}.
+
+\paragraph{Acceso óptico.} La transferencia de energía de un NV al grafeno escala como $\eta=[1+(z/d_0)^4]^{-1}$~\cite{tisler}. El grafeno inferior está \SI{20}{nm} por encima de los NV; con $d_0$ entre 8 y \SI{15}{nm}, se extingue entre el 3 y el 24\,\% de la emisión. Las cinco monocapas de grafeno absorben alrededor del 11\,\% por paso óptico.
+
+\begin{table}[t]
+\caption{Supuestos de diseño y cotas independientes.}\label{tab:A}
+
+\footnotesize\setlength{\tabcolsep}{3pt}\begin{tabular}{@{}lll@{}}\toprule
+Magnitud & Cota & Estado\\\midrule
+Compuerta, \SI{0,3}{V/nm} & ruptura $\approx\SI{1,2}{V/nm}$ & consistente\\
+$E_g=\SI{88,3}{meV}$ & $\le\SI{120}{meV}$ medido & consistente\\
+Operación criogénica & $E_g/k_BT=3{,}4$ a \SI{300}{K} & consistente\\
+$T_2$ de NV a \SI{10}{nm} & \SIrange{0,1}{0,6}{ms} & revisado\\
+Campo en el NV & 0,74--\SI{1,76}{nT} & condicional\\
+Tiempo de integración & 190--1100\,s con SNR 5 & condicional\\
+Extinción a \SI{20}{nm} & 3--24\,\% & condicional\\\bottomrule
+\end{tabular}
+
+\end{table}
+
+\section{Fabricación y lectura}
+La pila debe ensamblarse en el orden diamante $\to$ hBN \SI{10}{nm} $\to$ grafeno $G^-$ $\to$ hBN \SI{10}{nm} $\to$ tricapa ABC $\to$ hBN \SI{10}{nm} $\to$ grafeno $G^+$ $\to$ hBN de cubierta. La compuerta inferior y su dieléctrico deben estar colocados antes del canal, y cada paso posterior a la transferencia de la tricapa ABC debe mantenerse por debajo de \SI{300}{\celsius} para preservar el apilamiento.
+
+Un campo estático de nanoteslas es difícil de separar de las derivas. Modulando $V_{sd}$ a una frecuencia $f$ y aplicando una secuencia XY8-$N$ o CPMG-$N$ con espaciado entre pulsos $1/(2f)$, sincronizada en fase con la modulación, la lectura se convierte en magnetometría de corriente alterna. Esto rechaza el ruido de baja frecuencia y extiende la coherencia útil hasta el $T_2$ con desacoplamiento dinámico.
+
+\section{Mediciones decisivas}
+\begin{description}
+\item[H1] $T_2$ de los NV a \SI{10}{nm} antes y después de cada paso de transferencia.
+\item[H2] Tiempo de vida e intensidad de fotoluminiscencia de los NV bajo la pila completa.
+\item[H3] Detección de la corriente del canal a 0,7--\SI{1,8}{nT} con la lectura alterna sincronizada, y su supresión al abrir la brecha.
+\end{description}
+
+\section{Limitaciones}
+Todos los valores del dispositivo son resultados de modelo, y cada componente se ha demostrado solo por separado. La sensibilidad de diseño, la relación entre compuerta y brecha y los rendimientos de transferencia son supuestos. No se ha demostrado la integración de la pila con compuertas sobre diamante con NV superficiales.
+
+\paragraph{Agradecimientos y disponibilidad.}
+\textit{Disponibilidad de datos y código.} \texttt{validation/hybrid\_validation.py} y sus resultados están en el repositorio público~\cite{repo}. \textit{Uso de herramientas de IA.} Los cálculos, las figuras y el texto se prepararon con la asistencia de un sistema de IA (Claude, Anthropic) y fueron revisados por el autor, que es responsable del contenido.
+
+
+\begin{thebibliography}{99}
+\bibitem{tetienne} J.-P. Tetienne \textit{et al.}, Sci. Adv. \textbf{3}, e1602429 (2017).
+\bibitem{lui} C.~H. Lui \textit{et al.}, Nat. Phys. \textbf{7}, 944 (2011).
+\bibitem{zenodo_v11} D.~A. Kurilo, Diseño y simulación de un chip cuántico híbrido: diamante NV y grafeno tricapa ABC, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.24736372}{doi:10.5281/zenodo.24736372}.
+\bibitem{repo} D.~A. Kurilo, repositorio Carbon Quantum Lab, \url{https://github.com/diegoalonsok-png/carbon-quantum-lab} (2026).
+\bibitem{hattori} Y.~Hattori \textit{et al.}, ACS Nano \textbf{9}, 916 (2015).
+\bibitem{stanwix} P.~L. Stanwix \textit{et al.}, Phys. Rev. B \textbf{82}, 201201 (2010).
+\bibitem{bala} G.~Balasubramanian \textit{et al.}, Nat. Mater. \textbf{8}, 383 (2009).
+\bibitem{herbschleb} E.~D. Herbschleb \textit{et al.}, Nat. Commun. \textbf{10}, 3766 (2019).
+\bibitem{bargill} N.~Bar-Gill \textit{et al.}, Nat. Commun. \textbf{4}, 1743 (2013).
+\bibitem{ohno} K.~Ohno \textit{et al.}, Appl. Phys. Lett. \textbf{101}, 082413 (2012).
+\bibitem{tisler} J.~Tisler \textit{et al.}, Nano Lett. \textbf{13}, 3152 (2013).
+\end{thebibliography}
+\end{document}

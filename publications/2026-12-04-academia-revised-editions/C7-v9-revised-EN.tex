@@ -1,0 +1,34 @@
+\input{pre}
+\hypersetup{pdftitle={C7 v9 — Revised edition},pdfauthor={Diego A. Kurilo}}
+\title{\textbf{C7 v9 --- Vertex polarization and three-dimensional electron-beam stereostructure for NV-pair placement}\\[4pt]\large Revised edition with corrections}
+\author{Diego A. Kurilo\\\small Carbon Quantum Lab, independent researcher, Buenos Aires, Argentina\\\small\texttt{diegoalonsok@gmail.com}}
+\date{\small Revised edition, 4 December 2026. Original record: Zenodo, \href{https://doi.org/10.5281/zenodo.24803661}{10.5281/zenodo.24803661} (3 December 2026); supplement to C7 v8. Model study; no device has been fabricated.}
+\begin{document}\maketitle
+\begin{abstract}\noindent
+Two questions are examined for the C7 design of coupled nitrogen-vacancy (NV) pairs in diamond. First, whether a single electron-beam process can define the three-dimensional position of an NV pair: it cannot, but $\delta$-doping, lithographic masks and electron-beam-induced etching each control one aspect, and their combination is the proposed route. Second, whether electric fields can attract and place NV centres at predefined vertices: a formed NV is anchored to the lattice, so fields can act only on precursors and on the charge state. The falsifiable test P0 asks whether a gate raises the NV$^-$ fraction from 0.5 to at least 0.97. This edition corrects the ion-steering field (\SI{800}{V/m}, not \SI{400}{V/m}) and the ground-state Stark coefficient.
+\end{abstract}
+
+\section{Three-dimensional placement}
+No single process controls all three axes. Nitrogen $\delta$-doping during CVD growth sets the depth with layer widths of 1.6--\SI{3.55}{nm} (FWHM); electron-beam-lithography masks define the lateral positions of all sites in one exposure; gas-mediated electron-beam-induced etching (EBIE) writes three-dimensional structures directly but serially, which suits prototypes rather than arrays of thousands of sites. For a vertical pair \SI{7.5}{nm} apart along [111], $|J| = D_0|1-3\cos^2\theta|/d^3 = \SI{246.9}{kHz}$ with $D_0 = \SI{52.07}{MHz\,nm^3}$ and $\theta = 0$; $|J| \geq \SI{45}{kHz}$ requires $d \leq \SI{13.23}{nm}$, so the vertical tolerance is loose, while lateral coincidence and orientation limit the yield. The entanglement time $1/(2|J|) = \SI{2.0}{\micro s}$ is well below $T_2 > \SI{100}{\micro s}$.
+
+\section{Vertex polarization}
+A formed NV centre cannot be moved by external fields. Fields can act on (a) implanted ions before they stop, (b) vacancies during annealing and (c) the charge state during operation. For ion steering, a singly charged $^{15}$N$_2^+$ ion (\SI{30}{amu}) at \SI{5}{keV} crosses a \SI{1}{mm} gap in \SI{5.6}{ns}; a transverse displacement of \SI{40}{nm} requires
+\begin{equation} E = \frac{2\,\delta\, m}{q\,t^2} = \SI{800}{V/m}. \end{equation}
+For vacancies, diffusion lengths of 85--\SI{848}{nm} during a \SI{2}{h} anneal at \SI{800}{\celsius} correspond to the assumed diffusion coefficients $10^{-18}$--\SI{e-16}{m^2/s} (model inputs). The polarisation energy of a defect in a field of \SI{10}{V/\micro m}, about \SI{0.001}{eV} ($0.04\,k_BT$ at \SI{300}{K}), is too small to trap; trapping is due to the 1--\SI{2}{eV} defect well, and polarisation can at most bias selection. For the charge state, NV$^-$ $\geq 0.97$ requires a recombination-to-ionisation ratio $k_\mathrm{rec}/k_\mathrm{ion} \geq 32.3$.
+
+\section{Corrections to the original note}
+\begin{enumerate}
+\item The original note gave \SI{400}{V/m} for the steering field, using a charge of $2e$; the ion carries one elementary charge, and the correct value is \SI{800}{V/m} (C7 v9.3, \href{https://doi.org/10.5281/zenodo.24808893}{10.5281/zenodo.24808893}).
+\item The original note used a ground-state Stark coefficient of about \SI{0.5}{kHz} per V/\si{\micro m}. The measured coefficients are $d_\parallel = 0.35$ and $d_\perp = \SI{17}{Hz\,cm/V}$~\cite{vanoort,dolde11}, that is, about \SI{3.5}{kHz} per V/\si{\micro m} for axial fields and \SI{170}{kHz} per V/\si{\micro m} for transverse fields.
+\end{enumerate}
+
+\section{Falsifiable test}
+P0: a gate raises $P(\text{NV}^-)$ from 0.5 to at least 0.97 (later modelled in v9.2 and v9.3 with a Fermi--Dirac dependence on gate voltage). If P0 fails, charge selection by gating fails; P1--P4 (pair formation, $T_2$, coupling and addressability) are stated in C7 v8.
+
+\paragraph{Note.} All values are model outputs; there are no prototypes. Phononic protection is a hypothesis and is excluded. Recomputation by the author with AI assistance. Licence CC BY 4.0.
+
+\begin{thebibliography}{9}\small
+\bibitem{vanoort} E.~van Oort and M.~Glasbeek, Chem. Phys. Lett. \textbf{168}, 529 (1990).
+\bibitem{dolde11} F.~Dolde \emph{et al.}, Nat. Phys. \textbf{7}, 459 (2011).
+\end{thebibliography}
+\end{document}
