@@ -61,6 +61,18 @@
 <p><b>Fact sheet (Spanish, 1 page): how an NV⁻ qubit is built in C7</b> — <a href="../publications/2026-12-04-c7-v9.3/C7-v9.3-Como-Se-Construye-Un-Qubit-NV-En-C7.pdf">PDF</a> · <a href="../publications/2026-12-04-c7-v9.3/C7-v9.3-Como-Se-Construye-Un-Qubit-NV-En-C7.docx">DOCX</a>. Six laboratory steps (substrate, implantation, anneal, surface, gate + microwaves, laser readout), the pair in C7 with its axis near θ = 0° to B (J = 0 at the magic angle 54.7°), and the P0 test. The stereostructure grid is stated as a hypothesis.</p>
 <p>All other engine values were recomputed and are unchanged: |J| = 246.9 kHz at 7.5 nm, 45.0 kHz at 13.23 nm, t = 2.03 µs, P(≥ 1 | 164 sites) = 0.7365, the v9.1 failure table, and the v9.2 P0 table. The v9.2 PyTorch file runs as published (tensor and float paths agree), and the automatic-differentiation check gives d|J|/dd = −98.7 kHz/nm, equal to the analytic value.</p>
 
+<h2 id="v94">C7 v9.4 — Failure probabilities per machine (Spanish, 2 pages)</h2>
+<p>4 December 2026 · supplements v9.3 (<a href="https://doi.org/10.5281/zenodo.24808893">10.5281/zenodo.24808893</a>). <b>Not yet a Zenodo record.</b> <a href="../publications/2026-12-04-c7-v9.4/C7-v9.4-Fracaso-Por-Maquina.pdf">PDF</a> · <a href="../publications/2026-12-04-c7-v9.4/C7-v9.4-Fracaso-Por-Maquina.docx">DOCX</a>.</p>
+<p class="eq">Success without selection = P<sub>NV</sub><sup>N<sub>NV</sub></sup> × P<sub>P0</sub><sup>N<sub>vertices</sub></sup> × P<sub>axis</sub><sup>N<sub>vertices</sub></sup> × P<sub>closure</sub></p>
+<table>
+<tr><th>Machine</th><th>Realistic (α = 0.01, 10 V)</th><th>Optimistic (α = 0.02)</th><th>Pessimistic (α = 0.005)</th></tr>
+<tr><td>2 qubits (1 pair)</td><td>28.6 %</td><td>16.0 %</td><td>52.5 %</td></tr>
+<tr><td>Ring, 8 pairs</td><td>93.6 %</td><td>76.5 %</td><td>99.75 %</td></tr>
+<tr><td>Ring, 16 pairs</td><td>99.6 %</td><td>94.5 %</td><td>—</td></tr>
+<tr><td>3D mesh, 64 pairs</td><td>≈ 100 %</td><td>≈ 100 %</td><td>100 %</td></tr>
+</table>
+<p>Failure probabilities if every NV must come out right at the first attempt (MODEL; P<sub>NV</sub> = 0.90 / 0.95 / 0.80, P<sub>axis</sub> = 0.90 / 0.95 / 0.85, P<sub>closure</sub> ≈ 0.95 for rings). P<sub>axis</sub> is the probability that the pair axis lies close to θ = 0° to B; at 54.7° (magic angle) J = 0. P<sub>NV</sub> excludes occupancy and lateral coincidence; per written site C7 gives P<sub>usable</sub> = 0.0081. With post-selection (v9.1) the question is different: the probability of at least one usable pair is 40.6 % in 64 sites and 73.7 % in 164 sites. Conclusion: the 2-qubit sensor is the only machine without redundancy; rings need selection; a 3D mesh needs spare vertices, re-routing or error correction.</p>
+
 <h2 id="v92">C7 v9.2 — P0 corrected</h2>
 <p>4 December 2026 · supplements v9.1; supersedes the first P0 of v9/v9.1 for P0 only. Deposited in Zenodo v9.3, <a href="https://doi.org/10.5281/zenodo.24808893">10.5281/zenodo.24808893</a>. <a href="../publications/2026-12-04-c7-v9.2/C7-v9.2-P0-Corrected.pdf">PDF</a> · <a href="../publications/2026-12-04-c7-v9.2/C7-v9.2-P0-Corrected.docx">DOCX</a> · <a href="../publications/2026-12-04-c7-v9.2/C7-P0-PyTorch.py">PyTorch code</a>.</p>
 <p>The first P0 model used R = exp(2βV<sub>g</sub>) with α = 0.1–0.5, which double-counted the gate effect and used an unrealistic lever arm for thick diamond (V<sub>g,97</sub> = 0.15 V). The corrected model is Fermi–Dirac:</p>
