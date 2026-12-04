@@ -41,6 +41,9 @@ identifiers:
     value: 10.5281/zenodo.24808893
     description: "v9.3 — C7 v9.3: Correction and verification of the chip-achievement engine and the P0 gate model; includes v9.2 P0 corrected (supplement to v9.1)"
   - type: doi
+    value: 10.5281/zenodo.24809850
+    description: "v9.4–v9.9 — failure per machine, 97 % recipe, cost of spares, six lotteries, trap and 3D mesh (proposals; supplement to v9.3)"
+  - type: doi
     value: 10.5281/zenodo.24736371
     description: "Concept DOI (all versions)"
 preferred-citation:
