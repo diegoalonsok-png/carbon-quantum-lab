@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C7-Ring object — information wheel and specific sensors — Carbon Quantum Lab</title>
+<meta name="description" content="C7-Ring object: twelve-site ring of NV pairs as programmable sensors; mathematics, specification and physics check.">
+<meta name="author" content="Diego A. Kurilo">
+<link rel="canonical" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/object-c7-ring.html">
+<link rel="stylesheet" href="cql-journal.css">
+<link rel="stylesheet" href="cql-fabrication.css">
+</head>
+<body>
+<div class="top"><div class="in">
+ <a class="brand" href="index.html">Carbon Quantum Lab</a>
+ <nav class="fabnav"><a href="index.html">Home</a><a href="object-c7-1.html">C7-1</a><a href="object-c7-ring.html" aria-current="page">C7-Ring</a><a href="object-c7-64.html">C7-64</a><a href="industrial-pathway.html">Industrial pathway</a><a href="d1-validation.html">D.1 Validation</a><a href="d2-uses.html">D.2 Uses</a><a href="traceability.html">Traceability</a><a href="traveler.html">Traveler</a><a href="../publications/2026-12-03-c7-fabrication/C7-Spec-Sheet-1Pair.pdf">Spec sheet (PDF)</a><a href="c7-v9.html">C7 v9</a></nav>
+</div></div>
+<main id="top">
+<header class="paper">
+ <div class="kicker">Fabricable object 2 of 3</div>
+ <h1>C7-Ring object: a ring of pairs as an information wheel and specific sensors</h1>
+ <div class="meta">Diego A. Kurilo · Carbon Quantum Lab, independent researcher, Buenos Aires, Argentina<br>
+ Web edition C.3 · 4 December 2026 · design state C7 v8 (<a href="https://doi.org/10.5281/zenodo.24788459">10.5281/zenodo.24788459</a>) with supplements v9 (<a href="https://doi.org/10.5281/zenodo.24803661">10.5281/zenodo.24803661</a>) and v9.1 (<a href="https://doi.org/10.5281/zenodo.24804506">10.5281/zenodo.24804506</a>)</div>
+</header>
+<p class="note"><b>Evidence boundary.</b> All values are MODEL unless marked MEASURED. 0 prototypes. TRL 2 / MRL 1–2. Phononic protection is a HYPOTHESIS, excluded from success criteria. Companies named on this page are <b>candidates, not partners</b>: no contact, endorsement or partnership is implied. This page does not claim 100%: 100% means peer-reviewed, independently replicated and experimentally confirmed.</p>
+
+<h2>1. Idea</h2>
+<p>A ring of 12 sites at 1.0 µm pitch (circumference 12 µm, diameter 3.8 µm), in which each pair can act as a different sensor by changing only the pulse sequence.</p>
+<h2>2. Engineering mathematics</h2>
+<p>Each pair obeys the C7-1 mathematics. Sensing phase: φ = γ·B·t with γ = 28 GHz/T; for B = 1.76 nT and t = 100 µs, φ = 0.031 rad. With P(≥ 1 aligned) = 0.4375 per pair, a ring of 12 pairs gives 5.25 addressable pairs on average.</p>
+<div class="box"><b>Physics check.</b> At 1.0 µm pitch the pairs do not interact (|J| ≈ 0.1 Hz), so a quantum state cannot circulate around this ring by dipolar coupling. The 'circulation' test below is therefore defined as a stretch test that needs either nanometre spacing (see the <a href="c7-ring.html">nanometre C7-Ring proposal</a>) or a photonic/mediated link. As built at 1 µm pitch, the ring is an array of independent, individually programmed sensors.</div>
+<h2>3. Specification — what is asked of the fab</h2>
+<table>
+<tr><th>Item</th><th>Tolerance</th></tr>
+<tr><td>As C7-1</td><td>substrate, δ-layers, implant, anneal</td></tr>
+<tr><td>Mask</td><td>12 apertures on a circle, pitch 1.0 µm, registration ≤ 40 nm</td></tr>
+</table>
+<h2>4. Process — with what</h2>
+<p>As C7-1, with a ring mask instead of a grid, plus pulse electronics for Ramsey, Hahn and DEER sequences.</p>
+<h2>5. With whom (candidates, not partners)</h2>
+<p>Same diamond suppliers as C7-1; Qnami, QZabre or QuantumDiamonds as possible sensing validators.</p>
+<p class="note">Candidates are not partners; no partnership is implied.</p>
+<h2>6. Acceptance test (P1–P5)</h2>
+<table>
+<tr><th>Test</th><th>Measured with</th><th>Passes if</th></tr>
+<tr><td>P1 pair formed</td><td>confocal PL + ODMR</td><td>≥ 1 pair in the field</td></tr>
+<tr><td>P2 coherence</td><td>Hahn echo</td><td>T₂ &gt; 100 µs for both NVs</td></tr>
+<tr><td>P3 coupling</td><td>DEER</td><td>|J| ≥ 45 kHz</td></tr>
+<tr><td>P4 addressing</td><td>ODMR with B ∥ [111]</td><td>≥ 1 NV aligned, or label / gradient</td></tr>
+<tr><td>P5 entanglement (stretch)</td><td>full control</td><td>Bell fidelity &gt; 0.7</td></tr>
+</table><p>Ring addition: survival of a state over one turn — applicable only with nanometre spacing or a mediated link (see the physics check).</p>
+<h2>7. Cost / time / use</h2>
+<p>Same run as C7-1 plus about one month of extra characterisation. Uses: memory, electrometer, thermometer, pressure sensor and magnetometer on the same chip, by sequence (<a href="d2-uses.html#b">D.2 B</a>).</p>
+<h2>Main risk</h2>
+<p>Cross-talk between neighbouring sensors and the absence of coupling at micrometre pitch.</p>
+<p class="note">Process sheet for each lot: <a href="traveler.html">Traveler</a>. Requirement rows: <a href="traceability.html">traceability matrix</a>.</p>
+
+<footer class="fabfoot"><p>Traceability rows TR-01 to TR-16: <a href="traceability.html">traceability matrix</a>. Numbers recomputed by <a href="../validation/d1_validation.py">validation/d1_validation.py</a>. Source and history on <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab">GitHub</a>. CC BY 4.0.</p></footer>
+</main>
+</body>
+</html>

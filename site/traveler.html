@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Traveler — cleanroom process sheet — Carbon Quantum Lab</title>
+<meta name="description" content="Printable C7 cleanroom traveler with hold points and P1–P5 acceptance (model only).">
+<meta name="author" content="Diego A. Kurilo">
+<link rel="canonical" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/traveler.html">
+<link rel="stylesheet" href="cql-journal.css">
+<link rel="stylesheet" href="cql-fabrication.css">
+</head>
+<body>
+<div class="top"><div class="in">
+ <a class="brand" href="index.html">Carbon Quantum Lab</a>
+ <nav class="fabnav"><a href="index.html">Home</a><a href="object-c7-1.html">C7-1</a><a href="object-c7-ring.html">C7-Ring</a><a href="object-c7-64.html">C7-64</a><a href="industrial-pathway.html">Industrial pathway</a><a href="d1-validation.html">D.1 Validation</a><a href="d2-uses.html">D.2 Uses</a><a href="traceability.html">Traceability</a><a href="traveler.html" aria-current="page">Traveler</a><a href="../publications/2026-12-03-c7-fabrication/C7-Spec-Sheet-1Pair.pdf">Spec sheet (PDF)</a><a href="c7-v9.html">C7 v9</a></nav>
+</div></div>
+<main id="top">
+<header class="paper">
+ <div class="kicker">Traveler</div>
+ <h1>C7 traveler: cleanroom process sheet per lot</h1>
+ <div class="meta">Diego A. Kurilo · Carbon Quantum Lab, independent researcher, Buenos Aires, Argentina<br>
+ Web edition C.3 · 4 December 2026 · design state C7 v8 (<a href="https://doi.org/10.5281/zenodo.24788459">10.5281/zenodo.24788459</a>) with supplements v9 (<a href="https://doi.org/10.5281/zenodo.24803661">10.5281/zenodo.24803661</a>) and v9.1 (<a href="https://doi.org/10.5281/zenodo.24804506">10.5281/zenodo.24804506</a>)</div>
+</header>
+<p class="note"><b>Evidence boundary.</b> All values are MODEL unless marked MEASURED. 0 prototypes. TRL 2 / MRL 1–2. Phononic protection is a HYPOTHESIS, excluded from success criteria. Companies named on this page are <b>candidates, not partners</b>: no contact, endorsement or partnership is implied. This page does not claim 100%: 100% means peer-reviewed, independently replicated and experimentally confirmed.</p>
+
+<p class="note"><b>Printable.</b> Use one sheet per lot. PDF version: <a href="../publications/2026-12-03-c7-fabrication/C7-Traveler-Cleanroom.pdf">C7 traveler (PDF)</a>.</p>
+<h2>Lot header</h2>
+<table class="lot">
+<tr><th>Lot ID</th><td></td><th>Date</th><td></td></tr>
+<tr><th>Object</th><td><span class="chk">☐</span> C7-1 &nbsp; <span class="chk">☐</span> C7-Ring &nbsp; <span class="chk">☐</span> C7-64</td><th>Option</th><td><span class="chk">☐</span> A (full stack) &nbsp; <span class="chk">☐</span> B (substrate + epilayer)</td></tr>
+<tr><th>Supplier</th><td></td><th>Operator</th><td></td></tr>
+</table>
+<h2>Fabrication — steps 0–4</h2>
+<table>
+<tr><th>Step</th><th>Operation</th><th>Specification</th><th>Measurement</th><th>Result</th><th>Signature</th></tr>
+<tr><td>0</td><td>Reception</td><td>(111), ¹²C ≥ 99.99 %, Ra &lt; 0.5 nm</td><td>AFM + XRD</td><td><span class="chk">☐</span> PASS <span class="chk">☐</span> FAIL</td><td></td></tr>
+<tr><td>1</td><td>Epilayer + δ-layers</td><td>2 δ-layers 7.5 nm apart, FWHM ≤ 3.55 nm (target 1.6 nm)</td><td>SIMS on witness</td><td><span class="chk">☐</span> PASS <span class="chk">☐</span> FAIL</td><td></td></tr>
+</table>
+<div class="hold"><b>HOLD 1 — after SIMS.</b> Do not continue if FWHM &gt; 3.55 nm or the spacing is outside 6–9 nm. Signature: ____________</div>
+<table>
+<tr><th>Step</th><th>Operation</th><th>Specification</th><th>Measurement</th><th>Result</th><th>Signature</th></tr>
+<tr><td>2</td><td>EBL mask</td><td>apertures 20–50 nm, pitch 1.0 µm</td><td>SEM + alignment ≤ 40 nm</td><td><span class="chk">☐</span> PASS <span class="chk">☐</span> FAIL</td><td></td></tr>
+<tr><td>3</td><td>Implantation</td><td>¹⁵N₂⁺, 2–5 keV, agreed dose</td><td>dose record</td><td><span class="chk">☐</span> PASS <span class="chk">☐</span> FAIL</td><td></td></tr>
+<tr><td>4</td><td>Anneal</td><td>800 °C / 2 h vacuum</td><td>PL</td><td><span class="chk">☐</span> PASS <span class="chk">☐</span> FAIL</td><td></td></tr>
+</table>
+<div class="hold"><b>HOLD 2 — after anneal.</b> If there is no PL, stop: do not spend ODMR time. Signature: ____________</div>
+<h2>Acceptance — steps 5–9 (P1–P5)</h2>
+<table>
+<tr><th>Step</th><th>Test</th><th>Threshold</th><th>Measurement</th><th>Result</th><th>Signature</th></tr>
+<tr><td>5</td><td>P1 pair formed</td><td>≥ 1 pair in the field</td><td>confocal PL + ODMR</td><td><span class="chk">☐</span> PASS <span class="chk">☐</span> FAIL</td><td></td></tr>
+<tr><td>6</td><td>P2 coherence</td><td>T₂ &gt; 100 µs, both NVs</td><td>Hahn echo</td><td><span class="chk">☐</span> PASS <span class="chk">☐</span> FAIL</td><td></td></tr>
+<tr><td>7</td><td>P3 coupling</td><td>|J| ≥ 45 kHz; J<sub>signed</sub> = D₀(1 − 3cos²θ)/d³, d ≤ 13.23 nm; model at 7.5 nm: |J| = 246.9 kHz</td><td>DEER</td><td><span class="chk">☐</span> PASS <span class="chk">☐</span> FAIL</td><td></td></tr>
+<tr><td>8</td><td>P4 addressing</td><td>≥ 1 NV aligned under B ∥ [111]</td><td>ODMR splitting</td><td><span class="chk">☐</span> PASS <span class="chk">☐</span> FAIL</td><td></td></tr>
+<tr><td>9</td><td>P5 Bell (stretch goal)</td><td>fidelity &gt; 0.7</td><td>full control</td><td><span class="chk">☐</span> PASS <span class="chk">☐</span> FAIL</td><td></td></tr>
+</table>
+<div class="hold"><b>HOLD 3 — decision.</b> If P1 fails: STOP. If P1–P4 pass: lot APPROVED. Signature (responsible): ____________</div>
+<h2>Variants</h2>
+<p><b>C7-Ring:</b> one-turn survival test (φ = 0.031 rad for B = 1.76 nT, t = 100 µs); applies only with nanometre spacing or a mediated link. <b>C7-64:</b> automated mapping; expected 37.5 ± 6.1 usable pairs in 4,624 sites; 7,901 sites are needed for 64.</p>
+<h2>Closing</h2>
+<table class="lot"><tr><th>Notes / deviations</th><td style="height:80px"></td></tr><tr><th>Archive (SIMS / PL / ODMR / DEER files)</th><td></td></tr><tr><th>Operator signature</th><td></td></tr><tr><th>Responsible signature</th><td></td></tr></table>
+<p class="note">Traceability TR-01 to TR-16 · Zenodo v8 <a href="https://doi.org/10.5281/zenodo.24788459">10.5281/zenodo.24788459</a></p>
+
+<footer class="fabfoot"><p>Traceability rows TR-01 to TR-16: <a href="traceability.html">traceability matrix</a>. Numbers recomputed by <a href="../validation/d1_validation.py">validation/d1_validation.py</a>. Source and history on <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab">GitHub</a>. CC BY 4.0.</p></footer>
+</main>
+</body>
+</html>

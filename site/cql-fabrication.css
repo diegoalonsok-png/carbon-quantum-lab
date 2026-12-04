@@ -1,0 +1,26 @@
+/* Fabrication pages (web edition C.3): object pages, pathway, validation, traceability, traveler. */
+.top nav.fabnav{display:flex;flex-wrap:wrap;gap:6px 14px;overflow:visible}
+.top nav.fabnav a[aria-current="page"]{color:var(--navy);font-weight:700}
+.fabfoot{margin-top:48px;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.fabmenu{display:flex;flex-wrap:wrap;gap:6px 14px;margin:8px 0 0;font:14px/1.4 system-ui,sans-serif}
+.light{display:inline-block;font:600 11.5px/1 system-ui,sans-serif;padding:4px 7px;border-radius:3px;white-space:nowrap}
+.light.nt{background:#eef1f5;color:#3d4a5c}
+.light.bl{background:#fbe9e7;color:#9a2b1d}
+.light.rd{background:#e6f4ea;color:#1e6b34}
+.light.hy{background:#fff4d6;color:#7a5a00}
+table.trace td,table.trace th{font-size:12.5px;vertical-align:top}
+.chk{font:15px/1 system-ui,sans-serif;margin-right:4px}
+.hold{border:2px solid #9a2b1d;padding:10px 14px;margin:14px 0;border-radius:4px;background:#fff8f6}
+.lot td{height:28px}
+pre.code{font-size:12.5px}
+@media print{
+ .top,.fabfoot{display:none}
+ main{max-width:none;padding:0}
+ table{page-break-inside:avoid}
+ .hold{page-break-inside:avoid}
+}
+.fabbar{background:#f4f6f9;border-bottom:1px solid var(--line)}
+.fabbar .in{max-width:1120px;margin:auto;display:flex;flex-wrap:wrap;gap:4px 14px;padding:6px 24px;font:13px/1.4 system-ui,sans-serif}
+.fabbar a{color:var(--navy);text-decoration:none}
+.fabbar .fablabel{color:var(--muted);font-weight:600}
+@media print{.fabbar{display:none}}
