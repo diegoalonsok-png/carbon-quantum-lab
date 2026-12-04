@@ -50,6 +50,9 @@ identifiers:
     value: 10.5281/zenodo.24827985
     description: "v11 — the subtle wall (proposal; supplement to v10.0–v10.1)"
   - type: doi
+    value: 10.5281/zenodo.24829129
+    description: "v13 — consolidated amendment to v9.4–v12 (supersedes the informal notes)"
+  - type: doi
     value: 10.5281/zenodo.24736371
     description: "Concept DOI (all versions)"
 preferred-citation:
