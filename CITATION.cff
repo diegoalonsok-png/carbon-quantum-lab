@@ -24,7 +24,7 @@ identifiers:
     description: "v5 — C7 v2.1, uncertainty, benchmarks, falsifiable predictions"
   - type: doi
     value: 10.5281/zenodo.24779842
-    description: "v6 — C7 v2.2, corrected: vertical pairs, n-type charge, orientation addressing"
+    description: "v6 — C7 v2.2, corrections to v2.1: vertical NV pairs, n-type charge stabilisation, orientation-based addressing"
   - type: doi
     value: 10.5281/zenodo.24783183
     description: "v7 — C7-64 supplement and C7 v7.1 manuscripts (vertical pairs, hybrid sensor, technical note), engines"
@@ -33,7 +33,7 @@ identifiers:
     description: "v8 — C7 v8: engines, masked parallel implantation, scalability and costs (supplement to v7)"
   - type: doi
     value: 10.5281/zenodo.24803661
-    description: "v9 — C7 v9: Vertex Polarization Machine and 3D Electron-Beam Stereostructure (supplement to v8)"
+    description: "v9 — C7 v9: Vertex Polarization and Three-Dimensional Electron-Beam Stereostructure for NV-Pair Placement (supplement to v8)"
   - type: doi
     value: 10.5281/zenodo.24804506
     description: "v9.1 — C7 v9.1: Failure Probabilities (supplement to v9)"
@@ -42,13 +42,13 @@ identifiers:
     description: "v9.3 — C7 v9.3: Correction and verification of the chip-achievement engine and the P0 gate model; includes v9.2 P0 corrected (supplement to v9.1)"
   - type: doi
     value: 10.5281/zenodo.24809850
-    description: "v9.4–v9.9 — failure per machine, 97 % recipe, cost of spares, six lotteries, trap and 3D mesh (proposals; supplement to v9.3)"
+    description: "v9.4–v9.9 — working notes on failure probability, spare vertices, cost bases, vertex conditions, vacancy capture and a templated trap array (superseded by v13)"
   - type: doi
     value: 10.5281/zenodo.24826984
-    description: "v10.0–v10.1 — one-by-one system and rotating the crystal (proposals; supplement to v9.4–v9.9)"
+    description: "v10.0–v10.1 — working notes on sequential vertex-by-vertex fabrication and substrate rotation (superseded by v13)"
   - type: doi
     value: 10.5281/zenodo.24827985
-    description: "v11 — the subtle wall (proposal; supplement to v10.0–v10.1)"
+    description: "v11 — working note on local heating and thermal isolation of neighbouring vertices (superseded by v13)"
   - type: doi
     value: 10.5281/zenodo.24829129
     description: "v13 — consolidated amendment to v9.4–v12 (supersedes the informal notes)"

@@ -85,9 +85,9 @@
  <tr><td class="num">v4 · C7 v2</td><td>Carril B — grilla 3D con confinamiento geométrico, barrido de 36 casos, cadena de probabilidades, 15 escenarios PyTorch (EN/ES).</td><td><a href="https://doi.org/10.5281/zenodo.24767587">10.5281/zenodo.24767587</a></td></tr>
  <tr><td class="num">v5 · C7 v2.1</td><td>Carril B — incertidumbre, comparación con la literatura, presupuesto de error, cinco predicciones falsables, protocolo de un par (EN). Publicado el 3/12/2026.</td><td><a href="https://doi.org/10.5281/zenodo.24776619">10.5281/zenodo.24776619</a></td></tr>
  <tr><td class="num">v6 · C7 v2.2</td><td>Carril B — diseño corregido: pares verticales a partir de dos capas δ-dopadas a lo largo de [111], control de carga tipo n (fósforo), direccionamiento por orientación; adopta las seis correcciones de la verificación computacional. Publicado el 3/12/2026.</td><td><a href="https://doi.org/10.5281/zenodo.24779842">10.5281/zenodo.24779842</a></td></tr>
- <tr><td class="num">v7 · C7-64</td><td>C7-64: de un par entrelazado a 64 pares — escalado, viabilidad y usos industriales (suplemento de C7 v7.1). Matriz lógica de 8 × 8 con 64 pares (128 qubits), paso de 1,0 µm, campo físico de 68 × 68 = 4.624 sitios, rendimiento de la ruta M de 0,014 por sitio. Costos de planificación: un par, 12.600–36.100 USD en 3–4 meses; 64 pares, 25.000–55.000 USD en 5–7 meses. Publicado el 3/12/2026.</td><td><a href="https://doi.org/10.5281/zenodo.24783183">10.5281/zenodo.24783183</a> · <a href="c7-64.html">página</a></td></tr>
+ <tr><td class="num">v7 · C7-64</td><td>C7-64: escalado de un par NV a 64 pares post-seleccionados — viabilidad, costo y aplicaciones candidatas (suplemento de C7 v7.1). 64 pares post-seleccionados (128 qubits; no forman una grilla regular de 8 × 8), paso de 1,0 µm, campo físico de 68 × 68 = 4.624 sitios, rendimiento de la ruta M de 0,014 por sitio. Costos de planificación: un par, 12.600–36.100 USD en 3–4 meses; 64 pares, 25.000–55.000 USD en 5–7 meses. Publicado el 3/12/2026.</td><td><a href="https://doi.org/10.5281/zenodo.24783183">10.5281/zenodo.24783183</a> · <a href="c7-64.html">página</a></td></tr>
  <tr><td class="num">v8</td><td><a href="c7-v8.html">C7 v8</a>: motores, implantación paralela con máscara, escalabilidad y costos (suplemento de v7; página en inglés). Publicado el 3 dic 2026.</td><td><a href="https://doi.org/10.5281/zenodo.24788459">10.5281/zenodo.24788459</a></td></tr>
- <tr><td class="num">v9</td><td><a href="c7-v9.html">C7 v9</a>: máquina de polarización de vértices y estereoestructura 3D por haz de electrones (suplemento de v8; página en inglés). 3 dic 2026.</td><td><a href="https://doi.org/10.5281/zenodo.24803661">10.5281/zenodo.24803661</a></td></tr>
+ <tr><td class="num">v9</td><td><a href="c7-v9.html">C7 v9</a>: polarización de vértices y estereoestructura tridimensional por haz de electrones (suplemento de v8; página en inglés). 3 dic 2026.</td><td><a href="https://doi.org/10.5281/zenodo.24803661">10.5281/zenodo.24803661</a></td></tr>
  <tr><td class="num">v9.1</td><td><a href="c7-v9.html#v91">C7 v9.1</a>: probabilidades de falla (suplemento de v9). 4 dic 2026.</td><td><a href="https://doi.org/10.5281/zenodo.24804506">10.5281/zenodo.24804506</a></td></tr>
  <tr><td class="num">v9.3 (incl. v9.2)</td><td><a href="c7-v9.html#v93">C7 v9.3</a>: corrección y verificación del motor de logro del chip y del modelo de gate P0: steering con ¹⁵N₂⁺ (800 V/m), Poisson exacto para P(≥ 64), falla por straggle exacta y supuestos de P0 declarados; incluye <a href="c7-v9.html#v92">v9.2 P0 corregido</a> y la ficha sobre cómo se construye un qubit NV⁻. Suplemento de v9.1. 4 dic 2026.</td><td><a href="https://doi.org/10.5281/zenodo.24808893">10.5281/zenodo.24808893</a></td></tr>
  <tr><td class="num">v9.4</td><td><a href="c7-v9.html#v94">C7 v9.4</a>: probabilidades de fallo según el tamaño del dispositivo (un par, anillos, red tridimensional), con y sin post-selección (nota de trabajo).</td><td><a href="https://doi.org/10.5281/zenodo.24809850">10.5281/zenodo.24809850</a></td></tr>
@@ -445,12 +445,12 @@ python3 validation/hybrid_validation.py</pre>
   doi    = {10.5281/zenodo.24767587}}
 @misc{kurilo2026c7v21,
   author = {Kurilo, Diego A.}, year = {2026}, publisher = {Zenodo}, version = {v5 (C7 v2.1)},
-  title  = {C7 v2.1 -- Raising the Bar to 100\%: Uncertainty, Benchmarks, Falsifiable Predictions
-            and Experimental Protocol},
+  title  = {C7 v2.1 -- Uncertainty Analysis, Literature Benchmarks, Falsifiable Predictions
+            and a One-Pair Experimental Protocol},
   doi    = {10.5281/zenodo.24776619}}
 @misc{kurilo2026c7v22,
   author = {Kurilo, Diego A.}, year = {2026}, publisher = {Zenodo}, version = {v6 (C7 v2.2)},
-  title  = {C7 v2.2 -- Corrected: Vertical Pairs, N-type Charge, and Orientation Addressing},
+  title  = {C7 v2.2 -- Corrections to v2.1: Vertical NV Pairs, n-Type Charge Stabilisation and Orientation-Based Addressing},
   doi    = {10.5281/zenodo.24779842}}
 @misc{kurilo2026verticalpairs,
   author = {Kurilo, Diego A.}, year = {2026}, note = {Preprint, C7 v7.1, not peer reviewed}, doi = {10.5281/zenodo.24783183},
