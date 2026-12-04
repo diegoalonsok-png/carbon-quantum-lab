@@ -61,6 +61,17 @@
 <p><b>Fact sheet (Spanish, 1 page): how an NV⁻ qubit is built in C7</b> — <a href="../publications/2026-12-04-c7-v9.3/C7-v9.3-Como-Se-Construye-Un-Qubit-NV-En-C7.pdf">PDF</a> · <a href="../publications/2026-12-04-c7-v9.3/C7-v9.3-Como-Se-Construye-Un-Qubit-NV-En-C7.docx">DOCX</a>. Six laboratory steps (substrate, implantation, anneal, surface, gate + microwaves, laser readout), the pair in C7 with its axis near θ = 0° to B (J = 0 at the magic angle 54.7°), and the P0 test. The stereostructure grid is stated as a hypothesis.</p>
 <p>All other engine values were recomputed and are unchanged: |J| = 246.9 kHz at 7.5 nm, 45.0 kHz at 13.23 nm, t = 2.03 µs, P(≥ 1 | 164 sites) = 0.7365, the v9.1 failure table, and the v9.2 P0 table. The v9.2 PyTorch file runs as published (tensor and float paths agree), and the automatic-differentiation check gives d|J|/dd = −98.7 kHz/nm, equal to the analytic value.</p>
 
+<h2 id="v95">C7 v9.5 — Recipe for 97 %: build spares and select (Spanish, 2 pages)</h2>
+<p>4 December 2026 · supplements v9.4. <b>Not yet a Zenodo record.</b> <a href="../publications/2026-12-04-c7-v9.5/C7-v9.5-Receta-97.pdf">PDF</a> · <a href="../publications/2026-12-04-c7-v9.5/C7-v9.5-Receta-97.docx">DOCX</a>.</p>
+<p>Without spares, 97 % needs P<sub>vertex</sub> = 0.97, 0.9962 and 0.99952 for 1, 8 and 64 vertices: unreachable for rings and meshes. With spares and selection (exact binomial):</p>
+<table>
+<tr><th>Machine</th><th>Today, P<sub>vertex</sub> = 0.714</th><th>Improved, P<sub>vertex</sub> = 0.941</th></tr>
+<tr><td>2 qubits (k = 1)</td><td>3 formed vertices → 97.7 %</td><td>2 → 99.6 %</td></tr>
+<tr><td>Ring (k = 8)</td><td>16 → 98.1 %</td><td>10 → 98.2 %</td></tr>
+<tr><td>Mesh (k = 64)</td><td>102 → 97.8 %</td><td>72 → 97.4 %</td></tr>
+</table>
+<p>A formed vertex is not a written site: P<sub>vertex</sub> assumes the pair has formed. At P<sub>pair</sub> = 0.014 per written site (Model B), 72 formed pairs need about 5,143 sites; with all filters (Model A, 0.0081) 64 usable pairs need about 7,901 sites. Recipe: raise P<sub>NV</sub> (controlled ¹⁵N₂⁺ implantation, anneal, O-terminated surface), α (gate &lt; 100 nm, thin layer, high-k; α ≥ 0.024 at 5 V or 0.012 at 10 V for P0 = 0.99) and P<sub>axis</sub> (pair axis near θ = 0° to B; tolerance θ ≤ 20°, i.e. lateral offset Δx ≤ 2.7 nm); then map and select, in modules. Selection does not create coupling: pairs 1 µm apart do not interact, so selected rings and meshes are arrays of independent sensors.</p>
+
 <h2 id="v94">C7 v9.4 — Failure probabilities per machine (Spanish, 2 pages)</h2>
 <p>4 December 2026 · supplements v9.3 (<a href="https://doi.org/10.5281/zenodo.24808893">10.5281/zenodo.24808893</a>). <b>Not yet a Zenodo record.</b> <a href="../publications/2026-12-04-c7-v9.4/C7-v9.4-Fracaso-Por-Maquina.pdf">PDF</a> · <a href="../publications/2026-12-04-c7-v9.4/C7-v9.4-Fracaso-Por-Maquina.docx">DOCX</a>.</p>
 <p class="eq">Success without selection = P<sub>NV</sub><sup>N<sub>NV</sub></sup> × P<sub>P0</sub><sup>N<sub>vertices</sub></sup> × P<sub>axis</sub><sup>N<sub>vertices</sub></sup> × P<sub>closure</sub></p>
