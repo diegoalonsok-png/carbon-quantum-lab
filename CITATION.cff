@@ -53,6 +53,9 @@ identifiers:
     value: 10.5281/zenodo.24829129
     description: "v13 — consolidated amendment to v9.4–v12 (supersedes the informal notes)"
   - type: doi
+    value: 10.5281/zenodo.24832293
+    description: "v14 — errata and rectification of all deposits v1.1 to v13"
+  - type: doi
     value: 10.5281/zenodo.24736371
     description: "Concept DOI (all versions)"
 preferred-citation:
