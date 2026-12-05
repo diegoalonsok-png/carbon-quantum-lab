@@ -1,0 +1,122 @@
+{
+  "status": "DESIGN CONTRACT ONLY; TRL 2; zero fabricated or measured C7 devices",
+  "track": "B: all diamond; no ABC graphene",
+  "baseline": "C.4; preferred Zenodo v8 10.5281/zenodo.24788459 with v14 erratum; v13 supersedes v9.4-v12; Angle-Notch v1.2 separate design study",
+  "routes": {
+    "M": {
+      "priority": "first experimental pair; molecular implantation and postselection",
+      "notch_required": false,
+      "wafer_orientation": "to qualify for molecular-pair process"
+    },
+    "AN": {
+      "priority": "complementary geometry study; not replacement of M",
+      "wafer_normal_crystal": [
+        1,
+        0,
+        0
+      ],
+      "reference_bond_crystal": [
+        1,
+        0,
+        0
+      ],
+      "reference_nv_axis": [
+        1,
+        1,
+        1
+      ],
+      "magic_angle_deg": 54.735610317245346,
+      "nominal_intra_pair_nm": 7.5,
+      "nominal_inter_pair_nm": 20,
+      "branch_radius_nm": 30,
+      "notch_width_nm": 14,
+      "nv_to_notch_nm": 12,
+      "nv_to_notch_reference": "must define floor/sidewall and 3D coordinates before FEM",
+      "notch_depth_nm": null,
+      "notch_root_radius_nm": null,
+      "branch_solid_geometry": null,
+      "actual_nv_positions_nm": null,
+      "actual_nv_axes": null,
+      "beam_direction_crystal": null,
+      "etch": {
+        "candidate_gases": [
+          "H2O vapor",
+          "O2 comparison"
+        ],
+        "mechanism": "chemical EBIE, distinct from knock-on vacancy irradiation",
+        "energy_keV": null,
+        "dose_e_per_nm2": null,
+        "precursor_pressure": null,
+        "facet_velocity_nm_per_s": null,
+        "secondary_electron_model": null
+      },
+      "vacancy_irradiation": {
+        "energy_keV": 200,
+        "dose_e_per_nm2": null,
+        "elastic_displacement_cross_section": null,
+        "transport_profile": null
+      },
+      "anneal": {
+        "temperature_C": null,
+        "time_s": null,
+        "diffusion_coefficient_nm2_per_s": null,
+        "capture_rates": null,
+        "surface_sink_rates": null
+      },
+      "mechanics": {
+        "boundary_conditions": null,
+        "load": null,
+        "elastic_tensor": null,
+        "residual_strain": null,
+        "spin_strain_tensor": null
+      },
+      "measurement": {
+        "NV_charge_fraction": null,
+        "T2_us": null,
+        "T2star_us": null,
+        "ODMR_linewidth_MHz": null,
+        "contrast": null,
+        "photon_rate_per_s": null
+      }
+    }
+  },
+  "comparison": {
+    "A": "identical geometry without notch; matched nitrogen process and vacancy irradiation dose",
+    "B": "notch with H2O EBIE; same nominal substrate and irradiation; log additional etch exposure, surface chemistry and geometry",
+    "C": "optional O2 EBIE comparator; do not assume same etched shape",
+    "order_variants": [
+      "etch before vacancy irradiation",
+      "vacancy irradiation before etch (Figure 13 route); assess removal of irradiated material"
+    ],
+    "criteria": {
+      "differential_detuning_target_MHz": 1,
+      "withdraw_nominal_transduction_if_below_MHz": 0.3,
+      "T2_B_target_us": 100,
+      "nominal_parallel_interpair_abs_J_target_kHz": 1,
+      "withdraw_magic_angle_nominal_if_verified_abs_J_above_kHz": 5
+    }
+  },
+  "limits": [
+    "54.7356 degrees is dipolar angle for parallel NV axes and <100> separation, not beam tilt or universal etch facet angle",
+    "mixed orientations need full tensor; notch is not a magnetic shield",
+    "gas-dependent anisotropic etching precedents do not establish C7 fabrication tolerance",
+    "200 keV applies to vacancy irradiation only; no claim same instrument/settings for EBIE",
+    "no calibrated transport, capture, FEM, charge or yield",
+    "boron excluded from baseline; separate exploratory comparator only"
+  ],
+  "source_pages": [
+    "site/index.html",
+    "site/object-c7-1.html",
+    "site/c7-v8.html",
+    "site/c7-v9.html",
+    "site/c7-angle-notch.html",
+    "site/c7-angle.html",
+    "site/c7-roadmap.html",
+    "site/d2-uses-es.html"
+  ],
+  "literature": [
+    "10.1038/srep05022",
+    "10.1021/acsnano.8b00354",
+    "https://arxiv.org/abs/1903.10824"
+  ]
+}
