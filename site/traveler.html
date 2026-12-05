@@ -22,6 +22,7 @@
  <div class="meta">Diego A. Kurilo · Carbon Quantum Lab, independent researcher, Buenos Aires, Argentina<br>
  Web edition C.3 · 4 December 2026 · design state C7 v8 (<a href="https://doi.org/10.5281/zenodo.24788459">10.5281/zenodo.24788459</a>) with supplements v9 (<a href="https://doi.org/10.5281/zenodo.24803661">10.5281/zenodo.24803661</a>) and v9.1 (<a href="https://doi.org/10.5281/zenodo.24804506">10.5281/zenodo.24804506</a>)</div>
 </header>
+<section id="historical-scope" class="note"><h2>Historical C.3 engineering record</h2><p>Preserved for traceability, not an approved fabrication instruction or current Route M specification. Delta-layer requirements apply to Route V, not automatically to molecular implantation. The legacy screening labels S1–S5 are distinct from <a href="index.html#predictions">canonical scientific P1–P5</a> (P5 ≥0.80). See <a href="object-c7-1.html#route-m-current">C.4 Route M overview</a> and <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab/tree/main/publications/manuscripts/C7-1-consolidation">working manuscript</a>. Original PDFs are unchanged.</p></section>
 <p class="note"><b>Evidence boundary.</b> All values are MODEL unless marked MEASURED. 0 prototypes. TRL 2 / MRL 1–2. Phononic protection is a HYPOTHESIS, excluded from success criteria. Companies named on this page are <b>candidates, not partners</b>: no contact, endorsement or partnership is implied. No result on this page has been validated: validation requires peer review, independent replication and experimental confirmation.</p>
 
 <p class="note"><b>Printable.</b> Use one sheet per lot. PDF version: <a href="../publications/2026-12-03-c7-fabrication/C7-Traveler-Cleanroom.pdf">C7 traveler (PDF)</a>.</p>
@@ -45,16 +46,16 @@
 <tr><td>4</td><td>Anneal</td><td>800 °C / 2 h vacuum</td><td>PL</td><td><span class="chk">☐</span> PASS <span class="chk">☐</span> FAIL</td><td></td></tr>
 </table>
 <div class="hold"><b>HOLD 2 — after anneal.</b> If there is no PL, stop: do not spend ODMR time. Signature: ____________</div>
-<h2>Acceptance — steps 5–9 (P1–P5)</h2>
+<h2>Historical screening — steps 5–9 (S1–S5)</h2>
 <table>
 <tr><th>Step</th><th>Test</th><th>Threshold</th><th>Measurement</th><th>Result</th><th>Signature</th></tr>
-<tr><td>5</td><td>P1 pair formed</td><td>≥ 1 pair in the field</td><td>confocal PL + ODMR</td><td><span class="chk">☐</span> PASS <span class="chk">☐</span> FAIL</td><td></td></tr>
-<tr><td>6</td><td>P2 coherence</td><td>T₂ &gt; 100 µs, both NVs</td><td>Hahn echo</td><td><span class="chk">☐</span> PASS <span class="chk">☐</span> FAIL</td><td></td></tr>
-<tr><td>7</td><td>P3 coupling</td><td>|J| ≥ 45 kHz; J<sub>signed</sub> = D₀(1 − 3cos²θ)/d³, d ≤ 13.23 nm; model at 7.5 nm: |J| = 246.9 kHz</td><td>DEER</td><td><span class="chk">☐</span> PASS <span class="chk">☐</span> FAIL</td><td></td></tr>
-<tr><td>8</td><td>P4 addressing</td><td>≥ 1 NV aligned under B ∥ [111]</td><td>ODMR splitting</td><td><span class="chk">☐</span> PASS <span class="chk">☐</span> FAIL</td><td></td></tr>
-<tr><td>9</td><td>P5 Bell (optional target)</td><td>fidelity &gt; 0.7</td><td>full control</td><td><span class="chk">☐</span> PASS <span class="chk">☐</span> FAIL</td><td></td></tr>
+<tr><td>5</td><td>S1 pair formed</td><td>≥ 1 pair in the field</td><td>confocal PL + ODMR</td><td><span class="chk">☐</span> PASS <span class="chk">☐</span> FAIL</td><td></td></tr>
+<tr><td>6</td><td>S2 coherence</td><td>T₂ &gt; 100 µs, both NVs</td><td>Hahn echo</td><td><span class="chk">☐</span> PASS <span class="chk">☐</span> FAIL</td><td></td></tr>
+<tr><td>7</td><td>S3 coupling</td><td>|J| ≥ 45 kHz; J<sub>signed</sub> = D₀(1 − 3cos²θ)/d³, d ≤ 13.23 nm; model at 7.5 nm: |J| = 246.9 kHz</td><td>DEER</td><td><span class="chk">☐</span> PASS <span class="chk">☐</span> FAIL</td><td></td></tr>
+<tr><td>8</td><td>S4 addressing</td><td>≥ 1 NV aligned under B ∥ [111]</td><td>ODMR splitting</td><td><span class="chk">☐</span> PASS <span class="chk">☐</span> FAIL</td><td></td></tr>
+<tr><td>9</td><td>S5 Bell (optional target)</td><td>fidelity &gt; 0.7</td><td>full control</td><td><span class="chk">☐</span> PASS <span class="chk">☐</span> FAIL</td><td></td></tr>
 </table>
-<div class="hold"><b>HOLD 3 — decision.</b> If P1 fails: STOP. If P1–P4 pass: lot APPROVED. Signature (responsible): ____________</div>
+<div class="hold"><b>HOLD 3 — decision.</b> Historical screening decision: S1 failure stops screening; S1–S4 passing does not authorize fabrication or establish P1–P5. Signature (responsible): ____________</div>
 <h2>Variants</h2>
 <p><b>C7-Ring:</b> one-turn survival test (φ = 0.031 rad for B = 1.76 nT, t = 100 µs); applies only with nanometre spacing or a mediated link. <b>C7-64:</b> automated mapping; expected 37.5 ± 6.1 usable pairs in 4,624 sites; 7,901 sites are needed for 64.</p>
 <h2>Closing</h2>
