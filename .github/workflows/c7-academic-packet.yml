@@ -1,53 +1,33 @@
-name: C7 academic packet and numerical reference checks
+name: C7 numerical reference checks (read only)
 on:
   workflow_dispatch:
   push:
     branches: [main]
     paths:
-      - '.github/workflows/c7-academic-packet.yml'
       - 'validation/c7_finite_pulse_charge.py'
+      - 'validation/c7_open_system_reference.py'
 permissions:
-  contents: write
-  actions: read
+  contents: read
 jobs:
   checks:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: python -m pip install numpy==2.3.5 scipy==1.17.0
-      - name: Reproduce effective noise model
+      - name: Reproduce archived reference results without modifying repository
         run: |
-          OPENBLAS_NUM_THREADS=1 python validation/c7_finite_pulse_charge.py > validation/results/c7-finite-pulse-charge.json
-          OPENBLAS_NUM_THREADS=1 python validation/c7_open_system_reference.py > /tmp/recheck-open.json
-          python -c 'import json; a=json.load(open("/tmp/recheck-open.json")); b=json.load(open("validation/results/c7-open-system-reference.json")); assert len(a["scenarios"])==len(b["scenarios"]); assert max(abs(x["F_avg"]-y["F_avg"]) for x,y in zip(a["scenarios"],b["scenarios"]))<1e-9'
-      - uses: actions/download-artifact@v4
-        with:
-          name: C7-1-review-draft
-          run-id: 47549267387
-          github-token: ${{ github.token }}
-          path: /tmp/c7-checked
-      - name: Verify reviewed PDF bytes and preserve direct copy
-        run: |
-          echo 'dd588e60e8aa0611b6405d2aada329f6dc47b1058812853a833a1e61bdd5e862  /tmp/c7-checked/c7_1.pdf' | sha256sum -c -
-          cmp /tmp/c7-checked/c7_1.tex publications/manuscripts/C7-1-consolidation/c7_1.tex
-          cmp /tmp/c7-checked/c7_1_refs.bib publications/manuscripts/C7-1-consolidation/c7_1_refs.bib
-          cp /tmp/c7-checked/c7_1.pdf publications/manuscripts/C7-1-consolidation/c7_1.pdf
+          mkdir -p /tmp/c7-check
+          OPENBLAS_NUM_THREADS=1 python validation/c7_finite_pulse_charge.py > /tmp/c7-check/finite-pulse-charge.json
+          OPENBLAS_NUM_THREADS=1 python validation/c7_open_system_reference.py > /tmp/c7-check/open-system.json
+          python -c 'import json; a=json.load(open("/tmp/c7-check/open-system.json")); b=json.load(open("validation/results/c7-open-system-reference.json")); assert len(a["scenarios"])==len(b["scenarios"]); assert max(abs(x["F_avg"]-y["F_avg"]) for x,y in zip(a["scenarios"],b["scenarios"]))<1e-9'
+          python -c 'import json; a=json.load(open("/tmp/c7-check/finite-pulse-charge.json")); b=json.load(open("validation/results/c7-finite-pulse-charge.json")); assert len(a["scenarios"])==len(b["scenarios"]); assert max(abs(x["F_unconditional"]-y["F_unconditional"]) for x,y in zip(a["scenarios"],b["scenarios"]))<1e-9'
       - uses: actions/upload-artifact@v4
         with:
-          name: checked-academic-packet
-          path: |
-            publications/manuscripts/C7-1-consolidation/c7_1.pdf
-            validation/results/c7-finite-pulse-charge.json
-      - name: Commit only reviewed PDF and executed numerical record
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add publications/manuscripts/C7-1-consolidation/c7_1.pdf validation/results/c7-finite-pulse-charge.json
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -m 'Archive checked C7-1 working PDF and executed finite-pulse model'
-          git pull --rebase origin main
-          git push origin HEAD:main
+          name: c7-read-only-reference-checks
+          path: /tmp/c7-check/
