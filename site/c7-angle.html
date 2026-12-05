@@ -36,6 +36,20 @@
 <p>Each NV's quantization axis is set by its 2.87 GHz zero-field splitting, equivalent to about 100 mT. A field of a few millitesla, in any direction, barely tilts it, so rotating B does not move a pair from θ = 0 to 54.7°. Rotating the quantization axis would need fields well above 100 mT, which mix the spin states and degrade optical readout. In practice couplings are switched by detuning the two NVs (equal frequencies give exchange, detuned ones a ZZ term) and by dynamical decoupling of selected spins. The angle remains useful as a static, fabrication-defined selector of which neighbours couple.</p>
 <h2>3. Precision required</h2>
 <p>Near the magic angle the factor changes by about 2.8 per radian: a placement error of ±2° leaves |J| ≈ 10 kHz at 8 nm, and ±10° leaves about 49 kHz. Demonstrated single-NV placement is 4 nm in depth and 46–102 nm laterally, so a fabrication-defined angle at 8 nm requires placement precision that has not been demonstrated; at 20 nm the same angular error costs proportionally less.</p>
+<section id="c7-beam-crystallography" class="lab-note">
+<h2>Crystallographic beam alignment and lateral spreading</h2>
+<p><strong>MODEL — 0 prototypes, 0 laboratory experiments, TRL 2.</strong> This living-site supplement does not modify C7-Angle-Notch v1.2 or supersede the citable C7 v8 record: <a href="https://doi.org/10.5281/zenodo.24788459">10.5281/zenodo.24788459</a>.</p>
+<p>In cubic diamond, the angle between [100] and [111] is θ<sub>m</sub> = arccos(1/√3) = 54.7356°. For parallel NV axes in the nominal secular dipolar model, the inter-pair isolation window at d = 20 nm is 51.68°–57.92° (Δx ≈ 1.07–1.11 nm). This condition applies to the NV–NV separation vector relative to the NV axis, not to beam-incidence tolerance.</p>
+<table><thead><tr><th>Normal depth z</th><th>Illustrative lateral σ<sub>lat</sub></th><th>Comparison with nominal tolerance</th></tr></thead><tbody>
+<tr><td>10 nm</td><td>≈ 0.07 nm</td><td>~15× smaller</td></tr>
+<tr><td>20 nm</td><td>≈ 0.20 nm</td><td>~5× smaller</td></tr>
+<tr><td>50 nm</td><td>≈ 0.78 nm</td><td>Below both tolerances in the model</td></tr>
+<tr><td>65 nm</td><td>≈ 1.15 nm</td><td>Slightly exceeds both tolerances</td></tr>
+<tr><td>100 nm</td><td>≈ 2.20 nm</td><td>Approximately twice the tolerance</td></tr>
+</tbody></table>
+<p><em>MODEL — order-of-magnitude sensitivity analysis, not a Monte Carlo result or measurement.</em> σ<sub>lat</sub> = 2.2(z/100 nm)<sup>3/2</sup> nm assumes an unvalidated anchor and normal incidence; σ<sub>lat</sub> ∝ z<sup>3/2</sup>. Beam spot, registration, vacancy diffusion and capture must be included in final placement uncertainty. Definitive transport estimates require suitable Monte Carlo simulation (CASINO / PENELOPE) and experimental calibration.</p>
+<figure id="fig-c7-beam-angle"><img src="../validation/results/fig-c7-beam-angle.svg" alt="Crystallographic beam alignment, candidate three-step fabrication, and proposed movable notch gate" style="width:100%;height:auto"><figcaption><strong>Fig. 13. Crystallographic beam alignment (⟨100⟩ / ⟨111⟩), proposed fabrication and movable notch gate (MODEL — NOT TO SCALE).</strong> (A) Diamond lattice orientation and nominal dipolar isolation geometry. (B) Proposed 200 keV vacancy seeding, RIE/gas-assisted etching and annealing (~850 °C); dose and damage require calibration. (C) Proposed piezoelectric strain transducer, w = 14 nm, equivalent local deformation Δw = 0.67–3.37 pm for a model detuning of 1–5 MHz, not measured actuator travel. See <a href="c7-angle-notch.html#fig-c7-beam-angle">the C7-Angle-Notch discussion</a> and <a href="c7-angle-notch.html#c7-beam-depth-model">the detailed sensitivity model</a>.</figcaption></figure>
+</section>
 <h2>4. Falsifiable prediction</h2>
 <table>
  <tr><th></th><th>Prediction</th><th>Threshold</th></tr>
