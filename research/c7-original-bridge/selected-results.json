@@ -1,0 +1,99 @@
+{
+  "status": "MODEL ONLY; rounded selected results, no physical validation",
+  "source_blob": "3f47c207914d946dffd03516473df967b9e4ca67",
+  "seed": 20261204,
+  "nominal": {
+    "S_nm": 20,
+    "intra_nm": 7.5,
+    "width_nm": 14,
+    "branch_radius_nm": 30,
+    "floor_distance_inner_nm": 12,
+    "magic_deg": 54.735610317245346,
+    "scalar_shift_MHz": 1.0484342496068504,
+    "scalar_T2_us": 465.26655896607434,
+    "synthetic_single_parallel_link_abs_J_lt_1kHz_fraction": 0.99678
+  },
+  "columns": [
+    "axis_family",
+    "actuation_proxy",
+    "min_gap_MHz",
+    "signed_bridge_J_kHz",
+    "bridge_us",
+    "F_plus_T2_465",
+    "F_cycle_T2_465"
+  ],
+  "rows": [
+    [
+      "Parallel",
+      "zero",
+      0,
+      9.0365,
+      55.3314,
+      0.229423,
+      0.059381
+    ],
+    [
+      "Parallel",
+      "floor_plus",
+      0,
+      9.0365,
+      55.3314,
+      0.085177,
+      0.059674
+    ],
+    [
+      "Mixed",
+      "zero",
+      0,
+      9.7327,
+      51.3734,
+      0.808685,
+      0.622681
+    ],
+    [
+      "Mixed",
+      "common",
+      0,
+      9.7328,
+      51.3725,
+      0.808654,
+      0.623049
+    ],
+    [
+      "Mixed",
+      "floor_plus",
+      0.004861,
+      9.7328,
+      51.3725,
+      0.80846,
+      0.622782
+    ],
+    [
+      "Mixed",
+      "floor_minus",
+      0.004861,
+      9.7325,
+      51.3744,
+      0.808393,
+      0.621426
+    ],
+    [
+      "Four families",
+      "zero",
+      23.367643,
+      -8.8382,
+      56.5726,
+      0.793264,
+      0.616727
+    ],
+    [
+      "Four families",
+      "floor_plus",
+      23.367471,
+      -8.839,
+      56.5673,
+      0.793246,
+      0.616437
+    ]
+  ]
+}
