@@ -1,0 +1,52 @@
+{
+  "evidence": "MODEL; synthetic geometry; no experimental validation",
+  "date": "2026-12-05",
+  "seed": 20261204,
+  "samples_per_scenario": 200000,
+  "numpy_version": "2.3.5",
+  "torch_version": "2.10.0+cpu",
+  "identical_backend_threshold_classifications": true,
+  "magic_angle_deg": 54.735610317245346,
+  "window_20nm_deg": [
+    51.675241553696885,
+    57.91681767892793
+  ],
+  "abs_J_7p5nm_MHz": 0.24685037037037036,
+  "CZ_us_effective_diagonal_model": 2.0255185327443828,
+  "nominal_notch_detuning_MHz": 1.0484342496068504,
+  "nominal_T2_us": 465.26655896607434,
+  "scenarios": [
+    {
+      "d_nm": 10,
+      "sigma_theta_deg": 1,
+      "sigma_d_nm": 0.5,
+      "p_abs_J_lt_1kHz": 0.303445,
+      "p_abs_J_lt_5kHz": 0.940465,
+      "p_signed_J_lt_1kHz_incorrect": 0.651685
+    },
+    {
+      "d_nm": 20,
+      "sigma_theta_deg": 1,
+      "sigma_d_nm": 0.8,
+      "p_abs_J_lt_1kHz": 0.99669,
+      "p_abs_J_lt_5kHz": 1,
+      "p_signed_J_lt_1kHz_incorrect": 0.99858
+    },
+    {
+      "d_nm": 20,
+      "sigma_theta_deg": 2,
+      "sigma_d_nm": 1,
+      "p_abs_J_lt_1kHz": 0.872885,
+      "p_abs_J_lt_5kHz": 1,
+      "p_signed_J_lt_1kHz_incorrect": 0.939605
+    },
+    {
+      "d_nm": 30,
+      "sigma_theta_deg": 2,
+      "sigma_d_nm": 1.5,
+      "p_abs_J_lt_1kHz": 0.99998,
+      "p_abs_J_lt_5kHz": 1,
+      "p_signed_J_lt_1kHz_incorrect": 0.999995
+    }
+  ]
+}
