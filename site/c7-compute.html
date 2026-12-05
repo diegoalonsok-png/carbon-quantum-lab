@@ -108,6 +108,14 @@
   <p>Single pair → 2 coupled pairs → array of 10–100 pairs with multiplexed control → chip. This note proposes experimental validation of the first step: a passive isolation mechanism. A full processor additionally requires repeatable 1- and 2-qubit gates, individual readout without optical cross-talk, uniform coherence without reliance on post-selection alone, and error correction / redundancy. If notch detuning is &lt; 0.3 MHz or T<sub>2</sub> &lt; 100 µs, this branch is closed. Technology readiness: TRL 2, 0 prototypes.</p>
   <p><small>Citable antecedents: Zenodo v8, v9, v9.1. This note is a living site supplement, not a new Zenodo deposit.</small></p>
 </section>
+<!-- Note 3: Yield and frequency gradient — does not modify v1.2 PDFs -->
+<section id="c7-yield-gradient-note" class="lab-note">
+  <h3>Note: Yield and frequency gradient — realistic limits</h3>
+  <p><strong>MODEL — proposed optimisation targets, not measured yields.</strong> Crystal purity, electron-beam orientation and notch geometry do not imply near-100% yield. A 200 keV electron beam creates vacancies, which can diffuse during annealing; it does not deterministically place nitrogen atoms. The baseline model assumes <em>P<sub>usable</sub> ≈ 0.8–1%</em>; <em>5–10%</em> is an unvalidated optimisation target. Under independent-site assumptions, the expected number of fabricated sites for 50 usable pairs is 5,000–6,250 at baseline and 500–1,000 at the target yield. These are mean counts, not guaranteed yields; approximately 8,000 baseline sites can serve as a conservative planning allowance.</p>
+  <p>Notch design proposes a minimum detuning target plus controlled frequency differences. A local <em>Δf ≥ 1.0 MHz</em> is a design target, not a guaranteed result. Programmed variations in notch width (<em>w = 12, 14, 16 nm</em>) or a magnetic gradient could distribute resonance frequencies <em>f<sub>A</sub>, f<sub>B</sub>, f<sub>C</sub>...</em> for frequency-multiplexed addressing. Identical frequency shifts do not provide individual addressing or, by themselves, suppress mutual resonant exchange. Idle isolation depends on residual coupling and relative detuning; addressing also requires adequate channel spacing relative to linewidth, drive bandwidth and cross-talk. These mechanisms require experimental validation.</p>
+  <p><small>Living site supplement; no new Zenodo deposit. TRL 2 — 0 prototypes — 0 laboratory experiments.</small></p>
+</section>
+
 </main>
 </body>
 </html>
