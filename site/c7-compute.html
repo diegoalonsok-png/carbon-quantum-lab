@@ -118,6 +118,16 @@
 </section>
 
 <section id="c7-design-figures"><h2>Conceptual diagrams and model figures</h2><figure style="margin:1.4em 0"><img src="figures/c7-roadmap.svg" alt="Conditional processor development roadmap" style="width:100%;max-width:760px;height:auto;display:block"><figcaption>Conditional processor development roadmap · MODEL, not measured.</figcaption></figure><figure style="margin:1.4em 0"><img src="figures/c7-yield.svg" alt="Expected physical NV spin counts at hypothetical 5–10% yield" style="width:100%;max-width:760px;height:auto;display:block"><figcaption>Expected physical NV spin counts at hypothetical 5–10% yield · MODEL, not measured.</figcaption></figure><figure style="margin:1.4em 0"><img src="figures/c7-notch-actuator.svg" alt="Exploratory strain-tunable notch geometry" style="width:100%;max-width:760px;height:auto;display:block"><figcaption>Exploratory strain-tunable notch geometry · MODEL, not measured.</figcaption></figure><p>Quantitative strain and drive-voltage figures and calculator: <a href="d2-uses.html#c7-sensor-figures">D.2 Uses</a>.</p></section>
+<section id="engine-verification-20261205" class="note"><h2>Computational engine verification — 5 December 2026</h2>
+<p><strong>MODEL — numerical checks, not physical validation or independent peer review.</strong> Supplementary record to stable edition C.4. Historical engines and original deposits are preserved.</p>
+<table><thead><tr><th>Check</th><th>Scope and recorded result</th></tr></thead><tbody>
+<tr><td>Angle-notch: NumPy / PyTorch</td><td>800,000 shared synthetic samples; comparison of |J| &lt; 1 and 5 kHz thresholds. Corrects the signed-J comparison bias in the historical engine.</td></tr>
+<tr><td>Two-qubit open system: NumPy / SciPy</td><td>Nine hypothetical scenarios; six above 0.80 and three below. Noiseless limit, analytic dephasing and trace-preservation checks.</td></tr>
+<tr><td>Four-NV electronic Hamiltonian</td><td>81 × 81 matrix; computational projection of dimension 16. Hermiticity and projection orthonormality checked. Projected diagonal inter-pair couplings approximately 0, +4.12, +9.73 and −1.55 kHz; cancellation of one link does not guarantee isolation of the register.</td></tr>
+</tbody></table>
+<p>The open-system model uses J = 55 kHz, assumed T1 = 5000 µs, independent Markovian dephasing and quasi-static offsets, and residual X rotation error. It omits charge kinetics, subspace leakage, actual pulse sequences and calibrated surface noise. Four-spin open-system dynamics have not been simulated. It establishes neither P5 nor scalability.</p>
+<p><a href="../validation/c7_angle_notch_reference.py">Angle-notch reference code</a> · <a href="../validation/results/c7-angle-notch-reference.json">JSON results</a> · <a href="../validation/c7_open_system_reference.py">Open-system and four-spin code</a> · <a href="../validation/results/c7-open-system-reference.json">JSON results</a>.</p>
+<p><a href="index.html#open-system-reference">Full table and conditions</a> · <a href="c7-angle-notch.html#numerical-reference">Angle-notch check</a> · <a href="index.html#technical-audit-20261205">Technical audit</a>. Full Lindblad simulation remains an open task.</p></section>
 </main>
 </body>
 </html>
