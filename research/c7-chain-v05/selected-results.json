@@ -1,0 +1,106 @@
+{
+  "status": "MODEL ONLY; selected fields from local results; Track B; no prototypes or measurements",
+  "reaction_runs": 25,
+  "odmr_trials": 800,
+  "tensor_records": 16,
+  "max_v_balance_error": 1.3322676295501878e-15,
+  "max_n_balance_error": 3.3306690738754696e-16,
+  "min_concentration": 0,
+  "local_reaction_scipy_max_error": 0.000010130012485537465,
+  "independent_numpy_max_error_MHz": 3.183231456205249e-12,
+  "reference_cases": [
+    {
+      "depth_nm": 0,
+      "sink": 0,
+      "NV_fraction_of_initial_V": 0.01974683644851871,
+      "divacancy_V_fraction": 0.13254727872414612,
+      "V_boundary_loss": 0
+    },
+    {
+      "depth_nm": 24,
+      "sink": 0,
+      "NV_fraction_of_initial_V": 0.021868012088054934,
+      "divacancy_V_fraction": 0.15204707613505272,
+      "V_boundary_loss": 0
+    },
+    {
+      "depth_nm": 24,
+      "sink": 2,
+      "NV_fraction_of_initial_V": 0.016885062242401536,
+      "divacancy_V_fraction": 0.1044156557295836,
+      "V_boundary_loss": 0.5193503648957754
+    }
+  ],
+  "reflective_mesh": [
+    {
+      "mesh_nm": 4,
+      "NV_fraction_of_initial_V": 0.021648132898533647
+    },
+    {
+      "mesh_nm": 2,
+      "NV_fraction_of_initial_V": 0.021868012088054934
+    },
+    {
+      "mesh_nm": 1,
+      "NV_fraction_of_initial_V": 0.021292031097896992
+    }
+  ],
+  "odmr": [
+    {
+      "depth_nm": 0,
+      "noise_MHz": 0.01,
+      "additional_strain_component_scale": 0,
+      "field_vector_RMSE_uT": 0.43690255395851463,
+      "temperature_RMSE_K": 0.12145755672356344
+    },
+    {
+      "depth_nm": 0,
+      "noise_MHz": 0.01,
+      "additional_strain_component_scale": 0.00001,
+      "field_vector_RMSE_uT": 1.2496600513580927,
+      "temperature_RMSE_K": 0.8040962545929972
+    },
+    {
+      "depth_nm": 0,
+      "noise_MHz": 0.05,
+      "additional_strain_component_scale": 0,
+      "field_vector_RMSE_uT": 1.9487299504154407,
+      "temperature_RMSE_K": 0.2572436206457469
+    },
+    {
+      "depth_nm": 0,
+      "noise_MHz": 0.05,
+      "additional_strain_component_scale": 0.00001,
+      "field_vector_RMSE_uT": 2.5412355032549767,
+      "temperature_RMSE_K": 0.7669719446810024
+    },
+    {
+      "depth_nm": 24,
+      "noise_MHz": 0.01,
+      "additional_strain_component_scale": 0,
+      "field_vector_RMSE_uT": 0.4169347170470595,
+      "temperature_RMSE_K": 0.05316789865281413
+    },
+    {
+      "depth_nm": 24,
+      "noise_MHz": 0.01,
+      "additional_strain_component_scale": 0.00001,
+      "field_vector_RMSE_uT": 1.2208795631330644,
+      "temperature_RMSE_K": 0.9301667560936467
+    },
+    {
+      "depth_nm": 24,
+      "noise_MHz": 0.05,
+      "additional_strain_component_scale": 0,
+      "field_vector_RMSE_uT": 2.0411636929732877,
+      "temperature_RMSE_K": 0.2345167745855981
+    },
+    {
+      "depth_nm": 24,
+      "noise_MHz": 0.05,
+      "additional_strain_component_scale": 0.00001,
+      "field_vector_RMSE_uT": 2.5585310747159054,
+      "temperature_RMSE_K": 0.8161841633999333
+    }
+  ]
+}
