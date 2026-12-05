@@ -1,8 +1,62 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-05",
   "execution_status": "archived_ai03_design02_metrics_reviewed",
   "entries": [
+    {
+      "id": "CQL-C7-NOTCH-V12",
+      "date": "2026-12-05",
+      "title_en": "C7-Angle-Notch v1.2: proposed laboratory validation",
+      "title_es": "C7-Angle-Notch v1.2: validación experimental propuesta",
+      "summary_en": "Three original PDFs, matched-dose controls A/B and dose check C, ODMR, Hahn echo and conditional DEER criteria; no laboratory experiment performed.",
+      "summary_es": "Tres PDF originales, controles A/B con misma dosis y control C, ODMR, eco de Hahn y criterios DEER condicionales; ningún ensayo realizado.",
+      "source": "site/c7-angle-notch.html#c7-angle-notch-v12"
+    },
+    {
+      "id": "CQL-C7-CRYSTAL-1213",
+      "date": "2026-12-05",
+      "title_en": "Crystallography, notch geometry and beam spreading",
+      "title_es": "Cristalografía, geometría de muesca y dispersión del haz",
+      "summary_en": "Figures 12–13; nominal 20 nm inter-pair isolation, angle 54.7356°, and hypothetical depth-dependent lateral spreading. Not deterministic placement or transport validation.",
+      "summary_es": "Figuras 12–13; aislamiento interpar nominal a 20 nm, ángulo 54,7356° y dispersión lateral hipotética dependiente de profundidad. No implica colocación determinista ni validación del transporte.",
+      "source": "site/c7-angle-notch.html#c7-crystallographic-note"
+    },
+    {
+      "id": "CQL-C7-DUAL-SENSOR",
+      "date": "2026-12-05",
+      "title_en": "Dual-mode collective sensor and strain tuning",
+      "title_es": "Sensor colectivo de modo dual y sintonización por deformación",
+      "summary_en": "D.2 extension: conditional ensemble sensitivity, stress and equivalent deformation, scalar piezo and ODMR calculators, potential industrial and space applications. MODEL only.",
+      "summary_es": "Extensión D.2: sensibilidad colectiva condicional, esfuerzo y deformación equivalente, calculadoras piezoeléctrica y ODMR, posibles aplicaciones industriales y espaciales. Solo MODELO.",
+      "source": "site/d2-uses.html#d2-tunable-sensor-mode"
+    },
+    {
+      "id": "CQL-C7-CONTROL-YIELD",
+      "date": "2026-12-05",
+      "title_en": "Bifurcated branch, activation, addressing and yield",
+      "title_es": "Rama bífida, activación, direccionamiento y rendimiento",
+      "summary_en": "Separate charge/pulse activation from frequency selection; post-selection and redundancy; about 7,901 written sites in expectation for 64 usable pairs under Model A, not a guaranteed array.",
+      "summary_es": "Separación de activación por carga/pulsos y selección por frecuencia; postselección y redundancia; media de unos 7.901 sitios para 64 pares útiles bajo Modelo A, no un arreglo garantizado.",
+      "source": "site/c7-compute.html#c7-compute-control-note"
+    },
+    {
+      "id": "CQL-BENCH-47518754405",
+      "date": "2026-12-05",
+      "title_en": "Archived synthetic PyTorch benchmark",
+      "title_es": "Benchmark sintético PyTorch archivado",
+      "summary_en": "Run 47518754405 indexed with manifest, AI02/AI03, DESIGN02 and SPIN02. Reproducibility on synthetic data, not experimental verification.",
+      "summary_es": "Ejecución 47518754405 indexada con manifiesto, AI02/AI03, DESIGN02 y SPIN02. Reproducibilidad con datos sintéticos, no verificación experimental.",
+      "source": "research/results/benchmark-history/47518754405/manifest.json"
+    },
+    {
+      "id": "CQL-C7-V13-V14",
+      "date": "2026-12-04",
+      "title_en": "Consolidated amendment and erratum",
+      "title_es": "Enmienda consolidada y fe de erratas",
+      "summary_en": "v13 consolidates informal v9.4–v12 notes; v13.1 is a site manuscript proposal; v14 rectifies deposits v1.1–v13. Preferred citation remains v8.",
+      "summary_es": "v13 consolida las notas v9.4–v12; v13.1 es propuesta de manuscrito web; v14 rectifica los depósitos v1.1–v13. La cita preferida sigue siendo v8.",
+      "source": "site/c7-v9.html#v13"
+    },
     {
       "id": "CQ-C7V6-ROBUST01",
       "date": "2026-12-03",
