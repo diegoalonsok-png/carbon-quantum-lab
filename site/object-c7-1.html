@@ -24,7 +24,7 @@
 </header>
 <p class="note"><b>Evidence boundary.</b> All values are MODEL unless marked MEASURED. 0 prototypes. TRL 2 / MRL 1–2. Phononic protection is a HYPOTHESIS, excluded from success criteria. Companies named on this page are <b>candidates, not partners</b>: no contact, endorsement or partnership is implied. No result on this page has been validated: validation requires peer review, independent replication and experimental confirmation.</p>
 
-<h2>1. Idea</h2>
+<section id="route-m-current"><h2>C.4 current research scope — Route M first</h2><p><strong>Proposed first experiment, not a qualified fabrication recipe.</strong> Molecular nitrogen implantation and post-selection of mixed-orientation NV pairs; evaluate phosphorus charge control and measure the resulting coherence. Two epitaxial delta layers are not a requirement of Route M. The collinear 7.5 nm example is a model benchmark, not a specification of the molecular pair. Process parameters require laboratory qualification.</p><p><a href="https://github.com/diegoalonsok-png/carbon-quantum-lab/tree/main/publications/manuscripts/C7-1-consolidation">Focused working manuscript</a> · <a href="index.html#predictions">Canonical P1–P5</a>: P1 concerns Route V; P2 coupling ≥45 kHz in five pairs; P3 charge ≥97% after pre-selection over 1000 shots; P4 closest-line separation &gt;30 MHz at ≥2 mT; P5 CZ or Bell-state fidelity ≥0.80 by tomography at 300 K. These are separate from historical screening tests below. No prototype or scalable processor is demonstrated.</p></section><h2>Historical C.3 engineering dossier — retained for traceability</h2><p class="note">The following legacy recipe combines Route V layers and molecular implantation. It is not the current Route M process. Original screening thresholds are preserved as historical evidence; they are not P1–P5.</p><h2>1. Idea</h2>
 <p>Two NV centres 7.5 nm apart along [111], coupled by the magnetic dipolar interaction, as the demonstrator of a room-temperature two-qubit register. If C7-1 fails, nothing else follows.</p>
 <h2>2. Engineering mathematics</h2>
 <p class="eq">J<sub>signed</sub> = D₀(1 − 3cos²θ)/d³; at 7.5 nm |J| = 246.9 kHz, d|J|/dd = −98.7 kHz/nm; |J| ≥ 45 kHz ⇔ d ≤ 13.23 nm</p>
@@ -43,14 +43,14 @@
 <h2>5. Candidate suppliers and collaborators (no partnership implied)</h2>
 <p>Option A (full stack): Diatope. Option B (substrate + epilayer): Element Six, with a collaborating laboratory with ODMR/DEER for P1–P4.</p>
 <p class="note">Candidates are not partners; no partnership is implied.</p>
-<h2>6. Acceptance test (P1–P5)</h2>
+<h2>6. Historical fabrication screening (S1–S5)</h2>
 <table>
 <tr><th>Test</th><th>Measured with</th><th>Passes if</th></tr>
-<tr><td>P1 pair formed</td><td>confocal PL + ODMR</td><td>≥ 1 pair in the field</td></tr>
-<tr><td>P2 coherence</td><td>Hahn echo</td><td>T₂ &gt; 100 µs for both NVs</td></tr>
-<tr><td>P3 coupling</td><td>DEER</td><td>|J| ≥ 45 kHz</td></tr>
-<tr><td>P4 addressing</td><td>ODMR with B ∥ [111]</td><td>≥ 1 NV aligned, or label / gradient</td></tr>
-<tr><td>P5 entanglement (optional target)</td><td>full control</td><td>Bell fidelity &gt; 0.7</td></tr>
+<tr><td>S1 pair formed</td><td>confocal PL + ODMR</td><td>≥ 1 pair in the field</td></tr>
+<tr><td>S2 coherence</td><td>Hahn echo</td><td>T₂ &gt; 100 µs for both NVs</td></tr>
+<tr><td>S3 coupling</td><td>DEER</td><td>|J| ≥ 45 kHz</td></tr>
+<tr><td>S4 addressing</td><td>ODMR with B ∥ [111]</td><td>≥ 1 NV aligned, or label / gradient</td></tr>
+<tr><td>S5 entanglement (optional target)</td><td>full control</td><td>Bell fidelity &gt; 0.7</td></tr>
 </table>
 <h2>7. Cost / time / use</h2>
 <p>12,600–36,100 USD and 3–4 months with a collaborating laboratory (planning estimate). Intended use if the tests succeed: pair gradiometer and field sensor (<a href="d2-uses.html#a">D.2 A</a>).</p>
