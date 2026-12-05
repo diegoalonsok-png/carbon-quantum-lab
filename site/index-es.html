@@ -527,6 +527,26 @@ python3 validation/hybrid_validation.py</pre>
 </ol>
 <p>No se modificó ningún depósito Zenodo. Esta evaluación no reemplaza la revisión por pares. No se afirma la existencia de informes externos humanos.</p></section>
 
+<section id="technical-audit-20261205" class="note">
+<h2>Nota de auditoría técnica — 5 de diciembre de 2026</h2>
+<p>Revisión numérica y editorial de una evaluación aportada por el autor. Asistencia de IA; no arbitraje independiente ni resultados experimentales nuevos. Se mantiene la base científica C.4 y la cita de Zenodo v8 con errata v14.</p>
+<h3>Comprobaciones aritméticas</h3>
+<table><thead><tr><th>Magnitud</th><th>Valor con los parámetros publicados</th></tr></thead><tbody>
+<tr><td>Acoplamiento colineal |J| a 7,5 nm</td><td>246,850 kHz</td></tr>
+<tr><td>d máximo colineal, |J| ≥ 45 kHz</td><td>(104140/45)<sup>1/3</sup> = 13,227 nm</td></tr>
+<tr><td>Separación ODMR de clases alineada y no alineada, primer orden</td><td>(2/3) × 28,025 = 18,683 MHz/mT; usar Hamiltoniano completo para el valor a campo finito</td></tr>
+<tr><td>Modelo A, p = 0,0081; N = 164</td><td>0,736528 condicionado; 0,626049 si se aplica factor de éxito de corrida 0,85</td></tr>
+<tr><td>Modelo B, p = 0,014; N = 164</td><td>0,900959 condicionado; 0,765815 con factor 0,85</td></tr>
+</tbody></table>
+<p>P(X ≥ 1 | corrida exitosa) = 1 − (1−p)<sup>N</sup> para p fijo e independencia condicional. El factor 0,85 es hipotético; la mezcla de probabilidades del motor de incertidumbre no equivale a esta binomial fija. No intercambiar formación de pares con aceptación completa.</p>
+<h3>Track A: sensibilidad y tiempo de integración</h3>
+<p>Modelo ilustrativo de ruido blanco: t = (5η/B)². Sensibilidad η en nT/√Hz, B en nT. Los valores de 20, 50 y 100 son escenarios de sensibilidad, no mediciones del chip ni límites universales de un NV.</p>
+<table><thead><tr><th>η (nT/√Hz)</th><th>B = 1,76 nT</th><th>B = 0,74 nT</th></tr></thead><tbody><tr><td>4,9 (supuesto original)</td><td>193,78 s</td><td>1096,15 s</td></tr><tr><td>20</td><td>0,897 h</td><td>5,073 h</td></tr><tr><td>50</td><td>5,605 h</td><td>31,704 h</td></tr><tr><td>100</td><td>22,419 h</td><td>126,816 h</td></tr></tbody></table>
+<p>El modelo original incluye quenching de 3–24% y absorción aproximada del 11% por pasada, pero no deriva η de la colección fotónica, contraste, ruido, ciclo de trabajo o tiempos de lectura. La extrapolación a horas presupone estacionariedad y ausencia de deriva, aún no demostradas. Véase <a href="https://doi.org/10.1103/RevModPhys.92.015004">Barry et al. (2020)</a>.</p>
+<h3>Alcance para publicación y validación</h3>
+<ul><li><b>Ruta M:</b> primera demostración propuesta de un registro de dos cúbits, con postselección. <a href="https://doi.org/10.1103/PhysRevB.88.201201">Yamamoto et al. (2013)</a> demuestran el mecanismo de implantación molecular, no la integración C7. Ruta V queda como perspectiva a largo plazo; P1 se refiere específicamente a esa ruta y no debe presentarse como un requisito geométrico de M. Mantener P1–P5 trazables, sin alterar umbrales a posteriori.</li><li><b>Fidelidad:</b> F ≈ 0,99 del modelo de desfase y fuga es una estimación idealizada, no una cota superior rigurosa ni un resultado experimental. <a href="https://doi.org/10.1103/PhysRevX.15.021069">Joas et al. (2025)</a> reportan F<sub>2q</sub> = (96,0 ± 2,5)% experimental. Antes de cualquier afirmación de CZ se necesita una simulación de sistema abierto con supuestos explícitos de ruido, pulsos, carga y superficie, seguida de validación experimental; no se afirma haberla completado.</li><li><b>Manuscritos:</b> separar sensor híbrido Track A y registro C7 Track B; centrar el segundo en C7-1. Conservar Angle-Notch, Ring y Compute como propuestas relacionadas, sin convertirlas en resultados ni emitir otra versión científica. Los scripts y sus parámetros deben poder reproducirse sin depender de la autoridad de la IA.</li></ul>
+<p>Sin modificación de depósitos Zenodo, B.9, errata v14 ni PDF originales. No constituye revisión por pares.</p></section>
+
 <h2 id="archivo">Archivo y notas de trabajo</h2>
 <p>Las ediciones web y los documentos de trabajo anteriores se conservan sin cambios para la trazabilidad. Son previos a esta validación e incluyen afirmaciones ya superadas.</p>
 <ul>
