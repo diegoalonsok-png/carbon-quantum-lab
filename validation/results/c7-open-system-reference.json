@@ -1,0 +1,133 @@
+{
+  "status": "MODEL: uncalibrated effective two-qubit noise sweep; four-spin static electronic Hamiltonian only",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "J_kHz": 55,
+  "t_CZ_us": 9.090909090909092,
+  "checks": [
+    "noiseless identity",
+    "analytic pure dephasing",
+    "trace preservation",
+    "four-spin Hermiticity and projection"
+  ],
+  "scenarios": [
+    {
+      "T2_us": 100,
+      "T1_us": 5000,
+      "sigma_detuning_kHz": 0,
+      "pulse_overrotation_rad": 0.02,
+      "F_avg": 0.9311497834455439
+    },
+    {
+      "T2_us": 100,
+      "T1_us": 5000,
+      "sigma_detuning_kHz": 5,
+      "pulse_overrotation_rad": 0.02,
+      "F_avg": 0.9035110483698225
+    },
+    {
+      "T2_us": 100,
+      "T1_us": 5000,
+      "sigma_detuning_kHz": 20,
+      "pulse_overrotation_rad": 0.02,
+      "F_avg": 0.634781522140955
+    },
+    {
+      "T2_us": 300,
+      "T1_us": 5000,
+      "sigma_detuning_kHz": 0,
+      "pulse_overrotation_rad": 0.02,
+      "F_avg": 0.975428719107519
+    },
+    {
+      "T2_us": 300,
+      "T1_us": 5000,
+      "sigma_detuning_kHz": 5,
+      "pulse_overrotation_rad": 0.02,
+      "F_avg": 0.9451962120409945
+    },
+    {
+      "T2_us": 300,
+      "T1_us": 5000,
+      "sigma_detuning_kHz": 20,
+      "pulse_overrotation_rad": 0.02,
+      "F_avg": 0.6524768727377769
+    },
+    {
+      "T2_us": 650,
+      "T1_us": 5000,
+      "sigma_detuning_kHz": 0,
+      "pulse_overrotation_rad": 0.02,
+      "F_avg": 0.98804865476408
+    },
+    {
+      "T2_us": 650,
+      "T1_us": 5000,
+      "sigma_detuning_kHz": 5,
+      "pulse_overrotation_rad": 0.02,
+      "F_avg": 0.9570722949621423
+    },
+    {
+      "T2_us": 650,
+      "T1_us": 5000,
+      "sigma_detuning_kHz": 20,
+      "pulse_overrotation_rad": 0.02,
+      "F_avg": 0.6574902870961354
+    }
+  ],
+  "four_spin": {
+    "dimension": 81,
+    "projected_dimension": 16,
+    "hermiticity_error": 2.2737367544323206e-13,
+    "links": [
+      {
+        "pair": [
+          0,
+          1
+        ],
+        "distance_nm": 7.500000000000001,
+        "projected_diagonal_J_kHz": -63.11950174139447
+      },
+      {
+        "pair": [
+          0,
+          2
+        ],
+        "distance_nm": 20,
+        "projected_diagonal_J_kHz": -8.276404215037541e-16
+      },
+      {
+        "pair": [
+          0,
+          3
+        ],
+        "distance_nm": 25.088943396581847,
+        "projected_diagonal_J_kHz": 4.121669217411563
+      },
+      {
+        "pair": [
+          1,
+          2
+        ],
+        "distance_nm": 16.823938874208746,
+        "projected_diagonal_J_kHz": 9.732638376190884
+      },
+      {
+        "pair": [
+          1,
+          3
+        ],
+        "distance_nm": 20,
+        "projected_diagonal_J_kHz": -1.5502570174172923
+      },
+      {
+        "pair": [
+          2,
+          3
+        ],
+        "distance_nm": 7.500000000000002,
+        "projected_diagonal_J_kHz": -63.11950174139445
+      }
+    ]
+  }
+}
