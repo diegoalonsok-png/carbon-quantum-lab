@@ -1,0 +1,86 @@
+name: Publish static C4 public reading packet (one-time)
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/c4-publish-public-packet.yml'
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Build from explicit public allowlist only
+        run: |
+          python - <<'PY'
+          import hashlib,json,pathlib,zipfile
+          d=pathlib.Path('publications/manuscripts/C7-1-consolidation')
+          m=json.loads((d/'Complete-Public-Packet-MANIFEST.json').read_text())
+          assert len(m['files'])==63
+          allowed={'.pdf','.docx','.tex','.bib','.md','.json','.svg'}
+          out=pathlib.Path('/tmp/packet')
+          out.mkdir()
+          p=out/'Carbon-Quantum-Lab-C4-Complete-Public-Packet.zip'
+          readme="""CARBON QUANTUM LAB | C.4 PUBLIC ACADEMIC READING PACKET
+          START HERE / EMPEZAR AQUI
+          01-Current-C7-1: reviewed working draft, sources and editorial corrections, v14 erratum.
+          02-Track-A-Sensor: separate hybrid sensor manuscript.
+          03-Lab-Proposals: original Angle-Notch v1.2 PDFs.
+          04-Computational-Evidence: numerical results, reports and figures; MODEL only.
+          05-Historical-Documents: prior original documents, not current specifications. DOCX/PDF semantic concordance remains under review.
+          MODEL ONLY. TRL 2; no prototype or experimental validation. No arXiv acceptance or peer review.
+          Preferred citation: Zenodo v8 https://doi.org/10.5281/zenodo.24788459 with v14 erratum https://doi.org/10.5281/zenodo.24832293.
+          External deposits are referenced, not redistributed. Restricted material, Python scripts, credentials, workflows and operational logs excluded.
+          MANIFEST.json records each original source and hash. No original is modified.
+          """
+          with zipfile.ZipFile(p,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=6) as z:
+              z.writestr('00-START-HERE.txt',readme)
+              seen=set()
+              for f in m['files']:
+                  s=pathlib.Path(f['source']); n=pathlib.PurePosixPath(f['file'])
+                  assert not s.is_absolute() and '..' not in s.parts and not n.is_absolute() and '..' not in n.parts
+                  assert s.suffix.lower() in allowed and n.suffix==s.suffix and str(n) not in seen
+                  b=s.read_bytes()
+                  assert len(b)==f['bytes'] and hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==f['sha'],s
+                  f['sha256']=hashlib.sha256(b).hexdigest()
+                  seen.add(str(n)); z.writestr(str(n),b)
+              z.writestr('MANIFEST.json',json.dumps(m,indent=2))
+          with zipfile.ZipFile(p) as z:
+              assert z.testzip() is None and len(z.namelist())==65
+              for f in m['files']:
+                  assert z.read(f['file'])==pathlib.Path(f['source']).read_bytes()
+          print(p.stat().st_size,hashlib.sha256(p.read_bytes()).hexdigest())
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: c4-public-reading-packet
+          path: /tmp/packet/*.zip
+  publish:
+    needs: package
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: c4-public-reading-packet
+          path: /tmp/packet
+      - name: Publish only the verified static ZIP
+        run: |
+          set -eu
+          p=publications/manuscripts/C7-1-consolidation/Carbon-Quantum-Lab-C4-Complete-Public-Packet.zip
+          cp /tmp/packet/Carbon-Quantum-Lab-C4-Complete-Public-Packet.zip "$p"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- "$p"
+          git diff --cached --quiet && exit 0
+          git commit -m 'Publish verified static C4 reading packet'
+          git pull --rebase origin main
+          git push origin HEAD:main
