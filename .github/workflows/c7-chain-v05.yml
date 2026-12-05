@@ -1,0 +1,69 @@
+name: C7 reaction-diffusion and ODMR robustness
+on:
+  pull_request:
+    paths:
+      - 'research/c7-chain-v05/**'
+      - 'site/c7-chain-v05*.html'
+      - '.github/workflows/c7-chain-v05.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install numpy==2.3.5 scipy==1.17.0
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.10.0
+      - name: Execute coupled modules and audit
+        working-directory: research/c7-chain-v05
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+          PYTHONPATH: ../c7-chain-v04
+        run: |
+          python ../c7-chain-v04/c7_chain.py > chain-results.json
+          python c7_reaction.py > reaction-results.json
+          python -c 'import json,c7_reaction as r; print(json.dumps(r.run(1.,24.,0.,1.,1.),indent=2))' > reaction-fine-reflect.json
+          python c7_v05_checks.py
+          python - <<'PY'
+          import json
+          a=json.load(open('selected-results.json'))
+          r=json.load(open('reaction-results.json'))
+          fine=json.load(open('reaction-fine-reflect.json'))
+          s=json.load(open('tensor-odmr-audit.json'))
+          rows=r['rows']+r['spatial']+r['temporal']+[fine]
+          assert len(rows)==25 and len(s['tensors'])==16
+          assert sum(x['trials'] for x in s['ODMR_trials'])==800
+          for x in rows:
+              assert x['mass_error_V']<1e-9 and x['mass_error_N']<1e-9 and x['min_concentration']>=-1e-12
+          for x in a['reference_cases']:
+              y=next(y for y in r['rows'] if y['depth_nm']==x['depth_nm'] and y['sink']==x['sink'] and y['Da_capture']==y['Da_divacancy']==1)
+              for k in ('NV_fraction_of_initial_V','divacancy_V_fraction','V_boundary_loss'):
+                  assert abs(x[k]-y[k])<1e-8,(x,y,k)
+          for x in a['reflective_mesh']:
+              y=next(y for y in rows if y['mesh_nm']==x['mesh_nm'] and y['depth_nm']==24 and y['sink']==0 and y['Da_capture']==y['Da_divacancy']==1)
+              assert abs(x['NV_fraction_of_initial_V']-y['NV_fraction_of_initial_V'])<1e-8
+          for x,y in zip(a['odmr'],s['ODMR_trials']):
+              for k in ('depth_nm','noise_MHz','additional_strain_component_scale'):
+                  assert x[k]==y[k]
+              for k in ('field_vector_RMSE_uT','temperature_RMSE_K'):
+                  assert abs(x[k]-y[k])<1e-4,(k,x,y)
+          assert r['local_reaction_scipy_max_error']<2e-5 and s['independent_numpy_max_error_MHz']<1e-8
+          print('25 reaction-diffusion runs, 16 tensor records, 800 synthetic inversions: PASS')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: c7-v05-full-results
+          path: |
+            research/c7-chain-v05/chain-results.json
+            research/c7-chain-v05/reaction-results.json
+            research/c7-chain-v05/reaction-fine-reflect.json
+            research/c7-chain-v05/tensor-odmr-audit.json
