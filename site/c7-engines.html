@@ -66,6 +66,16 @@
 </table>
 <p>Code: <a href="../validation/proposals/three_engines.py">validation/proposals/three_engines.py</a> (NumPy; the same tensor expressions run unchanged in PyTorch). Output: <a href="../validation/results/proposals/three-engines.json">three-engines.json</a>. Related: <a href="c7-ring.html">C7-Ring</a> · <a href="c7-compute.html">C7-Compute</a> · <a href="c7-64.html">C7-64</a>.</p>
 <p class="note"><b>Editorial note.</b> This page reproduces the author's proposal after an independent check with the scripts in <a href="../validation/proposals/proposals_model.py">validation/proposals/proposals_model.py</a> (output: <a href="../validation/results/proposals/proposals-model.json">proposals-model.json</a>) and the v7 engines. Statements that did not survive the check are corrected in place and listed under “Corrections to the draft”. Computations and text were prepared with the assistance of an AI system (Claude, Anthropic) and reviewed by the author.</p>
+<section id="engine-verification-20261205" class="note"><h2>Computational engine verification — 5 December 2026</h2>
+<p><strong>MODEL — numerical checks, not physical validation or independent peer review.</strong> Supplementary record to stable edition C.4. Historical engines and original deposits are preserved.</p>
+<table><thead><tr><th>Check</th><th>Scope and recorded result</th></tr></thead><tbody>
+<tr><td>Angle-notch: NumPy / PyTorch</td><td>800,000 shared synthetic samples; comparison of |J| &lt; 1 and 5 kHz thresholds. Corrects the signed-J comparison bias in the historical engine.</td></tr>
+<tr><td>Two-qubit open system: NumPy / SciPy</td><td>Nine hypothetical scenarios; six above 0.80 and three below. Noiseless limit, analytic dephasing and trace-preservation checks.</td></tr>
+<tr><td>Four-NV electronic Hamiltonian</td><td>81 × 81 matrix; computational projection of dimension 16. Hermiticity and projection orthonormality checked. Projected diagonal inter-pair couplings approximately 0, +4.12, +9.73 and −1.55 kHz; cancellation of one link does not guarantee isolation of the register.</td></tr>
+</tbody></table>
+<p>The open-system model uses J = 55 kHz, assumed T1 = 5000 µs, independent Markovian dephasing and quasi-static offsets, and residual X rotation error. It omits charge kinetics, subspace leakage, actual pulse sequences and calibrated surface noise. Four-spin open-system dynamics have not been simulated. It establishes neither P5 nor scalability.</p>
+<p><a href="../validation/c7_angle_notch_reference.py">Angle-notch reference code</a> · <a href="../validation/results/c7-angle-notch-reference.json">JSON results</a> · <a href="../validation/c7_open_system_reference.py">Open-system and four-spin code</a> · <a href="../validation/results/c7-open-system-reference.json">JSON results</a>.</p>
+<p><a href="index.html#open-system-reference">Full table and conditions</a> · <a href="c7-angle-notch.html#numerical-reference">Angle-notch check</a> · <a href="index.html#technical-audit-20261205">Technical audit</a>. Full Lindblad simulation remains an open task.</p></section>
 </main>
 </body>
 </html>
