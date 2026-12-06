@@ -9,4 +9,26 @@
 <h2>Exploratory v0.10 engines</h2><p>Two spin-1 electrons and two spin-½ nitrogen-15 nuclei: 36 physical levels, 16 computational states, 1296 density-matrix components. Static coupling, finite-pulse selective-transition RWA and a pure-dephasing benchmark are distinct checks. Neither negligible leakage nor trace conservation proves gate fidelity. The target energy-label swap is not a calibrated nuclear-preserving X. DRAG quadrature scans are not optimized gates. Full driven Lindblad, physical RF echo, CZ/CNOT/SWAP and optical memory validation remain open.</p>
 <ul><li><a href="c7_v10_spin36_static.py">Static spin-36 engine (Python)</a></li><li><a href="validate.py">Finite-pulse, dephasing and optical budget engine (Python)</a></li></ul>
 <p>Reproduce locally with Python 3, NumPy and SciPy: download both files into one directory, then run <code>python validate.py</code>. It writes JSON results alongside the scripts. Inspect cutoff and timestep dependence; do not treat numerical outputs as experimental evidence.</p>
-<h2>Resumen en español</h2><p>Hipótesis de chip cuántico de diamante puro: registros locales de cuatro cúbits físicos e interconexión fotónica criogénica. Sin dispositivos medidos. Los motores son prototipos de investigación y no certifican fidelidades de puertas. Se preservan Zenodo, DOI y ediciones históricas.</p><h2>Fabrication Alpha 01</h2><p><a href="fabrication/index.html">Conditional fabrication feasibility and Monte Carlo screening</a> — speculative, not a qualified process.</p></main></body></html>
+<h2>Resumen en español</h2><p>Hipótesis de chip cuántico de diamante puro: registros locales de cuatro cúbits físicos e interconexión fotónica criogénica. Sin dispositivos medidos. Los motores son prototipos de investigación y no certifican fidelidades de puertas. Se preservan Zenodo, DOI y ediciones históricas.</p><h2>Fabrication Alpha 01</h2><p><a href="fabrication/index.html">Conditional fabrication feasibility and Monte Carlo screening</a> — speculative, not a qualified process.</p><section id="v010-negative-validation">
+<h2>C7-H v0.10 — Negative Computational Validation SPIN36+DRAG</h2>
+<p><strong>MODEL ONLY · TRL 2 · ZERO FABRICATED OR MEASURED DEVICES.</strong> Supplied computational benchmark, not experimental evidence. The coherent 36-level model uses a 16-state computational subspace.</p>
+<table><thead><tr><th>Metric</th><th>Reported result</th></tr></thead><tbody>
+<tr><td>Average logical fidelity without DRAG (local Z correction)</td><td>0.29139</td></tr>
+<tr><td>Average logical fidelity with DRAG (local Z correction)</td><td>0.28893</td></tr>
+<tr><td>Coherent logical survival (with DRAG)</td><td>0.9999983</td></tr>
+<tr><td>Leakage (with DRAG)</td><td>1.74 × 10<sup>−6</sup></td></tr>
+<tr><td>Pulse duration</td><td>0.24001 µs</td></tr>
+<tr><td>Carrier frequency</td><td>2849.007 MHz</td></tr>
+<tr><td>Minimum single-point label overlap</td><td>0.5114</td></tr>
+</tbody></table>
+<p><strong>Negative conclusion: the X gate is not validated. The 99% fidelity criterion was not reached.</strong> High logical survival does not establish correct gate action.</p>
+<h3>Diagnosis and open work</h3><p>Single-point overlap assignment is insufficient to establish adiabatic tracking; the reference nuclear basis is not dressed separately in each electronic manifold; the carrier averages eight nominal transitions; the DRAG coefficient is not optimized. Driven Lindblad dynamics remain pending. These are candidate explanations and model limitations, not independently isolated root causes. The benchmark is coherent, and its local phase optimization does not certify physical nuclear-state preservation.</p>
+<h3>Alpha 01 redundancy — hypothetical scenario</h3><p>Assume p = 0.012198 per candidate site, from 0.04 × 0.8132 × 0.75 × 0.50. Independent, identically distributed site acceptance is assumed; the component factors are not measured C7 yields and may be correlated.</p>
+<table><thead><tr><th>Candidate sites</th><th>Expected accepted registers</th><th>P(at least 1)</th><th>P(at least 4)</th></tr></thead><tbody>
+<tr><td>250</td><td>3.05</td><td>95.35%</td><td>36.39%</td></tr>
+<tr><td>256</td><td>3.12</td><td>95.68%</td><td>38.04%</td></tr>
+<tr><td>625</td><td>7.62</td><td>99.95%</td><td>94.65%</td></tr>
+</tbody></table><p>These are the supplied scenario values, not measured fabrication yield, and do not guarantee connected or connectable registers. The JSON rounds the assumed probability to 0.0122.</p>
+<h3>Benchmark files</h3><ul><li><a href="c7_v10_spin36_drag.py" download>c7_v10_spin36_drag.py</a> — equivalent transcription of the supplied benchmark implementation.</li><li><a href="c7_v10_spin36_drag_results.json" download>c7_v10_spin36_drag_results.json</a> — supplied results archived as JSON.</li></ul><p>Run with Python 3, NumPy and SciPy in a separate working directory; execution writes the JSON alongside the script. This publication records the supplied negative benchmark, not a fresh independent reproduction. Historical sections, Zenodo deposits, DOI records and TRL classification are unchanged.</p>
+</section>
+</main></body></html>
