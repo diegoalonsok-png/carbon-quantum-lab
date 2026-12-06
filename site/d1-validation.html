@@ -45,11 +45,11 @@
 <p>Angular sensitivity: |J| falls by 2.2 kHz per degree at 10° and by 4.2 kHz per degree at 20°; at θ = 0 the derivative is zero, so a small angular error does not destroy J. At θ = 54.7356° the coupling vanishes: the pair axis must be close to θ = 0° with respect to B. The crystallographic angle of the tetrahedral lattice (54.7356° between [111] and [100]) and the dipolar angle θ are different angles; confusing them makes the chip fail by mathematics, not by fabrication.</p>
 
 <h3>1.1 Straggle — vertical spread of the spacing</h3>
-<p class="eq">σ<sub>layer</sub> = FWHM/2.355, &nbsp; σ<sub>d</sub> = √2 · σ<sub>layer</sub>, &nbsp; d ~ 𝒩(7.5 nm, σ<sub>d</sub>)</p>
+<p class="eq">σ<sub>layer</sub> = FWHM/[2√(2 ln 2)], &nbsp; σ<sub>d</sub> = √2 · σ<sub>layer</sub>, &nbsp; d ~ 𝒩(7.5 nm, σ<sub>d</sub>)</p>
 <table>
 <tr><th>δ-layer FWHM</th><th>σ<sub>d</sub></th><th>P(d ≤ 13.23 nm)</th><th>P(6 ≤ d ≤ 9 nm)</th></tr>
 <tr><td>1.6 nm (target)</td><td>0.96 nm</td><td>1.0000</td><td>0.881</td></tr>
-<tr><td>3.55 nm (maximum)</td><td>2.13 nm</td><td>0.9965</td><td>0.518</td></tr>
+<tr><td>3.55 nm (maximum)</td><td>2.13 nm</td><td>0.9964</td><td>0.518</td></tr>
 </table>
 <div class="box"><b>Conclusion.</b> The vertical straggle alone does <b>not</b> explain the values 0.44 / 0.32 of v8: the vertical axis is forgiving. The bottleneck is lateral coincidence + orientation + charge. The values 0.44 / 0.32 must be read as <b>combined</b> probabilities, not as vertical-only probabilities.</div>
 
@@ -101,7 +101,7 @@ J.backward()          # d.grad must be -98.7 kHz/nm (analytic -3|J|/d)</pre>
 <tr><td>3 Charge</td><td>Gate, Fermi level</td><td>P(NV⁻)</td><td>rate equation vs steady state</td><td>Shallow-NV T₂ ≈ 355 µs median, Tyler et al. 2025 [33]</td></tr>
 </table>
 <p class="note">Reference numbers refer to Section 9 of the <a href="index.html#references">main page</a>.</p>
-<p class="note"><b>Recomputation note.</b> <a href="../validation/d1_validation.py">validation/d1_validation.py</a> reproduces every value on this page. Two values differ in the last digit from the figures supplied for this edition: P(6 ≤ d ≤ 9) at FWHM 1.6 nm is 0.882 (0.881 supplied) and P(d ≤ 13.23 nm) at FWHM 3.55 nm is 0.9964 (0.9965 supplied). P(≥ 64 | 7,901 sites) is 0.525 with the normal approximation used in the engine and 0.517 with the exact Poisson sum. The exact binomial probability is now shown in the table. Gaussian rounding differences remain documented here. See <a href="mathematical-errata.html">mathematical errata</a>.</p>
+<p class="note"><b>Recomputation note.</b> <a href="../validation/d1_validation.py">validation/d1_validation.py</a> reproduces every value on this page. The exact Gaussian conversion and independent-layer assumption give P(6 ≤ d ≤ 9) = 0.881485662 at FWHM 1.6 nm (0.881 rounded to three decimals) and P(d ≤ 13.227213 nm) = 0.996387805 at FWHM 3.55 nm (0.9964 rounded to four decimals). The earlier statement that the first probability rounds to 0.882 was incorrect. P(≥ 64 | 7,901 sites) is 0.525 with the normal approximation used in the engine and 0.517 with the exact Poisson sum. The exact binomial probability is now shown in the table. Gaussian values and rounding have been reconciled with ME-007. See <a href="mathematical-errata.html">mathematical errata</a>.</p>
 
 <footer class="fabfoot"><p>Traceability rows TR-01 to TR-16: <a href="traceability.html">traceability matrix</a>. Numbers recomputed by <a href="../validation/d1_validation.py">validation/d1_validation.py</a>. Source and history on <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab">GitHub</a>. CC BY 4.0.</p></footer>
 </main>
