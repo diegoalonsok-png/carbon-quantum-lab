@@ -30,7 +30,7 @@ jobs:
       - name: Install TeX Live
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y --no-install-recommends texlive-latex-extra texlive-publishers texlive-science texlive-fonts-recommended
+          sudo apt-get install -y --no-install-recommends texlive-latex-extra texlive-publishers texlive-science texlive-fonts-recommended lmodern poppler-utils
       - name: Compile C7-1
         working-directory: publications/manuscripts/C7-1-consolidation
         run: |
@@ -47,11 +47,22 @@ jobs:
           pdflatex -halt-on-error -interaction=nonstopmode hybrid-NV-graphene-sensor.tex
           ! grep -E 'LaTeX Warning: (Citation|Reference).*undefined|There were undefined references' hybrid-NV-graphene-sensor.log
           test -s hybrid-NV-graphene-sensor.pdf
+      - name: Check PDF fonts and layout warnings
+        run: |
+          for p in publications/manuscripts/C7-1-consolidation/c7_1.pdf publications/manuscripts/A-hybrid-sensor/hybrid-NV-graphene-sensor.pdf; do
+            pdffonts "$p"
+            if pdffonts "$p" | grep -q 'Type 3'; then exit 1; fi
+          done
+          if grep -E 'Overfull \\vbox|A float is stuck|Deferred float stuck' publications/manuscripts/C7-1-consolidation/c7_1.log publications/manuscripts/A-hybrid-sensor/hybrid-NV-graphene-sensor.log; then exit 1; fi
       - uses: actions/upload-artifact@v4
         with:
           name: pre-submission-review-pdfs
           path: |
             publications/manuscripts/C7-1-consolidation/c7_1.pdf
             publications/manuscripts/C7-1-consolidation/c7_1.log
+            publications/manuscripts/C7-1-consolidation/c7_1.tex
+            publications/manuscripts/C7-1-consolidation/c7_1.bbl
+            publications/manuscripts/C7-1-consolidation/c7_1_refs.bib
+            publications/manuscripts/A-hybrid-sensor/hybrid-NV-graphene-sensor.tex
             publications/manuscripts/A-hybrid-sensor/*.pdf
             publications/manuscripts/A-hybrid-sensor/hybrid-NV-graphene-sensor.log
