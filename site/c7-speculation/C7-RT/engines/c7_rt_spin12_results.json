@@ -1,0 +1,70 @@
+{
+  "status": "MODEL ONLY; C7-RT SPIN12 v0.1; TRL 2; zero C7 devices fabricated/measured",
+  "temperature_K": 300,
+  "dimension": 12,
+  "basis": "NV electron S=1; 15N I=1/2; 13C I=1/2",
+  "inputs": {
+    "D_MHz": 2870,
+    "gamma_e_MHz_per_mT": 28.024,
+    "gamma_15N_MHz_per_mT": -0.004316,
+    "gamma_13C_MHz_per_mT": 0.010705,
+    "A15N_tensor_MHz": [
+      [
+        3.65,
+        0,
+        0
+      ],
+      [
+        0,
+        3.65,
+        0
+      ],
+      [
+        0,
+        0,
+        3.03
+      ]
+    ],
+    "B_mT": [
+      0,
+      0,
+      2
+    ]
+  },
+  "assumptions": {
+    "strain_E_MHz": 0,
+    "A13C_tensor_MHz": null,
+    "A13C_status": "Unparameterized: no specific 13C lattice site selected",
+    "noise": "not included",
+    "T1_T2": "not included",
+    "finite_pulse": "RWA propagator primitive exists; no calibrated pulse benchmark yet"
+  },
+  "spectrum_MHz": [
+    -0.01738948823474909,
+    -0.008666719031940065,
+    0.004020511765377451,
+    0.012743280968186471,
+    2812.4329794882356,
+    2812.4543894882354,
+    2815.451979,
+    2815.473389,
+    2924.5202567190317,
+    2924.5416667190316,
+    2927.5566109999995,
+    2927.578021
+  ],
+  "dominant_MW_transitions_MHz": [
+    2812.4416462,
+    2815.4693685,
+    2924.5376462,
+    2927.5652777
+  ],
+  "dominant_15N_RF_transitions_MHz": [
+    3.0189995,
+    3.0363543
+  ],
+  "13C_uncoupled_Larmor_MHz": 0.02141,
+  "hermiticity_error": 0,
+  "eigensystem_residual_norm": 9.24074943052428e-13,
+  "note": "Transition frequencies and strengths are simulated from the stated Hamiltonian. They are not ODMR contrast, measured spectra, gate fidelity, or readout performance."
+}

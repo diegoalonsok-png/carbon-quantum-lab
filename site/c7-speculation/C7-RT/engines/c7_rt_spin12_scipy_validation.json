@@ -1,0 +1,10 @@
+{
+  "validator": "Independent SciPy eigh(driver=evd) and NumPy invariants",
+  "dimension": 12,
+  "hermiticity_error": 0,
+  "eigen_residual": 1.0298994956082245e-12,
+  "orthogonality_error": 4.710277668571965e-16,
+  "trace_H_MHz": 22960,
+  "sum_eigenvalues_MHz": 22960.000000000004,
+  "status": "PASS"
+}
