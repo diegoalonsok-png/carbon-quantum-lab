@@ -1,6 +1,7 @@
-\documentclass[aps,prapplied,twocolumn,superscriptaddress,nofootinbib,floatfix]{revtex4-2}
+\documentclass[aps,prapplied,preprint,superscriptaddress,nofootinbib,floatfix]{revtex4-2}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
+\usepackage{lmodern}
 \usepackage{graphicx,amsmath,amssymb,bm}
 \usepackage[separate-uncertainty,range-phrase={--},range-units=single]{siunitx}
 \usepackage{xcolor}
@@ -14,7 +15,7 @@
 \email{diegoalonsok@gmail.com}
 \affiliation{Carbon Quantum Lab, independent researcher, Buenos Aires, Argentina}
 
-\date{3 December 2026}
+\date{6 December 2026 --- working draft for author and external review}
 
 \begin{abstract}
 We derive feasibility bounds for a proposed hybrid device in which shallow nitrogen-vacancy (NV) centres in diamond read the current of a dual-gated ABC-trilayer graphene channel encapsulated in hexagonal boron nitride (hBN). We distinguish analytical estimates, design assumptions and published component measurements; these are not bounds on the performance of an integrated device. The \SI{41.7}{nm} stack places the NVs \SI{30.9}{nm} below the channel. For the design current of \SI{14.1}{nA}, the field at the NV is \SI{1.76}{nT} for a $10\times5$\,\si{\micro m} channel and \SI{0.74}{nT} for $12\times12$\,\si{\micro m}; at an assumed effective sensitivity of \SI{4.9}{nT/\sqrt{Hz}} referred to this field component, white-noise averaging to a signal-to-noise ratio of 5 takes approximately 194 and 1109\,s. The gate field of \SI{0.3}{V/nm} is a quarter of the hBN breakdown field, and the model gap of \SI{88}{meV} lies within the range measured in ABC trilayers. Cryogenic operation is the baseline design assumption for suppressing intrinsic thermal activation in graphene ($E_g/k_BT=3.4$ at \SI{300}{K}); the activation factor alone does not determine the off-state current. Published NV coherence at \SI{300}{K} varies with depth, isotopic purity and measurement protocol. An illustrative energy-transfer model estimates 2.5--24\,\% quenching from the nearest graphene layer at \SI{20}{nm}. We specify the fabrication order, a lock-in readout synchronised with dynamical decoupling, and three measurements that decide the design. No device has been fabricated; all device values are model outputs.
@@ -29,9 +30,9 @@ NV centres image current flow in graphene placed on diamond~\cite{tetienne}. ABC
 From bottom to top, the stack on the diamond is hBN \SI{10}{nm}, graphene $G^-$ \SI{0.34}{nm}, hBN \SI{10}{nm}, ABC trilayer \SI{1.02}{nm}, hBN \SI{10}{nm}, graphene $G^+$ \SI{0.34}{nm} and hBN \SI{10}{nm}, in total \SI{41.70}{nm} (Fig.~\ref{fig:stack}). The gates are biased at $G^+=+3$\,V and $G^-=-3$\,V with the channel at 0\,V and $V_{sd}=\SI{10}{mV}$. A $5\times5$ NV array with \SI{2}{\micro m} pitch lies \SI{10}{nm} below the surface. The model values are $E_g=\SI{88.3}{meV}$ and $I_{sd}=\SI{14.1}{nA}$ at \SI{0.3}{K}.
 
 \begin{figure}[t]
-\includegraphics[width=\columnwidth]{fig-hybrid-cross-section.pdf}\\[2pt]
-\includegraphics[width=\columnwidth]{fig-hybrid-top-view.pdf}
-\caption{Top: schematic stack; sub-nanometre layers are enlarged for visibility and the vertical scale is not strictly proportional. Gate-field arrows indicate the ideal interior field; fringing and imperfect screening are not calculated. Bottom: top view to scale; a $10\times5$\,\si{\micro m} channel covers 15 of the 25 NV sites, a $12\times12$\,\si{\micro m} channel all 25.}\label{fig:stack}
+\includegraphics[width=.48\linewidth]{fig-hybrid-cross-section.pdf}\hfill
+\includegraphics[width=.48\linewidth]{fig-hybrid-top-view.pdf}
+\caption{Left: schematic stack; sub-nanometre layers are enlarged for visibility and the vertical scale is not strictly proportional. Gate-field arrows indicate the ideal interior field; fringing and imperfect screening are not calculated. Right: top view to scale; a $10\times5$\,\si{\micro m} channel covers 15 of the 25 NV sites, a $12\times12$\,\si{\micro m} channel all 25.}\label{fig:stack}
 \end{figure}
 
 \section{Bounds}
@@ -85,16 +86,16 @@ All device values are model outputs, and each component has been demonstrated on
 \end{acknowledgments}
 
 \begin{thebibliography}{99}
-\bibitem{tetienne} J.-P. Tetienne \textit{et al.}, Sci. Adv. \textbf{3}, e1602429 (2017).
-\bibitem{lui} C.~H. Lui \textit{et al.}, Nat. Phys. \textbf{7}, 944 (2011).
+\bibitem{tetienne} J.-P. Tetienne \textit{et al.}, Sci. Adv. \textbf{3}, e1602429 (2017). \href{https://doi.org/10.1126/sciadv.1602429}{doi:10.1126/sciadv.1602429}.
+\bibitem{lui} C.~H. Lui \textit{et al.}, Nat. Phys. \textbf{7}, 944 (2011). \href{https://doi.org/10.1038/nphys2102}{doi:10.1038/nphys2102}.
 \bibitem{zenodo_v11} D.~A. Kurilo, Hybrid NV/ABC-trilayer graphene chip, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.24736372}{doi:10.5281/zenodo.24736372}.
 \bibitem{repo} D.~A. Kurilo, Carbon Quantum Lab repository, \url{https://github.com/diegoalonsok-png/carbon-quantum-lab} (2026).
-\bibitem{hattori} Y.~Hattori \textit{et al.}, ACS Nano \textbf{9}, 916 (2015).
-\bibitem{stanwix} P.~L. Stanwix \textit{et al.}, Phys. Rev. B \textbf{82}, 201201 (2010).
-\bibitem{bala} G.~Balasubramanian \textit{et al.}, Nat. Mater. \textbf{8}, 383 (2009).
-\bibitem{herbschleb} E.~D. Herbschleb \textit{et al.}, Nat. Commun. \textbf{10}, 3766 (2019).
-\bibitem{bargill} N.~Bar-Gill \textit{et al.}, Nat. Commun. \textbf{4}, 1743 (2013).
-\bibitem{ohno} K.~Ohno \textit{et al.}, Appl. Phys. Lett. \textbf{101}, 082413 (2012).
-\bibitem{tisler} J.~Tisler \textit{et al.}, Nano Lett. \textbf{13}, 3152 (2013).
+\bibitem{hattori} Y.~Hattori \textit{et al.}, ACS Nano \textbf{9}, 916 (2015). \href{https://doi.org/10.1021/nn506645q}{doi:10.1021/nn506645q}.
+\bibitem{stanwix} P.~L. Stanwix \textit{et al.}, Phys. Rev. B \textbf{82}, 201201 (2010). \href{https://doi.org/10.1103/PhysRevB.82.201201}{doi:10.1103/PhysRevB.82.201201}.
+\bibitem{bala} G.~Balasubramanian \textit{et al.}, Nat. Mater. \textbf{8}, 383 (2009). \href{https://doi.org/10.1038/nmat2420}{doi:10.1038/nmat2420}.
+\bibitem{herbschleb} E.~D. Herbschleb \textit{et al.}, Nat. Commun. \textbf{10}, 3766 (2019). \href{https://doi.org/10.1038/s41467-019-11776-8}{doi:10.1038/s41467-019-11776-8}.
+\bibitem{bargill} N.~Bar-Gill \textit{et al.}, Nat. Commun. \textbf{4}, 1743 (2013). \href{https://doi.org/10.1038/ncomms2771}{doi:10.1038/ncomms2771}.
+\bibitem{ohno} K.~Ohno \textit{et al.}, Appl. Phys. Lett. \textbf{101}, 082413 (2012). \href{https://doi.org/10.1063/1.4748280}{doi:10.1063/1.4748280}.
+\bibitem{tisler} J.~Tisler \textit{et al.}, Nano Lett. \textbf{13}, 3152 (2013). \href{https://doi.org/10.1021/nl401129m}{doi:10.1021/nl401129m}.
 \end{thebibliography}
 \end{document}
