@@ -90,7 +90,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle, FancyArrowPatch, Circle
 
-plt.rcParams.update({'font.family': 'serif', 'font.size': 8.5, 'svg.fonttype': 'none'})
+plt.rcParams.update({'font.family': 'serif', 'font.size': 8.5, 'svg.fonttype': 'none', 'pdf.fonttype': 42})
 COL = {'hBN': '#dbe9f4', 'gate': '#2b4f7a', 'chan': '#111111', 'dia': '#e6e6e6', 'au': '#c9a227', 'nv': '#b3261e'}
 
 # cross-section: vertical axis to scale in nm; lateral axis schematic
