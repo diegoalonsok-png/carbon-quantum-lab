@@ -1,0 +1,82 @@
+{
+  "status": "Executed numerical convergence audit; not experimental validation",
+  "date": "2026-12-06",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "source": "validation/c7_quadrature_convergence.py",
+  "source_git_blob": "9b296b954032caf123eae7980e391faf3d42ba34",
+  "raw_output_sha256": "b9f16e09b75fb88893901f2c638b2e804aadff16ca9bdcc651fe79c1be342784",
+  "quadrature_orders": [
+    7,
+    15,
+    25
+  ],
+  "max_delta7_25": 1.6314275463891192e-7,
+  "max_delta15_25": 4.440892098500626e-16,
+  "min_choi_eigenvalue": -7.030278343523544e-16,
+  "max_trace_error": 1.1102230246251565e-15,
+  "max_choi_hermiticity_error": 0,
+  "columns": [
+    "T2_eff_us",
+    "sigma_kHz",
+    "Favg_order7",
+    "Favg_order25"
+  ],
+  "rows": [
+    [
+      100,
+      0,
+      0.9311497834455439,
+      0.9311497834455433
+    ],
+    [
+      100,
+      5,
+      0.9035110483698225,
+      0.9035110483698213
+    ],
+    [
+      100,
+      20,
+      0.634781522140955,
+      0.6347813748740618
+    ],
+    [
+      300,
+      0,
+      0.975428719107519,
+      0.9754287191075186
+    ],
+    [
+      300,
+      5,
+      0.9451962120409945,
+      0.9451962120409936
+    ],
+    [
+      300,
+      20,
+      0.6524768727377769,
+      0.6524767131172811
+    ],
+    [
+      650,
+      0,
+      0.98804865476408,
+      0.9880486547640797
+    ],
+    [
+      650,
+      5,
+      0.9570722949621423,
+      0.9570722949621416
+    ],
+    [
+      650,
+      20,
+      0.6574902870961354,
+      0.6574901239533808
+    ]
+  ],
+  "limitations": "Same effective two-level historical Liouvillian; no finite-pulse spin-1 control, physical noise calibration or device validation. Negative Choi eigenvalue is within floating-point error. This is a summary, not the raw full JSON output."
+}
