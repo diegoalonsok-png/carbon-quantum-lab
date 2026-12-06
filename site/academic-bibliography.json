@@ -13,8 +13,9 @@
       "doi": "10.1038/nphys1536",
       "category": "Spin registers and coherent control",
       "evidence": "Research article; methods and evidence to be individually assessed",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": ""
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "",
+      "metadata_source": "https://www.nature.com/articles/nphys1536"
     },
     {
       "key": "Dolde2013",
@@ -27,13 +28,14 @@
       "doi": "10.1038/nphys2545",
       "category": "Spin registers and coherent control",
       "evidence": "Research article; methods and evidence to be individually assessed",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": ""
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "",
+      "metadata_source": "https://www.nature.com/articles/nphys2545"
     },
     {
       "key": "Aslam2013",
       "authors": "N. Aslam and others",
-      "title": "Photo-induced ionization dynamics of the nitrogen vacancy defect in diamond",
+      "title": "Photo-induced ionization dynamics of the nitrogen vacancy defect in diamond investigated by single-shot charge state detection",
       "journal": "New J. Phys.",
       "volume": "15",
       "pages": "013064",
@@ -41,8 +43,9 @@
       "doi": "10.1088/1367-2630/15/1/013064",
       "category": "Charge dynamics and optical readout",
       "evidence": "Research article; methods and evidence to be individually assessed",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": ""
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "",
+      "metadata_source": "https://cir.nii.ac.jp/crid/1363388844325460992"
     },
     {
       "key": "Doi2016",
@@ -55,8 +58,9 @@
       "doi": "10.1103/PhysRevB.93.081203",
       "category": "Charge dynamics and optical readout",
       "evidence": "Research article; methods and evidence to be individually assessed",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": ""
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "",
+      "metadata_source": "https://doi.org/10.1103/PhysRevB.93.081203"
     },
     {
       "key": "Balasubramanian2009",
@@ -69,8 +73,9 @@
       "doi": "10.1038/nmat2420",
       "category": "Coherence and spin baths",
       "evidence": "Research article; methods and evidence to be individually assessed",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": ""
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "",
+      "metadata_source": "https://www.nature.com/articles/nmat2420"
     },
     {
       "key": "Herbschleb2019",
@@ -83,8 +88,9 @@
       "doi": "10.1038/s41467-019-11776-8",
       "category": "Coherence and spin baths",
       "evidence": "Research article; methods and evidence to be individually assessed",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": ""
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "",
+      "metadata_source": "https://www.nature.com/articles/s41467-019-11776-8"
     },
     {
       "key": "Stanwix2010",
@@ -97,8 +103,9 @@
       "doi": "10.1103/PhysRevB.82.201201",
       "category": "Coherence and spin baths",
       "evidence": "Research article; methods and evidence to be individually assessed",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": ""
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "",
+      "metadata_source": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.82.201201"
     },
     {
       "key": "BarGill2013",
@@ -111,8 +118,9 @@
       "doi": "10.1038/ncomms2771",
       "category": "Coherence and spin baths",
       "evidence": "Research article; methods and evidence to be individually assessed",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": "CPMG on NV ensembles: 3.3(4) ms at 300 K; 580 ms at 77 K with 8192 pulses. Not a shallow implanted pair benchmark."
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "CPMG on NV ensembles: 3.3(4) ms at 300 K; 580 ms at 77 K with 8192 pulses. Not a shallow implanted pair benchmark.",
+      "metadata_source": "https://www.nature.com/articles/ncomms2771"
     },
     {
       "key": "Dolde2011",
@@ -125,8 +133,9 @@
       "doi": "10.1038/nphys1969",
       "category": "Quantum sensing and hybrid materials",
       "evidence": "Research article; methods and evidence to be individually assessed",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": ""
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "",
+      "metadata_source": "https://www.nature.com/articles/nphys1969"
     },
     {
       "key": "Kim2025",
@@ -139,8 +148,9 @@
       "doi": "10.1038/s41467-025-64758-4",
       "category": "Diamond growth, implantation and defect engineering",
       "evidence": "Research article; methods and evidence to be individually assessed",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": ""
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "",
+      "metadata_source": "https://www.nature.com/articles/s41467-025-64758-4"
     },
     {
       "key": "McLellan2016",
@@ -181,8 +191,9 @@
       "doi": "10.1016/j.diamond.2012.02.009",
       "category": "Diamond growth, implantation and defect engineering",
       "evidence": "Research article; methods and evidence to be individually assessed",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": "Journal article published in 2012; author manuscript posted to arXiv in 2016. The 260 nm vacancy diffusion distance is a theoretical estimate, not measured placement precision."
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "Journal article published in 2012; author manuscript posted to arXiv in 2016. The 260 nm vacancy diffusion distance is a theoretical estimate, not measured placement precision.",
+      "metadata_source": "https://www.sciencedirect.com/science/article/pii/S0925963512000647"
     },
     {
       "key": "Grotz2012",
@@ -195,8 +206,9 @@
       "doi": "10.1038/ncomms1729",
       "category": "Charge dynamics and optical readout",
       "evidence": "Research article; methods and evidence to be individually assessed",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": ""
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "",
+      "metadata_source": "https://www.nature.com/articles/ncomms1729"
     },
     {
       "key": "Schreyvogel2015",
@@ -209,8 +221,9 @@
       "doi": "10.1038/srep12160",
       "category": "Charge dynamics and optical readout",
       "evidence": "Research article; methods and evidence to be individually assessed",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": ""
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "",
+      "metadata_source": "https://www.nature.com/articles/srep12160"
     },
     {
       "key": "Lui2011",
@@ -223,8 +236,9 @@
       "doi": "10.1038/nphys2102",
       "category": "Quantum sensing and hybrid materials",
       "evidence": "Research article; methods and evidence to be individually assessed",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": ""
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "",
+      "metadata_source": "https://www.nature.com/articles/nphys2102"
     },
     {
       "key": "Hattori2015",
@@ -237,8 +251,9 @@
       "doi": "10.1021/nn506645q",
       "category": "Quantum sensing and hybrid materials",
       "evidence": "Research article; methods and evidence to be individually assessed",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": ""
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "",
+      "metadata_source": "https://pubmed.ncbi.nlm.nih.gov/25549251/"
     },
     {
       "key": "Tisler2013",
@@ -251,8 +266,9 @@
       "doi": "10.1021/nl401129m",
       "category": "Quantum sensing and hybrid materials",
       "evidence": "Research article; methods and evidence to be individually assessed",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": ""
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "",
+      "metadata_source": "https://pubmed.ncbi.nlm.nih.gov/23795752/"
     },
     {
       "key": "Tetienne2017",
@@ -265,8 +281,9 @@
       "doi": "10.1126/sciadv.1602429",
       "category": "Quantum sensing and hybrid materials",
       "evidence": "Research article; methods and evidence to be individually assessed",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": ""
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "",
+      "metadata_source": "https://pubmed.ncbi.nlm.nih.gov/28508040/"
     },
     {
       "key": "Yamamoto2013",
@@ -279,13 +296,14 @@
       "doi": "10.1103/PhysRevB.88.201201",
       "category": "Diamond growth, implantation and defect engineering",
       "evidence": "Research article; methods and evidence to be individually assessed",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": ""
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "",
+      "metadata_source": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.88.201201"
     },
     {
       "key": "Haruyama2019",
       "authors": "M. Haruyama and others",
-      "title": "Triple nitrogen-vacancy centre fabrication by C$_{5}$N$_{4}$H$_{n}$ ion implantation",
+      "title": "Triple nitrogen-vacancy centre fabrication by C5N4Hn ion implantation",
       "journal": "Nat. Commun.",
       "volume": "10",
       "pages": "2664",
@@ -293,13 +311,14 @@
       "doi": "10.1038/s41467-019-10529-x",
       "category": "Diamond growth, implantation and defect engineering",
       "evidence": "Research article; methods and evidence to be individually assessed",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": ""
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "",
+      "metadata_source": "https://www.nature.com/articles/s41467-019-10529-x"
     },
     {
       "key": "Michl2014",
       "authors": "J. Michl and others",
-      "title": "Perfect alignment and preferential orientation of nitrogen-vacancy centers during CVD growth of diamond on (111) surfaces",
+      "title": "Perfect alignment and preferential orientation of nitrogen-vacancy centers during chemical vapor deposition diamond growth on (111) surfaces",
       "journal": "Appl. Phys. Lett.",
       "volume": "104",
       "pages": "102407",
@@ -307,8 +326,9 @@
       "doi": "10.1063/1.4868128",
       "category": "Diamond growth, implantation and defect engineering",
       "evidence": "Research article; methods and evidence to be individually assessed",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": ""
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "",
+      "metadata_source": "https://researchportalplus.anu.edu.au/en/publications/perfect-alignment-and-preferential-orientation-of-nitrogen-vacanc/"
     },
     {
       "key": "Lesik2014",
@@ -321,8 +341,9 @@
       "doi": "10.1063/1.4869103",
       "category": "Diamond growth, implantation and defect engineering",
       "evidence": "Research article; methods and evidence to be individually assessed",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": ""
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "",
+      "metadata_source": "https://doi.org/10.1063/1.4869103"
     },
     {
       "key": "Ohno2012",
@@ -335,8 +356,9 @@
       "doi": "10.1063/1.4748280",
       "category": "Diamond growth, implantation and defect engineering",
       "evidence": "Research article; methods and evidence to be individually assessed",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": "Growth-defined delta-doped NV centers; not molecularly implanted phosphorus-doped NV centers."
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "Growth-defined delta-doped NV centers; not molecularly implanted phosphorus-doped NV centers.",
+      "metadata_source": "https://cir.nii.ac.jp/crid/1360574095800899712"
     },
     {
       "key": "Hughes2023",
@@ -349,8 +371,9 @@
       "doi": "10.1063/5.0133501",
       "category": "Diamond growth, implantation and defect engineering",
       "evidence": "Research article; methods and evidence to be individually assessed",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": ""
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "",
+      "metadata_source": "https://lillianhugheswyatt.github.io/publications/"
     },
     {
       "key": "Fukui2014",
@@ -377,8 +400,9 @@
       "doi": "10.1103/PhysRevB.79.075203",
       "category": "Hyperfine interactions and nuclear registers",
       "evidence": "Research article; methods and evidence to be individually assessed",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": ""
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "",
+      "metadata_source": "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.79.075203"
     },
     {
       "key": "Shields2015",
@@ -391,8 +415,9 @@
       "doi": "10.1103/PhysRevLett.114.136402",
       "category": "Charge dynamics and optical readout",
       "evidence": "Research article; methods and evidence to be individually assessed",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": ""
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "",
+      "metadata_source": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.114.136402"
     },
     {
       "key": "Joas2025",
@@ -419,8 +444,9 @@
       "doi": "10.1088/2633-4356/ade359",
       "category": "Diamond growth, implantation and defect engineering",
       "evidence": "Review",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": ""
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "",
+      "metadata_source": "https://doi.org/10.1088/2633-4356/ade359"
     },
     {
       "key": "Yao2012",
@@ -433,8 +459,9 @@
       "doi": "10.1038/ncomms1788",
       "category": "Spin registers and coherent control",
       "evidence": "Theoretical proposal",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": "Theoretical architecture proposal."
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "Theoretical architecture proposal.",
+      "metadata_source": "https://www.nature.com/articles/ncomms1788"
     },
     {
       "key": "Dolde2014",
@@ -447,13 +474,14 @@
       "doi": "10.1038/ncomms4371",
       "category": "Spin registers and coherent control",
       "evidence": "Research article; methods and evidence to be individually assessed",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": ""
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "",
+      "metadata_source": "https://www.nature.com/articles/ncomms4371"
     },
     {
       "key": "Tyler2025",
       "authors": "Tyler, S. and Newland, J. and Hepworth, P. and Wijesekara, A. and Gullick, I. R. and Markham, M. L. and Newton, M. E. and Green, B. L.",
-      "title": "Extended T$_{2}$ times of shallow implanted NV in chemically mechanically polished diamond",
+      "title": "Extended T2 times of shallow implanted NV in chemically mechanically polished diamond",
       "journal": "Appl. Phys. Lett.",
       "volume": "126",
       "pages": "054001",
@@ -461,8 +489,9 @@
       "doi": "10.1063/5.0244913",
       "category": "Coherence and spin baths",
       "evidence": "Research article; methods and evidence to be individually assessed",
-      "verification": "Imported from merged C7-1 bibliography; individual publisher metadata audit pending",
-      "note": "Median T2 of 355 microseconds in shallow implanted NV centers (depth below 34 nm) in CMP diamond, as reported in the preprint; not the integrated C7 process."
+      "verification": "Title and DOI cross-checked against publisher, bibliographic or institutional record, 2026-12-06; full-text claim audit pending",
+      "note": "Median T2 of 355 microseconds in shallow implanted NV centers (depth below 34 nm) in CMP diamond, as reported in the preprint; not the integrated C7 process.",
+      "metadata_source": "https://doi.org/10.1063/5.0244913"
     },
     {
       "key": "EB-005",
@@ -641,6 +670,66 @@
       "evidence": "Theory and literature-data analysis",
       "verification": "Publisher metadata and abstract checked 2026-12-06; full protocol comparison pending",
       "note": "Consistent stress and strain coordinate conventions across four NV orientations. Reference for auditing the C7 FEM-to-spin interface; not validation of its notch geometry."
+    },
+    {
+      "key": "Acosta2010",
+      "authors": "V. M. Acosta et al.",
+      "title": "Temperature Dependence of the Nitrogen-Vacancy Magnetic Resonance in Diamond",
+      "journal": "Physical Review Letters",
+      "volume": "104",
+      "pages": "070801",
+      "year": 2010,
+      "doi": "10.1103/PhysRevLett.104.070801",
+      "category": "Coherence and spin baths",
+      "evidence": "Experiment",
+      "note": "Temperature slope −74.2(7) kHz/K for NV ensembles over 280–330 K.",
+      "metadata_source": "https://pubmed.ncbi.nlm.nih.gov/20366868/",
+      "verification": "Publisher or PubMed metadata checked 2026-12-06"
+    },
+    {
+      "key": "Jarmola2012",
+      "authors": "A. Jarmola et al.",
+      "title": "Temperature- and Magnetic-Field-Dependent Longitudinal Spin Relaxation in Nitrogen-Vacancy Ensembles in Diamond",
+      "journal": "Physical Review Letters",
+      "volume": "108",
+      "pages": "197601",
+      "year": 2012,
+      "doi": "10.1103/PhysRevLett.108.197601",
+      "category": "Coherence and spin baths",
+      "evidence": "Experiment",
+      "note": "T1 depends on field, temperature and sample; not a calibrated C7 relaxation rate.",
+      "metadata_source": "https://pubmed.ncbi.nlm.nih.gov/23003089/",
+      "verification": "Publisher or PubMed metadata checked 2026-12-06"
+    },
+    {
+      "key": "Nielsen2002",
+      "authors": "M. A. Nielsen",
+      "title": "A simple formula for the average gate fidelity of a quantum dynamical operation",
+      "journal": "Physics Letters A",
+      "volume": "303",
+      "pages": "249–252",
+      "year": 2002,
+      "doi": "10.1016/S0375-9601(02)01272-0",
+      "category": "Spin registers and coherent control",
+      "evidence": "Theory",
+      "note": "Trace-preserving channel fidelity; do not apply unchanged to trace-decreasing logical projections.",
+      "metadata_source": "https://www.sciencedirect.com/science/article/pii/S0375960102012720",
+      "verification": "Publisher or PubMed metadata checked 2026-12-06"
+    },
+    {
+      "key": "Wood2018",
+      "authors": "C. J. Wood and J. M. Gambetta",
+      "title": "Quantification and characterization of leakage errors",
+      "journal": "Physical Review A",
+      "volume": "97",
+      "pages": "032306",
+      "year": 2018,
+      "doi": "10.1103/PhysRevA.97.032306",
+      "category": "Spin registers and coherent control",
+      "evidence": "Theory",
+      "note": "Distinguish leakage, seepage and average gate fidelity.",
+      "metadata_source": "https://journals.aps.org/pra/abstract/10.1103/PhysRevA.97.032306",
+      "verification": "Publisher or PubMed metadata checked 2026-12-06"
     }
   ]
 }
