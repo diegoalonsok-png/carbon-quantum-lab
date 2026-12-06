@@ -1,0 +1,954 @@
+{
+  "date": "2026-12-06",
+  "audited_commit": "43af43e9b69a2e231d083259b31a3b4b78fbc654",
+  "method": "All 112 HTML files fetched at the audited commit in seven batches; reviewed page headings, subject/function and local anchor href paths, plus targeted five-word-shingle Jaccard comparisons. Not an all-pairs semantic embedding analysis, full scientific copy-edit, JavaScript/render/accessibility audit, external-link or fragment audit.",
+  "deployment": {
+    "run": "https://github.com/diegoalonsok-png/carbon-quantum-lab/actions/runs/47701885240",
+    "commit": "43af43e9b69a2e231d083259b31a3b4b78fbc654",
+    "conclusion": "success",
+    "direct_http": "web retrieval unavailable; not independently certified"
+  },
+  "similarity": [
+    {
+      "a": "legacy-index.html",
+      "b": "site/dossier.html",
+      "jaccard": 0.8787817992135463,
+      "smaller_containment": 0.9908161418747738
+    },
+    {
+      "a": "site/edition-b7.html",
+      "b": "site/edition-b7-en.html",
+      "jaccard": 0.9956741167988464,
+      "note": "Earlier targeted comparison with navigation included; not directly comparable to the stripped-body metric."
+    },
+    {
+      "a": "site/c7-ring.html",
+      "b": "site/object-c7-ring.html",
+      "jaccard": 0.0051837888784165885
+    },
+    {
+      "a": "site/c7-64.html",
+      "b": "site/object-c7-64.html",
+      "jaccard": 0.013373860182370821
+    },
+    {
+      "a": "site/mathematical-validation-20261206.html",
+      "b": "site/scientific-audit-log.html",
+      "jaccard": 0.20833333333333334
+    }
+  ],
+  "local_findings": [
+    {
+      "page": "afternoon-2026-12-01/index.html",
+      "href": "../#afternoon",
+      "action": "repair to ../legacy-index.html#afternoon; anchor exists"
+    },
+    {
+      "page": "site/archive/carbon-quantum-lab-v04.html",
+      "hrefs": [
+        "validation.json",
+        "review.html"
+      ],
+      "action": "unresolved at original relative paths; historical private-review snapshot left unchanged; no access changes"
+    }
+  ],
+  "inventory": [
+    {
+      "path": "afternoon-2026-12-01/index.html",
+      "git_blob": "2dda5a02266acb6757610dd8a85850148e957e14",
+      "section": "Historical archive",
+      "in_sitemap_before": false,
+      "in_sitemap_after": false,
+      "editorial_decision": "Historical figures; repair link to preserved historical anchor."
+    },
+    {
+      "path": "index.html",
+      "git_blob": "9fe1ccc829b026640a2fb24ffaa8dc1945bb086c",
+      "section": "Portal and navigation",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Redirect to canonical English portal; preserve root."
+    },
+    {
+      "path": "legacy-index.html",
+      "git_blob": "d44abc61618e7d566ef7fb8d8d4b51c2dcaf7777",
+      "section": "Historical archive",
+      "in_sitemap_before": false,
+      "in_sitemap_after": false,
+      "editorial_decision": "Historical root; strong overlap with dossier; noindex, retain content."
+    },
+    {
+      "path": "site/academic-bibliography.html",
+      "git_blob": "38a21a7f851df106f4c105ee5af6dd4de1df603b",
+      "section": "Reproducibility and research integrity",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/ai-benchmarks.html",
+      "git_blob": "18728243d1b7944c471f08f9a02fde89e93ac713",
+      "section": "Reproducibility and research integrity",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/archive-en.html",
+      "git_blob": "ce4dc7271a11606d57ff84576d533a4c8576e24d",
+      "section": "Historical archive",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/archive.html",
+      "git_blob": "be8210747ce245496914661f6ae2e46277dab9cc",
+      "section": "Historical archive",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/archive/carbon-quantum-lab-preview.html",
+      "git_blob": "547f7d34629e7928c0885af32336bd47dd4a4505",
+      "section": "Historical archive",
+      "in_sitemap_before": false,
+      "in_sitemap_after": false,
+      "editorial_decision": "Historical snapshot; preserve without change."
+    },
+    {
+      "path": "site/archive/carbon-quantum-lab-v02.html",
+      "git_blob": "584ada806b182c9888d1a08681c5c677103e6de5",
+      "section": "Historical archive",
+      "in_sitemap_before": false,
+      "in_sitemap_after": false,
+      "editorial_decision": "Historical snapshot; preserve without change."
+    },
+    {
+      "path": "site/archive/carbon-quantum-lab-v03.html",
+      "git_blob": "6fac274a3bbcbfbe174548528c3faa50012a4c95",
+      "section": "Historical archive",
+      "in_sitemap_before": false,
+      "in_sitemap_after": false,
+      "editorial_decision": "Historical snapshot; preserve without change."
+    },
+    {
+      "path": "site/archive/carbon-quantum-lab-v04.html",
+      "git_blob": "a0b48b4537df63618d48644ba4aff89f7da576d4",
+      "section": "Historical archive",
+      "in_sitemap_before": false,
+      "in_sitemap_after": false,
+      "editorial_decision": "Two unresolved local destinations; preserve private-review snapshot and access boundaries."
+    },
+    {
+      "path": "site/archive/carbon-quantum-lab-v05-inquiry.html",
+      "git_blob": "7f669232bce87b1fdacb796bc4bea8a999edcee6",
+      "section": "Historical archive",
+      "in_sitemap_before": false,
+      "in_sitemap_after": false,
+      "editorial_decision": "Historical snapshot; preserve without change."
+    },
+    {
+      "path": "site/c4_c1_v15.html",
+      "git_blob": "18b335fb4037e96b869ca9b16a8543a05bfcc4d0",
+      "section": "Model development and scientific methods",
+      "in_sitemap_before": false,
+      "in_sitemap_after": false,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/c6_v2.html",
+      "git_blob": "3deaab3167f48f5cb3ec3f8e512074bbaa90c6eb",
+      "section": "Model development and scientific methods",
+      "in_sitemap_before": false,
+      "in_sitemap_after": false,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/c7-64.html",
+      "git_blob": "a389aa933015656b10c95a7e9a508138b5e8c894",
+      "section": "Published studies and versions",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Research article on scaling and conditional yield."
+    },
+    {
+      "path": "site/c7-angle-es.html",
+      "git_blob": "232ef3eb12b5b264307ac532195f16f8f39f7e9a",
+      "section": "Published studies and versions",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/c7-angle-notch-es.html",
+      "git_blob": "4043d9f89dc8866a362cc8e51de20beaa18061fb",
+      "section": "Model development and scientific methods",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/c7-angle-notch.html",
+      "git_blob": "da3613dd12912de21ee68b8bdf51d815fd5c976d",
+      "section": "Model development and scientific methods",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/c7-angle.html",
+      "git_blob": "787302b96922756fa0b631e6af3ba03bbd238d44",
+      "section": "Published studies and versions",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/c7-audit-v08-es.html",
+      "git_blob": "02ce77588c97964aeda21e4eb918b7e18a16729d",
+      "section": "Model development and scientific methods",
+      "in_sitemap_before": false,
+      "in_sitemap_after": true,
+      "editorial_decision": "Distinct documented research or method; add to sitemap."
+    },
+    {
+      "path": "site/c7-audit-v08.html",
+      "git_blob": "23bba9d5ae671e95d47cae78bada89ac5d9d3634",
+      "section": "Model development and scientific methods",
+      "in_sitemap_before": false,
+      "in_sitemap_after": true,
+      "editorial_decision": "Distinct documented research or method; add to sitemap."
+    },
+    {
+      "path": "site/c7-chain-es.html",
+      "git_blob": "a98aa4f740d93a67c5a59eb34447973c1f600a7f",
+      "section": "Model development and scientific methods",
+      "in_sitemap_before": false,
+      "in_sitemap_after": true,
+      "editorial_decision": "Distinct documented research or method; add to sitemap."
+    },
+    {
+      "path": "site/c7-chain.html",
+      "git_blob": "6d4bcc1c6b99d9cb699301ba9812988663720864",
+      "section": "Model development and scientific methods",
+      "in_sitemap_before": false,
+      "in_sitemap_after": true,
+      "editorial_decision": "Distinct documented research or method; add to sitemap."
+    },
+    {
+      "path": "site/c7-compute-es.html",
+      "git_blob": "8f32a0e23b3e137a24f754b0b6cb499487d084f0",
+      "section": "Published studies and versions",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/c7-compute.html",
+      "git_blob": "44d32d6819828590aeb589086762c7813df85ef6",
+      "section": "Published studies and versions",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/c7-construction-es.html",
+      "git_blob": "9cf69cf41272559ebd980273083383101e5aec36",
+      "section": "Engineering and experimental roadmap",
+      "in_sitemap_before": false,
+      "in_sitemap_after": true,
+      "editorial_decision": "Distinct documented research or method; add to sitemap."
+    },
+    {
+      "path": "site/c7-construction.html",
+      "git_blob": "139d9243b834563076d6cb73c8379ca233cbda39",
+      "section": "Engineering and experimental roadmap",
+      "in_sitemap_before": false,
+      "in_sitemap_after": true,
+      "editorial_decision": "Distinct documented research or method; add to sitemap."
+    },
+    {
+      "path": "site/c7-engines-es.html",
+      "git_blob": "fb0ecee7be1051787452a053554699c6c89fa4f5",
+      "section": "Model development and scientific methods",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/c7-engines.html",
+      "git_blob": "6d8896069195e5c7e2dfd886ca8cebb5238411a1",
+      "section": "Model development and scientific methods",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/c7-harmony.html",
+      "git_blob": "37cfde1fca654e0d463035ac54de16933dd5064b",
+      "section": "Published studies and versions",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/c7-multitone-es.html",
+      "git_blob": "a61561d290c2a79e6b6dfbb32bae686ee3111d71",
+      "section": "Model development and scientific methods",
+      "in_sitemap_before": false,
+      "in_sitemap_after": true,
+      "editorial_decision": "Distinct documented research or method; add to sitemap."
+    },
+    {
+      "path": "site/c7-multitone.html",
+      "git_blob": "2b7dc4813a74ec4a08ade5bc6cf28f808d7cd690",
+      "section": "Model development and scientific methods",
+      "in_sitemap_before": false,
+      "in_sitemap_after": true,
+      "editorial_decision": "Distinct documented research or method; add to sitemap."
+    },
+    {
+      "path": "site/c7-o-feasibility.html",
+      "git_blob": "5d54a8b966f4d1198df794ad1f89e89de96e4460",
+      "section": "Engineering and experimental roadmap",
+      "in_sitemap_before": false,
+      "in_sitemap_after": false,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/c7-original-bridge-es.html",
+      "git_blob": "5bd03cae2de74f9d2e4f763e2b8d8ca4f5a0fec3",
+      "section": "Model development and scientific methods",
+      "in_sitemap_before": false,
+      "in_sitemap_after": true,
+      "editorial_decision": "Distinct documented research or method; add to sitemap."
+    },
+    {
+      "path": "site/c7-original-bridge.html",
+      "git_blob": "8b7a8ca802e6b279ce807f5fbe9a08a4ea23ddda",
+      "section": "Model development and scientific methods",
+      "in_sitemap_before": false,
+      "in_sitemap_after": true,
+      "editorial_decision": "Distinct documented research or method; add to sitemap."
+    },
+    {
+      "path": "site/c7-research-dossier.html",
+      "git_blob": "d050569192c59ae5078c8cb81f2a98c7c87f4183",
+      "section": "Historical archive",
+      "in_sitemap_before": false,
+      "in_sitemap_after": false,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/c7-ring.html",
+      "git_blob": "4cecf8022b61466b38e653b31e8b6dec037539f0",
+      "section": "Published studies and versions",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Research article on ring dynamics."
+    },
+    {
+      "path": "site/c7-roadmap-es.html",
+      "git_blob": "6fe85ce1c709dd236fe34c750110fdc6dbdddd8e",
+      "section": "Engineering and experimental roadmap",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/c7-roadmap.html",
+      "git_blob": "c772ad255d25dc69db22dd37a3eb7c2e6201e429",
+      "section": "Engineering and experimental roadmap",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/archive.html",
+      "git_blob": "eae3b81f22adadaed4416432ecd6c1383fffbd22",
+      "section": "Exploratory research and GENESIS",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Distinct GENESIS research function; retain."
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/crystallography.html",
+      "git_blob": "c8fc0892b47d69312ebcd62ce9b739e75db19f9b",
+      "section": "Exploratory research and GENESIS",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Distinct GENESIS research function; retain."
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/index.html",
+      "git_blob": "16ec61c328cf30f390a993941b45399b8333d8e8",
+      "section": "Exploratory research and GENESIS",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Current exploratory diamond research hub; retain ten complementary pages."
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/limitations.html",
+      "git_blob": "9a97f637bac44ae5df35235b91e07c18e03b82e8",
+      "section": "Exploratory research and GENESIS",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Distinct GENESIS research function; retain."
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/materials.html",
+      "git_blob": "29c6983d5a29d5b2803bc181fcd20d5a051cd8e8",
+      "section": "Exploratory research and GENESIS",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Distinct GENESIS research function; retain."
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/methods.html",
+      "git_blob": "b330868b770301bce33eaea4c8a06f111307800b",
+      "section": "Exploratory research and GENESIS",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Distinct GENESIS research function; retain."
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/references.html",
+      "git_blob": "1f1e01ef70d98299ae6d28482537fcf67ea4da50",
+      "section": "Exploratory research and GENESIS",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Distinct GENESIS research function; retain."
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/results.html",
+      "git_blob": "4104b29f543b20f34c35000c7783d38c53ed7ad3",
+      "section": "Exploratory research and GENESIS",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Distinct GENESIS research function; retain."
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/theory.html",
+      "git_blob": "16529671ef518a0765b9fb51095873c3ac50f61c",
+      "section": "Exploratory research and GENESIS",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Distinct GENESIS research function; retain."
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/validation.html",
+      "git_blob": "6ae33b63625a768b636eb273dbc3ab51bb12d6d9",
+      "section": "Exploratory research and GENESIS",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Distinct GENESIS research function; retain."
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/index.html",
+      "git_blob": "6f2b4a375aa114d59ba09843697132ec8fbf7b93",
+      "section": "Exploratory research and GENESIS",
+      "in_sitemap_before": false,
+      "in_sitemap_after": true,
+      "editorial_decision": "Distinct documented research or method; add to sitemap."
+    },
+    {
+      "path": "site/c7-speculation/fabrication/index.html",
+      "git_blob": "d2c04eacd573772fa23c3e21859e79a96547051e",
+      "section": "Exploratory research and GENESIS",
+      "in_sitemap_before": false,
+      "in_sitemap_after": true,
+      "editorial_decision": "Distinct documented research or method; add to sitemap."
+    },
+    {
+      "path": "site/c7-speculation/index.html",
+      "git_blob": "8379b7bfccf0f6e73f85b41680b59d54cf30f60e",
+      "section": "Exploratory research and GENESIS",
+      "in_sitemap_before": false,
+      "in_sitemap_after": true,
+      "editorial_decision": "Distinct documented research or method; add to sitemap."
+    },
+    {
+      "path": "site/c7-speculation/material-possibilities/archive-20261206/index.html",
+      "git_blob": "e0b554b0d358a26f069677546dad7fc3b1253257",
+      "section": "Exploratory research and GENESIS",
+      "in_sitemap_before": false,
+      "in_sitemap_after": false,
+      "editorial_decision": "Historical materials study; preserve separately from current GENESIS choice."
+    },
+    {
+      "path": "site/c7-speculation/solid_state_engine_es.html",
+      "git_blob": "920bd021b14611886bc48d6c78be0c15f3263366",
+      "section": "Exploratory research and GENESIS",
+      "in_sitemap_before": false,
+      "in_sitemap_after": false,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/c7-v2-manuscript-en.html",
+      "git_blob": "8836c3b3becb7a580c08ff9f20490e176467ccb7",
+      "section": "Published studies and versions",
+      "in_sitemap_before": false,
+      "in_sitemap_after": true,
+      "editorial_decision": "Distinct documented research or method; add to sitemap."
+    },
+    {
+      "path": "site/c7-v2-manuscript-es.html",
+      "git_blob": "4b2a0711c1af4045b2b9f6cb8d6f3bf16db938bb",
+      "section": "Published studies and versions",
+      "in_sitemap_before": false,
+      "in_sitemap_after": true,
+      "editorial_decision": "Distinct documented research or method; add to sitemap."
+    },
+    {
+      "path": "site/c7-v5-manuscript-en.html",
+      "git_blob": "96f9d39031ee1ab97576f8d128f5349aa7278afd",
+      "section": "Published studies and versions",
+      "in_sitemap_before": false,
+      "in_sitemap_after": true,
+      "editorial_decision": "Distinct documented research or method; add to sitemap."
+    },
+    {
+      "path": "site/c7-v8.html",
+      "git_blob": "60a38ff476ec270ad2adc05a8a2a2757cd03f62b",
+      "section": "Published studies and versions",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/c7-v9.html",
+      "git_blob": "139aca9c4b86c372862fc0a9f40a17372ee7a495",
+      "section": "Published studies and versions",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/computational-repository.html",
+      "git_blob": "a047e9c1ccd5bc91f1b456c3be6d7c8b2ebbdab3",
+      "section": "Reproducibility and research integrity",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Curated runnable source catalogue."
+    },
+    {
+      "path": "site/cost-en.html",
+      "git_blob": "35eb85e6cc20b089a5691eae01640faf5b7705f3",
+      "section": "Engineering and experimental roadmap",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/cost.html",
+      "git_blob": "be7c2ad86688c15f5dd2154a902c568494433a5b",
+      "section": "Engineering and experimental roadmap",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/d1-validation.html",
+      "git_blob": "4ef5c13fc9f179070ce3cce38edaa73dcf129cbb",
+      "section": "Model development and scientific methods",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/d2-uses-es.html",
+      "git_blob": "bcd30cbb3ee3427cb03651616f736c5159c216f3",
+      "section": "Published studies and versions",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/d2-uses.html",
+      "git_blob": "198d4c5370b0b346b51c32b04cf563b2f1b5fee0",
+      "section": "Published studies and versions",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/diamond-25nv.html",
+      "git_blob": "ee1076d7f3d840ea13463d26d329f7fa7be05158",
+      "section": "Model development and scientific methods",
+      "in_sitemap_before": false,
+      "in_sitemap_after": false,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/diamond-c6.html",
+      "git_blob": "9c6bd2e59f14d65dcf2033c2cbdf069c2b738031",
+      "section": "Model development and scientific methods",
+      "in_sitemap_before": false,
+      "in_sitemap_after": false,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/diamond-c7-v2.html",
+      "git_blob": "64c8e8dd518d74c95beed0de6fbec6ede3b57e4b",
+      "section": "Model development and scientific methods",
+      "in_sitemap_before": false,
+      "in_sitemap_after": false,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/diamond-c7.html",
+      "git_blob": "0960800dbbbf962d5fa4e9c65a6bd0cbc7329d60",
+      "section": "Model development and scientific methods",
+      "in_sitemap_before": false,
+      "in_sitemap_after": false,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/diamond-capacitor.html",
+      "git_blob": "37557300a3ab09e795f08a84b0a8f78ce022607c",
+      "section": "Model development and scientific methods",
+      "in_sitemap_before": false,
+      "in_sitemap_after": false,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/dossier.html",
+      "git_blob": "7aa1d5a9d348f5c1653267b7a697d231262955fd",
+      "section": "Historical archive",
+      "in_sitemap_before": false,
+      "in_sitemap_after": false,
+      "editorial_decision": "Historical long dossier; strong overlap with legacy root; noindex, retain content."
+    },
+    {
+      "path": "site/edition-b7-en.html",
+      "git_blob": "fecd72855023871ae6046bca22be54872dd32032",
+      "section": "Historical archive",
+      "in_sitemap_before": false,
+      "in_sitemap_after": false,
+      "editorial_decision": "Preferred English B.7 historical snapshot; noindex."
+    },
+    {
+      "path": "site/edition-b7-es.html",
+      "git_blob": "742e6d983d59fad00d483974361f21d317f122f4",
+      "section": "Historical archive",
+      "in_sitemap_before": false,
+      "in_sitemap_after": false,
+      "editorial_decision": "Spanish B.7 historical translation; noindex."
+    },
+    {
+      "path": "site/edition-b7.html",
+      "git_blob": "6525965103eb1ed867fdc6e0d240c1325be651ab",
+      "section": "Historical archive",
+      "in_sitemap_before": false,
+      "in_sitemap_after": false,
+      "editorial_decision": "Earlier English B.7 snapshot; noindex; preserve historical content."
+    },
+    {
+      "path": "site/editorial-guide.html",
+      "git_blob": "6b3e1cd0b0a962b771f98cabe7fb1c8728c2479a",
+      "section": "Reproducibility and research integrity",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/editorial-review-20261206.html",
+      "git_blob": "062bab0e9e8a792a386b891a2251eed62eb3a7c9",
+      "section": "Reproducibility and research integrity",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/engineering-en.html",
+      "git_blob": "11607ec9df11f198e544ff812b0d8728c2c69b9d",
+      "section": "Engineering and experimental roadmap",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/engineering.html",
+      "git_blob": "bc82b06adfb5a9feedbb20a8a7100749b848c88f",
+      "section": "Engineering and experimental roadmap",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/experimental-benchmarks.html",
+      "git_blob": "892c79aacbb521b9238f343a8ddb9eb9ee980ed2",
+      "section": "Reproducibility and research integrity",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/fabrication-critical-path.html",
+      "git_blob": "046845be8d2349a7486b5c7bc27ddcfe59106acc",
+      "section": "Engineering and experimental roadmap",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/figure-provenance.html",
+      "git_blob": "a8cb55595941bf301a490a5cfd374897a6d4b0cf",
+      "section": "Reproducibility and research integrity",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/gallery.html",
+      "git_blob": "5ec91a7badf3af8a9cfcb4709f0108943cb9b3af",
+      "section": "Reproducibility and research integrity",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/index-en.html",
+      "git_blob": "29b67871a36102de4be16b7a2a260fafc42143a3",
+      "section": "Portal and navigation",
+      "in_sitemap_before": false,
+      "in_sitemap_after": false,
+      "editorial_decision": "Compatibility redirect; not a separate article."
+    },
+    {
+      "path": "site/index-es.html",
+      "git_blob": "89839e693c2603069b2457c2f36c1da4f51f60d0",
+      "section": "Portal and navigation",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/index.html",
+      "git_blob": "14671aaabbaf4ca0fb21ffd14c68b072506ec582",
+      "section": "Portal and navigation",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/industrial-pathway.html",
+      "git_blob": "1ea4109e0575214cd3ca155e156a09e89b39a861",
+      "section": "Engineering and experimental roadmap",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/ingenieria_v14.html",
+      "git_blob": "4aee3aa7f0a163b9a6e55fd1807f42ae1b899e49",
+      "section": "Historical archive",
+      "in_sitemap_before": false,
+      "in_sitemap_after": false,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/mathematical-errata.html",
+      "git_blob": "e1e258841cb451f358947515afcae6b65249b2d8",
+      "section": "Reproducibility and research integrity",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/mathematical-validation-20261206.html",
+      "git_blob": "bdf7140d9ed5a4ea22202e480013db1194aae82a",
+      "section": "Reproducibility and research integrity",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Dated validation evidence; retain separately from chronological audit."
+    },
+    {
+      "path": "site/monolithic-diamond.html",
+      "git_blob": "ac7f1c3342e8c828d4a26c348e83db4f0d781c8a",
+      "section": "Model development and scientific methods",
+      "in_sitemap_before": false,
+      "in_sitemap_after": false,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/object-c7-1.html",
+      "git_blob": "b7103edf4dd594162116f28beaea038475881372",
+      "section": "Engineering and experimental roadmap",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/object-c7-64.html",
+      "git_blob": "2e390fb896402b16ba8a023edb3e18cc894413a1",
+      "section": "Engineering and experimental roadmap",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Engineering object specification; distinct from scaling article."
+    },
+    {
+      "path": "site/object-c7-ring.html",
+      "git_blob": "5fa401740aa48b61b7b6d97ca2cf4b3d85c06fac",
+      "section": "Engineering and experimental roadmap",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Engineering object specification; distinct from ring article."
+    },
+    {
+      "path": "site/physical-parameters.html",
+      "git_blob": "b73d529319c92c092f4d3c8b0310ed5707fe17c1",
+      "section": "Reproducibility and research integrity",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/pre-submission-review-20261206.html",
+      "git_blob": "4ce07b88f37fda0041becea2369ff4ccdb945fbd",
+      "section": "Reproducibility and research integrity",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/publications.html",
+      "git_blob": "451d9a03ea585dd5c94249272d4acca1e75625d3",
+      "section": "Published studies and versions",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/python-source-inventory.html",
+      "git_blob": "2957120f980b08c9f6604e1af6e1ef63f5e5d1ff",
+      "section": "Reproducibility and research integrity",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Complete source inventory, distinct from curated catalogue."
+    },
+    {
+      "path": "site/qpu-es.html",
+      "git_blob": "017f96f7647e67f8db420259fe1db4b9f75767ec",
+      "section": "Model development and scientific methods",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/qpu.html",
+      "git_blob": "99369ebff1a6b80600a86c4eb994b3d8caa9a078",
+      "section": "Model development and scientific methods",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/reproduce-en.html",
+      "git_blob": "470ce13a54b2f15d868e7d343587d79d0667a5a2",
+      "section": "Reproducibility and research integrity",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/reproduce-quick.html",
+      "git_blob": "327ec67221c91dc2da511261790d541f680cfb83",
+      "section": "Reproducibility and research integrity",
+      "in_sitemap_before": false,
+      "in_sitemap_after": true,
+      "editorial_decision": "Distinct documented research or method; add to sitemap."
+    },
+    {
+      "path": "site/reproduce.html",
+      "git_blob": "5039009b0eea4a2505f4d162f7be6870d4240af9",
+      "section": "Reproducibility and research integrity",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/reproducibility.html",
+      "git_blob": "136e4ae3a01ca9fee7338e4212663920cb9a26f0",
+      "section": "Reproducibility and research integrity",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Canonical navigation hub for reproducibility."
+    },
+    {
+      "path": "site/research-assurance.html",
+      "git_blob": "bc366886f8d5499b9b1be2688608ff42616be386",
+      "section": "Reproducibility and research integrity",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Release criteria and validation status, not a duplicate evidence log."
+    },
+    {
+      "path": "site/research-integrity.html",
+      "git_blob": "28955ad7bd642de3070557775e071f6f44b3bd36",
+      "section": "Reproducibility and research integrity",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Editorial evidence policy."
+    },
+    {
+      "path": "site/research-register.html",
+      "git_blob": "ad2eb454276e9862e1fb8ae09cfafde061036bda",
+      "section": "Reproducibility and research integrity",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Earlier daily register; retain chronology; current audit/errata linked."
+    },
+    {
+      "path": "site/scientific-audit-log.html",
+      "git_blob": "bf7ac61d98990d6f1466201013e727afe6c36253",
+      "section": "Reproducibility and research integrity",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Canonical chronological audit index; not a substitute for dated evidence."
+    },
+    {
+      "path": "site/scientific-reference.html",
+      "git_blob": "6796742afc194ea31b2c02b420f1c8149e035917",
+      "section": "Reproducibility and research integrity",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Canonical formula and reference cases."
+    },
+    {
+      "path": "site/torch-v14.html",
+      "git_blob": "3b2f01b2ea200ecac16318a1caf112d1bc7a0cf1",
+      "section": "Historical archive",
+      "in_sitemap_before": false,
+      "in_sitemap_after": false,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/traceability.html",
+      "git_blob": "9d4bc8b9f528da454fd6fefefb3d686699c1d15b",
+      "section": "Engineering and experimental roadmap",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/traveler.html",
+      "git_blob": "93cc89e0c86407199c2c9c48dc11560bdcb3c115",
+      "section": "Engineering and experimental roadmap",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    },
+    {
+      "path": "site/v5-roadmap.html",
+      "git_blob": "f3c01f1f81bd383450578f7c0c81ec1a91d2dfd0",
+      "section": "Historical archive",
+      "in_sitemap_before": true,
+      "in_sitemap_after": true,
+      "editorial_decision": "Retain distinct editorial function; no scientific changes."
+    }
+  ],
+  "limits": "No deletion, historical scientific text changes, DOI changes or gated access changes. Sitemap inclusion is not proof of indexing. No new GENESIS simulations."
+}
