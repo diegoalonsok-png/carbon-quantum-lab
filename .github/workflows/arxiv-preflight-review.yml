@@ -5,6 +5,8 @@ on:
       - 'publications/manuscripts/C7-1-consolidation/**'
       - 'publications/manuscripts/A-hybrid-sensor/**'
       - 'validation/hybrid_review_figures.py'
+      - 'site/pre-submission-review-20261206.html'
+      - 'sitemap.xml'
       - '.github/workflows/arxiv-preflight-review.yml'
   workflow_dispatch:
 permissions:
@@ -25,6 +27,10 @@ jobs:
           python validation/preflight_thermal_check.py
           cd software/cql-reference
           python -m unittest discover -s tests -v
+      - name: Verify website publication record
+        run: |
+          test -s site/pre-submission-review-20261206.html
+          grep -q 'pre-submission-review-20261206.html' sitemap.xml
       - name: Regenerate hybrid review figures
         run: python validation/hybrid_review_figures.py
       - name: Install TeX Live
