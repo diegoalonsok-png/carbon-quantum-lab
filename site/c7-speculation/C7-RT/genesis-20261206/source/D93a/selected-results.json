@@ -1,0 +1,23 @@
+{
+  "stage": "D93a",
+  "source_git_blob": "4d9d668f941d11a3c281ea8e4f857cc6da95674b",
+  "reported_original_result_git_blob": "3af57db0f42e685963256dc479b91fe5be7fc74a",
+  "columns": [
+    "effective_Rabi_MHz",
+    "total_ns",
+    "nominal_F",
+    "p05_1",
+    "p05_2"
+  ],
+  "rows": [
+    [
+      25,
+      250.57794136970762,
+      0.9956423672785879,
+      0.9932499035978705,
+      0.9935007731177778
+    ]
+  ],
+  "provenance": "Selected values recovered from preceding calculation record; complete original output not recovered or independently reproduced in this archival commit. Execute archived source to regenerate.",
+  "scope": "16-state projected DQ model, ideal direct local drives; leakage excluded by construction."
+}
