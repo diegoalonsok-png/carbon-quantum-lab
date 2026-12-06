@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-06",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "snapshot_commit": "27f2e12d19c8416ca490e0b353ba555a6b4e8097",
+  "status": "Partial internal mathematical validation — documented scope only",
+  "scope": "Consolidation of numerical and analytical checks recorded on 6 December 2026. This publication is a documentary consolidation, not a new execution or independent external certification. No blanket validation of the website or experimental device is claimed.",
+  "entries": [
+    {
+      "id": "MV-01",
+      "model": "Analytical ZZ and dephasing",
+      "source": "validation/benchmark_reference.py",
+      "source_git_blob": "92780d53752a6c2e8afacd0b197a582c1e0abb2e",
+      "result": "validation/results/benchmark-reference-20261206.json",
+      "result_git_blob": "816bf33e4f520b4682c627fdd19227dbad3db49e",
+      "evidence": "Six Kraus/closed-form comparisons: maximum difference 3.33×10⁻¹⁶; ideal conditional-phase error 4.44×10⁻¹⁶.",
+      "limit": "Effective logical model, not a physical gate.",
+      "status": "recorded_numerical_check"
+    },
+    {
+      "id": "MV-02",
+      "model": "C7-1 channel convergence",
+      "source": "validation/c7_quadrature_convergence.py",
+      "source_git_blob": "9b296b954032caf123eae7980e391faf3d42ba34",
+      "result": "validation/results/c7-quadrature-convergence-summary-20261206.json",
+      "result_git_blob": "a2a48683bc979b031d2d692fbf90b18f0cdaa96c",
+      "evidence": "Nine scenarios, three quadrature orders. Order 7–25 difference 1.63143×10⁻⁷; order 15–25 4.44×10⁻¹⁶; trace residual 1.11×10⁻¹⁵; minimum Choi eigenvalue −7.03×10⁻¹⁶.",
+      "limit": "Historical effective channel; roundoff-consistent positivity; no calibrated bath.",
+      "status": "recorded_numerical_check"
+    },
+    {
+      "id": "MV-03",
+      "model": "C7-Ring interaction range",
+      "source": "validation/c7_ring_range_audit.py",
+      "source_git_blob": "b4df91679abfcf08d183dddcc02fbc3e56711e41",
+      "result": "validation/results/c7-ring-range-audit-20261206.json",
+      "result_git_blob": "dc2c78ed097ab71e6a8d55eef22ef0391f82a0c3",
+      "evidence": "Opposite-site maximum population 0.929321 (nearest neighbours) and 0.651604 (all bonds) in the 0–150 μs scan; propagator discrepancy ≤7.28×10⁻¹⁵.",
+      "limit": "Coherent single-excitation model, no fabricated ring.",
+      "status": "recorded_numerical_check"
+    },
+    {
+      "id": "MV-04",
+      "model": "GHZ and statistical reference",
+      "source": "validation/ghz_statistics_reference.py",
+      "source_git_blob": "681281b4e415694765588115723823e2d67e30e6",
+      "result": "validation/results/ghz-statistics-reference-20261206.json",
+      "result_git_blob": "3649df345814ac29d8361ef74eeac2b9d1e99af0",
+      "evidence": "CZ-only preparation fidelity 0.25; ideal CNOT chain fidelity 1 for 2, 4 and 8 qubits. Gaussian probabilities 0.881486 and 0.518298; assumed mixture P(K≥64)=0.111580.",
+      "limit": "Ideal circuits and assumed distributions, not measured yield.",
+      "status": "recorded_numerical_check"
+    },
+    {
+      "id": "MV-05",
+      "model": "Full static two-spin tensor",
+      "source": "validation/spin1_static_reference.py",
+      "source_git_blob": "a0824dd604d67961d12b2bffb0300e60aadca493",
+      "result": "validation/results/spin1-static-reference-20261206.json",
+      "result_git_blob": "7075495df435ca0d97bd7fb958f0e06e20d1ed5a",
+      "evidence": "Collinear, magic-angle and perpendicular fidelity to respective longitudinal targets: 0.400000, 0.999998636, 0.782840264. Noise-only Tφ thresholds for 1 μs: 799.25/1881.10 μs (2/4 qubits).",
+      "limit": "Static two-spin model; no finite drive, nuclei or calibrated noise.",
+      "status": "recorded_numerical_check"
+    },
+    {
+      "id": "MV-06",
+      "model": "SciPy–PyTorch comparison",
+      "source": "validation/torch_spin1_check.py",
+      "source_git_blob": "0883bc1c0f6193df63fb5780c6b20b401de0e57a",
+      "result": "validation/results/torch-spin1-check-20261206.json",
+      "result_git_blob": "80143f8c3bd2f7c07d97b1a295a31548934dc7aa",
+      "evidence": "Maximum unitary-element difference 2.20×10⁻¹¹.",
+      "limit": "Different numerical methods, same physical assumptions.",
+      "status": "recorded_numerical_check"
+    },
+    {
+      "id": "MV-07",
+      "model": "GENESIS D8.0 geometry",
+      "source": "site/c7-speculation/C7-RT/genesis-20261206/source/D80/run.py",
+      "source_git_blob": "835c2417624e31e14028336144894799d2edf97e",
+      "result": "site/c7-speculation/C7-RT/genesis-20261206/source/D80/results.json",
+      "result_git_blob": "f7d5a505e22ae9809daf8d87a991db8dcf9dde37",
+      "evidence": "Original archived result reproduced and preserved.",
+      "limit": "Restricted FCC candidate set, ideal ZZ.",
+      "status": "recorded_numerical_check"
+    },
+    {
+      "id": "MV-08",
+      "model": "GENESIS D8.0 dephasing",
+      "source": "site/c7-speculation/C7-RT/genesis-20261206/source/D80/dephasing.py",
+      "source_git_blob": "f2d2c6496c1e8069011a7ec9b00e013920f02ae1",
+      "result": "site/c7-speculation/C7-RT/genesis-20261206/source/D80/dephasing.json",
+      "result_git_blob": "522caf886e49bab92766c69a3cdcdacc826076fe",
+      "evidence": "Original archived dephasing result reproduced and preserved.",
+      "limit": "Hypothetical independent pure dephasing.",
+      "status": "recorded_numerical_check"
+    },
+    {
+      "id": "MV-09",
+      "model": "GENESIS D8.1 sensitivity",
+      "source": "site/c7-speculation/C7-RT/genesis-20261206/source/D81/run.py",
+      "source_git_blob": "219ef21352e6a9a4ca60b5122c0a31ce7d164979",
+      "result": "site/c7-speculation/C7-RT/genesis-20261206/source/D81/results.json",
+      "result_git_blob": "608abcfa7c0cec1dfc98e4f80504bdc009ace448",
+      "evidence": "Original archived result reproduced with temporary input-path adaptation.",
+      "limit": "Assumed geometry perturbation and Tφ, not measured parameters.",
+      "status": "recorded_numerical_check"
+    },
+    {
+      "id": "MV-10",
+      "model": "GENESIS independent gradient and Kraus audit",
+      "source": "validation/genesis_d80_d81_independent_check.py",
+      "source_git_blob": "7c1c94b0050e63276a029903c4337b4204333657",
+      "result": "validation/results/genesis-d80-d81-independent-20261206.json",
+      "result_git_blob": "86b1552224f3e5a8f01c5d197945cfe24eb46882",
+      "evidence": "80,820 lattice vectors; 26,814 gradient comparisons, maximum relative discrepancy 1.834×10⁻¹⁰; 18 scenarios of 16,384 samples each, maximum Kraus/kernel difference 8.882×10⁻¹⁶.",
+      "limit": "Minima within specified angular bands; not a global physical optimum.",
+      "status": "recorded_numerical_check"
+    },
+    {
+      "id": "MV-11",
+      "model": "Hybrid sensor formula review",
+      "source": "validation/hybrid_validation.py",
+      "source_git_blob": "8acbe5f40a9ba70d88ae9f2ad6ffd1bede2f8e35",
+      "result": "validation/results/hybrid-validation.json",
+      "result_git_blob": "0178c4324e28ea9422929bc5d85ac24220878828",
+      "evidence": "Selected field and integration formula checks recorded in pre-submission review.",
+      "limit": "Archived output; no full transport or optical validation.",
+      "status": "selected_formula_review"
+    }
+  ],
+  "pending": [
+    "Complete audit of all site equations and historical engines.",
+    "Driven four-centre spin-1 model with all six interactions, nuclear hyperfine tensors and calibrated open-system dynamics.",
+    "Finite-pulse ON/OFF isolation, leakage and fixed-control held-out robustness.",
+    "Integrated material and fabrication validation, external scientific review and complete Zenodo deposit concordance."
+  ]
+}
