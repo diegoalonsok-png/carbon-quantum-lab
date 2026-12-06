@@ -1,8 +1,8 @@
 {
-  "snapshot_commit": "fe88fc36c5e164ad59962cdec3895ac25b065232",
-  "scope": "Python files in the public Git tree. Historical versions and duplicate content are preserved; inventory does not certify execution or licence rights.",
-  "file_count": 109,
-  "distinct_blob_count": 105,
+  "snapshot_commit": "8c1761706c3a962125bbdeaba6b024950fcc57c9",
+  "scope": "Python files in the public repository snapshot. Historical versions, tests and duplicate content are included; inventory does not certify execution or licence rights.",
+  "file_count": 116,
+  "distinct_blob_count": 112,
   "sources": [
     {
       "path": "ai/chip/benchmark_v2.py",
@@ -539,6 +539,18 @@
       "category": "site"
     },
     {
+      "path": "software/cql-reference/cql_reference/__init__.py",
+      "git_blob_sha": "b869ccd1e55647c01549985fabbdbcc3fda436c9",
+      "bytes": 2714,
+      "category": "software"
+    },
+    {
+      "path": "software/cql-reference/tests/test_reference.py",
+      "git_blob_sha": "a2ff683a8220e91e6c4117fe5957c41221873b6c",
+      "bytes": 2601,
+      "category": "software"
+    },
+    {
       "path": "validation/audit_document_concordance.py",
       "git_blob_sha": "ade503a100068c37280ed7f2b1a3429ee5643dff",
       "bytes": 4130,
@@ -578,6 +590,18 @@
       "path": "validation/c7_open_system_reference.py",
       "git_blob_sha": "b88d79ee7c3b3fce96e79387cb0449836c3ccd3d",
       "bytes": 3864,
+      "category": "validation"
+    },
+    {
+      "path": "validation/c7_quadrature_convergence.py",
+      "git_blob_sha": "9b296b954032caf123eae7980e391faf3d42ba34",
+      "bytes": 2622,
+      "category": "validation"
+    },
+    {
+      "path": "validation/c7_ring_range_audit.py",
+      "git_blob_sha": "b4df91679abfcf08d183dddcc02fbc3e56711e41",
+      "bytes": 1853,
       "category": "validation"
     },
     {
@@ -629,9 +653,27 @@
       "category": "validation"
     },
     {
+      "path": "validation/ghz_statistics_reference.py",
+      "git_blob_sha": "681281b4e415694765588115723823e2d67e30e6",
+      "bytes": 2005,
+      "category": "validation"
+    },
+    {
+      "path": "validation/hybrid_review_figures.py",
+      "git_blob_sha": "f09c93e4848d5b93761cf3a6eeeda1f30c115beb",
+      "bytes": 9850,
+      "category": "validation"
+    },
+    {
       "path": "validation/hybrid_validation.py",
       "git_blob_sha": "8acbe5f40a9ba70d88ae9f2ad6ffd1bede2f8e35",
       "bytes": 9856,
+      "category": "validation"
+    },
+    {
+      "path": "validation/preflight_thermal_check.py",
+      "git_blob_sha": "f6b4b4d5e13746ccc57c6f0fdf9eacd99587c547",
+      "bytes": 2651,
       "category": "validation"
     },
     {
