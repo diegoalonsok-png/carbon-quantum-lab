@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-06",
+  "scope": "Proposed dependencies and acceptance criteria; no qualified recipe or calendar schedule",
+  "gates": [
+    {
+      "id": "G0",
+      "evidence": "Frozen model, material specification, design files, facility safety review and data plan",
+      "hold": "Unresolved physics or missing facility capability"
+    },
+    {
+      "id": "G1",
+      "evidence": "Witness coupon and process qualification; isotopes, damage and surface controls recorded",
+      "hold": "Uncalibrated process or out-of-spec material"
+    },
+    {
+      "id": "G2",
+      "evidence": "Identify candidate NV pairs; retain failed attempts and exclusions",
+      "hold": "No identifiable addressable pair"
+    },
+    {
+      "id": "G3",
+      "evidence": "ODMR, DEER, coherence and charge; compare P2–P4 with canonical record",
+      "hold": "Insufficient coupling, stability or selectivity"
+    },
+    {
+      "id": "G4",
+      "evidence": "P5-G average CZ fidelity and P5-S Bell-state fidelity, separate proposed ≥0.80 endpoints at 300 K; report uncertainty and leakage",
+      "hold": "Failure or inconclusive measurement blocks scaling; neither endpoint proves the other"
+    },
+    {
+      "id": "G5",
+      "evidence": "Specialist review and independent replication before scale-up",
+      "hold": "Unresolved disagreement or unrepeatable results"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "M",
+      "name": "C7-1 / Route M",
+      "dependencies": "G0 → G1 → G2 → G3 → G4 → G5",
+      "process": "Isotopically characterised electronic-grade CVD diamond; qualify molecular nitrogen implantation, annealing and surface preparation at a suitable facility; optical screening; ODMR, DEER, charge and coherence characterisation; gate tests.",
+      "acceptance": "P2–P4 then P5-G and separately P5-S. Pair formation is screening S, not P1. Delta layers and a notch are not prerequisites.",
+      "paper": "Yamamoto et al., Strongly coupled diamond spin qubits by molecular nitrogen implantation (2013)",
+      "doi": "10.1103/PhysRevB.88.201201"
+    },
+    {
+      "id": "V",
+      "name": "Route V / vertical pairs",
+      "dependencies": "G0 → V1 → V2 → G2 → G3 → G4",
+      "process": "Grow and characterise delta-doped layers with witness samples; separately assess depth and lateral distributions; qualify vacancy formation and identify candidate pairs.",
+      "acceptance": "P1 is specific to Route V. SIMS depth profiles do not establish lateral registration; stop if geometry cannot be resolved.",
+      "paper": "Ohno et al., Engineering shallow spins in diamond with nitrogen delta-doping (2012)",
+      "doi": "10.1063/1.4748280"
+    },
+    {
+      "id": "A",
+      "name": "Track A / hybrid NV–graphene sensor",
+      "dependencies": "A0 → A1 → A2 → A3 → A4",
+      "process": "Baseline shallow NV coupon; characterise graphene and diamond separately; transfer dielectric and graphene with witness controls; record PL, charge and coherence after each stage; measure transport and magnetic signal.",
+      "acceptance": "H1–H3; field projection, sensitivity, leakage current and temperature measured. Independent of Route M.",
+      "paper": "Tetienne et al., Quantum imaging of current flow in graphene (2017)",
+      "doi": "10.1126/sciadv.1602429"
+    },
+    {
+      "id": "N",
+      "name": "Angle-Notch / geometry chain",
+      "dependencies": "N0 → N1 → N2 → N3",
+      "process": "Freeze actual 3D CAD and coordinate frames; qualify etch on witness; measure geometry and damage; compare matched notched and unnotched samples, strain tensors and spin spectra.",
+      "acceptance": "≥1 MHz differential shift is an unvalidated target, not supported by current FEM. <0.3 MHz is a proposed withdrawal criterion under agreed measurement conditions.",
+      "paper": "Kim et al., Scalable nanoscale positioning of highly coherent color centers in prefabricated diamond nanostructures (2025)",
+      "doi": "10.1038/s41467-025-64758-4"
+    },
+    {
+      "id": "64",
+      "name": "C7-64",
+      "dependencies": "M:G4 → S64a → S64b",
+      "process": "Pilot array; record every attempted site and lot; estimate screened yield and correlation; qualify parallel optical readout before scaling.",
+      "acceptance": "64 accepted pairs, not expected candidate count; report confidence intervals and held-out lot performance.",
+      "paper": "Yamamoto et al., Strongly coupled diamond spin qubits by molecular nitrogen implantation (2013)",
+      "doi": "10.1103/PhysRevB.88.201201"
+    },
+    {
+      "id": "C",
+      "name": "Compute / Harmony / Ring",
+      "dependencies": "M:G4 → C1 → C2 → C3",
+      "process": "Two-pair geometry first; measure all bond couplings and transition frequencies; qualify selective control and spectator error; demonstrate four-spin observables separately; extend to ring only after repeatable placement.",
+      "acceptance": "PC1–PC4, PH1–PH3, PR1–PR3 are distinct proposed endpoints. Include all relevant dipolar bonds, finite control and calibrated noise.",
+      "paper": "Joas et al., High-fidelity electron spin gates for scaling diamond quantum registers (2025)",
+      "doi": "10.1103/PhysRevX.15.021069"
+    },
+    {
+      "id": "G",
+      "name": "GENESIS Diamond",
+      "dependencies": "G-model → G-control → G-geometry → G-experiment",
+      "process": "Freeze lattice and full spin-1 plus nuclear model; optimise control on training draws; independently validate fixed controls on held-out draws; obtain process-specific placement and noise distributions; only then seek qualified fabrication.",
+      "acceptance": "300 K, mean CZ fidelity ≥0.999, full gate duration ≤1 µs, OFF isolation and leakage reported. Exploratory target, not demonstrated.",
+      "paper": "Yamamoto et al., Strongly coupled diamond spin qubits by molecular nitrogen implantation (2013)",
+      "doi": "10.1103/PhysRevB.88.201201"
+    }
+  ]
+}
