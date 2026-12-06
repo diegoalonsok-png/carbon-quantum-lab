@@ -58,12 +58,12 @@
 <tr><th>Sites</th><th>Model</th><th>Expected pairs</th><th>P(≥ 1)</th></tr>
 <tr><td>164</td><td>B, P<sub>pair</sub> = 0.014</td><td>2.30 ± 1.50</td><td>0.901 conditioned on a successful run; 0.901 × 0.85 = 0.766 including anneal risk</td></tr>
 <tr><td>164</td><td>A, P<sub>usable</sub> = 0.0081</td><td>1.33 ± 1.15</td><td>0.736</td></tr>
-<tr><td>529</td><td>A, P<sub>usable</sub> = 0.0081</td><td>4.28 ± 2.06</td><td>0.987</td></tr>
+<tr><td>529</td><td>A, P<sub>usable</sub> = 0.0081</td><td>4.28 ± 2.06</td><td>0.986463</td></tr>
 <tr><td>4,624 (68 × 68)</td><td>A</td><td>37.5 ± 6.1</td><td>—</td></tr>
-<tr><td>7,901 (≈ 89 × 89)</td><td>A</td><td>64.0 ± 8.0</td><td>P(≥ 64) = 0.525</td></tr>
+<tr><td>7,901 (≈ 89 × 89)</td><td>A</td><td>64.0 ± 8.0</td><td>P(≥ 64) = 0.516732 (exact binomial)</td></tr>
 </table>
 <p>Wilson 95% intervals for an observed outcome: 2 pairs in 164 sites → [0.0033, 0.0434]; 4 pairs in 529 sites → [0.0029, 0.0193].</p>
-<div class="box"><b>C7-64 note.</b> 4,624 sites at P<sub>usable</sub> = 0.0081 give an expected 37.5 ± 6.1 usable pairs, not 64. For 64 usable pairs at 0.0081 about 7,901 sites are needed (a field of 89 × 89 µm at 1.0 µm pitch). C7-64 is an objective: it requires a larger field or a higher P<sub>usable</sub>. The existing <a href="c7-64.html">C7-64 page</a> uses Model B (0.014), which gives 64.7 pairs in 4,624 sites; the two statements answer different questions.</div>
+<div class="box"><b>C7-64 note.</b> 4,624 sites at P<sub>usable</sub> = 0.0081 give an expected 37.5 ± 6.1 usable pairs, not 64. For an expectation of at least 64 usable pairs at 0.0081, at least 7,902 sites are needed (a field of 89 × 89 µm at 1.0 µm pitch). C7-64 is an objective: it requires a larger field or a higher P<sub>usable</sub>. The existing <a href="c7-64.html">C7-64 page</a> uses Model B (0.014), which gives 64.7 pairs in 4,624 sites; the two statements answer different questions.</div>
 
 <h3>1.3 Autograd check</h3>
 <p>The engine has no bug in this term if the numerical derivative from automatic differentiation equals the analytic one (−98.7 kHz/nm at 7.5 nm) to better than 1%. Test code (included in the validation script, run when PyTorch is installed):</p>
@@ -78,12 +78,12 @@ J.backward()          # d.grad must be -98.7 kHz/nm (analytic -3|J|/d)</pre>
 <tr><th>Aligned NVs in the pair</th><th>0</th><th>1</th><th>2</th><th>≥ 1</th></tr>
 <tr><td>Probability</td><td>0.5625</td><td>0.3750</td><td>0.0625</td><td>0.4375</td></tr>
 </table>
-<p class="eq">cos ∠([111], [1̄11]) = −1/3 &nbsp;⇒&nbsp; 109.47°; &nbsp; cos ∠([111], [100]) = 1/√3 &nbsp;⇒&nbsp; 54.7356°</p>
-<p>Under B ∥ [111] the field projection on the aligned class is 1 and on each of the three misaligned classes −1/3: the misaligned classes are degenerate to first order. Orientation addressing therefore separates aligned from misaligned, not misaligned from misaligned. A pair is addressable only if at least one NV is aligned (P = 0.4375), or if a field gradient or a ¹⁴N/¹⁵N hyperfine label lifts the degeneracy.</p>
+<p class="eq">cos ∠([111], [1,−1,−1]) = −1/3 &nbsp;⇒&nbsp; 109.47°; &nbsp; cos ∠([111], [100]) = 1/√3 &nbsp;⇒&nbsp; 54.7356°</p>
+<p>Under B ∥ [111] the field projection on the aligned class is 1 and on each of the three misaligned classes −1/3: the misaligned classes are degenerate to first order. Orientation addressing therefore separates aligned from misaligned, not misaligned from misaligned. Orientation alone distinguishes the two NVs when exactly one is aligned and the other is misaligned (P = 0.375 under independent equiprobable orientation classes). The probability of at least one aligned NV is 0.4375, but includes two aligned NVs (0.0625), which are not distinguished by orientation alone. Additional addressing requires a separately established frequency difference.</p>
 
 <h2 id="m3">3. Motor 3 — charge</h2>
-<p class="eq">d[NV⁻]/dt = k<sub>rec</sub>[NV⁰] − k<sub>ion</sub>[NV⁻], &nbsp; steady state: [NV⁻] = k<sub>rec</sub>/(k<sub>rec</sub> + k<sub>ion</sub>)</p>
-<p>For [NV⁻] = 0.97 the ratio must satisfy k<sub>rec</sub>/k<sub>ion</sub> ≥ 32.3. This is a <b>requirement</b>, not a measured value. With k<sub>rec</sub>/k<sub>ion</sub> = 10 the fraction is 0.909; with 1, it is 0.500. How a gate reaches the ratio is the P0 test of <a href="c7-v9.html#v92">v9.2</a>: with the corrected Fermi–Dirac model, V<sub>g,97</sub> = ln(32.3)·kT/α = 0.0898 V/α, so α ≥ 0.018 is needed at 5 V and α ≥ 0.009 at 10 V.</p>
+<p class="eq">f = [NV⁻]/([NV⁻]+[NV⁰]); &nbsp; df/dt = k<sub>rec</sub>(1−f) − k<sub>ion</sub>f; &nbsp; f<sub>ss</sub> = k<sub>rec</sub>/(k<sub>rec</sub> + k<sub>ion</sub>)</p>
+<p>For f ≥ 0.97 the ratio must satisfy k<sub>rec</sub>/k<sub>ion</sub> ≥ 32.333333… in the closed two-state model. This is a <b>requirement</b>, not a measured value. With k<sub>rec</sub>/k<sub>ion</sub> = 10 the fraction is 0.909; with 1, it is 0.500. How a gate reaches the ratio is the P0 test of <a href="c7-v9.html#v92">v9.2</a>: assuming k_rec/k_ion = exp(αeV/k_BT) without an offset, V<sub>g,97</sub> = (k_BT/eα) ln(0.97/0.03) = 0.089864 V/α at 300 K, so α ≥ 0.018 is needed at 5 V and α ≥ 0.009 at 10 V.</p>
 
 <h2 id="sens">4. Sensitivity of Track A</h2>
 <p class="eq">t = (5 · sens / B)², &nbsp; B = 1.76 nT, &nbsp; SNR = 5</p>
@@ -101,7 +101,7 @@ J.backward()          # d.grad must be -98.7 kHz/nm (analytic -3|J|/d)</pre>
 <tr><td>3 Charge</td><td>Gate, Fermi level</td><td>P(NV⁻)</td><td>rate equation vs steady state</td><td>Shallow-NV T₂ ≈ 355 µs median, Tyler et al. 2025 [33]</td></tr>
 </table>
 <p class="note">Reference numbers refer to Section 9 of the <a href="index.html#references">main page</a>.</p>
-<p class="note"><b>Recomputation note.</b> <a href="../validation/d1_validation.py">validation/d1_validation.py</a> reproduces every value on this page. Two values differ in the last digit from the figures supplied for this edition: P(6 ≤ d ≤ 9) at FWHM 1.6 nm is 0.882 (0.881 supplied) and P(d ≤ 13.23 nm) at FWHM 3.55 nm is 0.9964 (0.9965 supplied). P(≥ 64 | 7,901 sites) is 0.525 with the normal approximation used in the engine and 0.517 with the exact Poisson sum. The supplied figures are kept in the tables; the recomputed ones are given here.</p>
+<p class="note"><b>Recomputation note.</b> <a href="../validation/d1_validation.py">validation/d1_validation.py</a> reproduces every value on this page. Two values differ in the last digit from the figures supplied for this edition: P(6 ≤ d ≤ 9) at FWHM 1.6 nm is 0.882 (0.881 supplied) and P(d ≤ 13.23 nm) at FWHM 3.55 nm is 0.9964 (0.9965 supplied). P(≥ 64 | 7,901 sites) is 0.525 with the normal approximation used in the engine and 0.517 with the exact Poisson sum. The exact binomial probability is now shown in the table. Gaussian rounding differences remain documented here. See <a href="mathematical-errata.html">mathematical errata</a>.</p>
 
 <footer class="fabfoot"><p>Traceability rows TR-01 to TR-16: <a href="traceability.html">traceability matrix</a>. Numbers recomputed by <a href="../validation/d1_validation.py">validation/d1_validation.py</a>. Source and history on <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab">GitHub</a>. CC BY 4.0.</p></footer>
 </main>
