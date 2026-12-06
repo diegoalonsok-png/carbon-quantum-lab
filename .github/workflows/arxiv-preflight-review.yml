@@ -53,7 +53,7 @@ jobs:
             pdffonts "$p"
             if pdffonts "$p" | grep -q 'Type 3'; then exit 1; fi
           done
-          if grep -E 'Overfull \\vbox|A float is stuck|Deferred float stuck' publications/manuscripts/C7-1-consolidation/c7_1.log publications/manuscripts/A-hybrid-sensor/hybrid-NV-graphene-sensor.log; then exit 1; fi
+          if grep -E 'Overfull .[hv]box|A float is stuck|Deferred float stuck' publications/manuscripts/C7-1-consolidation/c7_1.log publications/manuscripts/A-hybrid-sensor/hybrid-NV-graphene-sensor.log; then exit 1; fi
       - uses: actions/upload-artifact@v4
         with:
           name: pre-submission-review-pdfs
