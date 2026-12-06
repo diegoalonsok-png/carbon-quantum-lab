@@ -1,0 +1,27 @@
+{
+  "scope": "Ideal secular single-excitation model; scan limited to 0\u2013150 us, no physical C7 validation",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "radius_nm": 19.598444473145648,
+  "nearest_longitudinal_kHz": 15.428148148148148,
+  "second_neighbour_longitudinal_kHz": 2.4455569218851125,
+  "opposite_longitudinal_kHz": 0.8646349416213314,
+  "cases": {
+    "nearest_only": {
+      "grid_peak_us": 133.5,
+      "grid_peak_population": 0.9292865061589509,
+      "refined_local_peak_us": 133.58985649687583,
+      "refined_local_peak_population": 0.9293211064733996,
+      "population_at_133_5_us": 0.9292865061589509,
+      "max_expm_error": 7.271960811294775e-15
+    },
+    "all_pairs": {
+      "grid_peak_us": 149.0,
+      "grid_peak_population": 0.6515888810783502,
+      "refined_local_peak_us": 149.06356302641152,
+      "refined_local_peak_population": 0.6516038304151063,
+      "population_at_133_5_us": 0.13646513204657346,
+      "max_expm_error": 4.3576253716537394e-15
+    }
+  }
+}
