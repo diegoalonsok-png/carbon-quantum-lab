@@ -1,0 +1,84 @@
+name: Pre-submission manuscript and numerical checks
+on:
+  pull_request:
+    paths:
+      - 'publications/manuscripts/C7-1-consolidation/**'
+      - 'publications/manuscripts/A-hybrid-sensor/**'
+      - 'validation/hybrid_review_figures.py'
+      - 'site/pre-submission-review-20261206.html'
+      - 'sitemap.xml'
+      - '.github/workflows/arxiv-preflight-review.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'publications/manuscripts/C7-1-consolidation/**'
+      - 'publications/manuscripts/A-hybrid-sensor/**'
+      - 'validation/hybrid_review_figures.py'
+      - '.github/workflows/arxiv-preflight-review.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0 matplotlib
+      - name: Numerical reference checks
+        run: |
+          python validation/errata_analytic_checks.py
+          python validation/preflight_thermal_check.py
+          cd software/cql-reference
+          python -m unittest discover -s tests -v
+      - name: Verify website publication record
+        run: |
+          test -s site/pre-submission-review-20261206.html
+          grep -q 'pre-submission-review-20261206.html' sitemap.xml
+          grep -q 'downloads/preprints/2026-12-06/C7-1-review.pdf' site/pre-submission-review-20261206.html
+          grep -q 'downloads/preprints/2026-12-06/hybrid-NV-graphene-review.pdf' site/pre-submission-review-20261206.html
+          grep -q 'downloads/preprints/CQL-arxiv-preprints-2026-12-06.zip' site/pre-submission-review-20261206.html
+      - name: Regenerate hybrid review figures
+        run: python validation/hybrid_review_figures.py
+      - name: Install TeX Live
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends texlive-latex-extra texlive-publishers texlive-science texlive-fonts-recommended lmodern poppler-utils
+      - name: Compile C7-1
+        working-directory: publications/manuscripts/C7-1-consolidation
+        run: |
+          pdflatex -halt-on-error -interaction=nonstopmode c7_1.tex
+          bibtex c7_1
+          pdflatex -halt-on-error -interaction=nonstopmode c7_1.tex
+          pdflatex -halt-on-error -interaction=nonstopmode c7_1.tex
+          ! grep -E 'LaTeX Warning: (Citation|Reference).*undefined|There were undefined references' c7_1.log
+          test -s c7_1.pdf
+      - name: Compile hybrid sensor
+        working-directory: publications/manuscripts/A-hybrid-sensor
+        run: |
+          pdflatex -halt-on-error -interaction=nonstopmode hybrid-NV-graphene-sensor.tex
+          pdflatex -halt-on-error -interaction=nonstopmode hybrid-NV-graphene-sensor.tex
+          ! grep -E 'LaTeX Warning: (Citation|Reference).*undefined|There were undefined references' hybrid-NV-graphene-sensor.log
+          test -s hybrid-NV-graphene-sensor.pdf
+      - name: Check PDF fonts and layout warnings
+        run: |
+          for p in publications/manuscripts/C7-1-consolidation/c7_1.pdf publications/manuscripts/A-hybrid-sensor/hybrid-NV-graphene-sensor.pdf; do
+            pdffonts "$p"
+            if pdffonts "$p" | grep -q 'Type 3'; then exit 1; fi
+          done
+          if grep -E 'Overfull .[hv]box|A float is stuck|Deferred float stuck' publications/manuscripts/C7-1-consolidation/c7_1.log publications/manuscripts/A-hybrid-sensor/hybrid-NV-graphene-sensor.log; then exit 1; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pre-submission-review-pdfs
+          path: |
+            publications/manuscripts/C7-1-consolidation/c7_1.pdf
+            publications/manuscripts/C7-1-consolidation/c7_1.log
+            publications/manuscripts/C7-1-consolidation/c7_1.tex
+            publications/manuscripts/C7-1-consolidation/c7_1.bbl
+            publications/manuscripts/C7-1-consolidation/c7_1_refs.bib
+            publications/manuscripts/A-hybrid-sensor/hybrid-NV-graphene-sensor.tex
+            publications/manuscripts/A-hybrid-sensor/*.pdf
+            publications/manuscripts/A-hybrid-sensor/hybrid-NV-graphene-sensor.log

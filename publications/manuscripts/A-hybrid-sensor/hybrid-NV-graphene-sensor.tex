@@ -1,7 +1,8 @@
-\documentclass[aps,prapplied,twocolumn,superscriptaddress,nofootinbib,floatfix]{revtex4-2}
+\documentclass[aps,prapplied,preprint,notitlepage,superscriptaddress,nofootinbib,floatfix]{revtex4-2}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage{graphicx,amsmath,amssymb}
+\usepackage{lmodern}
+\usepackage{graphicx,amsmath,amssymb,bm}
 \usepackage[separate-uncertainty,range-phrase={--},range-units=single]{siunitx}
 \usepackage{xcolor}
 \usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
@@ -14,10 +15,10 @@
 \email{diegoalonsok@gmail.com}
 \affiliation{Carbon Quantum Lab, independent researcher, Buenos Aires, Argentina}
 
-\date{3 December 2026}
+\date{6 December 2026 --- working draft for author and external review}
 
 \begin{abstract}
-We derive feasibility bounds for a proposed hybrid device in which shallow nitrogen-vacancy (NV) centres in diamond read the current of a dual-gated ABC-trilayer graphene channel encapsulated in hexagonal boron nitride (hBN). Each bound follows from closed-form physics and published measurements of the individual components. The \SI{41.7}{nm} stack places the NVs \SI{30.9}{nm} below the channel. For the design current of \SI{14.1}{nA}, the field at the NV is \SI{1.76}{nT} for a $10\times5$\,\si{\micro m} channel and \SI{0.74}{nT} for $12\times12$\,\si{\micro m}; at the design sensitivity of \SI{4.9}{nT/\sqrt{Hz}} a signal-to-noise ratio of 5 takes 190 and 1100\,s. The gate field of \SI{0.3}{V/nm} is a quarter of the hBN breakdown field, and the model gap of \SI{88}{meV} lies within the range measured in ABC trilayers. Cryogenic operation is required by the graphene ($E_g/k_BT=3.4$ at \SI{300}{K}), not by the NVs, whose measured coherence at \SI{300}{K} is \SIrange{0.1}{2.4}{ms} depending on depth and isotopic purity. Energy transfer to the graphene quenches 3--24\,\% of the NV emission at \SI{20}{nm}. We specify the fabrication order, a lock-in readout synchronised with dynamical decoupling, and three measurements that decide the design. No device has been fabricated; all device values are model outputs.
+We derive feasibility bounds for a proposed hybrid device in which shallow nitrogen-vacancy (NV) centres in diamond read the current of a dual-gated ABC-trilayer graphene channel encapsulated in hexagonal boron nitride (hBN). We distinguish analytical estimates, design assumptions and published component measurements; these are not bounds on the performance of an integrated device. The \SI{41.7}{nm} stack places the NVs \SI{30.9}{nm} below the channel. For the design current of \SI{14.1}{nA}, the field at the NV is \SI{1.76}{nT} for a $10\times5$\,\si{\micro m} channel and \SI{0.74}{nT} for $12\times12$\,\si{\micro m}; at an assumed effective sensitivity of \SI{4.9}{nT/\sqrt{Hz}} referred to this field component, white-noise averaging to a signal-to-noise ratio of 5 takes approximately 194 and 1109\,s. The gate field of \SI{0.3}{V/nm} is a quarter of the hBN breakdown field, and the model gap of \SI{88}{meV} lies within the range measured in ABC trilayers. Cryogenic operation is the baseline design assumption for suppressing intrinsic thermal activation in graphene ($E_g/k_BT=3.4$ at \SI{300}{K}); the activation factor alone does not determine the off-state current. Published NV coherence at \SI{300}{K} varies with depth, isotopic purity and measurement protocol. An illustrative energy-transfer model estimates 2.5--24\,\% quenching from the nearest graphene layer at \SI{20}{nm}. We specify the fabrication order, a lock-in readout synchronised with dynamical decoupling, and three measurements that decide the design. No device has been fabricated; all device values are model outputs.
 \end{abstract}
 
 \maketitle
@@ -29,25 +30,25 @@ NV centres image current flow in graphene placed on diamond~\cite{tetienne}. ABC
 From bottom to top, the stack on the diamond is hBN \SI{10}{nm}, graphene $G^-$ \SI{0.34}{nm}, hBN \SI{10}{nm}, ABC trilayer \SI{1.02}{nm}, hBN \SI{10}{nm}, graphene $G^+$ \SI{0.34}{nm} and hBN \SI{10}{nm}, in total \SI{41.70}{nm} (Fig.~\ref{fig:stack}). The gates are biased at $G^+=+3$\,V and $G^-=-3$\,V with the channel at 0\,V and $V_{sd}=\SI{10}{mV}$. A $5\times5$ NV array with \SI{2}{\micro m} pitch lies \SI{10}{nm} below the surface. The model values are $E_g=\SI{88.3}{meV}$ and $I_{sd}=\SI{14.1}{nA}$ at \SI{0.3}{K}.
 
 \begin{figure}[t]
-\includegraphics[width=\columnwidth]{fig-hybrid-cross-section.pdf}\\[2pt]
-\includegraphics[width=\columnwidth]{fig-hybrid-top-view.pdf}
-\caption{Top: stack, vertical scale true; the gate field is confined between $G^+$ and $G^-$, above the NVs. Bottom: top view to scale; a $10\times5$\,\si{\micro m} channel covers 15 of the 25 NV sites, a $12\times12$\,\si{\micro m} channel all 25.}\label{fig:stack}
+\includegraphics[width=.48\linewidth]{fig-hybrid-cross-section.pdf}\hfill
+\includegraphics[width=.48\linewidth]{fig-hybrid-top-view.pdf}
+\caption{Left: schematic stack; sub-nanometre layers are enlarged for visibility and the vertical scale is not strictly proportional. Gate-field arrows indicate the ideal interior field; fringing and imperfect screening are not calculated. Right: top view to scale; a $10\times5$\,\si{\micro m} channel covers 15 of the 25 NV sites, a $12\times12$\,\si{\micro m} channel all 25.}\label{fig:stack}
 \end{figure}
 
 \section{Bounds}
 \paragraph{Gate field and gap.} With \SI{3}{V} across \SI{10}{nm} of hBN, the field is \SI{0.3}{V/nm}, against a breakdown field of about \SI{1.2}{V/nm}~\cite{hattori}: a margin of four in an ideal layer, before pinholes and leakage. The model gap of \SI{88.3}{meV} is within the measured range~\cite{lui}; the mapping from gate voltage to gap has not been calibrated for this stack.
 
-\paragraph{Temperature.} The ratio $E_g/k_BT$ is 3.4 at \SI{300}{K}, 13 at \SI{77}{K} and 256 at \SI{4}{K}; the intrinsic activation factor $e^{-E_g/2k_BT}$ is 0.18, $1.3\times10^{-3}$ and negligible. The channel can be switched off at \SI{4}{K} and marginally at \SI{77}{K}, not at room temperature. The cryostat is required by the graphene.
+\paragraph{Temperature.} The ratio $E_g/k_BT$ is 3.4 at \SI{300}{K}, 13 at \SI{77}{K} and 256 at \SI{4}{K}; the intrinsic activation factor $e^{-E_g/2k_BT}$ is 0.18, $1.3\times10^{-3}$ and negligible. These activation factors motivate the cryogenic design baseline, but do not establish the on/off ratio at any temperature. Contact resistance, residual conduction, disorder and electrostatics require separate transport calculations or measurements.
 
-\paragraph{NV coherence.} Measured single-NV Hahn $T_2$ at \SI{300}{K} exceeds \SI{0.6}{ms} in natural diamond~\cite{stanwix} and reaches \SIrange{1.8}{2.4}{ms} in $^{12}$C-enriched diamond~\cite{bala,herbschleb}, extended by dynamical decoupling~\cite{bargill}. Shallow NVs are limited by surface noise: in $\delta$-doped $^{12}$C films, $T_2$ exceeds \SI{100}{\micro s} at about \SI{5}{nm} and \SI{600}{\micro s} at \SI{52}{nm}~\cite{ohno}. The \SI{10}{nm} NVs of this design should therefore be modelled within \SIrange{0.1}{0.6}{ms}. A model giving $T_2=\SI{1.6}{ns}$ at \SI{300}{K}, used in an earlier version, is not tenable. At \SI{2}{\micro m} pitch the NV--NV dipolar coupling is at most \SI{0.013}{Hz}, so any dependence of $T_2$ on the number of NVs must come from implantation damage or paramagnetic background.
+\paragraph{NV coherence.} Hahn-echo measurements of NV ensembles in natural diamond report coherence exceeding \SI{0.6}{ms} under the stated experimental conditions~\cite{stanwix}; published single-NV measurements reach \SIrange{1.8}{2.4}{ms} in $^{12}$C-enriched diamond~\cite{bala,herbschleb}, extended by dynamical decoupling~\cite{bargill}. Shallow NVs are limited by surface noise: in $\delta$-doped $^{12}$C films, $T_2$ exceeds \SI{100}{\micro s} at about \SI{5}{nm} and \SI{600}{\micro s} at \SI{52}{nm}~\cite{ohno}. The \SI{10}{nm} NVs of this design are assigned an illustrative modelling range of \SIrange{0.1}{0.6}{ms}, not a measured or guaranteed interval for this stack. A model giving $T_2=\SI{1.6}{ns}$ at \SI{300}{K}, used in an earlier version, is not tenable. At \SI{2}{\micro m} pitch the NV--NV dipolar coupling is at most \SI{0.013}{Hz}, so any dependence of $T_2$ on the number of NVs must come from implantation damage or paramagnetic background.
 
-\paragraph{Signal.} For a channel strip of width $w$ carrying current $I$, the field at depth $z$ below its centre is
+\paragraph{Signal.} For an infinitely long strip of width $w$ with uniform sheet current totalling $I$ across its width, the magnitude of the transverse magnetic field at depth $z$ below its centre is
 \begin{equation}
 B=\frac{\mu_0 I}{\pi w}\arctan\frac{w}{2z}.
 \end{equation}
-With $z=\SI{30.9}{nm}$ and $I=\SI{14.1}{nA}$, $B=\SI{1.76}{nT}$ for $w=\SI{5}{\micro m}$ and \SI{0.74}{nT} for $w=\SI{12}{\micro m}$, within 1\,\% of the infinite-sheet limit $\mu_0 I/2w$. At the design sensitivity of \SI{4.9}{nT/\sqrt{Hz}}, a signal-to-noise ratio of 5 takes \SI{190}{s} or \SI{1100}{s}.
+With $z=\SI{30.9}{nm}$ and $I=\SI{14.1}{nA}$, $B=\SI{1.76}{nT}$ for $w=\SI{5}{\micro m}$ and \SI{0.74}{nT} for $w=\SI{12}{\micro m}$, within 1\,\% of the infinite-sheet limit $\mu_0 I/2w$. For white noise with an assumed effective sensitivity of \SI{4.9}{nT/\sqrt{Hz}} referred to the calculated component, $t=(5\eta_B/B)^2$ gives approximately \SI{194}{s} or \SI{1109}{s}. An NV measures the projection $\hat{\bm n}\cdot\bm B$ (or a calibrated reconstruction); the projection, collection efficiency, modulation contrast, finite channel length and technical noise must be included before predicting an actual integration time.
 
-\paragraph{Optical access.} Energy transfer from an NV to graphene scales as $\eta=[1+(z/d_0)^4]^{-1}$~\cite{tisler}. The lower graphene is \SI{20}{nm} above the NVs; with $d_0$ between 8 and \SI{15}{nm}, 3--24\,\% of the emission is quenched. The five graphene monolayers absorb about 11\,\% per optical pass.
+\paragraph{Optical access.} Energy transfer from an NV to graphene scales as $\eta=[1+(z/d_0)^4]^{-1}$~\cite{tisler}. The lower graphene is \SI{20}{nm} above the NVs; with $d_0$ between 8 and \SI{15}{nm}, the model estimates 2.5--24\,\% quenching from that layer; the full multilayer optical response is not calculated. The five graphene monolayers absorb about 11\,\% per optical pass.
 
 \begin{table}[t]
 \caption{Design assumptions and independent bounds.}\label{tab:A}
@@ -56,11 +57,11 @@ With $z=\SI{30.9}{nm}$ and $I=\SI{14.1}{nA}$, $B=\SI{1.76}{nT}$ for $w=\SI{5}{\m
 Quantity & Bound & Status\\\hline
 Gate field \SI{0.3}{V/nm} & breakdown $\approx\SI{1.2}{V/nm}$ & consistent\\
 $E_g=\SI{88.3}{meV}$ & $\le\SI{120}{meV}$ measured & consistent\\
-Cryogenic operation & $E_g/k_BT=3.4$ at \SI{300}{K} & consistent\\
+Cryogenic baseline & $E_g/k_BT=3.4$ at \SI{300}{K} & conditional\\
 NV $T_2$ at \SI{10}{nm} & \SIrange{0.1}{0.6}{ms} (shallow) & revised\\
 Field at NV & 0.74--\SI{1.76}{nT} & conditional\\
-Integration time & 190--1100\,s at SNR 5 & conditional\\
-Quenching at \SI{20}{nm} & 3--24\,\% & conditional\\
+Integration time & 194--1109\,s at SNR 5 & conditional\\
+Quenching at \SI{20}{nm} & 2.5--24\,\% & conditional\\
 \end{tabular}
 \end{ruledtabular}
 \end{table}
@@ -78,23 +79,23 @@ A static nanotesla field is hard to separate from drifts. Modulating $V_{sd}$ at
 \end{description}
 
 \section{Limitations}
-All device values are model outputs, and each component has been demonstrated only separately. The design sensitivity, the gate-to-gap mapping and the transfer yields are assumptions. Integration of the gated stack on shallow-NV diamond has not been shown.
+All device values are model outputs, and each component has been demonstrated only separately. The design sensitivity, the gate-to-gap mapping and the transfer yields are assumptions. The strip calculation is not a finite-device electromagnetic simulation, and the activation estimate does not calibrate transport. See the supplementary numerical and bibliographic review at \href{https://diegoalonsok-png.github.io/carbon-quantum-lab/site/pre-submission-review-20261206.html}{pre-submission scientific review}. Integration of the gated stack on shallow-NV diamond has not been shown.
 
 \begin{acknowledgments}
-\textit{Data and code availability.} \texttt{validation/hybrid\_validation.py} and its output are in the public repository~\cite{repo}. \textit{Use of AI tools.} Computations, figures and text were prepared with the assistance of an AI system (Claude, Anthropic) and reviewed by the author, who is responsible for the content.
+\textit{Data and code availability.} \href{https://github.com/diegoalonsok-png/carbon-quantum-lab/blob/main/validation/hybrid_validation.py}{hybrid validation script} and its output are in the public repository~\cite{repo}. \textit{Use of AI tools.} Computations, figures and text were prepared with the assistance of an AI system (Claude, Anthropic) and reviewed by the author, who is responsible for the content.
 \end{acknowledgments}
 
 \begin{thebibliography}{99}
-\bibitem{tetienne} J.-P. Tetienne \textit{et al.}, Sci. Adv. \textbf{3}, e1602429 (2017).
-\bibitem{lui} C.~H. Lui \textit{et al.}, Nat. Phys. \textbf{7}, 944 (2011).
+\bibitem{tetienne} J.-P. Tetienne \textit{et al.}, Sci. Adv. \textbf{3}, e1602429 (2017). \href{https://doi.org/10.1126/sciadv.1602429}{doi:10.1126/sciadv.1602429}.
+\bibitem{lui} C.~H. Lui \textit{et al.}, Nat. Phys. \textbf{7}, 944 (2011). \href{https://doi.org/10.1038/nphys2102}{doi:10.1038/nphys2102}.
 \bibitem{zenodo_v11} D.~A. Kurilo, Hybrid NV/ABC-trilayer graphene chip, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.24736372}{doi:10.5281/zenodo.24736372}.
-\bibitem{repo} D.~A. Kurilo, Carbon Quantum Lab repository, \url{https://github.com/diegoalonsok-png/carbon-quantum-lab} (2026).
-\bibitem{hattori} Y.~Hattori \textit{et al.}, ACS Nano \textbf{9}, 916 (2015).
-\bibitem{stanwix} P.~L. Stanwix \textit{et al.}, Phys. Rev. B \textbf{82}, 201201 (2010).
-\bibitem{bala} G.~Balasubramanian \textit{et al.}, Nat. Mater. \textbf{8}, 383 (2009).
-\bibitem{herbschleb} E.~D. Herbschleb \textit{et al.}, Nat. Commun. \textbf{10}, 3766 (2019).
-\bibitem{bargill} N.~Bar-Gill \textit{et al.}, Nat. Commun. \textbf{4}, 1743 (2013).
-\bibitem{ohno} K.~Ohno \textit{et al.}, Appl. Phys. Lett. \textbf{101}, 082413 (2012).
-\bibitem{tisler} J.~Tisler \textit{et al.}, Nano Lett. \textbf{13}, 3152 (2013).
+\bibitem{repo} D.~A. Kurilo, Carbon Quantum Lab repository, \href{https://github.com/diegoalonsok-png/carbon-quantum-lab}{Carbon Quantum Lab repository} (2026).
+\bibitem{hattori} Y.~Hattori \textit{et al.}, ACS Nano \textbf{9}, 916 (2015). \href{https://doi.org/10.1021/nn506645q}{doi:10.1021/nn506645q}.
+\bibitem{stanwix} P.~L. Stanwix \textit{et al.}, Phys. Rev. B \textbf{82}, 201201 (2010). \href{https://doi.org/10.1103/PhysRevB.82.201201}{doi:10.1103/PhysRevB.82.201201}.
+\bibitem{bala} G.~Balasubramanian \textit{et al.}, Nat. Mater. \textbf{8}, 383 (2009). \href{https://doi.org/10.1038/nmat2420}{doi:10.1038/nmat2420}.
+\bibitem{herbschleb} E.~D. Herbschleb \textit{et al.}, Nat. Commun. \textbf{10}, 3766 (2019). \href{https://doi.org/10.1038/s41467-019-11776-8}{doi:10.1038/s41467-019-11776-8}.
+\bibitem{bargill} N.~Bar-Gill \textit{et al.}, Nat. Commun. \textbf{4}, 1743 (2013). \href{https://doi.org/10.1038/ncomms2771}{doi:10.1038/ncomms2771}.
+\bibitem{ohno} K.~Ohno \textit{et al.}, Appl. Phys. Lett. \textbf{101}, 082413 (2012). \href{https://doi.org/10.1063/1.4748280}{doi:10.1063/1.4748280}.
+\bibitem{tisler} J.~Tisler \textit{et al.}, Nano Lett. \textbf{13}, 3152 (2013). \href{https://doi.org/10.1021/nl401129m}{doi:10.1021/nl401129m}.
 \end{thebibliography}
 \end{document}
