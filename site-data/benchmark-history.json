@@ -4,6 +4,318 @@
   "comparison_protocol": "CQ-AI03 fixed split; repeated runs are reproducibility checks, not fresh blind tests",
   "runs": [
     {
+      "archive": "47648091991",
+      "run_id": "47648091991",
+      "attempt": 1,
+      "source_commit": "ede5b4d814884ee75f30ab67aab5e3afe7b10d52",
+      "dataset_sha256": "49664d10f4014e7de19d26b1f485b465bed4ae6111e0e6fd639556b546c65f32",
+      "torch": "2.6.0+cpu",
+      "selected": "(128, 128, 64)-0.001-SiLU",
+      "test": {
+        "n": 327,
+        "normalized_mae": 0.27737104892730713,
+        "mae": {
+          "bandgap_meV": 1.7720583302301551,
+          "Isd_nA": 19.22755115331128,
+          "T2_us": 6.587601335185605,
+          "estabilidad_NV_0_1": 0.041630206551261116
+        }
+      },
+      "ridge_test": {
+        "n": 327,
+        "normalized_mae": 0.3888624906539917,
+        "mae": {
+          "bandgap_meV": 6.5854679566634555,
+          "Isd_nA": 57.802903550671964,
+          "T2_us": 6.47091603616746,
+          "estabilidad_NV_0_1": 0.04887833543761921
+        }
+      },
+      "ambient": {
+        "n": 365,
+        "normalized_mae": 0.8768166899681091,
+        "mae": {
+          "bandgap_meV": 4.615903582582612,
+          "Isd_nA": 354.7566376448408,
+          "T2_us": 7.209412290954562,
+          "estabilidad_NV_0_1": 0.06948251292213103
+        }
+      },
+      "ridge_ambient": {
+        "n": 365,
+        "normalized_mae": 1.0015041828155518,
+        "mae": {
+          "bandgap_meV": 6.3458000751022805,
+          "Isd_nA": 465.8644901371258,
+          "T2_us": 6.664306847673362,
+          "estabilidad_NV_0_1": 0.04911672238044376
+        }
+      },
+      "design": {
+        "evaluations": 900,
+        "scenarios": 27,
+        "eligible_min": 90,
+        "eligible_max": 300
+      },
+      "spin": {
+        "cases": 36,
+        "rows": [
+          {
+            "separation_um": 0.01,
+            "assumed_T2_us": 100,
+            "dipolar_angular_bound_Hz": 104080.02502872355,
+            "conditional_CZ_time_us": 4.803995770197136,
+            "conditional_average_gate_fidelity": 0.9629165648611864
+          },
+          {
+            "separation_um": 0.01,
+            "assumed_T2_us": 186,
+            "dipolar_angular_bound_Hz": 104080.02502872355,
+            "conditional_CZ_time_us": 4.803995770197136,
+            "conditional_average_gate_fidelity": 0.9797322248994401
+          },
+          {
+            "separation_um": 0.01,
+            "assumed_T2_us": 500,
+            "dipolar_angular_bound_Hz": 104080.02502872355,
+            "conditional_CZ_time_us": 4.803995770197136,
+            "conditional_average_gate_fidelity": 0.9923687004930773
+          },
+          {
+            "separation_um": 0.01,
+            "assumed_T2_us": 1000,
+            "dipolar_angular_bound_Hz": 104080.02502872355,
+            "conditional_CZ_time_us": 4.803995770197136,
+            "conditional_average_gate_fidelity": 0.9961706135326661
+          },
+          {
+            "separation_um": 0.02,
+            "assumed_T2_us": 100,
+            "dipolar_angular_bound_Hz": 13010.003128590444,
+            "conditional_CZ_time_us": 38.43196616157709,
+            "conditional_average_gate_fidelity": 0.7650941938117939
+          },
+          {
+            "separation_um": 0.02,
+            "assumed_T2_us": 186,
+            "dipolar_angular_bound_Hz": 13010.003128590444,
+            "conditional_CZ_time_us": 38.43196616157709,
+            "conditional_average_gate_fidelity": 0.8576301136377452
+          },
+          {
+            "separation_um": 0.02,
+            "assumed_T2_us": 500,
+            "dipolar_angular_bound_Hz": 13010.003128590444,
+            "conditional_CZ_time_us": 38.43196616157709,
+            "conditional_average_gate_fidelity": 0.9419074077003253
+          },
+          {
+            "separation_um": 0.02,
+            "assumed_T2_us": 1000,
+            "dipolar_angular_bound_Hz": 13010.003128590444,
+            "conditional_CZ_time_us": 38.43196616157709,
+            "conditional_average_gate_fidelity": 0.9701220376851218
+          },
+          {
+            "separation_um": 0.05,
+            "assumed_T2_us": 100,
+            "dipolar_angular_bound_Hz": 832.6402002297885,
+            "conditional_CZ_time_us": 600.4994712746419,
+            "conditional_average_gate_fidelity": 0.4009877775837768
+          },
+          {
+            "separation_um": 0.05,
+            "assumed_T2_us": 186,
+            "dipolar_angular_bound_Hz": 832.6402002297885,
+            "conditional_CZ_time_us": 600.4994712746419,
+            "conditional_average_gate_fidelity": 0.41616078665778566
+          },
+          {
+            "separation_um": 0.05,
+            "assumed_T2_us": 500,
+            "dipolar_angular_bound_Hz": 832.6402002297885,
+            "conditional_CZ_time_us": 600.4994712746419,
+            "conditional_average_gate_fidelity": 0.5384647726056775
+          },
+          {
+            "separation_um": 0.05,
+            "assumed_T2_us": 1000,
+            "dipolar_angular_bound_Hz": 832.6402002297885,
+            "conditional_CZ_time_us": 600.4994712746419,
+            "conditional_average_gate_fidelity": 0.679593732842078
+          },
+          {
+            "separation_um": 0.1,
+            "assumed_T2_us": 100,
+            "dipolar_angular_bound_Hz": 104.08002502872357,
+            "conditional_CZ_time_us": 4803.995770197135,
+            "conditional_average_gate_fidelity": 0.4
+          },
+          {
+            "separation_um": 0.1,
+            "assumed_T2_us": 186,
+            "dipolar_angular_bound_Hz": 104.08002502872357,
+            "conditional_CZ_time_us": 4803.995770197135,
+            "conditional_average_gate_fidelity": 0.4000000000024273
+          },
+          {
+            "separation_um": 0.1,
+            "assumed_T2_us": 500,
+            "dipolar_angular_bound_Hz": 104.08002502872357,
+            "conditional_CZ_time_us": 4803.995770197135,
+            "conditional_average_gate_fidelity": 0.40002687675750775
+          },
+          {
+            "separation_um": 0.1,
+            "assumed_T2_us": 1000,
+            "dipolar_angular_bound_Hz": 104.08002502872357,
+            "conditional_CZ_time_us": 4803.995770197135,
+            "conditional_average_gate_fidelity": 0.40329220932027815
+          },
+          {
+            "separation_um": 0.2,
+            "assumed_T2_us": 100,
+            "dipolar_angular_bound_Hz": 13.010003128590446,
+            "conditional_CZ_time_us": 38431.96616157708,
+            "conditional_average_gate_fidelity": 0.4
+          },
+          {
+            "separation_um": 0.2,
+            "assumed_T2_us": 186,
+            "dipolar_angular_bound_Hz": 13.010003128590446,
+            "conditional_CZ_time_us": 38431.96616157708,
+            "conditional_average_gate_fidelity": 0.4
+          },
+          {
+            "separation_um": 0.2,
+            "assumed_T2_us": 500,
+            "dipolar_angular_bound_Hz": 13.010003128590446,
+            "conditional_CZ_time_us": 38431.96616157708,
+            "conditional_average_gate_fidelity": 0.4
+          },
+          {
+            "separation_um": 0.2,
+            "assumed_T2_us": 1000,
+            "dipolar_angular_bound_Hz": 13.010003128590446,
+            "conditional_CZ_time_us": 38431.96616157708,
+            "conditional_average_gate_fidelity": 0.4
+          },
+          {
+            "separation_um": 0.5,
+            "assumed_T2_us": 100,
+            "dipolar_angular_bound_Hz": 0.8326402002297886,
+            "conditional_CZ_time_us": 600499.4712746419,
+            "conditional_average_gate_fidelity": 0.4
+          },
+          {
+            "separation_um": 0.5,
+            "assumed_T2_us": 186,
+            "dipolar_angular_bound_Hz": 0.8326402002297886,
+            "conditional_CZ_time_us": 600499.4712746419,
+            "conditional_average_gate_fidelity": 0.4
+          },
+          {
+            "separation_um": 0.5,
+            "assumed_T2_us": 500,
+            "dipolar_angular_bound_Hz": 0.8326402002297886,
+            "conditional_CZ_time_us": 600499.4712746419,
+            "conditional_average_gate_fidelity": 0.4
+          },
+          {
+            "separation_um": 0.5,
+            "assumed_T2_us": 1000,
+            "dipolar_angular_bound_Hz": 0.8326402002297886,
+            "conditional_CZ_time_us": 600499.4712746419,
+            "conditional_average_gate_fidelity": 0.4
+          },
+          {
+            "separation_um": 1.0,
+            "assumed_T2_us": 100,
+            "dipolar_angular_bound_Hz": 0.10408002502872357,
+            "conditional_CZ_time_us": 4803995.770197135,
+            "conditional_average_gate_fidelity": 0.4
+          },
+          {
+            "separation_um": 1.0,
+            "assumed_T2_us": 186,
+            "dipolar_angular_bound_Hz": 0.10408002502872357,
+            "conditional_CZ_time_us": 4803995.770197135,
+            "conditional_average_gate_fidelity": 0.4
+          },
+          {
+            "separation_um": 1.0,
+            "assumed_T2_us": 500,
+            "dipolar_angular_bound_Hz": 0.10408002502872357,
+            "conditional_CZ_time_us": 4803995.770197135,
+            "conditional_average_gate_fidelity": 0.4
+          },
+          {
+            "separation_um": 1.0,
+            "assumed_T2_us": 1000,
+            "dipolar_angular_bound_Hz": 0.10408002502872357,
+            "conditional_CZ_time_us": 4803995.770197135,
+            "conditional_average_gate_fidelity": 0.4
+          },
+          {
+            "separation_um": 2.0,
+            "assumed_T2_us": 100,
+            "dipolar_angular_bound_Hz": 0.013010003128590446,
+            "conditional_CZ_time_us": 38431966.16157708,
+            "conditional_average_gate_fidelity": 0.4
+          },
+          {
+            "separation_um": 2.0,
+            "assumed_T2_us": 186,
+            "dipolar_angular_bound_Hz": 0.013010003128590446,
+            "conditional_CZ_time_us": 38431966.16157708,
+            "conditional_average_gate_fidelity": 0.4
+          },
+          {
+            "separation_um": 2.0,
+            "assumed_T2_us": 500,
+            "dipolar_angular_bound_Hz": 0.013010003128590446,
+            "conditional_CZ_time_us": 38431966.16157708,
+            "conditional_average_gate_fidelity": 0.4
+          },
+          {
+            "separation_um": 2.0,
+            "assumed_T2_us": 1000,
+            "dipolar_angular_bound_Hz": 0.013010003128590446,
+            "conditional_CZ_time_us": 38431966.16157708,
+            "conditional_average_gate_fidelity": 0.4
+          },
+          {
+            "separation_um": 2.5,
+            "assumed_T2_us": 100,
+            "dipolar_angular_bound_Hz": 0.00666112160183831,
+            "conditional_CZ_time_us": 75062433.90933022,
+            "conditional_average_gate_fidelity": 0.4
+          },
+          {
+            "separation_um": 2.5,
+            "assumed_T2_us": 186,
+            "dipolar_angular_bound_Hz": 0.00666112160183831,
+            "conditional_CZ_time_us": 75062433.90933022,
+            "conditional_average_gate_fidelity": 0.4
+          },
+          {
+            "separation_um": 2.5,
+            "assumed_T2_us": 500,
+            "dipolar_angular_bound_Hz": 0.00666112160183831,
+            "conditional_CZ_time_us": 75062433.90933022,
+            "conditional_average_gate_fidelity": 0.4
+          },
+          {
+            "separation_um": 2.5,
+            "assumed_T2_us": 1000,
+            "dipolar_angular_bound_Hz": 0.00666112160183831,
+            "conditional_CZ_time_us": 75062433.90933022,
+            "conditional_average_gate_fidelity": 0.4
+          }
+        ]
+      }
+    },
+    {
       "archive": "47518754405",
       "run_id": "47518754405",
       "attempt": 1,
