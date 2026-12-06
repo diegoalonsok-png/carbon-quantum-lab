@@ -22,6 +22,8 @@ jobs:
           repository: ${{ github.repository }}
           run-id: ${{ github.event.workflow_run.id }}
       - name: Assemble permanent site download package
+        env:
+          SOURCE_RUN_ID: ${{ github.event.workflow_run.id }}
         run: |
           set -euo pipefail
           DEST=site/downloads/preprints/2026-12-06
@@ -36,6 +38,16 @@ jobs:
           cp /tmp/preprint-artifact/A-hybrid-sensor/hybrid-NV-graphene-sensor.tex "$DEST/source/hybrid-NV-graphene-sensor.tex"
           cp /tmp/preprint-artifact/A-hybrid-sensor/fig-hybrid-cross-section.pdf "$DEST/source/"
           cp /tmp/preprint-artifact/A-hybrid-sensor/fig-hybrid-top-view.pdf "$DEST/source/"
+          python - <<'PY'
+          import os, re
+          from pathlib import Path
+          p=Path('site/pre-submission-review-20261206.html')
+          s=p.read_text()
+          rid=os.environ['SOURCE_RUN_ID']
+          s=re.sub(r'GitHub Actions run [0-9]+: successful', f'GitHub Actions run {rid}: successful', s)
+          s=re.sub(r'https://github.com/diegoalonsok-png/carbon-quantum-lab/actions/runs/[0-9]+', f'https://github.com/diegoalonsok-png/carbon-quantum-lab/actions/runs/{rid}', s)
+          p.write_text(s)
+          PY
           cat > "$DEST/README.txt" <<'EOF'
           Carbon Quantum Lab — author-review preprint package
           Build date: 2026-12-06
