@@ -90,16 +90,24 @@
     {
       "name": "GENESIS D8.0",
       "source": "site/c7-speculation/C7-RT/genesis-20261206/source/D80/run.py",
-      "result": null,
-      "status": "Original source archived; output not mapped here",
-      "next": "Fixed controls and held-out tests"
+      "result": "site/c7-speculation/C7-RT/genesis-20261206/source/D80/results.json",
+      "status": "Original source and output rerun; exact reproduction including dephasing; analytic gradient checked",
+      "next": "Full spin-1 dynamics, frozen finite controls and held-out tests"
     },
     {
       "name": "GENESIS D8.1",
       "source": "site/c7-speculation/C7-RT/genesis-20261206/source/D81/run.py",
-      "result": null,
-      "status": "Original source archived; output not mapped here",
-      "next": "Portable execution and thermal model"
+      "result": "site/c7-speculation/C7-RT/genesis-20261206/source/D81/results.json",
+      "status": "Exact output reproduction with temporary path adaptation; independent Kraus check",
+      "next": "Measured noise assumptions, full thermal and nuclear model"
+    },
+    {
+      "name": "GENESIS D8.0–D8.1 independent mathematical audit",
+      "source": "validation/genesis_d80_d81_independent_check.py",
+      "result": "validation/results/genesis-d80-d81-independent-20261206.json",
+      "status": "80,820 lattice vectors; 26,814 gradient comparisons; 18 dephasing scenarios; all internal numerical assertions passed",
+      "next": "Independent full spin-1 propagation and finite-pulse leakage validation; no hardware certification"
     }
-  ]
+  ],
+  "audit_update": "2026-12-06"
 }
