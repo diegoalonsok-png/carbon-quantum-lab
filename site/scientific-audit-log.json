@@ -196,6 +196,22 @@
       "recorded_at_utc": "2026-12-06T20:23:00Z",
       "timestamp_kind": "result archive commit",
       "executed_at_utc": null
+    },
+    {
+      "id": "MV-13",
+      "model": "GENESIS D9.0a — four-spin SQ/DQ benchmark",
+      "source": "site/c7-speculation/C7-RT/genesis-20261206/source/D90a/run.py",
+      "source_git_blob": "f8def035319148fd1346da9eb427a93eec971e6d",
+      "result": "site/c7-speculation/C7-RT/genesis-20261206/source/D90a/selected-results.json",
+      "result_git_blob": "e685510a609090321d6b7f8e10c761b6c567f993",
+      "evidence": "Four electronic spins (81 states), 384 perturbed geometries. DQ axial fixed-control P05 99.943065%; ideal interaction 230.582 ns; max nominal propagator discrepancy 9.82×10⁻¹¹.",
+      "limit": "Static electronic calculation with ideal local phase correction and imposed axial offsets independent of position; no physical finite pulses, nuclear degrees of freedom or bath. Empirical percentile, not fabrication yield.",
+      "status": "recorded_numerical_check",
+      "evidence_snapshot": "66796391a1c5d0501006f5d92e210f7e8f0c32eb",
+      "record_commit": "66796391a1c5d0501006f5d92e210f7e8f0c32eb",
+      "recorded_at_utc": "2026-12-06T21:40:01Z",
+      "timestamp_kind": "result archive commit",
+      "executed_at_utc": null
     }
   ],
   "publication_events": [
