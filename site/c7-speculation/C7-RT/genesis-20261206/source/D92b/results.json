@@ -1,0 +1,144 @@
+{
+  "stage": "D9.2b",
+  "seed": 6120694,
+  "samples": 64,
+  "nominal_candidates": 180,
+  "source_sha256": "05b1f4965294d4547822f0ad1202c5c98d934f4af581dca6b44e5f32ba8b172a",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "scope": "81-state longitudinal coupled qutrits, ideal local addressing, simultaneous equal-area tones, fixed nominal phases; no transverse coupling, wrong-tone effects, nuclei or bath. Same 64 draws as D9.2a.",
+  "results": [
+    {
+      "shape": "square",
+      "phase_pattern": "same",
+      "peak_Rabi_per_tone_MHz": 25,
+      "inversion_ns": 28.284271247461902,
+      "free_ns": 145.69636793455066,
+      "total_ns": 258.8334529243982,
+      "nominal_F": 0.99554745491734,
+      "nominal_step_difference": 1.482864719903887e-09,
+      "cases": [
+        {
+          "detuning_sd_kHz": 0,
+          "gain_sd": 0,
+          "mean_F": 0.9953644519257681,
+          "p05_F": 0.9950382284569552,
+          "mean_survival": 0.9955569031818551
+        },
+        {
+          "detuning_sd_kHz": 5.0,
+          "gain_sd": 0.001,
+          "mean_F": 0.9952716239048619,
+          "p05_F": 0.994761770435632,
+          "mean_survival": 0.9954653421868678
+        },
+        {
+          "detuning_sd_kHz": 50.0,
+          "gain_sd": 0.005,
+          "mean_F": 0.9929917453836051,
+          "p05_F": 0.9876543787979712,
+          "mean_survival": 0.9932698461756876
+        }
+      ]
+    },
+    {
+      "shape": "square",
+      "phase_pattern": "alternating",
+      "peak_Rabi_per_tone_MHz": 20,
+      "inversion_ns": 35.35533905932738,
+      "free_ns": 124.51188011839055,
+      "total_ns": 265.93323635570005,
+      "nominal_F": 0.9963823101394458,
+      "nominal_step_difference": 2.100914220370953e-09,
+      "cases": [
+        {
+          "detuning_sd_kHz": 0,
+          "gain_sd": 0,
+          "mean_F": 0.9961988341972354,
+          "p05_F": 0.9958774356735014,
+          "mean_survival": 0.9963921084430873
+        },
+        {
+          "detuning_sd_kHz": 5.0,
+          "gain_sd": 0.001,
+          "mean_F": 0.9961435548052812,
+          "p05_F": 0.9956645197322607,
+          "mean_survival": 0.996342928442929
+        },
+        {
+          "detuning_sd_kHz": 50.0,
+          "gain_sd": 0.005,
+          "mean_F": 0.9946420423048686,
+          "p05_F": 0.9916832338860653,
+          "mean_survival": 0.9950100346958459
+        }
+      ]
+    },
+    {
+      "shape": "sine2",
+      "phase_pattern": "same",
+      "peak_Rabi_per_tone_MHz": 25,
+      "inversion_ns": 56.568542494923804,
+      "free_ns": 35.8892009704327,
+      "total_ns": 262.16337095012796,
+      "nominal_F": 0.9944228152844635,
+      "nominal_step_difference": 7.805880142264243e-06,
+      "cases": [
+        {
+          "detuning_sd_kHz": 0,
+          "gain_sd": 0,
+          "mean_F": 0.9942425248651057,
+          "p05_F": 0.9938849816964601,
+          "mean_survival": 0.9944388719885043
+        },
+        {
+          "detuning_sd_kHz": 5.0,
+          "gain_sd": 0.001,
+          "mean_F": 0.9941504558748984,
+          "p05_F": 0.9936642611499781,
+          "mean_survival": 0.9943480381818082
+        },
+        {
+          "detuning_sd_kHz": 50.0,
+          "gain_sd": 0.005,
+          "mean_F": 0.9918589862983145,
+          "p05_F": 0.9864120340435757,
+          "mean_survival": 0.9921555334308836
+        }
+      ]
+    },
+    {
+      "shape": "sine2",
+      "phase_pattern": "alternating",
+      "peak_Rabi_per_tone_MHz": 25,
+      "inversion_ns": 56.568542494923804,
+      "free_ns": 35.9273608975165,
+      "total_ns": 262.2015308772117,
+      "nominal_F": 0.9970966010864916,
+      "nominal_step_difference": 4.085644055074056e-06,
+      "cases": [
+        {
+          "detuning_sd_kHz": 0,
+          "gain_sd": 0,
+          "mean_F": 0.9969136130177443,
+          "p05_F": 0.9965496671327706,
+          "mean_survival": 0.997104301237866
+        },
+        {
+          "detuning_sd_kHz": 5.0,
+          "gain_sd": 0.001,
+          "mean_F": 0.996858690850438,
+          "p05_F": 0.9963927002392359,
+          "mean_survival": 0.99705534150765
+        },
+        {
+          "detuning_sd_kHz": 50.0,
+          "gain_sd": 0.005,
+          "mean_F": 0.9953691804386259,
+          "p05_F": 0.9924705079340156,
+          "mean_survival": 0.9957311118853764
+        }
+      ]
+    }
+  ]
+}
