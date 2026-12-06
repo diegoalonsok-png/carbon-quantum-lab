@@ -22,7 +22,7 @@
 </header>
 <p class="note"><b>Evidence boundary.</b> MODEL / DESIGN only. 0 prototypes; no device of this kind has been fabricated or measured. Values marked as measured are published measurements of single components by other groups. Phononic protection is a HYPOTHESIS and is excluded from every prediction on this page.</p>
 <h2>Abstract</h2>
-<p>C7-Compute connects pairs. Two pairs with candidate inter-centre separations of about 20 nm define a proposed four-qubit register (C7-Compute-4). If selective intra-pair and inter-pair CZ gates and single-qubit rotations can be implemented, the gate set is universal. At 20 nm the inter-pair coupling is 6.5–13 kHz and an inter-pair CZ takes 38–77 µs. With the measured T₂ = 0.65 ms of a molecular pair, about three inter-pair gates keep the dephasing factor above 0.8. The proposal therefore targets a small, noisy, room-temperature processor of 4 to 16 electron-spin qubits without error correction, with nuclear spins as memory. All values are MODEL.</p>
+<p>C7-Compute connects pairs. Two pairs with candidate inter-centre separations of about 20 nm define a proposed four-qubit register (C7-Compute-4). If selective intra-pair and inter-pair CZ gates and single-qubit rotations can be implemented, the gate set is universal. At 20 nm the parallel-axis perpendicular and collinear longitudinal magnitudes are 6.5 and 13 kHz, with ideal ZZ interaction times of 38–77 µs; intermediate angles can give zero. These are not complete driven gate durations. With an assumed exponential coherence time of 0.65 ms (motivated by a published molecular pair), three 38.5 µs intervals retain a single-coherence factor above 0.8; this is not a circuit-fidelity estimate. The proposal therefore targets a small, noisy, room-temperature processor of 4 to 16 electron-spin qubits without error correction, with nuclear spins as memory. All values are MODEL.</p>
 
 <h2>1. From sensor to computer</h2>
 <p>Pairs 1 µm apart do not interact, so duplication gives a sensor (C7-64). C7-Compute changes one parameter: the distance between pairs, reduced to about 20 nm inside a row, while rows stay 1 µm apart for optical addressing.</p>
@@ -47,10 +47,10 @@
 <p><b>Harmonised coherence (from the C7-Harmony draft).</b> Dynamical decoupling (CPMG or XY8) compatible with the dipolar gate, a field set at 2–3 mT along [111], and swapping idle electron states into nuclear-spin memory extend the usable time. Decoupled T₂ of 2–3 ms is measured in bulk ¹²C diamond; for NVs 5–10 nm deep it is not established and must be measured (prediction PC4).</p>
 
 <h2>5. C7-Compute-4: the minimal processor</h2>
-<p>Two pairs about 20 nm apart. With route-M yield 0.04 × 0.5 = 0.02 per hole, both holes are usable with probability 0.0004, about 2,500 two-hole attempts per success before the inter-pair window is applied. Two separate holes of 20–50 nm cannot have centres 20 nm apart; Compute-4 therefore needs either holes of about 10 nm, a single aperture with a molecular source containing several nitrogen atoms (C₅N₄Hₙ⁺), or selection of naturally close pairs in a large field. This is the main fabrication risk.</p>
+<p>Two pairs about 20 nm apart. With the assumed raw pair-formation probability 0.04 × 0.5 = 0.02 per hole, two independent holes both form candidate pairs with probability 0.0004, giving a mean 2,500 attempts before orientation, charge, coherence, inter-pair and gate acceptance are applied. Circular apertures of diameter above 20 nm overlap when their centres are 20 nm apart (20 nm apertures touch); Compute-4 therefore needs either holes of about 10 nm, a single aperture with a molecular source containing several nitrogen atoms (C₅N₄Hₙ⁺), or selection of naturally close pairs in a large field. This is the main fabrication risk.</p>
 
 <h2>6. What the bond angle can and cannot do</h2>
-<p>The angular factor 1 − 3cos²θ vanishes at 54.7°, so the geometry written into the diamond selects which neighbours couple. The angle is fixed at fabrication. Rotating a 2–3 mT external field does not switch couplings on and off: each NV's quantization axis is set by its 2.87 GHz zero-field splitting (equivalent to about 100 mT), and a millitesla field barely tilts it. Couplings are switched in practice by detuning and by dynamical decoupling applied selectively to one spin.</p>
+<p>The angular factor 1 − 3cos²θ vanishes at 54.7°, so the geometry determines the longitudinal projection for parallel axes; residual transverse exchange and other links must be assessed. The angle is fixed at fabrication. Rotating a 2–3 mT external field does not switch couplings on and off: each NV's quantization axis is set by its 2.87 GHz zero-field splitting (equivalent to about 100 mT), and a millitesla field barely tilts it. Detuning suppresses resonant exchange but does not remove longitudinal ZZ coupling. Selective refocusing can average ZZ under ideal control assumptions; OFF isolation requires a finite-pulse calculation.</p>
 
 <h2>7. Scaling to 16 and 32</h2>
 <p>C7-Compute-16: eight pairs in two rows of four, 16 electron-spin qubits. C7-Compute-32 needs error mitigation and parallel readout. A surface-code logical qubit would need of the order of a thousand physical qubits at gate fidelity 0.99; no logical qubit, quantum advantage or fault-tolerant computer is claimed.</p>
@@ -77,7 +77,7 @@
 <h2>Corrections to the draft</h2>
 <ul>
  <li>About three inter-pair gates (not eight) keep the dephasing factor above 0.8 at T₂ = 0.65 ms: eight gates of 38.5 µs give exp(−308/650) = 0.62.</li>
- <li>Two-hole yield: 0.02 × 0.02 = 0.0004 per attempt (about 2,500 attempts), not 0.0008.</li>
+ <li>Two-hole candidate formation: 0.02 × 0.02 = 0.0004 per independent attempt (about 2,500 attempts), not 0.0008.</li>
  <li>Holes of 20–50 nm cannot be 20 nm apart; alternatives are listed in Section 5.</li>
  <li>The “magic-angle switch by rotating B” is not physical for NVs at millitesla fields (Section 6).</li>
  <li>T₂ of 2–3 ms with decoupling is a bulk value, not established for shallow NVs.</li>
