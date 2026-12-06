@@ -32,3 +32,6 @@ Draft for academic discussion; not peer reviewed. Historical DOI, Zenodo, B.9 an
 
 ## Methodological independence
 This exploratory computational research constitutes an independent extension of the Carbon Quantum Lab research programme. Its hypotheses and numerical results do not modify, supersede or experimentally validate previously published studies.
+
+## Proposed fabrication programme — 6 December 2026
+The companion [manufacturing protocol](manufacturing-20261206.md) details homoepitaxial (111) MPCVD, isotope engineering, competing defect-creation routes, annealing, metrology, measured-graph compilation and staged qualification. F1–F5 remain planned; F0 provides only an illustrative independent-site yield calculation. The later 64/100-site design is an extension of the four-site study, not a fabricated device.
