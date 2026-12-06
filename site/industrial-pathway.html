@@ -27,26 +27,26 @@
 <h2>Abstract</h2>
 <p>The scientific critical path (P1–P5, <a href="index.html#predictions">Section 6</a>) says what must be demonstrated. This page gives the industrial critical path: in which order, with what, with whom, how long it takes and what is single-source. TRL 2 (technology concept formulated); MRL 1–2 (manufacturing implications identified, no process demonstrated).</p>
 
-<h2 id="path">1. Critical path</h2>
+<p class="note"><b>Historical planning context (C.3).</b> The following process chain retains earlier screening labels, not current P1–P5. See <a href="fabrication-critical-path.html">current stage-gated fabrication roadmaps</a>. Delta layers and SIMS thickness criteria are specific to Route V, not mandatory for Route M.</p><h2 id="path">1. Historical critical path</h2>
 <p class="eq">Substrate (4–8 weeks) → Epilayer + SIMS witness → Mask (EBL) → Molecular implantation (or 200 keV column) → Anneal → Characterisation (3–6 weeks) → Decision gate</p>
 <p>Mask writing and implantation take minutes; the anneal takes 2 h. Characterisation by PL, ODMR and DEER dominates the schedule.</p>
 <table>
 <tr><th>Gate</th><th>After</th><th>Go if</th><th>No-go</th></tr>
 <tr><td>G0</td><td>SIMS on witness</td><td>FWHM ≤ 3.55 nm, spacing 6–9 nm</td><td>regrow the epilayer; do not implant</td></tr>
 <tr><td>G1</td><td>anneal + PL</td><td>PL signal present</td><td>stop; do not spend ODMR time</td></tr>
-<tr><td>G2</td><td>P1</td><td>≥ 1 pair formed</td><td>stop: P5 is not attempted</td></tr>
-<tr><td>G3</td><td>P2–P4</td><td>T₂ &gt; 100 µs, |J| ≥ 45 kHz, addressable</td><td>redesign charge or orientation control</td></tr>
+<tr><td>G2</td><td>S1</td><td>≥ 1 pair formed</td><td>stop: S5 is not attempted</td></tr>
+<tr><td>G3</td><td>S2–S4</td><td>T₂ &gt; 100 µs, |J| ≥ 45 kHz, addressable</td><td>redesign charge or orientation control</td></tr>
 </table>
 
-<h2 id="status">2. Status of P1–P5</h2>
+<h2 id="status">2. Historical screening status (not canonical P1–P5)</h2>
 <table>
 <tr><th>Test</th><th>Status</th><th>Who</th><th>Equipment</th></tr>
-<tr><td>P0 gate → P(NV⁻) ≥ 0.97</td><td><span class="light nt">NOT TESTED</span></td><td>collaborating laboratory</td><td>gated sample, PL, charge readout</td></tr>
-<tr><td>P1 pair formed</td><td><span class="light nt">NOT TESTED</span></td><td>collaborating laboratory</td><td>confocal PL, ODMR</td></tr>
-<tr><td>P2 T₂ &gt; 100 µs</td><td><span class="light nt">NOT TESTED</span></td><td>collaborating laboratory</td><td>Hahn echo</td></tr>
-<tr><td>P3 |J| ≥ 45 kHz</td><td><span class="light nt">NOT TESTED</span></td><td>collaborating laboratory</td><td>DEER</td></tr>
-<tr><td>P4 addressable</td><td><span class="light nt">NOT TESTED</span></td><td>collaborating laboratory</td><td>ODMR with B ∥ [111]</td></tr>
-<tr><td>P5 Bell fidelity &gt; 0.7 (optional target)</td><td><span class="light bl">BLOCKED</span> until P1–P4 pass</td><td>collaborating laboratory</td><td>full control stack</td></tr>
+<tr><td>S0 gate → P(NV⁻) ≥ 0.97</td><td><span class="light nt">NOT TESTED</span></td><td>collaborating laboratory</td><td>gated sample, PL, charge readout</td></tr>
+<tr><td>S1 pair formed</td><td><span class="light nt">NOT TESTED</span></td><td>collaborating laboratory</td><td>confocal PL, ODMR</td></tr>
+<tr><td>S2 T₂ &gt; 100 µs</td><td><span class="light nt">NOT TESTED</span></td><td>collaborating laboratory</td><td>Hahn echo</td></tr>
+<tr><td>S3 |J| ≥ 45 kHz</td><td><span class="light nt">NOT TESTED</span></td><td>collaborating laboratory</td><td>DEER</td></tr>
+<tr><td>S4 addressable</td><td><span class="light nt">NOT TESTED</span></td><td>collaborating laboratory</td><td>ODMR with B ∥ [111]</td></tr>
+<tr><td>S5 Bell fidelity &gt; 0.7 (optional target)</td><td><span class="light bl">BLOCKED</span> until S1–S4 pass</td><td>collaborating laboratory</td><td>full control stack</td></tr>
 <tr><td>Models and engines</td><td><span class="light rd">READY</span></td><td>CQL</td><td><a href="../validation/d1_validation.py">validation scripts</a></td></tr>
 </table>
 
