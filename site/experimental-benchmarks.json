@@ -1,0 +1,116 @@
+{
+  "checked_on": "2026-12-06",
+  "scope": "Selected external experimental literature; publisher title and DOI checked. Abstract-level evidence unless stated; no independent experimental replication of C7.",
+  "entries": [
+    {
+      "id": "EB-001",
+      "authors": "G. Balasubramanian et al.",
+      "title": "Ultralong spin coherence time in isotopically engineered diamond",
+      "journal": "Nature Materials 8, 383–387 (2009)",
+      "doi": "10.1038/nmat2420",
+      "observable": "Single-electron-spin T₂ = 1.8 ms in isotopically controlled ultrapure single-crystal CVD diamond at room temperature.",
+      "application": "C7-GENESIS; material selection; coherence.",
+      "limitation": "Not a calibrated Markovian Tφ, a near-surface implanted-device result or a multi-qubit gate fidelity."
+    },
+    {
+      "id": "EB-002",
+      "authors": "F. Dolde et al.",
+      "title": "Room-temperature entanglement between single defect spins in diamond",
+      "journal": "Nature Physics 9, 139–143 (2013)",
+      "doi": "10.1038/nphys2545",
+      "observable": "Two defect spins; entangled-state fidelity 0.67 ± 0.04 from quantum state tomography at room temperature.",
+      "application": "C7-1; interacting electron spins.",
+      "limitation": "State fidelity is not average process or gate fidelity; does not validate C7 geometry."
+    },
+    {
+      "id": "EB-003",
+      "authors": "T. Yamamoto et al.",
+      "title": "Strongly coupled diamond spin qubits by molecular nitrogen implantation",
+      "journal": "Physical Review B 88, 201201(R) (2013)",
+      "doi": "10.1103/PhysRevB.88.201201",
+      "observable": "Molecular ¹⁵N₂⁺ implantation; magnetic coupling up to 55 kHz; coherence time 0.65 ms in ¹³C-depleted diamond.",
+      "application": "C7-1; Route M.",
+      "limitation": "Not a measured C7 fabrication yield or proof of the combined C7 process."
+    },
+    {
+      "id": "EB-004",
+      "authors": "F. Dolde et al.",
+      "title": "High-fidelity spin entanglement using optimal control",
+      "journal": "Nature Communications 5, 4371 (2014)",
+      "doi": "10.1038/ncomms4371",
+      "observable": "Optimal control of coupled NV spins and entanglement transfer to nuclear memories across 25 nm.",
+      "application": "C7-Compute; GENESIS electron–nuclear registers.",
+      "limitation": "The nuclear-memory separation is not a direct electron dipolar CZ interaction distance or proof of a sub-microsecond C7 gate."
+    },
+    {
+      "id": "EB-005",
+      "authors": "C. E. Bradley et al.",
+      "title": "A Ten-Qubit Solid-State Spin Register with Quantum Memory up to One Minute",
+      "journal": "Physical Review X 9, 031045 (2019)",
+      "doi": "10.1103/PhysRevX.9.031045",
+      "observable": "One NV electron spin and nine nuclear spins; long-lived encoded quantum memory in the reported experimental register.",
+      "application": "GENESIS nuclear registers.",
+      "limitation": "Not evidence for equivalent operation at 300 K, four coupled electronic NVs or a C7 gate."
+    },
+    {
+      "id": "EB-006",
+      "authors": "T. Joas et al.",
+      "title": "High-Fidelity Electron Spin Gates for Scaling Diamond Quantum Registers",
+      "journal": "Physical Review X 15, 021069 (2025)",
+      "doi": "10.1103/PhysRevX.15.021069",
+      "observable": "Two-electron-spin entangling gate fidelity (96.0 ± 2.5)% under ambient conditions.",
+      "application": "C7-Compute; gate validation and control.",
+      "limitation": "Experimental gate metric must be distinguished from noiseless, projected or conditional C7 fidelity."
+    },
+    {
+      "id": "EB-007",
+      "authors": "S. Felton et al.",
+      "title": "Hyperfine interaction in the ground state of the negatively charged nitrogen vacancy center in diamond",
+      "journal": "Physical Review B 79, 075203 (2009)",
+      "doi": "10.1103/PhysRevB.79.075203",
+      "observable": "Electron-paramagnetic-resonance spectroscopy of nitrogen and neighbouring ¹³C hyperfine interactions.",
+      "application": "GENESIS spin Hamiltonian; isotope-specific model parameters.",
+      "limitation": "Tensor values, coordinate frames and signs must be taken from the relevant measured sites; not a generic scalar point-dipole model."
+    },
+    {
+      "id": "EB-008",
+      "authors": "R. K. Rao and D. Suter",
+      "title": "Characterization of hyperfine interaction between an NV electron spin and a first-shell ¹³C nuclear spin in diamond",
+      "journal": "Physical Review B 94, 060101(R) (2016)",
+      "doi": "10.1103/PhysRevB.94.060101",
+      "observable": "Characterisation of the hyperfine interaction for first-shell ¹³C.",
+      "application": "GENESIS nuclear-memory selection and tensor modelling.",
+      "limitation": "First-shell results cannot be assigned to arbitrary remote ¹³C sites."
+    },
+    {
+      "id": "EB-009",
+      "authors": "N. Bar-Gill et al.",
+      "title": "Solid-state electronic spin coherence time approaching one second",
+      "journal": "Nature Communications 4, 1743 (2013)",
+      "doi": "10.1038/ncomms2771",
+      "observable": "Dynamical decoupling of NV ensembles over 77–300 K; coherence approaching 0.6 s at 77 K.",
+      "application": "C7-Harmony; temperature and decoupling dependence.",
+      "limitation": "The near-second value is cryogenic, not room-temperature Hahn T₂ or C7 Tφ."
+    },
+    {
+      "id": "EB-010",
+      "authors": "S. Tyler et al.",
+      "title": "Extended T2 times of shallow implanted NV in chemically mechanically polished diamond",
+      "journal": "Applied Physics Letters 126, 054001 (2025)",
+      "doi": "10.1063/5.0244913",
+      "observable": "Shallow implanted NVs at depths ≤34 nm in chemically mechanically polished diamond; Ramsey and Hahn-echo characterisation.",
+      "application": "C7-1; surface processing and coherence.",
+      "limitation": "Does not validate the combined C7 implantation, doping and surface process or every proposed depth."
+    },
+    {
+      "id": "EB-011",
+      "authors": "J.-P. Tetienne et al.",
+      "title": "Quantum imaging of current flow in graphene",
+      "journal": "Science Advances 3, e1602429 (2017)",
+      "doi": "10.1126/sciadv.1602429",
+      "observable": "Near-surface diamond NV sensor arrays reconstruct vector current density in graphene at diffraction-limited spatial resolution.",
+      "application": "Track A; diamond–graphene sensing.",
+      "limitation": "The projected microampere sensitivity is not a measured sensitivity of the proposed C7 hybrid stack."
+    }
+  ]
+}
