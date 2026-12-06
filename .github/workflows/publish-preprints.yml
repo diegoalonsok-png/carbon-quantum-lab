@@ -1,0 +1,64 @@
+name: Publish verified preprint package
+on:
+  workflow_run:
+    workflows: ["Pre-submission manuscript and numerical checks"]
+    types: [completed]
+permissions:
+  actions: read
+  contents: write
+jobs:
+  publish:
+    if: github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          name: pre-submission-review-pdfs
+          path: /tmp/preprint-artifact
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: ${{ github.repository }}
+          run-id: ${{ github.event.workflow_run.id }}
+      - name: Assemble permanent site download package
+        run: |
+          set -euo pipefail
+          DEST=site/downloads/preprints/2026-12-06
+          mkdir -p "$DEST/source"
+          cp /tmp/preprint-artifact/C7-1-consolidation/c7_1.pdf "$DEST/C7-1-review.pdf"
+          cp /tmp/preprint-artifact/A-hybrid-sensor/hybrid-NV-graphene-sensor.pdf "$DEST/hybrid-NV-graphene-review.pdf"
+          cp /tmp/preprint-artifact/A-hybrid-sensor/fig-hybrid-cross-section.pdf "$DEST/fig-hybrid-cross-section.pdf"
+          cp /tmp/preprint-artifact/A-hybrid-sensor/fig-hybrid-top-view.pdf "$DEST/fig-hybrid-top-view.pdf"
+          cp /tmp/preprint-artifact/C7-1-consolidation/c7_1.tex "$DEST/source/c7_1.tex"
+          cp /tmp/preprint-artifact/C7-1-consolidation/c7_1.bbl "$DEST/source/c7_1.bbl"
+          cp /tmp/preprint-artifact/C7-1-consolidation/c7_1_refs.bib "$DEST/source/c7_1_refs.bib"
+          cp /tmp/preprint-artifact/A-hybrid-sensor/hybrid-NV-graphene-sensor.tex "$DEST/source/hybrid-NV-graphene-sensor.tex"
+          cp /tmp/preprint-artifact/A-hybrid-sensor/fig-hybrid-cross-section.pdf "$DEST/source/"
+          cp /tmp/preprint-artifact/A-hybrid-sensor/fig-hybrid-top-view.pdf "$DEST/source/"
+          cat > "$DEST/README.txt" <<'EOF'
+          Carbon Quantum Lab — author-review preprint package
+          Build date: 2026-12-06
+          These are author-review drafts, not peer-reviewed or experimentally validated device demonstrations.
+          C7-1 and the hybrid NV–graphene sensor are distinct research tracks.
+          All numerical results are model outputs or literature comparisons unless explicitly identified otherwise.
+          Source files and figures are included under source/.
+          EOF
+          python - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          root=Path("site/downloads/preprints/2026-12-06")
+          rows=[]
+          for p in sorted(root.rglob("*")):
+              if p.is_file() and p.name!="manifest.json":
+                  b=p.read_bytes()
+                  rows.append({"file":str(p.relative_to(root)),"bytes":len(b),"sha256":hashlib.sha256(b).hexdigest()})
+          (root/"manifest.json").write_text(json.dumps({"build_date":"2026-12-06","status":"author-review preprints","files":rows},indent=2)+"\n")
+          PY
+          (cd site/downloads/preprints/2026-12-06 && zip -qr ../CQL-arxiv-preprints-2026-12-06.zip .)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/downloads/preprints/2026-12-06 site/downloads/preprints/CQL-arxiv-preprints-2026-12-06.zip
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Publish verified Carbon Quantum Lab preprint package"
+          git push origin HEAD:main
