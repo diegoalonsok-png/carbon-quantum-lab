@@ -17,7 +17,7 @@ A15N=np.diag([3.65,3.65,3.03])
 
 S=np.array([[[0,1,0],[1,0,1],[0,1,0]],
             [[0,-1j,0],[1j,0,-1j],[0,1j,0]],
-            np.diag([1,0,-1])],dtype=complex)/np.sqrt(2)
+            np.diag([1,0,-1])*np.sqrt(2)],dtype=complex)/np.sqrt(2)
 I2=np.array([[[0,1],[1,0]],[[0,-1j],[1j,0]],np.diag([1,-1])],dtype=complex)/2
 DIMS=(3,2,2)
 def embed(op,slot):
