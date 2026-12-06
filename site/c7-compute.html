@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>C7-Compute: From One Entangled Pair to a Four-Qubit Processor at 300 K — Carbon Quantum Lab</title>
+<title>C7-Compute: Theoretical Design of Coupled NV Electron-Spin Registers for Room-Temperature Operation — Carbon Quantum Lab</title>
 <meta name="description" content="C7-Compute: two connected NV pairs as a four-qubit register (proposal, model only).">
 <meta name="author" content="Diego A. Kurilo">
 <link rel="canonical" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/c7-compute.html">
@@ -17,12 +17,12 @@
 <main id="top">
 <header class="paper">
  <div class="kicker">Proposal · not a Zenodo record</div>
- <h1>C7-Compute: From One Entangled Pair to a Four-Qubit Processor at 300 K</h1>
+ <h1>C7-Compute: Theoretical Design of Coupled NV Electron-Spin Registers for Room-Temperature Operation</h1>
  <div class="meta">Diego A. Kurilo · Carbon Quantum Lab, independent researcher, Buenos Aires, Argentina<br>Proposal, not peer reviewed · 3 December 2026</div>
 </header>
 <p class="note"><b>Evidence boundary.</b> MODEL / DESIGN only. 0 prototypes; no device of this kind has been fabricated or measured. Values marked as measured are published measurements of single components by other groups. Phononic protection is a HYPOTHESIS and is excluded from every prediction on this page.</p>
 <h2>Abstract</h2>
-<p>C7-Compute connects pairs. Two pairs about 20 nm apart form a four-qubit register (C7-Compute-4) with intra-pair and inter-pair CZ gates; with single-qubit microwave rotations the gate set is universal. At 20 nm the inter-pair coupling is 6.5–13 kHz and an inter-pair CZ takes 38–77 µs. With the measured T₂ = 0.65 ms of a molecular pair, about three inter-pair gates keep the dephasing factor above 0.8. The proposal therefore targets a small, noisy, room-temperature processor of 4 to 16 electron-spin qubits without error correction, with nuclear spins as memory. All values are MODEL.</p>
+<p>C7-Compute connects pairs. Two pairs with candidate inter-centre separations of about 20 nm define a proposed four-qubit register (C7-Compute-4). If selective intra-pair and inter-pair CZ gates and single-qubit rotations can be implemented, the gate set is universal. At 20 nm the inter-pair coupling is 6.5–13 kHz and an inter-pair CZ takes 38–77 µs. With the measured T₂ = 0.65 ms of a molecular pair, about three inter-pair gates keep the dephasing factor above 0.8. The proposal therefore targets a small, noisy, room-temperature processor of 4 to 16 electron-spin qubits without error correction, with nuclear spins as memory. All values are MODEL.</p>
 
 <h2>1. From sensor to computer</h2>
 <p>Pairs 1 µm apart do not interact, so duplication gives a sensor (C7-64). C7-Compute changes one parameter: the distance between pairs, reduced to about 20 nm inside a row, while rows stay 1 µm apart for optical addressing.</p>
@@ -39,7 +39,7 @@
  <tr><td class="num">25 nm</td><td class="num">6.7 kHz</td><td class="num">3.3 kHz</td><td class="num">75.0 / 150.0 µs</td><td>inter-pair, fallback</td></tr>
  <tr><td class="num">1 µm</td><td colspan="3">≈ 0.1 Hz: no coupling</td><td>addressing only</td></tr>
 </table>
-<p>Addressing uses orientation classes at B = 2–3 mT along [111] (about 17–18 MHz/mT; cross-talk 1.4 × 10⁻³ at 2 MHz Rabi), hyperfine labels and, between rows, optical selection or a field gradient. Two NVs with equal transition frequencies exchange excitations instead of acquiring a CZ phase; every gate pair must be detuned by at least about 1 MHz (engine 5).</p>
+<p>Addressing uses orientation classes at B = 2–3 mT along [111] (about 17–18 MHz/mT; cross-talk 1.4 × 10⁻³ at 2 MHz Rabi), hyperfine labels and, between rows, optical selection or a field gradient. Two NVs with equal transition frequencies exchange excitations instead of acquiring a CZ phase; the detuning required for a gate depends on coupling, control and target error; about 1 MHz was investigated in the engine 5 scenarios, not established as a universal threshold.</p>
 <figure><img src="../validation/results/proposals/fig-c7-compute.svg" alt="Layout of two pairs 20 nm apart, coupling versus distance, and dephasing factor versus number of inter-pair gates."><figcaption><b>Fig. 14.</b> C7-Compute (MODEL). (a) C7-Compute-4: two pairs about 20 nm apart. (b) Dipolar coupling versus distance for collinear and perpendicular geometry. (c) Dephasing factor exp(−k·t<sub>CZ</sub>/T₂) after k inter-pair gates of 38.5 µs, for T₂ = 0.3, 0.65 and 2 ms; 2 ms is a bulk ¹²C value with dynamical decoupling and is not established for NVs 5–10 nm below the surface.</figcaption></figure>
 
 <h2>4. Gate set and fidelity budget</h2>
