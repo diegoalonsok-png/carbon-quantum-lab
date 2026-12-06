@@ -212,6 +212,24 @@
       "recorded_at_utc": "2026-12-06T21:40:01Z",
       "timestamp_kind": "result archive commit",
       "executed_at_utc": null
+    },
+    {
+      "id": "MV-14",
+      "model": "GENESIS D9.1a — finite two-tone DQ inversion",
+      "source": "site/c7-speculation/C7-RT/genesis-20261206/source/D91a/run.py",
+      "source_git_blob": "58082693db91f1618b1d571f5df8c3256cd0ceef",
+      "additional_source": "site/c7-speculation/C7-RT/genesis-20261206/source/D91a/sensitivity.py",
+      "additional_source_git_blob": "292faab78f00eb51e35273f99bc34454bb0bfa41",
+      "result": "site/c7-speculation/C7-RT/genesis-20261206/source/D91a/selected-results.json",
+      "result_git_blob": "76439b4bc86cc29779f6c4760dea09c81d539387",
+      "evidence": "372 nominal candidates; 256 held-out configurations across four spacings. At 10 MHz spacing, 300 ns sine² pulse, nominal cross-tone F=0.999965373, held-out P05=0.938847601 (50 kHz residual frequency SD). Sensitivity study: 256 shared draws, P05=0.999370401 at 5 kHz and 0.1% global gain SD. Maximum nominal integration tolerance discrepancy 3.22×10⁻⁸.",
+      "limit": "Independent-qutrit approximation, no interspin coupling during pulses, nuclei, bath or physical gradient; held-out calculations omit wrong-tone beat terms. Timing sum is not a complete gate. Sensitivity criteria are hypothetical, not measured calibration tolerances.",
+      "status": "recorded_numerical_check",
+      "evidence_snapshot": "23b6df916ce91018ff2f0a847ee61a71bc49f41e",
+      "record_commit": "23b6df916ce91018ff2f0a847ee61a71bc49f41e",
+      "recorded_at_utc": "2026-12-06T21:50:19Z",
+      "timestamp_kind": "result archive commit",
+      "executed_at_utc": null
     }
   ],
   "publication_events": [
