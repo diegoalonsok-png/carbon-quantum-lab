@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>C7-Ring: Ring Entanglement and Quantum Walk for an Expanded Room-Temperature NV Sensor — Carbon Quantum Lab</title>
+<title>C7-Ring: Modelled Spin Exchange, Entanglement and Quantum Walks in an Eight-NV Ring — Carbon Quantum Lab</title>
 <meta name="description" content="C7-Ring: eight NVs in a ring for GHZ magnetometry and quantum walks (proposal, model only).">
 <meta name="author" content="Diego A. Kurilo">
 <link rel="canonical" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/c7-ring.html">
@@ -17,7 +17,7 @@
 <main id="top">
 <header class="paper">
  <div class="kicker">Proposal · not a Zenodo record</div>
- <h1>C7-Ring: Ring Entanglement and Quantum Walk for an Expanded Room-Temperature NV Sensor</h1>
+ <h1>C7-Ring: Modelled Spin Exchange, Entanglement and Quantum Walks in an Eight-NV Ring</h1>
  <div class="meta">Diego A. Kurilo · Carbon Quantum Lab, independent researcher, Buenos Aires, Argentina<br>Proposal, not peer reviewed · 3 December 2026</div>
 </header>
 <p class="note"><b>Evidence boundary.</b> MODEL / DESIGN only. 0 prototypes; no device of this kind has been fabricated or measured. Values marked as measured are published measurements of single components by other groups. Phononic protection is a HYPOTHESIS and is excluded from every prediction on this page.</p>
@@ -25,7 +25,7 @@
 <p>C7 models one entangled NV pair at 300 K as a two-qubit register. C7-Ring closes NV centres into a ring: eight NVs on a circle, each coupled to its two neighbours. The NVs are fixed in the lattice; what moves is the quantum state, by exchange (flip-flop) between neighbours or by SWAP gates. Three ring states are compared: GHZ for phase-sensitive magnetometry, cluster states for measurement-based protocols and W states for loss-robust sensing. A single excitation on the ring spreads ballistically, as t rather than √t. With 15 nm between neighbours, the coupling is 15.4–30.9 kHz and an excitation reaches the opposite site in about 134 µs, within the measured T₂ of a molecular pair. All values are MODEL.</p>
 
 <h2>1. From one pair to a ring</h2>
-<p>Eight NVs with neighbour spacing d = 15 nm lie on a circle of radius 19.6 nm (circumference 120 nm). The neighbour coupling is J = D₀·f/d³ with D₀ = 52.07 MHz nm³: 15.4 kHz for an angular factor f = 1 (NV axes perpendicular to the ring plane) and up to 30.9 kHz for f = 2. A ring has no ends: every site has two neighbours, which removes edge effects and allows a parity check around the loop.</p>
+<p>Eight NVs with neighbour spacing d = 15 nm lie on a circle of radius 19.598 nm (circumference 123.141 nm; polygon perimeter 120 nm). The neighbour coupling is J = D₀·f/d³ with D₀ = 52.07 MHz nm³: 15.4 kHz for an angular factor f = 1 (NV axes perpendicular to the ring plane) and up to 30.9 kHz for an individual collinear bond (|f| = 2). The latter is a pairwise bound, not a uniform coupling achievable around a planar ring with a common NV axis. A ring has no ends: every site has two neighbours, which removes edge effects and allows a parity check around the loop.</p>
 <p>The physics of the coupling decides what the ring does (engine 5). NVs of the same orientation class with equal transition frequencies <em>exchange</em> excitations: this is the natural Hamiltonian of a quantum walk. NVs detuned by at least about 1 MHz see a pure ZZ coupling, which gives CZ gates and is needed to prepare GHZ and cluster states. A ring therefore uses both regimes, switched by detuning.</p>
 <figure><img src="../validation/results/proposals/fig-c7-ring.svg" alt="Ring of eight NVs, quantum versus classical spreading, and site populations versus time."><figcaption><b>Fig. 13.</b> C7-Ring (MODEL). (a) Eight NVs, d = 15 nm, R = 19.6 nm. (b) Root-mean-square distance on the ring of a single excitation under exchange coupling (quantum walk) and under classical hopping at the same rate. (c) Site populations: the excitation reaches the opposite site (4) with population 0.929 at t ≈ 134 µs. Coupling 15.4 kHz, no decoherence.</figcaption></figure>
 
