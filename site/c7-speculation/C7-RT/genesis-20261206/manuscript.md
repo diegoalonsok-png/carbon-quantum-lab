@@ -29,3 +29,6 @@ These references are starting points, not validation of the composite C7 device.
 
 ## Status
 Draft for academic discussion; not peer reviewed. Historical DOI, Zenodo, B.9 and gated access are outside the scope of this draft. Full archive transfer and independent reproduction are pending.
+
+## Methodological independence
+This exploratory computational research constitutes an independent extension of the Carbon Quantum Lab research programme. Its hypotheses and numerical results do not modify, supersede or experimentally validate previously published studies.
