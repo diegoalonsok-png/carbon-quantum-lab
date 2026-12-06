@@ -24,6 +24,7 @@ jobs:
               "site/scientific-reference.html", "site/python-source-inventory.html",
               "site/computational-repository.html", "site/mathematical-errata.html",
               "site/experimental-benchmarks.html", "site/academic-bibliography.html",
+              "site/scientific-audit-log.html", "site/mathematical-validation-20261206.html",
               "site/research-assurance.html", "site/fabrication-critical-path.html",
               "site/pre-submission-review-20261206.html", "site/c7-ring.html",
               "site/research-integrity.html", "site/editorial-guide.html",
