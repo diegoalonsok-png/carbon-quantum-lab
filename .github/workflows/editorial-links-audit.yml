@@ -21,6 +21,8 @@ jobs:
           root = Path.cwd().resolve()
           pages = [
               "site/publications.html", "site/reproducibility.html",
+              "site/scientific-reference.html", "site/python-source-inventory.html",
+              "site/computational-repository.html", "site/mathematical-errata.html",
               "site/research-integrity.html", "site/editorial-guide.html",
               "site/editorial-review-20261206.html", "site/figure-provenance.html",
               "site/c7-speculation/C7-RT/genesis-20261206/index.html",
