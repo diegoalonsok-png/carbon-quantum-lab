@@ -230,6 +230,22 @@
       "recorded_at_utc": "2026-12-06T21:50:19Z",
       "timestamp_kind": "result archive commit",
       "executed_at_utc": null
+    },
+    {
+      "id": "MV-15",
+      "model": "GENESIS D9.1b — alternative pulse families and phase diagnostic",
+      "source": "site/c7-speculation/C7-RT/genesis-20261206/source/D91b/run.py",
+      "source_git_blob": "b6c8dfc0409dbc709de9f61d1fc944b6a0f238bf",
+      "result": "site/c7-speculation/C7-RT/genesis-20261206/source/D91b/selected-results.json",
+      "result_git_blob": "4788fbea65e82eb7c6050fe0ac561a56d71005c5",
+      "evidence": "144 nominal candidates; 16 training draws and 128 held-out common configurations. At 50 kHz residual SD and 0.5% global gain SD, sequential 180 ns inversion P05=0.976570905 versus reference 0.937604015; sample-dependent ideal phase diagnostic P05=0.999428265. Nominal solver discrepancy ≤6.10e−9; step-convergence fidelity discrepancy ≤5.25e−7.",
+      "limit": "Four independent qutrits, assumed 100 MHz spacing and 16.67 MHz peak Rabi for sequential candidate; held-out tone-selective RWA. Sample-dependent phases are diagnostic, not implemented. No interactions during pulses, bath, nuclei or full gate; robust target not reached with fixed controls.",
+      "status": "recorded_numerical_check",
+      "evidence_snapshot": "ea8be7b13239f4e89c8be3837368239ce292da52",
+      "record_commit": "ea8be7b13239f4e89c8be3837368239ce292da52",
+      "recorded_at_utc": "2026-12-06T21:56:04Z",
+      "timestamp_kind": "result archive commit",
+      "executed_at_utc": null
     }
   ],
   "publication_events": [
