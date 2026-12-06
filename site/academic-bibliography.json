@@ -571,6 +571,76 @@
       "evidence": "Experiment",
       "verification": "Publisher or PubMed metadata and abstract checked 2026-12-06",
       "note": "Reported Hahn-echo coherence 6.8(1) ms and dynamical-decoupling coherence 11.2(8) s. Do not use as a 300 K Markovian Tφ; protocol and temperature must be matched before quantitative transfer."
+    },
+    {
+      "key": "Jaeger2026",
+      "authors": "T. Jäger et al.",
+      "title": "Modeling quantum volume using randomized benchmarking of Room-Temperature NV center quantum registers",
+      "journal": "npj Quantum Information",
+      "volume": "12",
+      "pages": "6",
+      "year": 2026,
+      "doi": "10.1038/s41534-025-01164-0",
+      "category": "Spin registers and coherent control",
+      "evidence": "Experiment and calibrated modelling",
+      "verification": "Publisher metadata and abstract checked 2026-12-06; full protocol comparison pending",
+      "note": "Four-qubit NV electron–nuclear register; experimental randomized benchmarking used to calibrate an error model, yielding an estimated quantum volume of 8. Replication data: DOI 10.18419/DARUS-5322. Not four coupled electronic NVs or a measured C7 quantum volume."
+    },
+    {
+      "key": "Finsterhoelzl2025",
+      "authors": "R. Finsterhoelzl, W.-R. Hannes and G. Burkard",
+      "title": "High-fidelity entangling gates for electron and nuclear spin qubits in diamond",
+      "journal": "Physical Review B",
+      "volume": "111",
+      "pages": "214104",
+      "year": 2025,
+      "doi": "10.1103/PhysRevB.111.214104",
+      "category": "Hyperfine interactions and nuclear registers",
+      "evidence": "Theory and numerical modelling",
+      "verification": "Publisher metadata and abstract checked 2026-12-06; full protocol comparison pending",
+      "note": "Synchronisation of resonant and off-resonant transitions; predicted multiqubit fidelities above 0.99 in specified electron–nuclear models. A method to benchmark, not experimental confirmation."
+    },
+    {
+      "key": "Udvarhelyi2018",
+      "authors": "P. Udvarhelyi et al.",
+      "title": "Spin-strain interaction in nitrogen-vacancy centers in diamond",
+      "journal": "Physical Review B",
+      "volume": "98",
+      "pages": "075201",
+      "year": 2018,
+      "doi": "10.1103/PhysRevB.98.075201",
+      "category": "Spin–strain coupling and mechanical control",
+      "evidence": "Theory and density functional theory",
+      "verification": "Publisher metadata and abstract checked 2026-12-06; full protocol comparison pending",
+      "note": "Six symmetry-allowed ground-state spin–strain coupling parameters; use tensor projections in each NV frame rather than an unsupported scalar notch shift."
+    },
+    {
+      "key": "Teissier2014",
+      "authors": "J. Teissier et al.",
+      "title": "Strain Coupling of a Nitrogen-Vacancy Center Spin to a Diamond Mechanical Oscillator",
+      "journal": "Physical Review Letters",
+      "volume": "113",
+      "pages": "020503",
+      "year": 2014,
+      "doi": "10.1103/PhysRevLett.113.020503",
+      "category": "Spin–strain coupling and mechanical control",
+      "evidence": "Experiment",
+      "verification": "Publisher metadata and abstract checked 2026-12-06; full protocol comparison pending",
+      "note": "Driven cantilever coupling exceeding 10 MHz under the stated experiment. Dynamic mechanical driving does not establish a static 1 MHz differential shift in the C7 notch."
+    },
+    {
+      "key": "Barfuss2019",
+      "authors": "A. Barfuss, M. Kasperczyk, J. Kölbl and P. Maletinsky",
+      "title": "Spin-stress and spin-strain coupling in diamond-based hybrid spin oscillator systems",
+      "journal": "Physical Review B",
+      "volume": "99",
+      "pages": "174102",
+      "year": 2019,
+      "doi": "10.1103/PhysRevB.99.174102",
+      "category": "Spin–strain coupling and mechanical control",
+      "evidence": "Theory and literature-data analysis",
+      "verification": "Publisher metadata and abstract checked 2026-12-06; full protocol comparison pending",
+      "note": "Consistent stress and strain coordinate conventions across four NV orientations. Reference for auditing the C7 FEM-to-spin interface; not validation of its notch geometry."
     }
   ]
 }
