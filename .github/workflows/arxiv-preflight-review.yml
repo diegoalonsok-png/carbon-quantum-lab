@@ -14,8 +14,6 @@ on:
       - 'publications/manuscripts/C7-1-consolidation/**'
       - 'publications/manuscripts/A-hybrid-sensor/**'
       - 'validation/hybrid_review_figures.py'
-      - 'site/pre-submission-review-20261206.html'
-      - 'sitemap.xml'
       - '.github/workflows/arxiv-preflight-review.yml'
   workflow_dispatch:
 permissions:
@@ -40,6 +38,9 @@ jobs:
         run: |
           test -s site/pre-submission-review-20261206.html
           grep -q 'pre-submission-review-20261206.html' sitemap.xml
+          grep -q 'downloads/preprints/2026-12-06/C7-1-review.pdf' site/pre-submission-review-20261206.html
+          grep -q 'downloads/preprints/2026-12-06/hybrid-NV-graphene-review.pdf' site/pre-submission-review-20261206.html
+          grep -q 'downloads/preprints/CQL-arxiv-preprints-2026-12-06.zip' site/pre-submission-review-20261206.html
       - name: Regenerate hybrid review figures
         run: python validation/hybrid_review_figures.py
       - name: Install TeX Live
