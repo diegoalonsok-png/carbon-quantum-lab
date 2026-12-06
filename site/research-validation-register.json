@@ -1,0 +1,105 @@
+{
+  "snapshot": "c1d00dcf9e6dabbdeac85ef91993711d6ac02dc2",
+  "date": "2026-12-06",
+  "scope": "Selected internal records, not external certification",
+  "entries": [
+    {
+      "name": "C7-1 effective ZZ",
+      "source": "validation/c7_open_system_reference.py",
+      "result": "validation/results/c7-open-system-reference.json",
+      "status": "Internal reproduction recorded; full physical channel pending",
+      "next": "Spin-1, finite pulses, leakage and calibrated noise"
+    },
+    {
+      "name": "Quadrature convergence",
+      "source": "validation/c7_quadrature_convergence.py",
+      "result": "validation/results/c7-quadrature-convergence-summary-20261206.json",
+      "status": "Internal convergence and Choi checks recorded",
+      "next": "Independent solver and model calibration"
+    },
+    {
+      "name": "Thermal reference",
+      "source": "validation/preflight_thermal_check.py",
+      "result": null,
+      "status": "Preflight check recorded",
+      "next": "Full spin-1 bath"
+    },
+    {
+      "name": "Hybrid sensor",
+      "source": "validation/hybrid_validation.py",
+      "result": "validation/results/hybrid-validation.json",
+      "status": "Selected formulas checked; archived output",
+      "next": "Transport, optical readout and field projection"
+    },
+    {
+      "name": "Ring range",
+      "source": "validation/c7_ring_range_audit.py",
+      "result": "validation/results/c7-ring-range-audit-20261206.json",
+      "status": "Internal eigensolver and exponential comparison recorded",
+      "next": "Noise, placement and all physical control"
+    },
+    {
+      "name": "GHZ/statistics",
+      "source": "validation/ghz_statistics_reference.py",
+      "result": "validation/results/ghz-statistics-reference-20261206.json",
+      "status": "Internal reference checks recorded",
+      "next": "Nonideal preparation and actual yield"
+    },
+    {
+      "name": "Angle-Notch",
+      "source": "validation/c7_angle_notch_reference.py",
+      "result": "validation/results/c7-angle-notch-reference.json",
+      "status": "Archived; no fresh run claimed",
+      "next": "Strain tensor, FEM convergence and measured parameters"
+    },
+    {
+      "name": "Finite pulse and charge",
+      "source": "validation/c7_finite_pulse_charge.py",
+      "result": "validation/results/c7-finite-pulse-charge.json",
+      "status": "Archived; no fresh run claimed",
+      "next": "Joint driven channel and calibrated charge"
+    },
+    {
+      "name": "Four-qubit echo",
+      "source": "validation/c7_four_qubit_echo.py",
+      "result": "validation/results/c7-four-qubit-echo.json",
+      "status": "Archived projected model",
+      "next": "Finite control and leakage"
+    },
+    {
+      "name": "Four-qubit finite control",
+      "source": "validation/c7_four_qubit_finite_control.py",
+      "result": null,
+      "status": "Source located; output not mapped",
+      "next": "Locate output and rerun"
+    },
+    {
+      "name": "Proposal models",
+      "source": "validation/proposals/proposals_model.py",
+      "result": "validation/results/proposals/proposals-model.json",
+      "status": "Partial numerical verification",
+      "next": "Reproduce remaining figures and metrics"
+    },
+    {
+      "name": "CQL Reference",
+      "source": "software/cql-reference/cql_reference/__init__.py",
+      "result": null,
+      "status": "Seven reference tests reported",
+      "next": "Cross-library verification and software licence"
+    },
+    {
+      "name": "GENESIS D8.0",
+      "source": "site/c7-speculation/C7-RT/genesis-20261206/source/D80/run.py",
+      "result": null,
+      "status": "Original source archived; output not mapped here",
+      "next": "Fixed controls and held-out tests"
+    },
+    {
+      "name": "GENESIS D8.1",
+      "source": "site/c7-speculation/C7-RT/genesis-20261206/source/D81/run.py",
+      "result": null,
+      "status": "Original source archived; output not mapped here",
+      "next": "Portable execution and thermal model"
+    }
+  ]
+}
