@@ -1,0 +1,19 @@
+{
+  "scope": "Cross-backend coherent static unitary only; identical physical assumptions",
+  "torch": "2.10.0+cpu",
+  "rows": [
+    {
+      "geometry": "parallel",
+      "max_unitary_element_difference": 9.254631068069612e-12
+    },
+    {
+      "geometry": "magic",
+      "max_unitary_element_difference": 2.195413275943368e-11
+    },
+    {
+      "geometry": "perpendicular",
+      "max_unitary_element_difference": 1.648406552463672e-11
+    }
+  ],
+  "max_error": 2.195413275943368e-11
+}
