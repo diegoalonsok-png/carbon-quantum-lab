@@ -262,6 +262,22 @@
       "recorded_at_utc": "2026-12-06T22:05:29Z",
       "timestamp_kind": "result archive commit",
       "executed_at_utc": null
+    },
+    {
+      "id": "MV-17",
+      "model": "GENESIS D9.2b — constrained simultaneous two-tone refocusing",
+      "source": "site/c7-speculation/C7-RT/genesis-20261206/source/D92b/run.py",
+      "source_git_blob": "9cb9f5a3ddd4ee90fe242984a046a804119aa444",
+      "result": "site/c7-speculation/C7-RT/genesis-20261206/source/D92b/results.json",
+      "result_git_blob": "1cd692a620ac7fb7f19f13d2f77d1dc468bdedeb",
+      "evidence": "180 nominal candidates; 64 common perturbations. Sine-squared alternating relative phase, 25 MHz per-tone Rabi, 262.202 ns total: P05=0.992470508 at 50 kHz / 0.5% gain; 0.996392700 at 5 kHz / 0.1%. Nominal step discrepancy ≤7.81e−6.",
+      "limit": "Longitudinal 81-state model; ideal local addressing, no transverse terms, crosstalk, nuclei or bath. Per-tone Rabi cap is not total microwave power cap. No candidate meets 0.999 P05; not a physical gate.",
+      "status": "recorded_numerical_check",
+      "evidence_snapshot": "5f668301751c1d71989baa3d6ecd7eebe4213fa8",
+      "record_commit": "5f668301751c1d71989baa3d6ecd7eebe4213fa8",
+      "recorded_at_utc": "2026-12-06T22:09:37Z",
+      "timestamp_kind": "result archive commit",
+      "executed_at_utc": null
     }
   ],
   "publication_events": [
