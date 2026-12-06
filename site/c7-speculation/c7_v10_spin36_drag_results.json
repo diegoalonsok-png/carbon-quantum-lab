@@ -1,0 +1,69 @@
+{
+  "status": "MODEL ONLY; C7 v0.10 SPIN36+DRAG; TRL 2; zero fabricated devices",
+  "single_point_label_min_overlap": 0.511418478259623,
+  "gate_MW_e2_5MHz_no_DRAG": {
+    "use_drag": false,
+    "peak_rabi_MHz": 5,
+    "duration_us": 0.24001320889414293,
+    "carrier_MHz": 2849.00735771959,
+    "coef_mw": 8.23402286582103,
+    "Favg_logical16_Zcorr": 0.2913910818580289,
+    "logical_survival": 0.9999984164599349,
+    "leakage_prob": 0.0000015835400650754394
+  },
+  "gate_MW_e2_5MHz_with_DRAG": {
+    "use_drag": true,
+    "peak_rabi_MHz": 5,
+    "duration_us": 0.24001320889414293,
+    "carrier_MHz": 2849.00735771959,
+    "coef_mw": 8.23402286582103,
+    "Favg_logical16_Zcorr": 0.2889300229313439,
+    "logical_survival": 0.9999982643410652,
+    "leakage_prob": 0.0000017356589347983231
+  },
+  "robustness_field_drift": [
+    {
+      "delta_B_uT": 0,
+      "Favg_logical16": 0.2889300229313439,
+      "leakage": 0.0000017356589347983231
+    },
+    {
+      "delta_B_uT": 5,
+      "Favg_logical16": 0.2894012347007988,
+      "leakage": 0.0000018238202588172214
+    },
+    {
+      "delta_B_uT": 20,
+      "Favg_logical16": 0.29054193660145144,
+      "leakage": 0.0000020210599401826457
+    },
+    {
+      "delta_B_uT": 50,
+      "Favg_logical16": 0.2915882751537302,
+      "leakage": 0.000002036204645339268
+    }
+  ],
+  "alpha01_redundancy_yield": [
+    {
+      "candidate_sites": 250,
+      "assumed_p_net": 0.0122,
+      "expected_usable_registers": 3.05,
+      "P_at_least_1": 0.9534976088009939,
+      "P_at_least_4": 0.3639221530033395
+    },
+    {
+      "candidate_sites": 256,
+      "assumed_p_net": 0.0122,
+      "expected_usable_registers": 3.12,
+      "P_at_least_1": 0.9567989112340551,
+      "P_at_least_4": 0.38039891951382765
+    },
+    {
+      "candidate_sites": 625,
+      "assumed_p_net": 0.0122,
+      "expected_usable_registers": 7.62,
+      "P_at_least_1": 0.9995336755214245,
+      "P_at_least_4": 0.9465096492375817
+    }
+  ]
+}
