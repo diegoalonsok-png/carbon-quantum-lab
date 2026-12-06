@@ -28,7 +28,7 @@
 <p>Serigraphy — masked parallel implantation — writes thousands of sites at once, in the manner of printed-circuit fabrication, but in diamond. The goal is 64 post-selected pairs (128 qubits) on one chip, usable as a multi-purpose sensor array at 300 K.</p>
 <h2>2. Engineering mathematics</h2>
 <p class="eq">N<sub>sites</sub> = N<sub>pairs</sub>/P<sub>usable</sub></p>
-<p>At P<sub>usable</sub> = 0.0081, 64 usable pairs require about 7,901 sites, a field of 89 × 89 µm (7,921 µm²) at 1.0 µm pitch. With 4,624 sites (68 × 68 µm) the expectation is only 37.5 ± 6.1 pairs. At 7,901 sites, P(≥ 64) = 0.525. The field occupies 0.008 mm², so hundreds of fields fit on a 3 × 3 mm chip. Cost per usable pair = run cost / usable pairs (<a href="industrial-pathway.html#cost">table</a>).</p>
+<p>At P<sub>usable</sub> = 0.0081, an expectation of at least 64 usable pairs requires at least 7,902 sites, a field of 89 × 89 µm (7,921 µm²) at 1.0 µm pitch. With 4,624 sites (68 × 68 µm) the expectation is only 37.5 ± 6.1 pairs. At 7,901 sites, the exact conditional binomial P(≥ 64) = 0.516732 (previous normal approximation: 0.525). The field occupies 0.008 mm², so hundreds of fields fit on a 3 × 3 mm chip. Cost per usable pair = run cost / usable pairs (<a href="industrial-pathway.html#cost">table</a>).</p>
 <h2>3. Specification — what is asked of the fab</h2>
 <table>
 <tr><th>Item</th><th>Tolerance</th></tr>
@@ -54,10 +54,10 @@
 <h2>7. Cost / time / use</h2>
 <p>25,000–55,000 USD and 5–7 months (model, for the 4,624-site field). Uses: hybrid computing at the edge, GPS-free magnetic navigation, semiconductor inspection, magnetic medical imaging, timing (<a href="d2-uses.html#c">D.2 C</a>) — all proposals.</p>
 <h2>Main risk</h2>
-<p>Wafer yield: P(&lt; 64 usable pairs) = 47.5 % at 7,901 sites; including the gate test P0, total failure is 52.8 % / 73.8 % / 84.3 % for P0 = 0.9 / 0.5 / 0.3 (<a href="c7-v9.html#v91">v9.1</a>).</p>
+<p>Conditional site-count model: P(&lt; 64 usable pairs) = 48.3268 % at 7,901 sites. If P0 is a separate independent run-level gate-test success probability, total failure is 53.4942 % / 74.1634 % / 84.4981 % for P0 = 0.9 / 0.5 / 0.3; these are scenario calculations, not measured wafer yields (<a href="c7-v9.html#v91">v9.1</a>).</p>
 <p class="note">Process sheet for each lot: <a href="traveler.html">Traveler</a>. Requirement rows: <a href="traceability.html">traceability matrix</a>.</p>
 
 <footer class="fabfoot"><p>Traceability rows TR-01 to TR-16: <a href="traceability.html">traceability matrix</a>. Numbers recomputed by <a href="../validation/d1_validation.py">validation/d1_validation.py</a>. Source and history on <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab">GitHub</a>. CC BY 4.0.</p></footer>
-</main>
+<p class="note">See the <a href="mathematical-errata.html">mathematical errata and numerical concordance register</a> for the exact binomial calculations and scope.</p></main>
 </body>
 </html>
