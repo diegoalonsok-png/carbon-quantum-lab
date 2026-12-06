@@ -8,6 +8,15 @@ on:
       - 'site/pre-submission-review-20261206.html'
       - 'sitemap.xml'
       - '.github/workflows/arxiv-preflight-review.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'publications/manuscripts/C7-1-consolidation/**'
+      - 'publications/manuscripts/A-hybrid-sensor/**'
+      - 'validation/hybrid_review_figures.py'
+      - 'site/pre-submission-review-20261206.html'
+      - 'sitemap.xml'
+      - '.github/workflows/arxiv-preflight-review.yml'
   workflow_dispatch:
 permissions:
   contents: read
