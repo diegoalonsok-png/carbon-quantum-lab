@@ -1,0 +1,37 @@
+{
+  "scope": "Static two-spin reference at 3 mT, same axes, 7.5 nm, 2.0255 us; no pulses, nuclei or noise. Fidelity includes leakage and compares to longitudinal target, not necessarily CZ.",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "dipolar_prefactor_MHz_nm3": 52.04001236608396,
+  "thermal_ratio_300K": 0.99954097779559,
+  "dephasing_Tphi_us_for_Favg_0p999_at_1us": {
+    "2": 799.2498175617186,
+    "4": 1881.1027307722597
+  },
+  "rows": [
+    {
+      "geometry": "parallel",
+      "J_MHz": -0.24685037037037036,
+      "full_tensor_norm_MHz": 0.30232872511222536,
+      "logical_exchange_MHz": 0.12342518518518515,
+      "survival": 0.999999999996492,
+      "unconditional_fidelity_to_longitudinal_target": 0.3999999997694406
+    },
+    {
+      "geometry": "magic",
+      "J_MHz": -2.740589648224327e-17,
+      "full_tensor_norm_MHz": 0.30232872511222536,
+      "logical_exchange_MHz": 0.0,
+      "survival": 0.9999990041903442,
+      "unconditional_fidelity_to_longitudinal_target": 0.9999986361471833
+    },
+    {
+      "geometry": "perpendicular",
+      "J_MHz": 0.12342518518518518,
+      "full_tensor_norm_MHz": 0.30232872511222536,
+      "logical_exchange_MHz": 0.061712592592592576,
+      "survival": 0.999997768163704,
+      "unconditional_fidelity_to_longitudinal_target": 0.782840263590242
+    }
+  ]
+}
