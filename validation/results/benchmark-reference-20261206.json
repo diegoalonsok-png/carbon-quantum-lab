@@ -1,0 +1,52 @@
+{
+  "status": "MODEL ONLY: analytical reference checks, not measured gates",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "signed_J_MHz": -0.24685037037037036,
+  "ideal_CZ_us": 2.0255185327443828,
+  "conditional_phase_error": 4.440892098500626e-16,
+  "dephasing": [
+    {
+      "n": 2,
+      "Tphi_us": 100.0,
+      "duration_us": 1.0,
+      "Favg": 0.9920596681610181,
+      "abs_error": 1.1102230246251565e-16
+    },
+    {
+      "n": 2,
+      "Tphi_us": 650.0,
+      "duration_us": 1.0,
+      "Favg": 0.9987706496746377,
+      "abs_error": 0.0
+    },
+    {
+      "n": 2,
+      "Tphi_us": 1800.0,
+      "duration_us": 1.0,
+      "Favg": 0.9995557406835992,
+      "abs_error": 0.0
+    },
+    {
+      "n": 4,
+      "Tphi_us": 100.0,
+      "duration_us": 1.0,
+      "Favg": 0.981409585187268,
+      "abs_error": 3.3306690738754696e-16
+    },
+    {
+      "n": 4,
+      "Tphi_us": 650.0,
+      "duration_us": 1.0,
+      "Favg": 0.9971096335024157,
+      "abs_error": 2.220446049250313e-16
+    },
+    {
+      "n": 4,
+      "Tphi_us": 1800.0,
+      "duration_us": 1.0,
+      "Favg": 0.9989549742060276,
+      "abs_error": 2.220446049250313e-16
+    }
+  ]
+}
