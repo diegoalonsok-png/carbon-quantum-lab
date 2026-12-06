@@ -246,6 +246,22 @@
       "recorded_at_utc": "2026-12-06T21:56:04Z",
       "timestamp_kind": "result archive commit",
       "executed_at_utc": null
+    },
+    {
+      "id": "MV-16",
+      "model": "GENESIS D9.2a — finite longitudinal refocusing",
+      "source": "site/c7-speculation/C7-RT/genesis-20261206/source/D92a/run.py",
+      "source_git_blob": "d4fc9557c36e3f8b97fe9a1dd06c36b3643dca10",
+      "result": "site/c7-speculation/C7-RT/genesis-20261206/source/D92a/results.json",
+      "result_git_blob": "0f75f964ba7855a3aa021166fa2df4249b980fe1",
+      "evidence": "81-state electronic calculation, all six longitudinal couplings during finite inversions, 210 nominal grid points and 64 common perturbations. Fast pair echo: 262.676 ns, P05=0.994501274 at 50 kHz/0.5% gain SD vs free 0.947027885; P05=0.999009028 at 5 kHz/0.1%. Nominal step-convergence discrepancy ≤8.69e−6.",
+      "limit": "Ideal independently addressed drives; fast case requires 100 MHz peak Rabi; no transverse tensor, wrong-tone effects, nuclear dynamics or bath. Small sample; no certified robustness or physical gate. Moderate-power echo also fails target.",
+      "status": "recorded_numerical_check",
+      "evidence_snapshot": "45e1385c98945848150cdcd5a73e5192b34c9603",
+      "record_commit": "45e1385c98945848150cdcd5a73e5192b34c9603",
+      "recorded_at_utc": "2026-12-06T22:05:29Z",
+      "timestamp_kind": "result archive commit",
+      "executed_at_utc": null
     }
   ],
   "publication_events": [
