@@ -1,0 +1,177 @@
+[
+  {
+    "detuning_rad_us": 0,
+    "phase_rad": 0,
+    "transfer": 1,
+    "fidelity": 1,
+    "corrected": 1
+  },
+  {
+    "detuning_rad_us": 0,
+    "phase_rad": 0.01,
+    "transfer": 1,
+    "fidelity": 0.9999833334722217,
+    "corrected": 1
+  },
+  {
+    "detuning_rad_us": 0,
+    "phase_rad": 0.05,
+    "transfer": 1,
+    "fidelity": 0.9995834201316555,
+    "corrected": 1
+  },
+  {
+    "detuning_rad_us": 0,
+    "phase_rad": 0.1,
+    "transfer": 1,
+    "fidelity": 0.9983347217593419,
+    "corrected": 1
+  },
+  {
+    "detuning_rad_us": 0,
+    "phase_rad": 0.2,
+    "transfer": 1,
+    "fidelity": 0.9933555259470804,
+    "corrected": 1
+  },
+  {
+    "detuning_rad_us": 0.001,
+    "phase_rad": 0,
+    "transfer": 0.9999999746697043,
+    "fidelity": 0.9999999915565682,
+    "corrected": 0.9999999915565682
+  },
+  {
+    "detuning_rad_us": 0.001,
+    "phase_rad": 0.01,
+    "transfer": 0.9999999746697043,
+    "fidelity": 0.9999833250290009,
+    "corrected": 0.9999999915565682
+  },
+  {
+    "detuning_rad_us": 0.001,
+    "phase_rad": 0.05,
+    "transfer": 0.9999999746697043,
+    "fidelity": 0.9995834116934995,
+    "corrected": 0.9999999915565682
+  },
+  {
+    "detuning_rad_us": 0.001,
+    "phase_rad": 0.1,
+    "transfer": 0.9999999746697043,
+    "fidelity": 0.998334713337001,
+    "corrected": 0.9999999915565682
+  },
+  {
+    "detuning_rad_us": 0.001,
+    "phase_rad": 0.2,
+    "transfer": 0.9999999746697043,
+    "fidelity": 0.9933555175878018,
+    "corrected": 0.9999999915565682
+  },
+  {
+    "detuning_rad_us": 0.01,
+    "phase_rad": 0,
+    "transfer": 0.9999974669728673,
+    "fidelity": 0.999999155657355,
+    "corrected": 0.999999155657355
+  },
+  {
+    "detuning_rad_us": 0.01,
+    "phase_rad": 0.01,
+    "transfer": 0.9999974669728673,
+    "fidelity": 0.9999824891506851,
+    "corrected": 0.999999155657355
+  },
+  {
+    "detuning_rad_us": 0.01,
+    "phase_rad": 0.05,
+    "transfer": 0.9999974669728673,
+    "fidelity": 0.999582576316615,
+    "corrected": 0.999999155657355
+  },
+  {
+    "detuning_rad_us": 0.01,
+    "phase_rad": 0.1,
+    "transfer": 0.9999974669728673,
+    "fidelity": 0.9983338795257959,
+    "corrected": 0.999999155657355
+  },
+  {
+    "detuning_rad_us": 0.01,
+    "phase_rad": 0.2,
+    "transfer": 0.9999974669728673,
+    "fidelity": 0.9933546900197574,
+    "corrected": 0.999999155657355
+  },
+  {
+    "detuning_rad_us": 0.05,
+    "phase_rad": 0,
+    "transfer": 0.9999366757966924,
+    "fidelity": 0.999978891765144,
+    "corrected": 0.999978891765144
+  },
+  {
+    "detuning_rad_us": 0.05,
+    "phase_rad": 0.01,
+    "transfer": 0.9999366757966924,
+    "fidelity": 0.9999622257650715,
+    "corrected": 0.999978891765144
+  },
+  {
+    "detuning_rad_us": 0.05,
+    "phase_rad": 0.05,
+    "transfer": 0.9999366757966924,
+    "fidelity": 0.9995623250868024,
+    "corrected": 0.999978891765144
+  },
+  {
+    "detuning_rad_us": 0.05,
+    "phase_rad": 0.1,
+    "transfer": 0.9999366757966924,
+    "fidelity": 0.9983136662515296,
+    "corrected": 0.999978891765144
+  },
+  {
+    "detuning_rad_us": 0.05,
+    "phase_rad": 0.2,
+    "transfer": 0.9999366757966924,
+    "fidelity": 0.9933346280935681,
+    "corrected": 0.999978891765144
+  },
+  {
+    "detuning_rad_us": 0.1,
+    "phase_rad": 0,
+    "transfer": 0.9997467216234812,
+    "fidelity": 0.9999155712012412,
+    "corrected": 0.9999155712012412
+  },
+  {
+    "detuning_rad_us": 0.1,
+    "phase_rad": 0.01,
+    "transfer": 0.9997467216234812,
+    "fidelity": 0.9998989067842321,
+    "corrected": 0.9999155712012412
+  },
+  {
+    "detuning_rad_us": 0.1,
+    "phase_rad": 0.05,
+    "transfer": 0.9997467216234812,
+    "fidelity": 0.9994990440915738,
+    "corrected": 0.9999155712012412
+  },
+  {
+    "detuning_rad_us": 0.1,
+    "phase_rad": 0.1,
+    "transfer": 0.9997467216234812,
+    "fidelity": 0.998250503863423,
+    "corrected": 0.9999155712012412
+  },
+  {
+    "detuning_rad_us": 0.1,
+    "phase_rad": 0.2,
+    "transfer": 0.9997467216234812,
+    "fidelity": 0.9932719386524093,
+    "corrected": 0.9999155712012412
+  }
+]
