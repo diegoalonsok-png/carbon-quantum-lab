@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-07",
+  "status": "MODEL ONLY TRL2",
+  "coefficient_Hz_nm3": 52040000,
+  "encoding": "single quantum",
+  "columns": [
+    "distance_nm",
+    "axial_phase_us",
+    "lateral_phase_us"
+  ],
+  "rows": [
+    [
+      3,
+      0.129708,
+      0.259416
+    ],
+    [
+      4,
+      0.307456,
+      0.614912
+    ],
+    [
+      5,
+      0.6005,
+      1.200999
+    ],
+    [
+      6,
+      1.037663,
+      2.075327
+    ],
+    [
+      10,
+      4.803997,
+      9.607994
+    ],
+    [
+      20,
+      38.431975,
+      76.863951
+    ]
+  ],
+  "gradient_example": {
+    "distance_nm": 4,
+    "detuning_Hz": 200000000,
+    "gamma_Hz_T": 28024000000,
+    "gradient_T_m": 1784184.9842991722
+  },
+  "limitations": "Analytic secular phase only; no pulse, noise, leakage or fabrication validation."
+}
