@@ -1,0 +1,17 @@
+{
+  "count": 14130,
+  "exact_magic": 36,
+  "best": {
+    "position_nm": [
+      -0.802575,
+      -2.764425,
+      0.624225
+    ],
+    "r_nm": 2.9454760331523664,
+    "angle_deg": 125.22724620559599,
+    "J_MHz": 0.003733155265726017,
+    "bound_MHz": 0.21834019124013818,
+    "ready": 0.9896129618377376
+  },
+  "provenance": "Actual Python output subset; run.py regenerates top 20"
+}
