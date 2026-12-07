@@ -1,0 +1,64 @@
+{
+  "status": "architecture proposal; not executed full-system simulator",
+  "temperature_K": 300,
+  "host": "monocrystalline CVD 12C diamond",
+  "orientation": "[111]",
+  "modules": [
+    {
+      "name": "HOST",
+      "scope": "Classical instruction, compiler, scheduler"
+    },
+    {
+      "name": "INIT",
+      "scope": "Optical initialization and charge stability"
+    },
+    {
+      "name": "MAGNETIC POINT",
+      "scope": "Local field profiles, gradients, noise and heating"
+    },
+    {
+      "name": "PHASE LOCK",
+      "scope": "Common clock, MW/RF phase and dynamic decoupling"
+    },
+    {
+      "name": "SPIN CORE",
+      "scope": "Spin-1 NV Hamiltonian, dipolar and hyperfine tensors"
+    },
+    {
+      "name": "ROUTER",
+      "scope": "Selective intra/intermodule gates and spectator isolation"
+    },
+    {
+      "name": "MEMORY",
+      "scope": "15N/13C write, hold, retrieval and reset"
+    },
+    {
+      "name": "QEC",
+      "scope": "Ancillas, syndrome extraction, decoding and feedback"
+    },
+    {
+      "name": "READOUT",
+      "scope": "Optical/electrical measurement, SPAM and classical output"
+    }
+  ],
+  "scale": [
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    100
+  ],
+  "acceptance": {
+    "link_duration_us": 1,
+    "average_gate_fidelity": 0.999,
+    "integrated_benchmark_fidelity": 0.999
+  },
+  "limitations": [
+    "No fabricated device",
+    "No validated simultaneous physical parameters",
+    "No full-system simulation yet"
+  ],
+  "reference": "https://doi.org/10.1038/ncomms4371"
+}
