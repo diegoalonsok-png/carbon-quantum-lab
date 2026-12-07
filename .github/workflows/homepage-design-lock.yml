@@ -1,0 +1,14 @@
+name: Homepage design lock
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify frozen homepage files
+        run: |
+          set -eu
+          test "$(git hash-object 'site/index.html')" = '89e3d8ceaec6fe1828b8f274c011d128d78201a9' || { echo 'Locked file changed: site/index.html'; exit 1; }
+          test "$(git hash-object 'site/index-es.html')" = '7ec09de5864f79f6b76cb529c00f0a86cb76c3e5' || { echo 'Locked file changed: site/index-es.html'; exit 1; }
+          test "$(git hash-object 'site/cql-journal.css')" = 'b5510dce3eb635dede773cac047aa18e51e3a107' || { echo 'Locked file changed: site/cql-journal.css'; exit 1; }
+          test "$(git hash-object 'site/cql-fabrication.css')" = '36df7c01af46aece6a3578f7890464732c9909e6' || { echo 'Locked file changed: site/cql-fabrication.css'; exit 1; }
