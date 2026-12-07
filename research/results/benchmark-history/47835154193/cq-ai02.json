@@ -1,0 +1,102 @@
+{
+  "id": "CQ-AI02",
+  "evidence": "synthetic surrogate benchmark only",
+  "dataset_sha256": "49664d10f4014e7de19d26b1f485b465bed4ae6111e0e6fd639556b546c65f32",
+  "rows": 2000,
+  "room_rows": 365,
+  "torch": "2.6.0+cpu",
+  "feature_warning": "Historical D/E labels retained for comparability; not calibrated electrostatic fields.",
+  "runs": [
+    {
+      "seed": 17,
+      "train_n": 1500,
+      "test_n": 500,
+      "room_test_n": 80,
+      "mae": {
+        "bandgap_meV": 2.3280218422802514,
+        "Isd_nA": 40.39015863911382,
+        "T2_us": 6.793713053968281,
+        "estabilidad_NV_0_1": 0.04029043864117499
+      },
+      "ridge_mae": {
+        "bandgap_meV": 6.203246668397556,
+        "Isd_nA": 171.37719905174845,
+        "T2_us": 6.539895179186649,
+        "estabilidad_NV_0_1": 0.04790459003048221
+      },
+      "room_mae": {
+        "bandgap_meV": 2.454929420725735,
+        "Isd_nA": 47.03484867325146,
+        "T2_us": 6.934665477079551,
+        "estabilidad_NV_0_1": 0.04039353421803502
+      },
+      "room_ridge_mae": {
+        "bandgap_meV": 6.033955558815832,
+        "Isd_nA": 340.6005344241838,
+        "T2_us": 6.4763059476957325,
+        "estabilidad_NV_0_1": 0.05422030447575597
+      }
+    },
+    {
+      "seed": 42,
+      "train_n": 1500,
+      "test_n": 500,
+      "room_test_n": 94,
+      "mae": {
+        "bandgap_meV": 2.3591109436288384,
+        "Isd_nA": 39.12507996463377,
+        "T2_us": 6.943107090107517,
+        "estabilidad_NV_0_1": 0.0426292838697489
+      },
+      "ridge_mae": {
+        "bandgap_meV": 6.359001703992871,
+        "Isd_nA": 170.2328738181699,
+        "T2_us": 6.454341303982096,
+        "estabilidad_NV_0_1": 0.04895477418245881
+      },
+      "room_mae": {
+        "bandgap_meV": 2.392237902379313,
+        "Isd_nA": 47.7890512818501,
+        "T2_us": 7.193085846750217,
+        "estabilidad_NV_0_1": 0.04729160842867286
+      },
+      "room_ridge_mae": {
+        "bandgap_meV": 5.949287667320204,
+        "Isd_nA": 327.2590795766161,
+        "T2_us": 6.591860394235337,
+        "estabilidad_NV_0_1": 0.04551131793994588
+      }
+    },
+    {
+      "seed": 101,
+      "train_n": 1500,
+      "test_n": 500,
+      "room_test_n": 86,
+      "mae": {
+        "bandgap_meV": 2.3589666154906537,
+        "Isd_nA": 32.74588287952033,
+        "T2_us": 7.095574004354991,
+        "estabilidad_NV_0_1": 0.03905021235854158
+      },
+      "ridge_mae": {
+        "bandgap_meV": 5.947526180392325,
+        "Isd_nA": 163.67179227082923,
+        "T2_us": 6.665350360973596,
+        "estabilidad_NV_0_1": 0.04529393966634032
+      },
+      "room_mae": {
+        "bandgap_meV": 2.5352797711460466,
+        "Isd_nA": 52.44823583698362,
+        "T2_us": 6.894780839484708,
+        "estabilidad_NV_0_1": 0.04338608529598283
+      },
+      "room_ridge_mae": {
+        "bandgap_meV": 6.51852987378551,
+        "Isd_nA": 387.13070233256246,
+        "T2_us": 6.447918244331578,
+        "estabilidad_NV_0_1": 0.049737538643304144
+      }
+    }
+  ],
+  "limitations": "Random held-out synthetic rows do not establish experimental generalisation. No hardware, no voltage commands, no claim of quantum advantage."
+}
