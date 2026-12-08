@@ -25,3 +25,15 @@ Additional P19-M reference: [Maurer et al., 2012](https://doi.org/10.1126/scienc
 - Maurer et al. (2012), Room-temperature quantum bit memory exceeding one second, Harvard/MPQ and collaborators, [10.1126/science.1220513](https://doi.org/10.1126/science.1220513). Protected nuclear memory; not a hybrid interface.
 - Cramer et al. (2016), Repeated quantum error correction on a continuously encoded qubit by real-time feedback, QuTech/TU Delft, [10.1038/ncomms11526](https://doi.org/10.1038/ncomms11526). Local diamond QEC; not an ambient-temperature hybrid link.
 - Hermans et al. (2022), Qubit teleportation between non-neighbouring nodes in a quantum network, QuTech/TU Delft, [10.1038/s41586-022-04697-y](https://doi.org/10.1038/s41586-022-04697-y). Diamond network transfer via entanglement; not a demonstrated hBN–diamond interface at 300 K.
+
+## Subsequent P25-B — Physical interface and 4Q consistency review
+Editorial checkpoint 2026-12-08T14:26:56Z (11:26:56 ART). The 4Q allocation is two hBN electronic data spins and two diamond nuclear memories. P20's three-carrier phase code is not implemented in this allocation. P25-B is an effective independent-pair screening, not a calibrated interface.
+
+- London, P. et al. Detecting and polarizing nuclear spins with double resonance on a single electron spin. Physical Review Letters 111, 067601 (2013). Technion / Ulm and collaborators. [10.1103/PhysRevLett.111.067601](https://doi.org/10.1103/PhysRevLett.111.067601). Room-temperature Hartmann–Hahn control in diamond; not intermaterial hBN–diamond transfer.
+- Stern, H. L. et al. A quantum coherent spin in hexagonal boron nitride at ambient conditions. Nature Materials 23, 1379–1385 (2024). [10.1038/s41563-024-01887-z](https://doi.org/10.1038/s41563-024-01887-z). Ambient spin control, not moiré ESR tuning.
+- Kim, D. S. et al. (2024), [10.1038/s41563-023-01637-7](https://doi.org/10.1038/s41563-023-01637-7). Electrostatic superlattice precedent, not deterministic defect placement.
+- Gao et al. (2025), [10.1038/s41586-025-09258-7](https://doi.org/10.1038/s41586-025-09258-7), and (2026), [10.1038/s41563-026-02805-1](https://doi.org/10.1038/s41563-026-02805-1). Local hBN spin control and local entanglement; 38 us electron coherence under DD is not gate or spin-lock coherence.
+- Maurer et al. (2012), [10.1126/science.1220513](https://doi.org/10.1126/science.1220513). Protected diamond memory, not a surface-specific coherence measurement.
+- Cramer et al. (2016), [10.1038/ncomms11526](https://doi.org/10.1038/ncomms11526). QEC at 4 K, distinct from the specified four-spin allocation.
+
+See [bilingual technical chapter](architecture-4q-academic-p25b.md) and [complete primary-metric CSV](../../validation/hbn_p25b_all_primary_metrics.csv). These are independently published precedents, not institutional endorsements or validation of GENESIS.
