@@ -1,0 +1,104 @@
+{
+  "id": "CQ-AI03",
+  "evidence": "synthetic only",
+  "dataset_sha256": "49664d10f4014e7de19d26b1f485b465bed4ae6111e0e6fd639556b546c65f32",
+  "torch": "2.6.0+cpu",
+  "train_n": 981,
+  "validation_n": 327,
+  "validation_ranking": [
+    {
+      "model": "(128, 128, 64)-0.001-SiLU",
+      "normalized_mae": 0.2878478169441223
+    },
+    {
+      "model": "(128, 128, 64)-0.0003-SiLU",
+      "normalized_mae": 0.29522839188575745
+    },
+    {
+      "model": "(128, 64)-0.001-SiLU",
+      "normalized_mae": 0.296876460313797
+    },
+    {
+      "model": "(128, 128, 64)-0.001-ReLU",
+      "normalized_mae": 0.2984008193016052
+    },
+    {
+      "model": "(128, 128, 64)-0.0003-ReLU",
+      "normalized_mae": 0.30081966519355774
+    },
+    {
+      "model": "(64, 64)-0.001-ReLU",
+      "normalized_mae": 0.30367887020111084
+    },
+    {
+      "model": "(128, 64)-0.001-ReLU",
+      "normalized_mae": 0.3038138747215271
+    },
+    {
+      "model": "(128, 64)-0.0003-ReLU",
+      "normalized_mae": 0.3104119598865509
+    },
+    {
+      "model": "(64, 64)-0.0003-ReLU",
+      "normalized_mae": 0.318060964345932
+    },
+    {
+      "model": "(128, 64)-0.0003-SiLU",
+      "normalized_mae": 0.3344970941543579
+    },
+    {
+      "model": "(64, 64)-0.001-SiLU",
+      "normalized_mae": 0.3348257541656494
+    },
+    {
+      "model": "(64, 64)-0.0003-SiLU",
+      "normalized_mae": 0.33577820658683777
+    },
+    {
+      "model": "ridge",
+      "normalized_mae": 0.38502267003059387
+    }
+  ],
+  "selected": "(128, 128, 64)-0.001-SiLU",
+  "test": {
+    "n": 327,
+    "normalized_mae": 0.27737104892730713,
+    "mae": {
+      "bandgap_meV": 1.7720583302301551,
+      "Isd_nA": 19.22755115331128,
+      "T2_us": 6.587601335185605,
+      "estabilidad_NV_0_1": 0.041630206551261116
+    }
+  },
+  "ridge_test": {
+    "n": 327,
+    "normalized_mae": 0.3888624906539917,
+    "mae": {
+      "bandgap_meV": 6.5854679566634555,
+      "Isd_nA": 57.802903550671964,
+      "T2_us": 6.47091603616746,
+      "estabilidad_NV_0_1": 0.04887833543761921
+    }
+  },
+  "ambient_holdout": {
+    "n": 365,
+    "normalized_mae": 0.8768166899681091,
+    "mae": {
+      "bandgap_meV": 4.615903582582612,
+      "Isd_nA": 354.7566376448408,
+      "T2_us": 7.209412290954562,
+      "estabilidad_NV_0_1": 0.06948251292213103
+    }
+  },
+  "ridge_ambient": {
+    "n": 365,
+    "normalized_mae": 1.0015041828155518,
+    "mae": {
+      "bandgap_meV": 6.3458000751022805,
+      "Isd_nA": 465.8644901371258,
+      "T2_us": 6.664306847673362,
+      "estabilidad_NV_0_1": 0.04911672238044376
+    }
+  },
+  "limitations": "Fixed holdouts must not be used for repeated tuning. Synthetic labels and historical D/E features are not calibrated physical data. No experimental or hardware claims."
+}
