@@ -1,0 +1,30 @@
+{
+  "status": "MODEL ONLY / TRL 2",
+  "scope": "Selected archived numerical results; no fresh full replay",
+  "pulse": {
+    "duration_us": 27,
+    "detuning_kHz": -16,
+    "carrier_MHz": 2591.361576288989,
+    "area_cycles": 0.9999999999999997,
+    "samples": 1600,
+    "qualification": "Numerically regenerated effective Rabi envelope, not a calibrated hardware waveform"
+  },
+  "gate": {
+    "average_fidelity": 0.9990004958823839,
+    "entanglement_fidelity": 0.9987506198529799,
+    "refined_1600_steps_average_fidelity": 0.9990004939211339,
+    "worst_sampled_stress": 0.9944745350892147
+  },
+  "readout": {
+    "fixed_q": 0.000001,
+    "probe_ms": 0.75,
+    "reads_per_bit": 15,
+    "worst_state_register_correctness": 0.9999828276262839,
+    "all50_joint_correctness": 0.9991417424557234,
+    "partial_cycle_ms": 25.527,
+    "projected_shots_s": 1958.7103850824617,
+    "projected_wire_Mbit_s": 2.0370588004857604,
+    "time_dependent_best_all50": 0.998748851680073,
+    "time_dependent_target_met": false
+  }
+}
