@@ -1,0 +1,41 @@
+{
+  "torch": "2.10.0+cpu",
+  "input_fidelity": 0.9705349129154996,
+  "unitary_upper_bound": 0.9743041027658127,
+  "ideal_phase": 0.9742342852009271,
+  "rows": [
+    {
+      "rate_MHz": 0.1,
+      "pulse_ns": 98.85962608151208,
+      "B_increment_uT": 3.5682490066886827,
+      "F": 0.9712607808096579,
+      "raw_Bell_overlap": 0.9426988538896013,
+      "phase_rad_per_spin": -0.06211533500686245
+    },
+    {
+      "rate_MHz": 1,
+      "pulse_ns": 9.885962608151209,
+      "B_increment_uT": 35.68249006688683,
+      "F": 0.9739363081525477,
+      "raw_Bell_overlap": 0.9452684303497126,
+      "phase_rad_per_spin": -0.06211533500686245
+    },
+    {
+      "rate_MHz": 5,
+      "pulse_ns": 1.9771925216302417,
+      "B_increment_uT": 178.41245033443414,
+      "F": 0.974174678633627,
+      "raw_Bell_overlap": 0.945497361359741,
+      "phase_rad_per_spin": -0.06211533500686245
+    },
+    {
+      "rate_MHz": 10,
+      "pulse_ns": 0.9885962608151209,
+      "B_increment_uT": 356.8249006688683,
+      "F": 0.9742044812199554,
+      "raw_Bell_overlap": 0.9455259837636509,
+      "phase_rad_per_spin": -0.06211533500686245
+    }
+  ],
+  "readout_error_per_bit": 0.01
+}
