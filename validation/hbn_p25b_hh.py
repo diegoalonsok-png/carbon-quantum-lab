@@ -6,7 +6,7 @@ import numpy as np, scipy, torch, json, itertools
 from scipy.linalg import expm
 from scipy.optimize import minimize_scalar
 from pathlib import Path
-I=np.eye(2,dtype=complex); X=np.array([[0,1],[1,0]],complex); Y=np.array([[0,-1j],[1j,0]],complex); Z=np.diag([1,-1]).astype(complex)
+I=np.eye(2,dtype=complex); X=np.array([[0,1],[1,0]],complex); Y=np.array([[0,-1j],[1j,0]]); Z=np.diag([1,-1]).astype(complex)
 P=(I,X,Y,Z); k=np.kron; I4=np.eye(4); sp=(X+1j*Y)/2; sm=sp.T.conj()
 D0=0.019878679574 # MHz nm^3, electron/13C point dipole
 nu=.53525 # 50 mT nuclear Larmor MHz
