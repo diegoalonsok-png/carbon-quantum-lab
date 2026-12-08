@@ -20,3 +20,8 @@
 | P19-M | Cramer et al. (2016), repeated quantum error correction; Maurer et al. (2012), protected room-temperature memory | QuTech / TU Delft; Harvard / MPQ | [10.1038/ncomms11526](https://doi.org/10.1038/ncomms11526) | QEC experiment at 4 K; separate room-temperature memory experiment DOI 10.1126/science.1220513. No demonstration of combined room-temperature protocol. |
 
 Additional P19-M reference: [Maurer et al., 2012](https://doi.org/10.1126/science.1220513). The one-second protected memory is not a measurement of T1=100 s. No measured hBN–diamond interface.
+
+## P20 — Encoded transfer to diamond memory
+- Maurer et al. (2012), Room-temperature quantum bit memory exceeding one second, Harvard/MPQ and collaborators, [10.1126/science.1220513](https://doi.org/10.1126/science.1220513). Protected nuclear memory; not a hybrid interface.
+- Cramer et al. (2016), Repeated quantum error correction on a continuously encoded qubit by real-time feedback, QuTech/TU Delft, [10.1038/ncomms11526](https://doi.org/10.1038/ncomms11526). Local diamond QEC; not an ambient-temperature hybrid link.
+- Hermans et al. (2022), Qubit teleportation between non-neighbouring nodes in a quantum network, QuTech/TU Delft, [10.1038/s41586-022-04697-y](https://doi.org/10.1038/s41586-022-04697-y). Diamond network transfer via entanglement; not a demonstrated hBN–diamond interface at 300 K.
