@@ -1,0 +1,42 @@
+{
+  "record": "CQL-GENESIS-HYBRID-THEORY-20261208",
+  "source_commit": "7705f69b7abe07ececfcd9ca57da9da6357ae959",
+  "classification": "MODEL ONLY / TRL 2",
+  "sources": [
+    {
+      "path": "site/c7-genesis-diamond-20261207.html",
+      "blob_sha": "dc9c48d90f4c1088461c16c2fbde979af80648e2",
+      "tables": 15
+    },
+    {
+      "path": "site/genesis-hbn-4q-p25b.html",
+      "blob_sha": "e5d9d094fc3f4244fb7da40525b94feb3f2e2148",
+      "tables": 3
+    },
+    {
+      "path": "site/genesis-hbn-archive-20261208.html",
+      "blob_sha": "150ca9c9478a0638604a12f29001a354b3d044dd",
+      "tables": 2
+    },
+    {
+      "path": "site/genesis-memory-r14-r17-20261208.html",
+      "blob_sha": "1dd6b4334db85723a58b215136d74ba7d36cc282",
+      "tables": 3
+    },
+    {
+      "path": "site/genesis-hbn-moire-photonic.html",
+      "blob_sha": "969c9e030349802c854b8e5b87b49ff7727c3e08",
+      "tables": 14
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/archive.html",
+      "blob_sha": "cecc77da8662ef3a030b408bcce6c3bd2ef11a03",
+      "tables": 1
+    }
+  ],
+  "tables": 38,
+  "figure_elements": 4,
+  "engine_link_count": 87,
+  "data_link_count": 75,
+  "notes": "Link counts are not unique executable counts. Historical missing originals not recovered. No new simulation."
+}
