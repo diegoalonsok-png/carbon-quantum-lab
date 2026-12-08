@@ -1,0 +1,24 @@
+{
+  "title": "Numerical Feasibility and Error-Budget Analysis of a 50-Module Room-Temperature Diamond Quantum Computing Architecture",
+  "description": "We investigate fifty independent two-nuclear-spin registers in isotopically enriched diamond, each mediated by an electronic nitrogen-vacancy centre and coupled to classical acquisition. A twelve-level model predicts nominal average CZ fidelity 0.99900050 for a 27 microsecond Gaussian pulse at -16 kHz detuning with ideal phase compensation; the worst sampled stress point gives 0.99447454. The asymmetric readout model gives worst-state joint readout 0.99914174 at a partial cycle of 25.527 ms under fixed, unmeasured nuclear flip assumptions. No tested illumination-dependent flip setting meets 0.999. A conventional CPU readily solves the two-spin benchmark. Model-only TRL 2; no physical operation, peer review or computational advantage established.",
+  "creators": [
+    {
+      "name": "Kurilo, Diego A.",
+      "affiliation": "Carbon Quantum Lab"
+    }
+  ],
+  "version": "R65.1",
+  "resource_type_recommendation": "Publication / Report",
+  "keywords": [
+    "nitrogen-vacancy centre",
+    "diamond",
+    "nuclear spin",
+    "quantum computing",
+    "numerical simulation",
+    "Choi matrix",
+    "spin-to-charge conversion"
+  ],
+  "doi": null,
+  "related_identifier_proposed": "10.5281/zenodo.24832293 (verify prior record)",
+  "license_proposed": "CC BY 4.0 for original text/data; MIT for original code, subject to author rights confirmation"
+}
