@@ -1,0 +1,20 @@
+# GENESIS R50 — Procesamiento distribuido de subtareas cuánticas completas
+Carbon Quantum Lab · 8 diciembre 2026 · MODEL ONLY / TRL 2
+
+## Tesis seleccionada
+La CPU descompone un problema clásico en subtareas completas independientes. Cada unidad GENESIS posee dos cúbits electrónicos NV− y ejecuta su propio circuito de dimensión 4. No se divide un estado cuántico común, no hay QPU integradora final y no se especifica láser en la arquitectura general. La interfaz física de medición continúa pendiente. Las respuestas clásicas se reúnen en una CPU convencional mediante una función de reducción; pueden existir etapas sucesivas con dependencias clásicas. No se afirma que una QPU de dos cúbits pueda pintar, cantar o calcular problemas arbitrarios sin el software y procesamiento clásico correspondiente.
+
+## Ensayo ejecutado
+El motor genesis_r50.py calcula tres circuitos ideales: CNOT sobre |10> (A=3), interferencia con oráculo de fase de dos bits (B=2), y Grover con un elemento marcado de cuatro (C=1). El reductor clásico F=(A+1)(B+2)+C² devuelve 17. Se comprueba que cada salida ideal tiene probabilidad unitaria dentro de la precisión numérica. No se simula en este ensayo la física de pulsos de estos tres circuitos, sino sus unitarias ideales y un canal efectivo de acierto.
+
+## Redundancia global
+Para un resultado determinista, cada paquete se repite n veces y se exige mayoría estricta. P_i=Pr[Binomial(n_i,p_i)>n_i/2]. La probabilidad de que todos los paquetes sean correctos bajo independencia es producto_i P_i; incluso sin independencia entre paquetes, la cota de unión es 1−sum_i(1−P_i), si las cotas individuales son válidas. Para objetivo global 99,9%, asignar a cada una de M tareas un presupuesto de error 0,001/M, o presupuestos desiguales cuya suma no exceda 0,001. La independencia de disparos dentro de cada tarea sigue siendo hipótesis. No confundir concordancia con certeza ni fidelidad de estado con acierto clásico.
+Se adopta p=0,831510494220156 del escenario favorable R46 y p=0,7047496841978739 del intermedio exclusivamente como proxies hipotéticos, no como eficiencias demostradas de los tres circuitos. p=0,42871987453158833 de R44 directo no garantiza mayoría estricta correcta.
+Resultados: favorable n=17 por tarea, P_global=0,9978396747817759; n=21, P_global=0,9993791162778604, cota de unión=0,9993789877346527. Monte Carlo 200000 trabajos, 199856 correctos en las tres tareas (99,928%). Intermedio n=63, P_global=0,9990409829736545, 199808/200000. Fallo común de probabilidad 0,002 reduce el favorable a 0,9973803580453047: no alcanza objetivo. Son resultados matemáticos y simulaciones de indicadores de acierto, no 200000 ejecuciones de hardware.
+Con la latencia ilustrativa de R46 de 535,827 µs/disparo y tres módulos, 21 disparos por módulo implican 11,252 ms de tiempo paralelo frente a 33,757 ms secuencial ideal. No se han medido latencias reales, comunicación, integración, reinicio ni calentamiento.
+
+## Prueba negativa
+GHZ+ y GHZ− de cuatro cúbits tienen la misma matriz reducida para cada par, pero son ortogonales. Las mediciones locales pueden distinguir algunas correlaciones globales con protocolos adecuados, pero no se puede reconstruir arbitrariamente un circuito coherente global a partir de resultados locales independientes. R50 se limita a subtareas con interfaz clásica; no es un registro global de 2N cúbits ni demuestra ventaja cuántica.
+
+## Cierre operativo
+CPU planifica tareas con identificador y programa, asigna presupuesto de error, ejecuta lotes prefijados o una parada secuencial con error controlado, conserva todas las observaciones y sus calibraciones, integra la solución, verifica escritura durable y apaga módulos. Si algún paquete no alcanza criterio, registra INDETERMINADO y no declara 99,9%. Para algoritmos probabilísticos, estimar distribuciones con incertidumbre en vez de votar un resultado fijo. Antes de escalar: calibrar cada circuito, matriz de lectura, reset físico, deriva, correlación temporal y diafonía entre módulos. No se ha validado hardware.
