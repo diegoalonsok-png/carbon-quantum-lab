@@ -1,0 +1,80 @@
+HBN-P13–P2 · Informe de validación independiente
+Veredicto: TRL 2 sostenido, matemáticas internas P0/P2/P5 correctas, P8–P10 reproducibles desde los archivos suministrados, P4 no reproducible desde esos mismos archivos, y ninguna parte demuestra un procesador, entrelazamiento entre dos defectos, puerta todo-óptica ni reset que preserve memoria.
+
+TRL 2 es la calificación correcta: concepto formulado, aplicación especulativa, sin prueba experimental del concepto. En la escala de la NASA, TRL 2 es precisamente “aplicación identificada pero especulativa, sin prueba experimental”, y TRL 3 exigiría ya demostración analítica y experimental de la función crítica. 
+
+1. Lo que sí se reproduce
+Verifiqué por cálculo independiente, no por copiar las tablas:
+
+P5, grafo vs Bell bajo desfasaje Z puro: todos los valores coinciden. Por ejemplo, r = 3 nm, β = 90°: F grafo = 99.319247%, F Bell = 99.320410%; r = 10 nm, β = 0°: 88.452740% / 88.806846%. La distinción es real: ZZ estabiliza a Φ+, ninguno de ZI, IZ, ZZ estabiliza al grafo. Una Hadamard ideal posterior no mejora la fidelidad porque el ruido también transforma de base.
+P0, tabla moiré: L = a / [2 sin(θ/2)], j = 51.92 kHz × (10 nm / r)³, tCZ = 1 / (2j) y F = [(1 + exp(−tCZ/T₂))/2]² reproducen 54.252% a 1°, 81.100% a 1.5°, 91.268% a 2°, 97.284% a 3° y 99.326% a 4.8°, con T₂ = 38 μs como escenario, no medida.
+P2: tCZ = 0.260015 μs a 3 nm, 1.203775 μs a 5 nm, 9.630200 μs a 10 nm. Correcto.
+Selectividad óptica lorentziana: C = 1 / [1 + 4(Δ/Γ)²]. Para C ≤ 10⁻³ por vecino, Δ/Γ ≥ 15.80; para suma ≤ 10⁻³ con M vecinos iguales, Δ/Γ ≥ 50 (M = 10), 158.11 (M = 100), 500 (M = 1000). Correcto como cota de absorción, no como error de puerta. Rayleigh a 532 nm, NA = 0.9: ∼361 nm, muy superior a la celda moiré.
+Estadística del dímero: para ρ = 1 defecto/μm², A = 10 000 μm², pares no ordenados = Aρ²π(rₘₐₓ² − rₘᵢₙ²)/2. Da 0.251 pares a 3–5 nm y 1.429 pares a 3–10 nm, es decir, un par por ∼6 996 μm² a 3–10 nm antes de rendimiento óptico, identificación y selección. Correcto. No es una densidad medida.
+2. P8–P10: reproducción desde los archivos
+Los archivos hbn_p8.py, hbn_p9.py, hbn_p8_results.json, hbn_p9_results.json y run_p10.log en el contenedor confirman:
+
+P8, barrido de 48 casos: mejor recuperado 97.02378% a 3 nm, T2e = 38 μs, T2n = 162 μs, Aeff = 5 MHz, hold 0; 7 casos > 90%, 0 casos > 99%. Coincide con el texto.
+P9, mejor barrido Rabi/echo: sin corregir 97.05349%, con fase 97.42343%, cota superior unitaria λₘₐₓ = 97.43041%. Coincide. La diferencia fase − sin fase es sólo ∼0.37 puntos: la corrección de fase no rescata información mixta perdida.
+P9, escenario combinado + coherencia electrónica: fase corregida 99.29257%. Coincide, pero es un escenario combinado de parámetros objetivo no medidos: reset más rápido, menor error de transferencia, memoria más larga y mayor coherencia electrónica a la vez. No debe citarse como “P9 alcanza 99.29%” sin enumerar los cuatro cambios simultáneos.
+P10: fase por espín −0.0621153 rad, tabla de pulsos verificada: 0.1 MHz → 98.860 ns, 3.568 μT, 97.12608%; 1 MHz → 9.886 ns, 35.682 μT, 97.39363%; 5 MHz → 1.977 ns, 178.412 μT, 97.41747%; 10 MHz → 0.989 ns, 356.825 μT, 97.42045%. El “raw estimate” usa 1% de error de bit, no 10%: 94.26989% a 94.55260%. Esa es la cifra que debe acompañar siempre a P10. Preferir Z virtual calibrada; el pulso físico es alternativa, no demostración.
+3. Corrección importante: P4 no coincide con el motor P8 suministrado
+El texto de P4 afirma etapas 94.6769% / 93.7509% / 85.2912% / 84.4900% y estrés de reset 84.490% / 66.476% / 33.186% / 25.001% para 1/10/100/1000 eventos.
+
+El baseline del JSON de P8 es otro conjunto de parámetros: r = 5 nm (no 3 nm), A = 1 MHz (no el valor de P4), hold 10 μs, y da 94.3159% / 92.2829% / 84.0800% / 82.3492%. El estrés de reset en el log de P8, para el mejor caso, es 97.0238% / 91.4264% / 58.4962% a 1/10/100 eventos, no los valores de P4.
+
+Conclusión: P4 parece corresponder a una versión anterior u otro conjunto de parámetros, no al motor P8 entregado. No debe presentarse como reproducido por P8. Hay que fijar una única versión de parámetros y regenerar P4 desde ella, o etiquetar P4 como histórico y no compararlo con P8–P10.
+
+4. P11–P13: consistencia y límites
+P11 es coherente en dirección: el primer viaje optimista da 99.697% porque excluye CZ, preparación y cómputo, mientras P9 integrado optimista da 99.29257%. A 100 viajes optimistas, 73.546% y negatividad 0.250345; a 1000 viajes, negatividad cero en ambos escenarios. Correcto no leer P11 como “el procesador aguanta 100 viajes”: no hay reinicialización de estado, ni CZ, ni lectura por ciclo.
+P12: la DFS cancela ruido longitudinal común en el límite ideal, no relajación independiente ni fuga. El costo es real: dos núcleos físicos por un cúbit lógico. A 100 resets, DFS + XY8 da 82.8334% frente a 91.8690% de un núcleo solo con XY8 en el mismo modelo: con correlación 0.9, la DFS empeora el resultado porque la fuga se cuenta como fallo y la supervivencia cae a 89.9018%. La DFS sólo ayuda si la correlación espacial es casi perfecta y la fuga es despreciable. No es una mejora genérica.
+P12 vs P13 no son directamente comparables: P12 usa pulsos π ideales instantáneos; P13 usa pulsos finitos. Que P13 dé ∼89.5% a 160 μs y P12 dé 91.87% a 100 resets no establece que los pulsos finitos cuesten sólo ∼2 puntos, porque los relojes y los modelos de reset no son el mismo.
+P13: la conclusión “el timing importa más que la forma” está apoyada dentro del modelo: gaussiano y cuadrado a igual área/duración difieren por ≤0.02 puntos; 2 μs de separación da casi la misma protección que 1 μs a la mitad del duty. Pero hay una anomalía de reporte: el SE Monte Carlo citado de 0.00224 puntos porcentuales para el caso seleccionado implicaría una desviación estándar de ∼0.05 puntos en 512 trayectorias, implausiblemente pequeña para un estimador de fidelidad de este tipo. Probable confusión de unidades (0.224 pp) o SE de otra cantidad. Debe corregirse antes de usar P13 para elegir hardware. Tampoco hay óptimo global establecido, ni espectro de ruido medido, ni potencia RF pico/promedio, ni viabilidad de 160 resets como ciclos completos.
+5. Física: qué es precedente y qué no
+Precedente real, local, no del dímero:
+
+Gao et al., Nature 2025: control coherente de un único espín nuclear ¹³C con un defecto relacionado con carbono en hBN, puerta π nuclear hasta 99.75% a temperatura ambiente. 
+El mismo programa reporta coherencia electrónica extendida por desacoplamiento dinámico hasta 38 μs. Ese 38 μs es bajo CPMG/DD, no coherencia compatible con puerta durante CZ, SWAP o reset óptico.
+El defecto importa: en ensembles de vacante de boro V_B⁻ se han medido T₁ ≈ 18 μs y T₂ ≈ 2 μs a temperatura ambiente. No se puede trasladar T₁/T₂ de un defecto a otro. P0–P13 deben nombrar la especie, no “el defecto de hBN”. 
+Moiré:
+
+Kim et al., Nature Materials 2024: capas de hBN giradas imponen un potencial electrostático periódico descrito por polarización por redistribución de carga interfacial. Eso demuestra potencial electrostático, no desplazamiento de transición óptica ni de frecuencia de espín del defecto, ni sintonía ESR. V₀ = 100 mV es ilustrativo; 100 mV no son automáticamente 100 meV de desplazamiento óptico. Falta dipolo diferencial, polarizabilidad y campo local. 
+Acoplamiento dipolar:
+
+La aproximación secular retiene el término A; el término B es pseudo-secular y relevante para espines iguales, mientras C–F son no seculares. Por eso el modelo Ising H/h = jZZ/4 es condicional: para espines iguales, el residuo flip-flop (XX + YY) no se puede descartar por decreto. P3 lo trata correctamente como residuo a acotar (0.05 / 0.2 MHz bajan la fidelidad a 98.8256% / 97.4552% a 20 MHz), pero ese residuo debe medirse, no fijarse como escenario. 
+Direccionamiento espectral:
+
+La idea de resolver por frecuencia en vez de por foco tiene precedente conceptual: gradientes de campo o desplazamientos AC-Stark levantan la degeneración por posición. Pero en hBN el mecanismo de desplazamiento (Stark de espín, Stark óptico, tensión) no está medido para el defecto candidato. Sin Δ y Γ medidos, la cota Δ/Γ ≥ 15.80 es aritmética vacía. 
+6. Fidelidad 99% no es umbral de tolerancia
+El texto ya lo corrige para P11 y debe aplicarse en todo el paquete: un solapamiento Bell de 99% no es un umbral universal de tolerancia a fallos. Para el código de superficie, los umbrales simulados están entre 0.502% y 1.140% por puerta según modelo de ruido y circuito, y el código exige puertas vecinas en dos dimensiones con errores de ∼1% o menos. Eso es error por puerta bajo un modelo de ruido especificado, no solapamiento de un estado Bell preparado en un escenario condicional. Comparar 97.42% o 99.29% de solapamiento Bell con “umbral 99%” es un error de categoría. 
+
+7. Brechas que bloquean TRL 3
+Especie y espín: identificar M0: carga, g, ODMR, contraste, g²(0), T₁, Ramsey, echo; distinguir S = 1/2 de subespacio S = 1.
+Coherencia compatible con puerta: medir T₂ durante MW, CZ, SWAP y reset, no sólo T₂ CPMG en reposo.
+Tensor hiperfino real: Aeff = 5 MHz es un parámetro efectivo. Sin tensor medido, SWAP y reset son canales fenomenológicos.
+Reset físico: P4/P7/P11/P12 modelan reset como flip de fase + tiempo transcurrido. Falta dinámica óptica, conversión de carga, calentamiento, fotoionización y efecto sobre la memoria nuclear. El control “idle emparejado” no demuestra reset inocuo; demuestra que el tiempo transcurrido domina en ese modelo.
+Pulsos finitos + detuning: con pulsos de duración finita, un detuning estático ya no se puede ignorar: puede dividir la resonancia en CPMG y modular la amplitud en XY8. P12 (pulsos ideales) y P13 (pulsos finitos sin error de control pulso a pulso más allá de OU) no cierran esta brecha. 
+Lectura: el precedente experimental citado es ∼1 fotón por pulso de lectura y eficiencia de lectura de un solo disparo η = 0.12, no 99% de fidelidad de detector. Cualquier “raw Bell witness” debe usar la estadística real de fotones y un intervalo de confianza, no un error de bit asumido.
+Dímero: sin dos defectos identificados, sin J firmado medido, sin tomografía del espectador, no hay P3. La búsqueda es por screening estadístico, no implantación determinista.
+La DFS experimental previa en otros sistemas muestra que la protección contra desfasaje colectivo es real bajo ruido colectivo, pero también que depende de que el ruido sea efectivamente colectivo. En hBN, la correlación espacial 0 / 0.9 / 1 de P12 es una hipótesis, no una medida. 
+
+8. Protocolo falsable mínimo para TRL 3
+M0: especie, espín, carga, T₁, T₂*, T₂ echo, contraste ODMR. Si no hay espín direccionable, se detiene.
+M1: mapa defecto vs registro moiré y controles sin giro. Si la modulación no supera el desorden, se abandona moiré como direccionador.
+M2: Rabi/Ramsey de un defecto, tomografía del espectador, presupuesto de crosstalk. Meta de ingeniería: error por operación no objetivo ≤10⁻³, sin llamarlo umbral universal.
+M3: J firmado y tensor completo, puerta con echo que conserva ZZ, solapamiento Bell con límite inferior de confianza >0.5, meta ≥0.9, SPAM reportado por separado.
+M4: memoria ¹³C, supervivencia tras 1/10/100/1000 resets frente a control idle con igual tiempo y igual exposición láser, no sólo igual tiempo.
+Antes de elegir hardware de P13: espectro de ruido medido, potencia RF pico/promedio, tasas RF hiperfinas medidas, y test de convergencia determinista (no sólo cambio de semilla/paso).
+9. Qué debe corregirse en el paquete
+Etiquetar P4 como versión no reproducida por el motor P8 entregado, o regenerarlo con parámetros únicos.
+Corregir el SE de P13 y declarar semilla, paso y número de trayectorias para P11–P13, cuyo código no estaba en el contenedor en esta revisión.
+En P9/P10, citar siempre juntos: 97.05349% sin corregir, 97.42343% con fase, λₘₐₓ 97.43041%, y raw con 1% de error de bit.
+En P9 optimista, enumerar los cuatro cambios simultáneos que dan 99.29257%.
+En P12, no presentar DFS como mejora genérica: a corr = 0.9 y 100 resets, empeora frente a XY8 solo en el modelo.
+Separar siempre: solapamiento Bell de un estado, fidelidad media de canal, fidelidad de puerta. No son intercambiables.
+Mantener GENESIS DIAMOND R14 separado. Ningún resultado de hBN eleva su TRL, y viceversa.
+Línea final: el paquete es un modelo condicional internamente coherente en sus partes analíticas y reproducible en P8–P10, con las correcciones anteriores. No es evidencia de un procesador cuántico bidimensional a 300 K.
+
+
+
+Pregunta a Meta AI...
