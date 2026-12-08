@@ -1,0 +1,51 @@
+[
+  {
+    "claim": "NV physics and entanglement",
+    "paper": "Dolde et al., Nature Physics 9, 139–143 (2013)",
+    "doi": "10.1038/nphys2545",
+    "evidence": "Room-temperature entanglement of two defect spins.",
+    "limit": "Not validation of the proposed crystal or 50-module array."
+  },
+  {
+    "claim": "Single-source optical spin measurement",
+    "paper": "Error corrected spin-state readout in a nanodiamond, npj Quantum Information (2019)",
+    "doi": "10.1038/s41534-019-0126-2",
+    "evidence": "532 nm laser modulated for initialization and 350 ns readout; fluorescence collected by fibre and APD.",
+    "limit": "Not joint direct single-pulse readout of two coupled NVs."
+  },
+  {
+    "claim": "Direct fluorescence limitations",
+    "paper": "Robust all-optical single-shot readout of nitrogen-vacancy centers in diamond, Nature Communications 12, 532 (2021)",
+    "doi": "10.1038/s41467-020-20755-3",
+    "evidence": "Conventional direct fluorescence has a short-lived contrast, approximately 250 ns in the reported discussion; alternative charge conversion improves readout.",
+    "limit": "Charge-conversion results cannot be transferred to memory-free direct fluorescence."
+  },
+  {
+    "claim": "Fibre optical interface",
+    "paper": "Electron spin manipulation and readout through an optical fiber, Scientific Reports 4, 5362 (2014)",
+    "doi": "10.1038/srep05362",
+    "evidence": "NV-containing microcrystal on fibre tip; optical excitation and fluorescence collection through fibre, microwave control.",
+    "limit": "Ensemble demonstration, not independent measurement of a nanoscale two-spin pair."
+  },
+  {
+    "claim": "Joint pair readout",
+    "paper": "Joliffe et al., Readout of strongly coupled NV center-pair spin states with deep neural networks (2025)",
+    "doi": "10.1088/2058-9565/adf2d6",
+    "evidence": "Photon-statistics inference for unresolved coupled NV pair, using spin-to-charge conversion.",
+    "limit": "Not direct single-pulse memory-free fluorescence, nor 99.9% system recovery."
+  },
+  {
+    "claim": "Historical SCC comparison",
+    "paper": "Shields et al., Physical Review Letters 114, 136402 (2015)",
+    "doi": "10.1103/PhysRevLett.114.136402",
+    "evidence": "Spin-to-charge conversion using multiple optical pulses and subsequent charge measurement.",
+    "limit": "Excluded from the new no-intermediate-storage baseline; retained as historical evidence."
+  },
+  {
+    "claim": "Classical data integration",
+    "paper": "FELIX: The New Readout System for the ATLAS Detector (2019)",
+    "doi": "10.1109/NSS/MIC42101.2019.9060037",
+    "evidence": "FPGA and optical detector links routed to commodity servers and networks.",
+    "limit": "Engineering precedent for classical signals only, not quantum measurement."
+  }
+]

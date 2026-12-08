@@ -141,3 +141,6 @@ Publicación científica abierta y defensiva elegida por el autor; no equivale a
 
 **[Inventario de pendientes y decisiones](research/journal/2026-12-01.md)**. Se preservan los originales sin afirmar que la recuperación sea completa. Los binarios y datos no recuperados siguen pendientes.
 
+
+## GENESIS-100 R54
+[English machine article](site/genesis-100-article-20261208/index.html) · [Direct laser capture](site/genesis-direct-readout-20261208/index.html) · [DOI evidence](site/academic-evidence-20261208/index.html). MODEL ONLY / TRL 2.
