@@ -1,0 +1,96 @@
+Dictamen de auditoría técnica: el paquete HBN–P8–P10 presenta un modelo numérico internamente consistente, riguroso en su formulación de matriz densidad y honestamente acotado en TRL 2, pero su viabilidad experimental a 300 K sigue condicionada por cinco supuestos físicos aún no demostrados en laboratorio.
+A continuación se presenta la verificación exhaustiva de los diez puntos solicitados para Carbon Quantum Lab — GENESIS hBN–DIMER P8–P10, separando estrictamente la evidencia experimental publicada, los resultados condicionales de simulación y las hipótesis abiertas.
+
+Clasificación epistemológica previa
+
+• Evidencia experimental publicada: Control coherente de defectos de carbono individuales (\(S=1\) y \(S=1/2\)) en hBN a 300 K, con \(T_{\text{SE}} \approx 200\text{ ns}\) (\(>1\ \mu\text{s}\) con desacoplamiento); detección y control de espines nucleares \(^{13}\text{C}\) individuales con \(T_2^* = 16,6\ \mu\text{s}\), \(T_2 = 162\ \mu\text{s}\) y fidelidad de puerta \(\pi \) de hasta \(99,75\%\); entrelazamiento local electrón–\(^{13}\text{C}\) dentro de un mismo defecto a 300 K con \(T_{2,e}\) extendido de \(148\text{ ns}\) a \(38\ \mu\text{s}\) mediante CPMG-1024 y fidelidad de estado de Bell de hasta \(0,89\) bajo reconstrucción pseudo-pura; lectura óptica de disparo único con eficiencia \(\eta = 0,12\) .
+• Resultados simulados (condicionales): Todas las cifras de fidelidad de P8 (\(97,02378\%\)), P9 (\(97,42343\%\) y \(99,29257\%\)) y P10 (\(97,42045\%\)) son solapamientos con un estado objetivo de Bell (\(\langle \Phi^+ \vert \rho \vert \Phi^+ \rangle\)) bajo canales fenomenológicos efectivos, no fidelidades promedio de proceso universales ni mediciones en hardware.
+• Hipótesis pendientes de verificación: Existencia de pares de defectos \(S=1/2\) separados \(3\text{–}5\text{ nm}\) con desdoblamiento ESR \(\Delta = 160\text{ MHz}\), entrelazamiento dipolar entre dos electrones distintos a 300 K, preservación de \(T_{2,e} = 38\ \mu\text{s}\) durante puertas activas, intercambio SWAP hiperfino efectivo de \(5\text{ MHz}\) y reinicialización óptica no destructiva de \(0,25\text{–}1\ \mu\text{s}\) .
+
+Auditoría punto por punto (1 al 10)
+
+
+1. Reproducibilidad de los motores Python y PyTorch
+
+• Declaración expresa de ejecución: Este entorno de auditoría no dispone de un intérprete local con PyTorch 2.10 CPU para ejecutar directamente hbn_p8.py, hbn_p9.py y hbn_p10.py.
+• Verificación analítica y cruzada: Se auditó línea por línea el código fuente proporcionado (hbn_p8.py y hbn_p9.py) y se contrastaron sus ecuaciones con las salidas volcadas en hbn_p8_results.json, hbn_p9_results.json y las tablas de P10. La aritmética, las dimensiones tensoriales (\(16\times 16\) en complex128) y las aserciones internas (check(r), refined con doble paso de integración \(\Delta F < 10^{-3}\)) son internamente consistentes.
+
+2. Hamiltonianos, ecuación de Lindblad y conservación de la matriz densidad
+
+• Hamiltonianos: El término secular dipolar en selective implementa \(H_{\text{dip}}/h = j [Z_1 Z_2 - (X_1 X_2 + Y_1 Y_2)/2]/4\) con \(j(r,\beta) = \frac{51,92\text{ MHz}}{r^3}(1 - 3\cos^2\beta)\), lo cual es exacto para dos espines electrónicos isotrópicos \(g \approx 2\). Sin embargo, en cz_echo se trunca a la aproximación de Ising puro \(j Z_1 Z_2 / 4\) omitiendo términos flip-flop y diafonía entre tonos.
+• Disipador de Lindblad: La función diss(t1, t2) aplica tasas simétricas de relajación térmica \(1/(2T_1)\) (límite de alta temperatura \(k_B T \gg h f_0\) a 300 K) y desfasaje puro \(\gamma_\phi/2 = \frac{1}{2}(1/T_2 - 1/(2T_1))\), imponiendo la cota física \(0 < T_2 \le 2T_1\) sin doble conteo de \(T_{1}\).
+• Conservación: La rutina check(r) verifica \(\text{Tr}(\rho) = 1\), hermiticidad \(\rho = \rho^\dagger\) y semidefinición positiva \(\lambda_{\min}(\rho) > -10^{-9}\) en cada etapa del ciclo.
+
+3. Direccionamiento individual mediante microondas gaussianas
+
+• El motor utiliza pulsos gaussianos (\(\sigma = 0,20\,t_p\), área \(\pi \)) en un marco rotante común con el espectador desintonizado por \(\pm \delta \) (delta = 160 MHz) y optimización de fase virtual \(R_z(\phi)\).
+• Evaluación: Con \(R = 16\text{ MHz}\) (\(t_p = 31,25\text{ ns}\)), la fidelidad de puerta selectiva alcanza \(99,83\%\) a \(3\text{ nm}\) y \(99,95\%\) a \(5\text{ nm}\). El cuello de botella no es la forma del pulso, sino la estabilidad de la calibración de fase virtual: ante derivas estáticas de \(\pm 2\text{ MHz}\) (robust), la fidelidad global cae de \(97,05\%\) a \(96,35\%\).
+
+4. Posibilidad física de una separación de resonancias electrónicas de 160 MHz
+
+• Hipótesis abierta: En defectos \(S=1/2\) isotrópicos con \(g \approx 2\), lograr \(\Delta = 160\text{ MHz}\) exige un gradiente de campo magnético efectivo de \(\Delta B = \Delta / \gamma_e \approx 5,71\text{ mT}\) sobre una distancia de \(r = 3\text{–}5\text{ nm}\) (\(\sim 1,1\text{–}1,9\text{ mT/nm}\)).
+• Viabilidad: El potencial electrostático intrínseco del hBN girado (\(\sim 100\text{ mV}\)) desplaza niveles orbitales (efecto Stark óptico), pero no garantiza un desplazamiento de \(160\text{ MHz}\) en la resonancia de espín (ESR) a menos que exista fuerte acoplamiento espín-órbita o anisotropía del tensor \(g\) entre especies distintas (por ejemplo, acoplando un defecto \(S=1/2\) con un subespacio \(S=1\) o mediante gradientes magnéticos locales creados por nanopuntas/microhilos).
+
+5. Entrelazamiento de dos defectos electrónicos independientes
+
+• A \(r = 3\text{ nm}\) y \(\beta = 90^\circ\), el acoplamiento secular es \(\vert j \vert \approx 1,923\text{ MHz}\), dando una puerta CZ protegida por eco en \(t_{\text{CZ}} = 1/(2\vert j \vert) \approx 260\text{ ns}\) .
+• Obstáculo crítico: La coherencia publicada de \(T_{2,e} = 38\ \mu\text{s}\) se obtuvo bajo desacoplamiento dinámico CPMG-1024, mientras que el eco de Hahn simple en defectos de carbono en hBN oscila entre \(148\text{ ns}\) y \(200\text{ ns}\). Una puerta CZ de \(260\text{ ns}\) con solo dos pulsos de eco (\(\text{echoR} = 50\text{ MHz}\)) sufriría una pérdida de coherencia drástica si el ruido del baño nuclear no se suprime a esa escala temporal. Además, el cribado aleatorio a \(\rho = 1\text{ defecto}/\mu\text{m}^2\) arroja apenas \(\sim 0,25\) pares en \(10.000\ \mu\text{m}^2\) para \(r \in [3, 5]\text{ nm}\) .
+
+6. Transferencia y recuperación mediante memorias nucleares \(^{13}\text{C}\)
+
+• El código swap_step modela un intercambio isotrópico ideal \(H_{\text{SWAP}}/h = A_{\text{eff}}(\mathbf{S}_e \cdot \mathbf{S}_n)/4\) con \(A_{\text{eff}} = 5\text{ MHz}\) (\(t_{\text{SWAP}} = 100\text{ ns}\)).
+• Evaluación: Aunque Gao et al. (2025) reportaron acoplamientos hiperfinos fuertes (\(130\text{–}300\text{ MHz}\)) y control \(\pi \) nuclear de alta fidelidad, en la práctica el tensor hiperfino es fuertemente anisotrópico. Sintetizar un SWAP lógico limpio requiere secuencias compuestas (p. ej., pulsos sincronizados tipo Hartmann-Hahn o puertas condicionales electrón-núcleo) que duran varios microsegundos, exponiendo el registro al decaimiento \(T_{2}^{*}\) nuclear (\(16,6\ \mu\text{s}\)).
+
+7. Pulso magnético longitudinal antes de la lectura (P10)
+
+• Verificación matemática: Para corregir la fase coherente residual \(\arg(\rho_{00,11}) = -0,12423\text{ rad}\) (\(\phi = -0,0621153\text{ rad}\) por espín), se requiere \(\int \delta f\,dt = \phi / (2\pi) \approx -9,886 \times 10^{-3}\) ciclos. Con \(\gamma_e \approx 28,025\text{ GHz/T}\), los pares \((\vert\delta B\vert, t_p)\) reportados en P10 —desde \((3,568\ \mu\text{T},\ 98,860\text{ ns})\) hasta \((356,825\ \mu\text{T},\ 0,989\text{ ns})\)— son exactos.
+• Evaluación de ingeniería: Conmutar campos magnéticos físicos de \(178\text{–}357\ \mu\text{T}\) en \(1\text{–}2\text{ ns}\) genera transitorios inductivos, corrientes parásitas y diafonía sobre el núcleo \(^{13}\text{C}\). Como bien concluye P10, en hardware real se debe preferir una actualización de fase virtual \(Z\) en el sintetizador de microondas, seguida de pulsos de análisis \(\pi/2\) transversales para reconstruir las correlaciones \(XX\) y \(YY\) .
+
+8. Alcanzabilidad física de \(T_{2,e} = 100\ \mu\text{s}\), \(T_{2,n} = 1.000\ \mu\text{s}\) y reset de \(250\text{ ns}\)
+
+• \(T_{2,e} = 100\ \mu\text{s}\) a 300 K (Muy difícil): El récord actual en hBN a 300 K es \(38 \pm 10\ \mu\text{s}\) bajo CPMG-1024. Alcanzar \(100\ \mu\text{s}\) exige purificación isotópica extrema (\(\text{h}^{11}\text{B}^{15}\text{N}\) o \(\text{h}^{10}\text{B}^{15}\text{N}\) de ultra-alta pureza para eliminar el baño de espines \(^{11}\text{B}\)/\(^{14}\text{N}\)) y secuencias de desacoplamiento integradas en las puertas.
+• \(T_{2,n} = 1.000\ \mu\text{s}\) (\(1\text{ ms}\)) a 300 K (Plausible con ingeniería isotópica): Los núcleos \(^{13}\text{C}\) están bien aislados; reducir el ruido magnético del baño de boro/nitrógeno mediante enriquecimiento isotópico y desacoplamiento nuclear puede extender los \(162\ \mu\text{s}\) actuales hacia el rango de milisegundos.
+• Reset óptico de \(250\text{ ns}\) (No viable hoy con alta fidelidad): Los ciclos ópticos de polarización de espín en defectos de hBN operan típicamente en la escala de \(1\text{ a }5\ \mu\text{s}\) debido a las tasas de cruce intersistema (intersystem crossing, ISC) desde el estado metaestable. Acortar el pulso a \(250\text{ ns}\) con alta potencia láser induce fotoionización (conversión de carga) y calentamiento local sin completar el bombeo óptico al estado fundamental.
+
+9. Mecanismo para conservar información durante 100, 1.000 y 10.000 ciclos consecutivos
+
+En la simulación actual (resets), tras \(100\) eventos de reset de \(1\ \mu\text{s}\), la fidelidad cae al \(58,50\%\) debido al desfasaje acumulado durante el tiempo total (\(100,5\ \mu\text{s}\)) frente a \(T_{2,n} = 162\ \mu\text{s}\). Para escalar a \(10^2\text{–}10^4\) ciclos sin borrar el estado almacenado se requiere:
+1. Desacoplamiento dinámico nuclear activo (pulsos RF tipo XY-8): Aplicar trenes de pulsos \(\pi \) de radiofrecuencia sobre los núcleos \(^{13}\text{C}\) durante los intervalos de espera y reinicialización óptica para promediar el ruido magnético dipolar.
+2. Ingeniería de isotopía y campo magnético de trabajo (punto reloj / clock transition): Operar en un campo magnético de sesgo donde la transición nuclear sea insensible a fluctuaciones de primer orden del estado de carga electrónico (supresión del ruido hiperfino inducido por el parpadeo óptico del electrón durante el láser de reset).
+3. Subespacios libres de decoherecia (DFS): Codificar un cúbit lógico en el par de núcleos \(^{13}\text{C}\) (\(\vert 0_L \rangle = \vert 01 \rangle, \vert 1_L \rangle = \vert 10 \rangle\)), lo que vuelve al registro inmune al ruido de campo magnético global de modo común.
+
+10. Correcciones matemáticas, electromagnéticas y constructivas
+
+• Matemáticas: Sustituir el solapamiento de estado específico (\(\langle \Phi^+ \vert \rho \vert \Phi^+ \rangle\)) por la fidelidad promedio de canal / matriz de Choi (como se hizo en P7) y añadir términos de fuga (leakage) y conversión de carga en la matriz densidad.
+• Electromagnéticas: Reemplazar el pulso magnético físico de P10 por compuertas \(Z\) virtuales en el generador de forma de onda arbitraria (AWG) y diseñar guías de onda coplanares (CPW) con resonadores de microondas de bajo volumen modal para lograr \(R = 16\text{–}50\text{ MHz}\) sin calentamiento térmico del hBN.
+• Constructivas:
+	• Abandonar la búsqueda de colocación determinista a \(3\text{ nm}\) en esta etapa y emplear implantación focalizada a través de máscaras de nanohuecos (AFM/e-beam) o activación láser localizada, combinada con cribado espectral.
+	• Integrar cavidades fotónicas o antenas plasmónicas/dieléctricas sobre el hBN para elevar la eficiencia de recolección de disparo único desde \(\eta = 0,12\)  hacia \(\eta > 0,80\).
+
+Cuadro de evaluación final
+
+
+Criterio de auditoría	Puntuación (0–10)	Justificación técnica
+Rigor matemático	8,5 / 10	Ecuaciones de Lindblad, trazas, positividad y cotas unitarias (\(\lambda _{\max }\)) correctamente formuladas y verificadas.
+Fundamento físico	7,5 / 10	Excelente anclaje en la literatura 2024–2026 de hBN/\(^{13}\text{C}\); penaliza el uso de parámetros fenomenológicos ideales para el reset y el SWAP.
+Calidad de las simulaciones	8,0 / 10	Código modular reproducible en PyTorch complex128, pruebas de convergencia (refined) y análisis de sensibilidad transparentes.
+Viabilidad experimental a 300 K	4,0 / 10	Requiere coincidencia simultánea de \(r \approx 3\text{ nm}\), \(\Delta = 160\text{ MHz}\) y coherencia \(T_{2,e}\) extendida durante puertas activas, aún no lograda en conjunto.
+Viabilidad constructiva	3,5 / 10	La baja densidad de pares por implantación aleatoria (\(\sim 0,25\) pares/\(10^4\ \mu\text{m}^2\)) y la baja eficiencia de lectura óptica (\(\eta = 0,12\)) limitan el escalado inmediato.
+EVALUACIÓN GLOBAL	6,3 / 10	Nivel de madurez tecnológica: TRL 2 (Formulación conceptual y validación numérica condicional; sin prototipo experimental).
+
+Si querés preparar la siguiente iteración (HBN-P11) para publicar en el repositorio de Carbon Quantum Lab, decime si necesitás:
+Redactar el bloque de auditoría externa en formato Markdown/HTML listo para integrar en genesis-hbn-moire-photonic.htmlDesarrollar la extensión en Python de desacoplamiento nuclear XY-8 y codificación DFS (Punto 9) para simular la supervivencia del registro a \(100\) y \(1.000\) ciclos de reset
++11
+• 
+Argentina.gob.ar
+Niveles de madurez tecnológica - Argentina.gob.ar
+30 oct 2025 — Etapa de Investigación y Desarrollo: TRL 1 a TRL 4. TRL 1 - Investigación básica: Se exploran principios científicos fundamentales...
+• 
+Nature
+A quantum coherent spin in hexagonal boron nitride at ambient conditions | Nature Materials
+May 20, 2024 — Carbon-related defect in hexagonal boron nitride (hBN): single-photon-emitting defect spin; spin-triplet (S = 1) electronic ground...
+• 
+Inspire HEP
+Room
+September 27, 2025 — # Citations per year 2024 2025 2026 0 1 2 Abstract: (arXiv) Entanglement is central to quantum science and technology. Atomic defe...
+Mostrar todo
