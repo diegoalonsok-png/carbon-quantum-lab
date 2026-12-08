@@ -5,6 +5,7 @@ One logical qubit, 3 data nuclei plus ancilla. All timings/noise parameters illu
 import torch as t, math, itertools, csv, json
 from pathlib import Path
 t.set_num_threads(1); D=t.float64
+# state: lower 3 bits = physical Z mask; upper bit = parity of physical X mask
 S=range(16)
 def syndrome(z): return (((z>>2&1)^(z>>1&1))<<1)|((z>>1&1)^(z&1))
 DEC={syndrome(z):z for z in (0,1,2,4)}
@@ -13,12 +14,13 @@ assert len(DEC)==4
 def pauli(dt,t1,t2,pcheck=0.):
     assert 0<t2<=2*t1 and dt>=0
     a=math.exp(-dt/t2)*(1-4*pcheck/3); b=math.exp(-dt/t1)*(1-4*pcheck/3)
-    w=t.tensor([(1+b+2*a)/4,(1-b)/4,(1-b)/4,(1+b-2*a)/4],dtype=D)
+    w=t.tensor([(1+b+2*a)/4,(1-b)/4,(1-b)/4,(1+b-2*a)/4],dtype=D) # I,X,Y,Z
     assert w.min()>=-1e-12 and abs(w.sum()-1)<1e-12
     return w
 
 comb=list(itertools.product(range(4),repeat=3)); ix=t.tensor(comb)
 mask=t.tensor([sum((p in (2,3))<<k for k,p in enumerate(c)) + 8*(sum(p in (1,2) for p in c)%2) for c in comb])
+# xor accumulation of Pauli labels; global phases do not affect Pauli channel
 xor=t.tensor([[a^b for b in S] for a in S])
 
 def transition(w,read=None):
@@ -39,6 +41,7 @@ def encoded(wall,t1,t2,cadence,pcheck,read,fa=.995,lat=1.,codec_f=.9995,codec_us
     v=t.eye(16,dtype=D)[:,0]
     if n:v=t.linalg.matrix_power(transition(pauli(cadence,t1,t2,pcheck),read),n)@v
     v=transition(pauli(rem,t1,t2))@v
+    # ideal terminal recovery/decoder, costs included only in assumed codec_f, codec_us.
     pe=sum(v[i] for i in S if (i&7).bit_count()<=1 and i<8)
     scale=(2*fa-1)**2*(2*codec_f-1)**2
     f=.5+scale*(float(pe)*4-1)/6
@@ -47,6 +50,7 @@ def encoded(wall,t1,t2,cadence,pcheck,read,fa=.995,lat=1.,codec_f=.9995,codec_us
     return dict(wall_us=wall,T1_us=t1,T2_us=t2,cadence_us=cadence,checks=n,check_us=check_us,check_duty=n*check_us/wall,pcheck=pcheck,syndrome_bit_error=read,F_access=fa,F_codec=codec_f,Favg_encoded=f,Favg_bare=bare,improvement_pp=100*(f-bare))
 
 def main():
+    # Verify arbitrary input channel (Pauli Choi eigenvalues), ideal recovery, analytic phase-only round.
     p=.01;v=transition(t.tensor([1-p,0,0,p],dtype=D),0.)[:,0]
     assert abs(v[7]-(3*p*p-2*p**3))<1e-12
     v=transition(t.tensor([1.,0,0,0],dtype=D),0.)[:,0];assert v[0]==1
