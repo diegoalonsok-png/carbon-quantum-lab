@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-08",
+  "classification": "MODEL ONLY / TRL 2",
+  "base": "827537bc2057dc247360f6737b59a99f986a08e9",
+  "archives": [
+    {
+      "name": "GENESIS_R31-R35_expediente.zip",
+      "bytes": 232499,
+      "sha256": "0416ae7d511c3c43c4ae0716e050c11979366f203ceb2743018ae4a547602ca2",
+      "git_blob": "d9627d002f6b2996af0adf9d3de84d688e1aa4a7"
+    },
+    {
+      "name": "GENESIS_R36_comparativo.zip",
+      "bytes": 370066,
+      "sha256": "af0054bed1c59e1aad554bf462659005df343baca7b252d82adaffa7ae443681",
+      "git_blob": "e15d6f7a76f72c9c239c346fc69caed3c3b3a3fd"
+    }
+  ]
+}
