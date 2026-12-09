@@ -1,0 +1,154 @@
+{
+  "torch": "2.10.0+cpu",
+  "seed": 20261209,
+  "assumptions": {
+    "T2_us": 1000,
+    "coherence_amplitude_floor": 0.97,
+    "bright_photons_per_us": 0.1,
+    "dark_photons_per_us": 0.02,
+    "spectator_hazard_per_us": 1e-05,
+    "reset_mix": 0.002,
+    "gate_error": "0.003+0.007*(20/gate_us)^2",
+    "initialization_us": 5,
+    "mapping_per_bit_us": 5,
+    "reset_us": 5,
+    "cap": 50
+  },
+  "window_us": 30.459207484708575,
+  "best": {
+    "gate_us": 25,
+    "read_per_bit_us": 100,
+    "cycle_us": 245,
+    "status": "screen",
+    "worst_single_shot": 0.8654587326690402,
+    "jobs": 100,
+    "nodes": 50,
+    "accepted": 5000,
+    "errors": 0,
+    "jobs_wrong": 0,
+    "jobs_inconclusive": 0,
+    "mean_shots": 7.9826,
+    "mean_job_shots": 13.25,
+    "max_shots": 23,
+    "zero_failure_upper95": 0.029513049607039932,
+    "local_mean_us": 1955.7369999999999,
+    "job_mean_us": 3246.25
+  },
+  "confusion": [
+    [
+      0.9093878063365437,
+      0.03591062712399958,
+      0.04599851426272617,
+      0.008703052276734229
+    ],
+    [
+      0.05803092172231931,
+      0.8872675117382217,
+      0.009983086945164657,
+      0.044718479594295646
+    ],
+    [
+      0.06835486874169792,
+      0.009747027064512644,
+      0.8870314518575698,
+      0.034866652336221104
+    ],
+    [
+      0.011574637142735395,
+      0.06652725866347503,
+      0.05643937152474845,
+      0.8654587326690402
+    ]
+  ],
+  "tests": {
+    "one": {
+      "jobs": 20000,
+      "nodes": 1,
+      "accepted": 20000,
+      "errors": 0,
+      "jobs_wrong": 0,
+      "jobs_inconclusive": 0,
+      "mean_shots": 6.1974,
+      "mean_job_shots": 6.1974,
+      "max_shots": 20,
+      "zero_failure_upper95": 0.00014977539622296285,
+      "qsw_admission": true,
+      "mean_job_us": 1518.363
+    },
+    "fifty": {
+      "jobs": 20000,
+      "nodes": 50,
+      "accepted": 1000000,
+      "errors": 0,
+      "jobs_wrong": 0,
+      "jobs_inconclusive": 0,
+      "mean_shots": 7.969792,
+      "mean_job_shots": 13.33695,
+      "max_shots": 27,
+      "zero_failure_upper95": 0.00014977539622296285,
+      "qsw_admission": true,
+      "mean_job_us": 3267.55275
+    },
+    "persistent": {
+      "jobs": 20000,
+      "nodes": 50,
+      "accepted": 1000000,
+      "errors": 1000,
+      "jobs_wrong": 978,
+      "jobs_inconclusive": 0,
+      "mean_shots": 7.9698,
+      "mean_job_shots": 13.33735,
+      "max_shots": 27,
+      "zero_failure_upper95": null,
+      "qsw_admission": true,
+      "mean_job_us": 3267.6507500000002
+    },
+    "optical_drift": {
+      "jobs": 20000,
+      "nodes": 50,
+      "accepted": 999997,
+      "errors": 23,
+      "jobs_wrong": 23,
+      "jobs_inconclusive": 3,
+      "mean_shots": 10.178386,
+      "mean_job_shots": 21.61295,
+      "max_shots": 50,
+      "zero_failure_upper95": null,
+      "qsw_admission": true,
+      "mean_job_us": 5295.172750000001
+    },
+    "coherence_drift": {
+      "jobs": 20000,
+      "nodes": 50,
+      "accepted": 1000000,
+      "errors": 9,
+      "jobs_wrong": 9,
+      "jobs_inconclusive": 0,
+      "mean_shots": 9.744367,
+      "mean_job_shots": 20.1798,
+      "max_shots": 47,
+      "zero_failure_upper95": null,
+      "qsw_admission": false,
+      "mean_job_us": 4944.051
+    }
+  },
+  "events": [
+    "OFF",
+    "POWER_ON",
+    "SELF_TEST",
+    "CALIBRATION_MODEL",
+    "LOAD",
+    "QSW_ADMISSION",
+    "INITIALIZE",
+    "GATES",
+    "MAP_AND_READ_TWICE",
+    "CLASSIFY",
+    "STORE_CLASSICAL",
+    "RESET",
+    "LLR_CHECK",
+    "REPEAT_OR_STOP",
+    "DRAIN",
+    "DISABLE",
+    "OFF"
+  ]
+}
