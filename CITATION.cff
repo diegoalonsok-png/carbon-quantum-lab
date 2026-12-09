@@ -71,6 +71,15 @@ preferred-citation:
   doi: 10.5281/zenodo.24788459
 references:
   - type: report
+    title: "Numerical Feasibility and Error-Budget Analysis of a 50-Module Room-Temperature Diamond Quantum Computing Architecture"
+    authors:
+      - family-names: Kurilo
+        given-names: Diego A.
+    year: 2026
+    version: "v2"
+    doi: 10.5281/zenodo.24990329
+    url: "https://doi.org/10.5281/zenodo.24990329"
+  - type: report
     title: "C7–GENESIS DIAMOND: Physical Construction, Mathematical Foundations and Integrated System Engineering of a Room-Temperature Electron–Nuclear Quantum Computing Architecture"
     authors:
       - family-names: Kurilo

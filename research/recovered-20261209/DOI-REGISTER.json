@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-09",
+  "records": [
+    {
+      "track": "EN",
+      "version": "V1",
+      "doi": "10.5281/zenodo.24992785",
+      "title": "C7–GENESIS DIAMOND: Physical Construction, Mathematical Foundations and Integrated System Engineering of a Room-Temperature Electron–Nuclear Quantum Computing Architecture",
+      "evidence": "author Zenodo screenshot, 2026-12-09; independent resolution and binary concordance pending"
+    },
+    {
+      "track": "NN",
+      "version": "v2",
+      "doi": "10.5281/zenodo.24990329",
+      "title": "Numerical Feasibility and Error-Budget Analysis of a 50-Module Room-Temperature Diamond Quantum Computing Architecture",
+      "evidence": "author Zenodo screenshot, 2026-12-09; independent resolution and binary concordance pending"
+    },
+    {
+      "track": "NN",
+      "version": "v1",
+      "doi": "10.5281/zenodo.24989416",
+      "title": "Numerical Feasibility and Error-Budget Analysis of a 50-Module Room-Temperature Diamond Quantum Computing Architecture",
+      "evidence": "author-reported, previously catalogued; independent verification pending"
+    },
+    {
+      "track": "NN",
+      "version": "concept",
+      "doi": "10.5281/zenodo.24989415",
+      "title": "Numerical Feasibility and Error-Budget Analysis of a 50-Module Room-Temperature Diamond Quantum Computing Architecture",
+      "evidence": "previously catalogued concept identifier; not a version DOI; independent verification pending"
+    }
+  ],
+  "scope": "author supplied and catalogued metadata; no independent external resolution or deposit-file verification"
+}
