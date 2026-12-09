@@ -1,0 +1,46 @@
+{
+  "status": "MODEL ONLY / TRL 2",
+  "assumed_single_execution_error": 0.05,
+  "repetitions": 33,
+  "rows": [
+    {
+      "rho": 0,
+      "one_register_error": 4.109213087257282e-14,
+      "any50_error": 2.0546065436265725e-12
+    },
+    {
+      "rho": 0.01,
+      "one_register_error": 1.5401761636083652e-13,
+      "any50_error": 7.700880818012767e-12
+    },
+    {
+      "rho": 0.05,
+      "one_register_error": 8.636761693653756e-12,
+      "any50_error": 4.318380845913106e-10
+    },
+    {
+      "rho": 0.1,
+      "one_register_error": 2.8890732001813293e-10,
+      "any50_error": 1.4445365898659035e-8
+    },
+    {
+      "rho": 0.2,
+      "one_register_error": 3.377232520000085e-8,
+      "any50_error": 0.0000016886148628026096
+    },
+    {
+      "rho": 0.3,
+      "one_register_error": 9.230256583296067e-7,
+      "any50_error": 0.00004615023926084525
+    },
+    {
+      "rho": 0.5,
+      "one_register_error": 0.0000933198165432586,
+      "any50_error": 0.004655338717819932
+    }
+  ],
+  "partial_cycle_ms": 25.527,
+  "partial_batch_ms": 842.3910000000001,
+  "common_failure_ceiling": 0.000001,
+  "notes": "50 independent module error processes, except separately budgeted common failures. Full reset, RF, acceptance and processing latency not measured."
+}
