@@ -1,0 +1,167 @@
+{
+  "torch": "2.10.0+cpu",
+  "assumptions": {
+    "T2_us": 1000.0,
+    "exposure_us": 20.0,
+    "depolarizing_probability": 0.02,
+    "readout_correct": 0.97,
+    "target_error": 1e-05
+  },
+  "bell_probabilities": [
+    0.4999999999999999,
+    0.0,
+    0.0,
+    0.4999999999999999
+  ],
+  "measurement_matrix": [
+    [
+      0.9462854558117386,
+      0.014799999888241286,
+      0.024114543964743638,
+      0.014799999888241287
+    ],
+    [
+      0.014799999888241286,
+      0.9462854558117386,
+      0.014799999888241286,
+      0.024114543964743638
+    ],
+    [
+      0.024114543964743638,
+      0.014799999888241287,
+      0.9462854558117385,
+      0.014799999888241287
+    ],
+    [
+      0.014799999888241287,
+      0.024114543964743638,
+      0.014799999888241287,
+      0.9462854558117385
+    ]
+  ],
+  "single_shot_min_accuracy": 0.9462854558117385,
+  "fixed_cycles_single": 11,
+  "fixed_cycles_50_joint": 17,
+  "adaptive": {
+    "1_nodes_bias_0.0": {
+      "jobs": 2000,
+      "node_results": 2000,
+      "wrong_nodes": 0,
+      "wrong_jobs": 0,
+      "unfinished_nodes": 0,
+      "mean_cycles": 4.3354997634887695,
+      "max_cycles": 11
+    },
+    "1_nodes_bias_0.001": {
+      "jobs": 2000,
+      "node_results": 2000,
+      "wrong_nodes": 2,
+      "wrong_jobs": 2,
+      "unfinished_nodes": 0,
+      "mean_cycles": 4.363500118255615,
+      "max_cycles": 11
+    },
+    "1_nodes_bias_0.01": {
+      "jobs": 2000,
+      "node_results": 2000,
+      "wrong_nodes": 20,
+      "wrong_jobs": 20,
+      "unfinished_nodes": 0,
+      "mean_cycles": 4.340000152587891,
+      "max_cycles": 11
+    },
+    "50_nodes_bias_0.0": {
+      "jobs": 2000,
+      "node_results": 100000,
+      "wrong_nodes": 0,
+      "wrong_jobs": 0,
+      "unfinished_nodes": 0,
+      "mean_cycles": 5.430160045623779,
+      "max_cycles": 15
+    },
+    "50_nodes_bias_0.001": {
+      "jobs": 2000,
+      "node_results": 100000,
+      "wrong_nodes": 116,
+      "wrong_jobs": 116,
+      "unfinished_nodes": 0,
+      "mean_cycles": 5.4333600997924805,
+      "max_cycles": 16
+    },
+    "50_nodes_bias_0.01": {
+      "jobs": 2000,
+      "node_results": 100000,
+      "wrong_nodes": 1026,
+      "wrong_jobs": 808,
+      "unfinished_nodes": 0,
+      "mean_cycles": 5.434929847717285,
+      "max_cycles": 15
+    }
+  },
+  "buffer": [
+    {
+      "hz_per_node": 10000,
+      "stall_s": 0.1,
+      "MB_s_total": 32.0,
+      "peak_MiB_per_bank": 0.6103515625,
+      "overflow_bytes_total": 0,
+      "sustainable_after_stall": true
+    },
+    {
+      "hz_per_node": 10000,
+      "stall_s": 1.0,
+      "MB_s_total": 32.0,
+      "peak_MiB_per_bank": 6.103515625,
+      "overflow_bytes_total": 0,
+      "sustainable_after_stall": true
+    },
+    {
+      "hz_per_node": 100000,
+      "stall_s": 0.1,
+      "MB_s_total": 320.0,
+      "peak_MiB_per_bank": 6.103515625,
+      "overflow_bytes_total": 0,
+      "sustainable_after_stall": true
+    },
+    {
+      "hz_per_node": 100000,
+      "stall_s": 1.0,
+      "MB_s_total": 320.0,
+      "peak_MiB_per_bank": 61.03515625,
+      "overflow_bytes_total": 0,
+      "sustainable_after_stall": true
+    },
+    {
+      "hz_per_node": 1000000,
+      "stall_s": 0.1,
+      "MB_s_total": 3200.0,
+      "peak_MiB_per_bank": 61.03515625,
+      "overflow_bytes_total": 0,
+      "sustainable_after_stall": true
+    },
+    {
+      "hz_per_node": 1000000,
+      "stall_s": 1.0,
+      "MB_s_total": 3200.0,
+      "peak_MiB_per_bank": 610.3515625,
+      "overflow_bytes_total": 2864455680.0,
+      "sustainable_after_stall": true
+    },
+    {
+      "hz_per_node": 2000000,
+      "stall_s": 0.1,
+      "MB_s_total": 6400.0,
+      "peak_MiB_per_bank": 122.0703125,
+      "overflow_bytes_total": 304455680.0,
+      "sustainable_after_stall": false
+    },
+    {
+      "hz_per_node": 2000000,
+      "stall_s": 1.0,
+      "MB_s_total": 6400.0,
+      "peak_MiB_per_bank": 1220.703125,
+      "overflow_bytes_total": 6064455680.0,
+      "sustainable_after_stall": false
+    }
+  ]
+}
