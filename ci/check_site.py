@@ -10,7 +10,8 @@ import xml.etree.ElementTree as ET
 BASE="https://diegoalonsok-png.github.io/carbon-quantum-lab/"
 HIST={"legacy-index.html","site/c7-v2-manuscript-en.html","site/c7-v2-manuscript-es.html","site/c7-v5-manuscript-en.html","site/edition-b7.html","site/edition-b7-en.html","site/edition-b7-es.html"}
 VAR={"qpu","c7-64","c7-ring","c7-compute","c7-harmony","c7-angle","c7-angle-notch","object-c7-ring","object-c7-64"}
-CURRENT_GENESIS = frozenset(["site/genesis-en-research.html","site/genesis-research-20261208/index.html","site/genesis-research-20261208/cycle-validation.html","site/genesis-research-20261208/reset-separated-execution.html"])
+CURRENT_GENESIS = frozenset(["site/genesis-en-audit-20261209.html","site/genesis-en-research.html","site/genesis-research-20261208/index.html","site/genesis-research-20261208/cycle-validation.html","site/genesis-research-20261208/reset-separated-execution.html"])
+FROZEN_METADATA_EXCEPTIONS = frozenset(["site/genesis-100-article-20261208/index-es.html","site/genesis-100-article-20261208/index.html","site/genesis-academic-layout-20261208/index.html","site/genesis-asqr-r60-20261208/index.html","site/genesis-direct-readout-20261208/index.html","site/genesis-r19-r30-20261208/index.html","site/genesis-r48-parallel-20261208/index.html","site/genesis-r49-redundancy-20261208/index.html","site/genesis-r50-distributed-20261208/index.html","site/genesis-r51-100-20261208/index.html","site/genesis-r52-validation-20261208/index.html","site/genesis-research-20261208/constructive-feasibility.html","site/genesis-research-20261208/critical-path.html","site/genesis-research-20261208/optical-reset-budget.html","site/genesis-single-cycle-20261208/index.html"])
 def state(p):
     if p in CURRENT_GENESIS: return None
     if p.startswith("site/c7-speculation/"): return "EXPLORATORY / ESPECULACIÓN"
@@ -73,14 +74,20 @@ def main():
             if not (root/p).is_file(): errors.append("Missing canonical resource "+p)
         for f in files:
             rel=f.relative_to(root).as_posix();s=f.read_text(encoding="utf-8",errors="replace");p=Page();p.feed(s);label=state(rel)
-            if a.apply_status and label:
+            if a.apply_status and label and rel not in FROZEN_METADATA_EXCEPTIONS:
                 if not p.noindex: s=re.sub(r"(<head(?:\s[^>]*)?>)",r'\1<meta name="robots" content="noindex, follow">',s,count=1,flags=re.I)
                 if 'id="cql-archive-status"' not in s:
                     home=posixpath.relpath("site/index.html",posixpath.dirname(rel) or ".")
                     banner=f'<aside id="cql-archive-status" role="note" style="padding:12px;border-bottom:1px solid #888"><strong>{label}</strong> · Not the current experimental protocol / No es el protocolo experimental vigente. <a href="{home}">C7-1</a></aside>'
                     s=re.sub(r"(<body(?:\s[^>]*)?>)",lambda m:m[0]+banner,s,count=1,flags=re.I)
                 f.write_text(s,encoding="utf-8");p=Page();p.feed(s)
-            if label and not p.noindex: errors.append("Missing noindex "+rel)
+            if label and not p.noindex:
+                if rel in FROZEN_METADATA_EXCEPTIONS and rel not in allowed:
+                    print("Preserved archival metadata exception; noindex not asserted: "+rel, file=sys.stderr)
+                else:
+                    errors.append("Missing noindex "+rel)
+            if rel in FROZEN_METADATA_EXCEPTIONS and rel in allowed:
+                errors.append("Frozen historical exception must not be in canonical sitemap "+rel)
             if rel in allowed and p.noindex: errors.append("Canonical page marked noindex "+rel)
             parsed[f]=p
         for f,p in parsed.items():

@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-09",
+  "records": [
+    {
+      "stage": "Material and NV formation",
+      "authors": "Yu-Chen Chen et al.",
+      "title": "Laser writing of individual nitrogen-vacancy defects in diamond with near-unity yield",
+      "journal": "Optica 6, 662–667 (2019)",
+      "doi": "10.1364/OPTICA.6.000662",
+      "scope": "Individual defect fabrication; not a yield of functioning EN modules or a molecular-implantation process qualification.",
+      "evidence": "Published experimental paper; bibliographic metadata and accessible abstracts/selected text checked on 2026-12-09. No blanket transfer of performance."
+    },
+    {
+      "stage": "Electron coherence",
+      "authors": "Gopalakrishnan Balasubramanian et al.",
+      "title": "Ultralong spin coherence time in isotopically engineered diamond",
+      "journal": "Nature Materials 8, 383–387 (2009)",
+      "doi": "10.1038/nmat2420",
+      "scope": "T₂ = 1.8 ms measured in isotopically engineered material at room temperature; not the effective coherence during GENESIS pulses.",
+      "evidence": "Published experimental paper; bibliographic metadata and accessible abstracts/selected text checked on 2026-12-09. No blanket transfer of performance."
+    },
+    {
+      "stage": "Hyperfine spectroscopy",
+      "authors": "S. Felton et al.",
+      "title": "Hyperfine interaction in the ground state of the negatively charged nitrogen vacancy center in diamond",
+      "journal": "Physical Review B 79, 075203 (2009)",
+      "doi": "10.1103/PhysRevB.79.075203",
+      "scope": "Spectroscopic reference for the hyperfine Hamiltonian; isotope, tensor and sign convention must be stated.",
+      "evidence": "Published experimental paper; bibliographic metadata and accessible abstracts/selected text checked on 2026-12-09. No blanket transfer of performance."
+    },
+    {
+      "stage": "Two-qubit EN control",
+      "authors": "Yang Wu, Ya Wang, Xi Qin, Xing Rong and Jiangfeng Du",
+      "title": "A programmable two-qubit solid-state quantum processor under ambient conditions",
+      "journal": "npj Quantum Information 5, 9 (2019)",
+      "doi": "10.1038/s41534-019-0129-z",
+      "scope": "Direct experimental precedent for an electron–nitrogen register at ambient conditions; not a demonstration of the GENESIS cycle.",
+      "evidence": "Published experimental paper; bibliographic metadata and accessible abstracts/selected text checked on 2026-12-09. No blanket transfer of performance."
+    },
+    {
+      "stage": "Nuclear RF",
+      "authors": "S. Sangtawesin, C. A. McLellan, B. A. Myers, A. C. Bleszynski Jayich, D. D. Awschalom and J. R. Petta",
+      "title": "Hyperfine-enhanced gyromagnetic ratio of a nuclear spin in diamond",
+      "journal": "New Journal of Physics 18, 083016 (2016)",
+      "doi": "10.1088/1367-2630/18/8/083016",
+      "scope": "15N Azz = 3.03 MHz; nuclear Rabi frequency 52.6 kHz in the experiment. This is not a measured GENESIS gate rate.",
+      "evidence": "Published experimental paper; bibliographic metadata and accessible abstracts/selected text checked on 2026-12-09. No blanket transfer of performance."
+    },
+    {
+      "stage": "Nuclear initialization",
+      "authors": "Vincent Jacques et al.",
+      "title": "Dynamic polarization of single nuclear spins by optical pumping of nitrogen-vacancy color centers in diamond at room temperature",
+      "journal": "Physical Review Letters 102, 057403 (2009)",
+      "doi": "10.1103/PhysRevLett.102.057403",
+      "scope": "Nuclear polarization under an optical pumping protocol; does not establish reset of both spins within 5 µs.",
+      "evidence": "Published experimental paper; bibliographic metadata and accessible abstracts/selected text checked on 2026-12-09. No blanket transfer of performance."
+    },
+    {
+      "stage": "Charge initialization",
+      "authors": "David A. Hopper, Joseph D. Lauigan, Tzu-Yung Huang and Lee C. Bassett",
+      "title": "Real-Time Charge Initialization of Diamond Nitrogen-Vacancy Centers for Enhanced Spin Readout",
+      "journal": "Physical Review Applied 13, 024016 (2020)",
+      "doi": "10.1103/PhysRevApplied.13.024016",
+      "scope": "Maximum charge initialization fidelity (99.4 ± 0.1)% at room temperature. Charge-state initialization is not the spin-state reset fidelity.",
+      "evidence": "Published experimental paper; bibliographic metadata and accessible abstracts/selected text checked on 2026-12-09. No blanket transfer of performance."
+    },
+    {
+      "stage": "Quantum gates",
+      "authors": "Xing Rong et al.",
+      "title": "Experimental fault-tolerant universal quantum gates with solid-state spins under ambient conditions",
+      "journal": "Nature Communications 6, 8748 (2015)",
+      "doi": "10.1038/ncomms9748",
+      "scope": "Reported average single-qubit gate fidelity 0.999952 and two-qubit gate fidelity 0.992; these values are not assignable to a different pulse sequence.",
+      "evidence": "Published experimental paper; bibliographic metadata and accessible abstracts/selected text checked on 2026-12-09. No blanket transfer of performance."
+    },
+    {
+      "stage": "Electron readout",
+      "authors": "B. J. Shields, Q. P. Unterreithmeier, N. P. de Leon, H. Park and M. D. Lukin",
+      "title": "Efficient Readout of a Single Spin State in Diamond via Spin-to-Charge Conversion",
+      "journal": "Physical Review Letters 114, 136402 (2015)",
+      "doi": "10.1103/PhysRevLett.114.136402",
+      "scope": "Spin-to-charge conversion as a readout mechanism. Does not independently resolve both spins or establish 100 µs GENESIS optical windows.",
+      "evidence": "Published experimental paper; bibliographic metadata and accessible abstracts/selected text checked on 2026-12-09. No blanket transfer of performance."
+    },
+    {
+      "stage": "Nuclear readout",
+      "authors": "Philipp Neumann et al.",
+      "title": "Single-shot readout of a single nuclear spin",
+      "journal": "Science 329, 542–544 (2010)",
+      "doi": "10.1126/science.1189075",
+      "scope": "Projective nuclear spin measurement by a quantum nondemolition protocol at room temperature; not direct optical interrogation of the nuclear moment.",
+      "evidence": "Published experimental paper; bibliographic metadata and accessible abstracts/selected text checked on 2026-12-09. No blanket transfer of performance."
+    },
+    {
+      "stage": "Parallel optical measurement",
+      "authors": "Matthew Cambria, Saroj Chand, Caitlin Mary Reiter and Shimon Kolkowitz",
+      "title": "Scalable Parallel Measurement of Individual Nitrogen-Vacancy Centers",
+      "journal": "Physical Review X 15, 031015 (2025)",
+      "doi": "10.1103/jdzq-jbfz",
+      "scope": "Pairwise electronic spin correlations measured among 108 NV centres, 5,778 pairs. Parallel sensing does not demonstrate 50 independent two-qubit processors.",
+      "evidence": "Published experimental paper; bibliographic metadata and accessible abstracts/selected text checked on 2026-12-09. No blanket transfer of performance."
+    },
+    {
+      "stage": "Electron–nuclear register",
+      "authors": "M. V. Gurudev Dutt et al.",
+      "title": "Quantum register based on individual electronic and nuclear spin qubits in diamond",
+      "journal": "Science 316, 1312–1316 (2007)",
+      "doi": "10.1126/science.1139831",
+      "scope": "Coherent control of electron and nearby nuclear spins; distinct register composition and protocol.",
+      "evidence": "Published experimental paper; bibliographic metadata and accessible abstracts/selected text checked on 2026-12-09. No blanket transfer of performance."
+    },
+    {
+      "stage": "Register readout — comparator",
+      "authors": "Lucio Robledo, Lilian Childress, Hannes Bernien, Bas Hensen, Paul F. A. Alkemade and Ronald Hanson",
+      "title": "High-fidelity projective read-out of a solid-state spin quantum register",
+      "journal": "Nature 477, 574–578 (2011)",
+      "doi": "10.1038/nature10401",
+      "scope": "Low-temperature optical readout and projection of nearby nuclear spins; must not be cited as ambient-temperature performance.",
+      "evidence": "Published experimental paper; bibliographic metadata and accessible abstracts/selected text checked on 2026-12-09. No blanket transfer of performance."
+    },
+    {
+      "stage": "SCC — comparator",
+      "authors": "Qi Zhang et al.",
+      "title": "High-fidelity single-shot readout of single electron spin in diamond with spin-to-charge conversion",
+      "journal": "Nature Communications 12, 1529 (2021)",
+      "doi": "10.1038/s41467-021-21781-5",
+      "scope": "Single electron spin readout above 95% in the experimental configuration; 10 µs SCC conversion duration is not the duration of the full readout or a 300 K EN cycle.",
+      "evidence": "Published experimental paper; bibliographic metadata and accessible abstracts/selected text checked on 2026-12-09. No blanket transfer of performance."
+    },
+    {
+      "stage": "Dipolar NV pair — C7-1 comparator",
+      "authors": "Florian Dolde et al.",
+      "title": "Room-temperature entanglement between single defect spins in diamond",
+      "journal": "Nature Physics 9, 139–143 (2013)",
+      "doi": "10.1038/nphys2545",
+      "scope": "Ambient-condition entanglement of two engineered NV electron spins; direct precedent for a different dipolar-pair architecture, not EN.",
+      "evidence": "Published experimental paper; bibliographic metadata and accessible abstracts/selected text checked on 2026-12-09. No blanket transfer of performance."
+    }
+  ],
+  "own_doi_status": "Author supplied; external resolution/deposit-byte concordance pending."
+}

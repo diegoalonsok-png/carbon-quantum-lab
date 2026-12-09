@@ -1,25 +1,13 @@
-# Carbon Quantum Lab — Complete computational source collection
+# Carbon Quantum Lab — Computational source collection, revision 2
 
-Researcher: Diego A. Kurilo. Source snapshot: 5305eee301658548b0311e22c1490c98641db608, 9 December 2026.
+Author: Diego A. Kurilo. Snapshot 356b368261767a8ec54a82fd61e80c4bcbe50033, 9 December 2026.
 
-This compact archive contains all 268 individually tracked source files (264 Python, 1 Jupyter notebook, 3 JavaScript), 38 supporting documentation, dependency and selected audit data files, and this package README and manifest. Paths and original Git blob bytes are preserved. No source was rewritten. The archive is for inspection and reproducibility, not a blanket claim of physical validity, portability, independent execution or a new software licence. Consult author and applicable file-specific terms before redistribution. No hardware measurements are claimed.
+268 tracked source files, 41 companion files, and two package metadata files. Original Git bytes and paths preserved. This revision incorporates current site-audit utilities and the bibliographic and dimensional GENESIS concordance. The prior compact collection remains available at https://github.com/diegoalonsok-png/carbon-quantum-lab/tree/5bba4270654bf393d0d1d4edbdb574c3640a84db .
 
-For the complete data, figures, historical binary archives and other inputs, download the full pinned repository: https://github.com/diegoalonsok-png/carbon-quantum-lab/archive/5305eee301658548b0311e22c1490c98641db608.zip . The compact package does not unpack code embedded in the eight tracked ZIP files. Historical scripts may rely on data or paths not included here; use the full archive as needed. Review code and run in isolated environments, since some engines overwrite outputs.
+Full repository, including data and historical ZIP archives: https://github.com/diegoalonsok-png/carbon-quantum-lab/archive/356b368261767a8ec54a82fd61e80c4bcbe50033.zip . No ZIP-internal sources are extracted in this compact collection. Download availability is not a new software licence, guarantee of portability or demonstration of hardware. Run scripts in isolated directories; some overwrite outputs.
 
-## Verification
+Verify hashes with git hash-object FILE and SOURCE-PACKAGE-MANIFEST.json. For GENESIS EN run:
 
-See SOURCE-PACKAGE-MANIFEST.json for source paths, byte counts and Git object SHA-1 hashes. From a Git-enabled shell, compare `git hash-object path/to/file` against the corresponding value. These are Git object hashes, not bare SHA-1/SHA-256 of file contents. The manifest lists all original files in this package; the two package metadata files themselves are not listed.
+    python research/genesis-en-audit-20261209/recheck.py research/recovered-20261209/EN/results.json research/recovered-20261209/EN/fresh-seed/results.json
 
-## Selected GENESIS EN reproducibility check
-
-From the extracted package root, run with Python 3:
-
-```sh
-python research/genesis-en-audit-20261209/recheck.py research/recovered-20261209/EN/results.json research/recovered-20261209/EN/fresh-seed/results.json
-````
-
-Compare with research/genesis-en-audit-20261209/recheck-results.json. This checks the statistical model, not a physical device. The original frozen research record remains in the full repository and its locked snapshot: https://github.com/diegoalonsok-png/carbon-quantum-lab/tree/b541e122a03638750785129a25c628f217568ac9 . The lock manifest refers to that full research record; it is not an integrity manifest for this reduced download.
-
-## Citation
-
-GENESIS EN: https://doi.org/10.5281/zenodo.24992785 ; distinct GENESIS NN report: https://doi.org/10.5281/zenodo.24990329 . See CITATION.cff and the DOI register. Exact Zenodo deposit-file concordance remains pending. Cite the version corresponding to the research used.
+Compare with recheck-results.json. The new dimensional-recheck-20261209.txt is a downloadable Python listing (save as .py to run). Cite the applicable publication version; EN DOI https://doi.org/10.5281/zenodo.24992785 and separate NN DOI https://doi.org/10.5281/zenodo.24990329 were supplied by the author; deposit-file concordance remains pending. The scientific lock applies to the full frozen research record, not this reduced package.

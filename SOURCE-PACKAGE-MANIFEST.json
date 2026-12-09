@@ -1,15 +1,27 @@
 {
   "schema": 1,
-  "source_snapshot": "5305eee301658548b0311e22c1490c98641db608",
-  "scope": "All tracked Python, notebook and JavaScript files, relevant ancestor documentation/dependency files and selected GENESIS audit inputs/outputs. No sources inside binary archives extracted. Full repository archive provides all tracked companion data and binary archives.",
+  "source_snapshot": "356b368261767a8ec54a82fd61e80c4bcbe50033",
+  "scope": "All tracked Python, Jupyter and JavaScript sources in the cited revision, selected auxiliary files and current scientific concordance. No ZIP-internal sources extracted. Full repository ZIP contains all tracked data.",
   "counts": {
     "python": 264,
     "notebook": 1,
     "javascript": 3,
     "source_files": 268,
-    "companion_files": 38
+    "companion_files": 41
   },
   "files": [
+    {
+      "path": "CITATION.cff",
+      "git_blob_sha": "f2949a0259b797c9823c5a34f6d22f6da82b3895",
+      "bytes": 5712,
+      "kind": "companion"
+    },
+    {
+      "path": "README.md",
+      "git_blob_sha": "9fe5fba3dc1b569258ad820d13237fdaec08cf6e",
+      "bytes": 11127,
+      "kind": "companion"
+    },
     {
       "path": "ai/chip/benchmark_v2.py",
       "git_blob_sha": "9fb56ef1cbf09bf5d083fcc417486abedd33ed50",
@@ -47,13 +59,13 @@
       "kind": "source"
     },
     {
-      "path": "archive/2026-12-01/original/Chip-Pytorch.py",
+      "path": "archive/2026-12-01/original/Chip-Pytorch(1).py",
       "git_blob_sha": "7d912d540fe3d770424a9a06ed2a179c1689873b",
       "bytes": 3734,
       "kind": "source"
     },
     {
-      "path": "archive/2026-12-01/original/Chip-Pytorch(1).py",
+      "path": "archive/2026-12-01/original/Chip-Pytorch.py",
       "git_blob_sha": "7d912d540fe3d770424a9a06ed2a179c1689873b",
       "bytes": 3734,
       "kind": "source"
@@ -72,21 +84,15 @@
     },
     {
       "path": "ci/check_site.py",
-      "git_blob_sha": "ec26b99d8b6aadabc3832f0c98fa653c92f0b253",
-      "bytes": 7347,
+      "git_blob_sha": "0bb6133d604502022d7fdfdc52aed2b770f61c2b",
+      "bytes": 8617,
       "kind": "source"
     },
     {
       "path": "ci/maintain_site.py",
-      "git_blob_sha": "f45edc860081022be94e3d525fd91524fb5b9d68",
-      "bytes": 5842,
+      "git_blob_sha": "82ee5bbade2b2d2a3329a10f6a27dc9ad1eee96b",
+      "bytes": 5912,
       "kind": "source"
-    },
-    {
-      "path": "CITATION.cff",
-      "git_blob_sha": "f2949a0259b797c9823c5a34f6d22f6da82b3895",
-      "bytes": 5712,
-      "kind": "companion"
     },
     {
       "path": "engineering/revF/screen.py",
@@ -125,22 +131,16 @@
       "kind": "source"
     },
     {
-      "path": "publications/zenodo-v8/c7_v8_engines.py",
-      "git_blob_sha": "c1c8ddc922edf17d478d0093d97b11e6cce537d1",
-      "bytes": 9794,
-      "kind": "source"
-    },
-    {
       "path": "publications/zenodo-v8/README.md",
       "git_blob_sha": "03ccd3c5322a7b41a1ce5d1e7b64b01ca810417d",
       "bytes": 3284,
       "kind": "companion"
     },
     {
-      "path": "README.md",
-      "git_blob_sha": "9fe5fba3dc1b569258ad820d13237fdaec08cf6e",
-      "bytes": 11127,
-      "kind": "companion"
+      "path": "publications/zenodo-v8/c7_v8_engines.py",
+      "git_blob_sha": "c1c8ddc922edf17d478d0093d97b11e6cce537d1",
+      "bytes": 9794,
+      "kind": "source"
     },
     {
       "path": "research/abc_bands.py",
@@ -173,10 +173,10 @@
       "kind": "source"
     },
     {
-      "path": "research/c7_v6_robust.py",
-      "git_blob_sha": "09503c26900450a5850ab93e2053855d160edd03",
-      "bytes": 1449,
-      "kind": "source"
+      "path": "research/c7-chain-v04/README.md",
+      "git_blob_sha": "effae27f6d4066b05161771be354e2d93a758125",
+      "bytes": 2580,
+      "kind": "companion"
     },
     {
       "path": "research/c7-chain-v04/c7_chain.py",
@@ -215,15 +215,15 @@
       "kind": "source"
     },
     {
-      "path": "research/c7-chain-v04/README.md",
-      "git_blob_sha": "effae27f6d4066b05161771be354e2d93a758125",
-      "bytes": 2580,
-      "kind": "companion"
-    },
-    {
       "path": "research/c7-chain-v04/requirements.txt",
       "git_blob_sha": "bacea65c8e35346189487fe7352077c6845130a1",
       "bytes": 41,
+      "kind": "companion"
+    },
+    {
+      "path": "research/c7-original-bridge/README.md",
+      "git_blob_sha": "c69cb6fe7660a39838c8569b4d93057ee509141a",
+      "bytes": 1416,
       "kind": "companion"
     },
     {
@@ -233,27 +233,21 @@
       "kind": "source"
     },
     {
-      "path": "research/c7-original-bridge/README.md",
-      "git_blob_sha": "c69cb6fe7660a39838c8569b4d93057ee509141a",
-      "bytes": 1416,
-      "kind": "companion"
-    },
-    {
       "path": "research/c7/c7_screen.py",
       "git_blob_sha": "0526caf1f590a335b0163d0ec77e8699533489f9",
       "bytes": 1742,
       "kind": "source"
     },
     {
-      "path": "research/c7/today/c7_v6_robust_original.py",
-      "git_blob_sha": "9c027cce85960cf20312126e9299508940cd067f",
-      "bytes": 2011,
-      "kind": "source"
-    },
-    {
       "path": "research/c7/today/Pytorch-Escenarios-Chip-C7-V2.py",
       "git_blob_sha": "9282692711dec65addabb28e4fe9f330ad67e5b2",
       "bytes": 5584,
+      "kind": "source"
+    },
+    {
+      "path": "research/c7/today/c7_v6_robust_original.py",
+      "git_blob_sha": "9c027cce85960cf20312126e9299508940cd067f",
+      "bytes": 2011,
       "kind": "source"
     },
     {
@@ -329,6 +323,12 @@
       "kind": "source"
     },
     {
+      "path": "research/c7_v6_robust.py",
+      "git_blob_sha": "09503c26900450a5850ab93e2053855d160edd03",
+      "bytes": 1449,
+      "kind": "source"
+    },
+    {
       "path": "research/coupled_bounds.py",
       "git_blob_sha": "ad237630229e373f29c7f854bfa430d843cd1471",
       "bytes": 3082,
@@ -395,10 +395,22 @@
       "kind": "source"
     },
     {
+      "path": "research/genesis-en-audit-20261209/README.md",
+      "git_blob_sha": "5a786df0bc510e82de20e7a441be00123da60449",
+      "bytes": 1241,
+      "kind": "companion"
+    },
+    {
       "path": "research/genesis-en-audit-20261209/audit.py",
       "git_blob_sha": "d89908cb008eeaa87c444714696bf5f6d624bbdb",
       "bytes": 2941,
       "kind": "source"
+    },
+    {
+      "path": "research/genesis-en-audit-20261209/bibliographic-concordance-20261209.json",
+      "git_blob_sha": "92d7d5c1fccb24cd0921d04a0da2896806b409ca",
+      "bytes": 9689,
+      "kind": "companion"
     },
     {
       "path": "research/genesis-en-audit-20261209/construction-calculations.json",
@@ -413,15 +425,21 @@
       "kind": "companion"
     },
     {
-      "path": "research/genesis-en-audit-20261209/evidence.json",
-      "git_blob_sha": "bbdc353094b964c8f7acb921b652039417f9fa3b",
-      "bytes": 4212,
+      "path": "research/genesis-en-audit-20261209/dimensional-recheck-20261209.json",
+      "git_blob_sha": "5ea1a84aa15a4ce085ea42f50444623200dbef2f",
+      "bytes": 879,
       "kind": "companion"
     },
     {
-      "path": "research/genesis-en-audit-20261209/README.md",
-      "git_blob_sha": "5a786df0bc510e82de20e7a441be00123da60449",
-      "bytes": 1241,
+      "path": "research/genesis-en-audit-20261209/dimensional-recheck-20261209.txt",
+      "git_blob_sha": "847ecb790c7290810fb83b2bbaeb02fccbca71e1",
+      "bytes": 651,
+      "kind": "companion"
+    },
+    {
+      "path": "research/genesis-en-audit-20261209/evidence.json",
+      "git_blob_sha": "bbdc353094b964c8f7acb921b652039417f9fa3b",
+      "bytes": 4212,
       "kind": "companion"
     },
     {
@@ -599,15 +617,15 @@
       "kind": "source"
     },
     {
+      "path": "research/genesis100-20261208/README.md",
+      "git_blob_sha": "8b243d4f7c9cf0cb2b6ecc6f1b8dbcee9243a7b4",
+      "bytes": 1904,
+      "kind": "companion"
+    },
+    {
       "path": "research/genesis100-20261208/genesis_stress.py",
       "git_blob_sha": "eb8a6999a2a77a4a434ac69e69424727be79ef2a",
       "bytes": 3536,
-      "kind": "source"
-    },
-    {
-      "path": "research/genesis100-20261208/late-qsw/late.py",
-      "git_blob_sha": "73bb02e542136efeaaaba5bf2cb4a7a67f5a8310",
-      "bytes": 4657,
       "kind": "source"
     },
     {
@@ -617,15 +635,15 @@
       "kind": "companion"
     },
     {
-      "path": "research/genesis100-20261208/model.py",
-      "git_blob_sha": "0d3b56a7e133ae5c782a22c4d2227b7954e372de",
-      "bytes": 3250,
+      "path": "research/genesis100-20261208/late-qsw/late.py",
+      "git_blob_sha": "73bb02e542136efeaaaba5bf2cb4a7a67f5a8310",
+      "bytes": 4657,
       "kind": "source"
     },
     {
-      "path": "research/genesis100-20261208/r13/monitor.py",
-      "git_blob_sha": "e2a2175c8f08012f35d24a1377de892e9cf1d433",
-      "bytes": 2853,
+      "path": "research/genesis100-20261208/model.py",
+      "git_blob_sha": "0d3b56a7e133ae5c782a22c4d2227b7954e372de",
+      "bytes": 3250,
       "kind": "source"
     },
     {
@@ -635,10 +653,10 @@
       "kind": "companion"
     },
     {
-      "path": "research/genesis100-20261208/README.md",
-      "git_blob_sha": "8b243d4f7c9cf0cb2b6ecc6f1b8dbcee9243a7b4",
-      "bytes": 1904,
-      "kind": "companion"
+      "path": "research/genesis100-20261208/r13/monitor.py",
+      "git_blob_sha": "e2a2175c8f08012f35d24a1377de892e9cf1d433",
+      "bytes": 2853,
+      "kind": "source"
     },
     {
       "path": "research/genesis100-20261208/sequential/README.md",
@@ -671,6 +689,12 @@
       "kind": "source"
     },
     {
+      "path": "research/multitone-2026-12-05/README.md",
+      "git_blob_sha": "29b265db0683860b2abfe7bc63c5ee6270de275b",
+      "bytes": 1721,
+      "kind": "companion"
+    },
+    {
       "path": "research/multitone-2026-12-05/c7_four_qubit_lindblad.py",
       "git_blob_sha": "47c86ccfab5f1090077f02c36b93cc1030a121fb",
       "bytes": 3893,
@@ -687,12 +711,6 @@
       "git_blob_sha": "8f0a2f04cc645e384e2ce467a954296d4767b32f",
       "bytes": 4855,
       "kind": "source"
-    },
-    {
-      "path": "research/multitone-2026-12-05/README.md",
-      "git_blob_sha": "29b265db0683860b2abfe7bc63c5ee6270de275b",
-      "bytes": 1721,
-      "kind": "companion"
     },
     {
       "path": "research/multitone-2026-12-05/requirements.txt",
@@ -791,15 +809,15 @@
       "kind": "companion"
     },
     {
-      "path": "research/reproduce_models.py",
-      "git_blob_sha": "e53eaebbf6bfcfb88a5881716cb01fe00e9624df",
-      "bytes": 2095,
-      "kind": "source"
-    },
-    {
       "path": "research/reproduce-quick.ipynb",
       "git_blob_sha": "0113562bfcc6e8673757dea4552f5c469e1de98e",
       "bytes": 1869,
+      "kind": "source"
+    },
+    {
+      "path": "research/reproduce_models.py",
+      "git_blob_sha": "e53eaebbf6bfcfb88a5881716cb01fe00e9624df",
+      "bytes": 2095,
       "kind": "source"
     },
     {
@@ -821,16 +839,10 @@
       "kind": "source"
     },
     {
-      "path": "site/c7-speculation/c7_v10_spin36_drag.py",
-      "git_blob_sha": "f213ed1d77272bf548d2b9e769394847562bed9b",
-      "bytes": 5970,
-      "kind": "source"
-    },
-    {
-      "path": "site/c7-speculation/c7_v10_spin36_static.py",
-      "git_blob_sha": "19ab6e4a83e8784896b2ddd27bc8555ac6acf2aa",
-      "bytes": 1627,
-      "kind": "source"
+      "path": "site/c7-speculation/C7-RT/README.md",
+      "git_blob_sha": "04b0ff5acff0dcd8aacee2bd6f571e41152808d7",
+      "bytes": 4406,
+      "kind": "companion"
     },
     {
       "path": "site/c7-speculation/C7-RT/c7_rt_register.py",
@@ -959,10 +971,16 @@
       "kind": "source"
     },
     {
-      "path": "site/c7-speculation/C7-RT/README.md",
-      "git_blob_sha": "04b0ff5acff0dcd8aacee2bd6f571e41152808d7",
-      "bytes": 4406,
-      "kind": "companion"
+      "path": "site/c7-speculation/c7_v10_spin36_drag.py",
+      "git_blob_sha": "f213ed1d77272bf548d2b9e769394847562bed9b",
+      "bytes": 5970,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/c7_v10_spin36_static.py",
+      "git_blob_sha": "19ab6e4a83e8784896b2ddd27bc8555ac6acf2aa",
+      "bytes": 1627,
+      "kind": "source"
     },
     {
       "path": "site/c7-speculation/diamond-code/crystal.py",
@@ -1115,6 +1133,12 @@
       "kind": "source"
     },
     {
+      "path": "site/c7-speculation/material-possibilities/README.md",
+      "git_blob_sha": "312554a7cf6ee71ac18c8731f522e6474fe0c82e",
+      "bytes": 7009,
+      "kind": "companion"
+    },
+    {
       "path": "site/c7-speculation/material-possibilities/archive-20261206/Alpha032/dynamic.py",
       "git_blob_sha": "1751f4cfef96324f0bd8276676f7d04c5beee5d0",
       "bytes": 2603,
@@ -1197,12 +1221,6 @@
       "git_blob_sha": "68e174615871449a6d3caec7e9c944dfbaefa0ca",
       "bytes": 2893,
       "kind": "source"
-    },
-    {
-      "path": "site/c7-speculation/material-possibilities/README.md",
-      "git_blob_sha": "312554a7cf6ee71ac18c8731f522e6474fe0c82e",
-      "bytes": 7009,
-      "kind": "companion"
     },
     {
       "path": "site/c7-speculation/validate.py",
@@ -1421,21 +1439,27 @@
       "kind": "source"
     },
     {
-      "path": "site/genesis-research-20261208/reset_aggregation_extended.py",
-      "git_blob_sha": "8ea2fbff0731f7416ec910d6cb02a565c3c790b0",
-      "bytes": 1398,
-      "kind": "source"
-    },
-    {
       "path": "site/genesis-research-20261208/reset_aggregation.py",
       "git_blob_sha": "f00124de8ab38686ce9db2a0e6e57c00a6d0863c",
       "bytes": 1461,
       "kind": "source"
     },
     {
+      "path": "site/genesis-research-20261208/reset_aggregation_extended.py",
+      "git_blob_sha": "8ea2fbff0731f7416ec910d6cb02a565c3c790b0",
+      "bytes": 1398,
+      "kind": "source"
+    },
+    {
       "path": "site/python-source-manifest-20261209.json",
       "git_blob_sha": "326b37d9341e0ff3a7d1269393394751dd83b737",
       "bytes": 86203,
+      "kind": "companion"
+    },
+    {
+      "path": "software/cql-reference/README.md",
+      "git_blob_sha": "c0b1dd90b029e5fdbc6c0ebf296a12166ba12cc8",
+      "bytes": 1622,
       "kind": "companion"
     },
     {
@@ -1448,12 +1472,6 @@
       "path": "software/cql-reference/pyproject.toml",
       "git_blob_sha": "29d823960f1c515368ad0a259c8be549caaa0ab1",
       "bytes": 325,
-      "kind": "companion"
-    },
-    {
-      "path": "software/cql-reference/README.md",
-      "git_blob_sha": "c0b1dd90b029e5fdbc6c0ebf296a12166ba12cc8",
-      "bytes": 1622,
       "kind": "companion"
     },
     {
@@ -1553,6 +1571,12 @@
       "kind": "source"
     },
     {
+      "path": "validation/fig_J_distribution_v6.py",
+      "git_blob_sha": "b52585a128f5f81cd72cb3d2c488332fa0569d3b",
+      "bytes": 2266,
+      "kind": "source"
+    },
+    {
       "path": "validation/fig_c7_v7_chip.py",
       "git_blob_sha": "50736ac14560c3c32312261b5cfb69d3edc27177",
       "bytes": 9458,
@@ -1565,16 +1589,10 @@
       "kind": "source"
     },
     {
-      "path": "validation/fig_J_distribution_v6.py",
-      "git_blob_sha": "b52585a128f5f81cd72cb3d2c488332fa0569d3b",
-      "bytes": 2266,
-      "kind": "source"
-    },
-    {
-      "path": "validation/genesis_d80_d81_independent_check.py",
-      "git_blob_sha": "7c1c94b0050e63276a029903c4337b4204333657",
-      "bytes": 4026,
-      "kind": "source"
+      "path": "validation/genesis-memory-20261208/README.md",
+      "git_blob_sha": "44d6a3abeed43f33e8fe219811c3c9ac862cce43",
+      "bytes": 1446,
+      "kind": "companion"
     },
     {
       "path": "validation/genesis-memory-20261208/genesis_adaptive_r15.py",
@@ -1589,6 +1607,12 @@
       "kind": "source"
     },
     {
+      "path": "validation/genesis-memory-20261208/genesis_r16.py",
+      "git_blob_sha": "b34ecf2943edf1c5db6507ca93dfa1cfa8b2694d",
+      "bytes": 4659,
+      "kind": "source"
+    },
+    {
       "path": "validation/genesis-memory-20261208/genesis_r16_audit.py",
       "git_blob_sha": "a646646b0bc79b8a0c8e91f37147725ba4e898cb",
       "bytes": 1365,
@@ -1598,12 +1622,6 @@
       "path": "validation/genesis-memory-20261208/genesis_r16_robust.py",
       "git_blob_sha": "3214803bc80633aa7e5b86afe6178ce8cb066003",
       "bytes": 2513,
-      "kind": "source"
-    },
-    {
-      "path": "validation/genesis-memory-20261208/genesis_r16.py",
-      "git_blob_sha": "b34ecf2943edf1c5db6507ca93dfa1cfa8b2694d",
-      "bytes": 4659,
       "kind": "source"
     },
     {
@@ -1625,10 +1643,10 @@
       "kind": "source"
     },
     {
-      "path": "validation/genesis-memory-20261208/README.md",
-      "git_blob_sha": "44d6a3abeed43f33e8fe219811c3c9ac862cce43",
-      "bytes": 1446,
-      "kind": "companion"
+      "path": "validation/genesis_d80_d81_independent_check.py",
+      "git_blob_sha": "7c1c94b0050e63276a029903c4337b4204333657",
+      "bytes": 4026,
+      "kind": "source"
     },
     {
       "path": "validation/ghz_statistics_reference.py",
@@ -1691,6 +1709,12 @@
       "kind": "source"
     },
     {
+      "path": "validation/hbn_p14.py",
+      "git_blob_sha": "e21af74bfa685ad3fe8b0ef6a48030be8819a2d0",
+      "bytes": 6021,
+      "kind": "source"
+    },
+    {
       "path": "validation/hbn_p14_full_sweep.py",
       "git_blob_sha": "72a8e0fc2d6815675717817a68bafdbce1fc83c1",
       "bytes": 1393,
@@ -1700,12 +1724,6 @@
       "path": "validation/hbn_p14_parallel.py",
       "git_blob_sha": "cee84ea5d432c0df2368f689f4112b190968f8e3",
       "bytes": 5994,
-      "kind": "source"
-    },
-    {
-      "path": "validation/hbn_p14.py",
-      "git_blob_sha": "e21af74bfa685ad3fe8b0ef6a48030be8819a2d0",
-      "bytes": 6021,
       "kind": "source"
     },
     {
@@ -1721,15 +1739,15 @@
       "kind": "source"
     },
     {
-      "path": "validation/hbn_p17_willow.py",
-      "git_blob_sha": "0dd793b72c7780131208f1ccca23bece54476c56",
-      "bytes": 1378,
-      "kind": "source"
-    },
-    {
       "path": "validation/hbn_p17.py",
       "git_blob_sha": "18ddcd17033d53cdf8cdcb1851c488bcb8a09559",
       "bytes": 2952,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hbn_p17_willow.py",
+      "git_blob_sha": "0dd793b72c7780131208f1ccca23bece54476c56",
+      "bytes": 1378,
       "kind": "source"
     },
     {
