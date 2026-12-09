@@ -60,3 +60,30 @@ footer{border-top:1px solid var(--line);margin-top:60px;padding-top:16px;font:13
  .toc a:hover{color:var(--navy)}
  .toc a.sub{padding-left:12px;font-size:12.5px}
 }
+
+
+/* Academic landing page: independent identity, restrained publication hierarchy. */
+.home-page .top{background:#fff;backdrop-filter:none}
+.home-page .top .in{max-width:1160px;min-height:64px;gap:22px}
+.home-page .top .brand{font-family:Georgia,serif;font-size:19px;letter-spacing:-.015em}
+.home-page .top nav{gap:20px}
+.home-page main{max-width:980px}
+.home-page header.paper{padding:52px 0 28px}
+.home-page header.paper h1{font-size:clamp(36px,5vw,56px);letter-spacing:-.035em;font-weight:500;color:var(--navy)}
+.home-page header.paper>p{max-width:75ch;font-size:19px}
+.cql-academic-overview{margin:26px 0 40px}
+.cql-academic-overview h2{margin:0 0 12px;border:0;padding:0}
+.cql-evidence{font:13px/1.6 system-ui,sans-serif;color:#465766;border-bottom:1px solid var(--line);padding-bottom:12px}
+.cql-research-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:24px 0}
+.cql-research-grid article{border-top:2px solid var(--navy);padding:14px 0 6px;min-width:0}
+.cql-research-grid h3{font-size:21px;margin:0 0 8px;line-height:1.3}
+.cql-research-grid p{font-size:16px;margin:0}
+.cql-secondary{font:14px/1.7 system-ui,sans-serif;color:var(--muted)}
+.cql-legacy-nav{max-width:1120px;margin:0 auto;padding:10px 24px;font:13px/1.7 system-ui,sans-serif;color:var(--muted)}
+.cql-legacy-nav .in,.cql-contents-links{display:flex;flex-wrap:wrap;gap:8px 18px;padding:12px 0}
+.cql-contents{margin:20px 0 0;font:14px/1.6 system-ui,sans-serif;color:var(--muted)}
+.cql-contents summary,.cql-legacy-nav summary{cursor:pointer;font-weight:600}
+.cql-contents-links b{display:none}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--navy);outline-offset:4px}
+@media(max-width:680px){.home-page .top .in{flex-wrap:wrap;gap:8px 14px;padding:12px 16px}.home-page .top nav{order:3;flex-basis:100%;padding:6px 0}.home-page .top .lang{margin-left:auto}.home-page main{padding-inline:18px}.home-page header.paper{padding-top:30px}.cql-research-grid{grid-template-columns:1fr;gap:14px}.home-page header.paper>p{font-size:17px}}
+@media print{.cql-legacy-nav,.cql-contents,.home-page .top{display:none}.cql-research-grid{break-inside:avoid}}
