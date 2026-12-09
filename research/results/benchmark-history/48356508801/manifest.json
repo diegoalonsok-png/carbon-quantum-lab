@@ -1,0 +1,12 @@
+{
+  "run_id": "48356508801",
+  "source_commit": "dc1f2796de12149312debf3a9eed0e3cbc3620e9",
+  "attempt": 1,
+  "evidence": "synthetic computational screening only",
+  "files": {
+    "cq-ai02.json": "ced972192652c6fd68c443cd5b5c1e9195498c1a72423fd75f36cd5a49172760",
+    "cq-ai03.json": "0a685d29392312f84a5d811a80f10bff0852d5969d3a87608750515cad3f0e6c",
+    "cq-design02.json": "c5947a701ad6a17a85e97bba6272ed12431648656ebd819beb4f47d061329c8b",
+    "cq-spin02.json": "2d8c42a7d908353a135e94e093278b4a7ee7ec118a60e646abac50cf984c5da6"
+  }
+}
