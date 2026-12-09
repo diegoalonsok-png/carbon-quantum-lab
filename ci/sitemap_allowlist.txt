@@ -1,0 +1,9 @@
+site/index.html
+site/index-es.html
+site/object-c7-1.html
+site/physical-parameters.html
+site/reproduce-quick.html
+site/publications.html
+site/downloads/preprints/2026-12-06/C7-1-review.pdf
+site/downloads/preprints/2026-12-06/hybrid-NV-graphene-review.pdf
+site/downloads/preprints/CQL-arxiv-preprints-2026-12-06.zip
