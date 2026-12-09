@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-09",
   "scope": "Literature and derived reference inputs; no C7 measured data",
   "entries": [
     {
@@ -14,13 +14,16 @@
     },
     {
       "parameter": "Temperature coefficient of D",
-      "value": "−74.2 ± 0.7",
+      "value": "−75.0 ± 0.6",
       "unit": "kHz/K",
       "conditions": "NV ensembles, 280–330 K",
       "evidence": "Measured literature",
-      "doi": "10.1103/PhysRevLett.104.070801",
-      "limitation": "Not a universal coefficient outside the studied interval; 1 K drift is comparable to tens of kHz couplings.",
-      "uncertainty": "Only explicitly reported uncertainty is shown; missing uncertainty is not zero."
+      "doi": "10.1103/PhysRevLett.106.209901",
+      "limitation": "Corrected literature ensemble average; not a C7 measurement or universal local calibration. Historical runs retain their original inputs.",
+      "uncertainty": "Only explicitly reported uncertainty is shown; missing uncertainty is not zero.",
+      "original_doi": "10.1103/PhysRevLett.104.070801",
+      "original_value": "−74.2 ± 0.7",
+      "reference_verified_on": "2026-12-09"
     },
     {
       "parameter": "Electron gyromagnetic ratio magnitude",
