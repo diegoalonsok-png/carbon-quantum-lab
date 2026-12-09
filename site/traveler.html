@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Traveler — cleanroom process sheet — Carbon Quantum Lab</title>
-<meta name="description" content="Printable C7 cleanroom traveler with hold points and P1–P5 acceptance (model only).">
+<title>C7-1 experimental site register — Carbon Quantum Lab</title>
+<meta name="description" content="Proposed per-site experimental record and denominator discipline; no measured C7 data.">
 <meta name="author" content="Diego A. Kurilo">
 <link rel="canonical" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/traveler.html">
 <link rel="stylesheet" href="cql-journal.css">
@@ -17,12 +17,13 @@
 </div></div>
 <main id="top">
 <header class="paper">
- <div class="kicker">Traveler</div>
- <h1>C7 traveler: cleanroom process sheet per lot</h1>
+ <div class="kicker">Proposed experimental documentation · C.4</div>
+ <h1>C7-1: sample and site register</h1>
  <div class="meta">Diego A. Kurilo · Carbon Quantum Lab, independent researcher, Buenos Aires, Argentina<br>
  Web edition C.3 · 4 December 2026 · design state C7 v8 (<a href="https://doi.org/10.5281/zenodo.24788459">10.5281/zenodo.24788459</a>) with supplements v9 (<a href="https://doi.org/10.5281/zenodo.24803661">10.5281/zenodo.24803661</a>) and v9.1 (<a href="https://doi.org/10.5281/zenodo.24804506">10.5281/zenodo.24804506</a>)</div>
 </header>
-<section id="historical-scope" class="note"><h2>Historical C.3 engineering record</h2><p>Preserved for traceability, not an approved fabrication instruction or current Route M specification. Delta-layer requirements apply to Route V, not automatically to molecular implantation. The legacy screening labels S1–S5 are distinct from <a href="index.html#predictions">canonical scientific P1–P5</a> (P5 ≥0.80). See <a href="object-c7-1.html#route-m-current">C.4 Route M overview</a> and <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab/tree/main/publications/manuscripts/C7-1-consolidation">working manuscript</a>. Original PDFs are unchanged.</p></section>
+<section id="site-log" class="box"><h2>C7-1 Route M — experimental site register</h2><p>Proposed research record, not a fabrication instruction. Record every written site, including dark sites and failed measurements. Examples are synthetic, not data or qualified process settings.</p><h3>Run metadata (once per sample and condition)</h3><p>run_id, sample_id, branch (control_no_P / test_P), surface_term, implant_species, implant_energy_keV (specify molecular or per-ion energy), implant_dose, target_depth_nm, ebeam_200keV (none in Run 0), anneal (temperature, time, atmosphere), B_field_mT and direction, instrument calibration, charge protocol, raw data location. Record the actual conditions rather than copying nominal examples.</p><h3>Per-site CSV</h3><p><a href="c7-site-log-template.csv" download>Download blank CSV template</a> · <a href="../validation/c7_site_log_validate.py">Python validation and denominator report</a></p><p>One row per written site. Repeat measurements and separate gate endpoints belong in linked raw data or a separate measurement table keyed by run_id and site_id; never count repeated rows as new sites.</p><table><thead><tr><th>Field group</th><th>Recording convention</th></tr></thead><tbody><tr><td>Optical status</td><td>dark, emits, unstable, crowd (unresolved)</td></tr><tr><td>Isotope</td><td>15N, 14N, mixed, unknown; infer from measured hyperfine structure</td></tr><tr><td>Orientation</td><td>aligned, misaligned, aligned+misaligned, aligned+aligned, misaligned+misaligned; report degeneracy</td></tr><tr><td>Charge</td><td>nv_minus_frac and charge_method: scc_1000, pl_hist, none; specify preselection and uncertainty in linked records</td></tr><tr><td>Coherence and coupling</td><td>Hahn T₂ before DEER, separate DD T₂ and sequence, signed J and uncertainty; missing values remain blank</td></tr><tr><td>Gate metric</td><td>none, bell_state_tomo, process_tomo, irb; Bell-state tomography is P5-S, not P5-G; IRB requires validated protocol and assumptions</td></tr><tr><td>Outcome</td><td>exclude, run0_pass, candidate, tested; record exclusion reason and raw-file reference</td></tr></tbody></table><h3>Reporting and stopping rules</h3><p>Report counts of written sites, emitting ¹⁵N sites, and confirmed ¹⁵N pairs with measured |J| ≥45 kHz. Report candidate yield against each denominator separately, with undefined ratios when denominators are zero. Do not impute missing measurements. Report Hahn T₂ median, sample size and missingness; if median is below 100 µs, suspend progression to gates and investigate the process. A passing median does not establish individual pair eligibility. Preserve raw traces and SPAM calibration data. Run 0 excludes intentional phosphorus doping and 200 keV irradiation; subsequent matched A/B comparison is conditional on Run 0.</p></section>
+<details><summary>Historical C.3 engineering record (not a current protocol)</summary><section id="historical-scope" class="note"><h2>Historical C.3 engineering record</h2><p>Preserved for traceability, not an approved fabrication instruction or current Route M specification. Delta-layer requirements apply to Route V, not automatically to molecular implantation. The legacy screening labels S1–S5 are distinct from <a href="index.html#predictions">canonical scientific P1–P5</a> (P5 ≥0.80). See <a href="object-c7-1.html#route-m-current">C.4 Route M overview</a> and <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab/tree/main/publications/manuscripts/C7-1-consolidation">working manuscript</a>. Original PDFs are unchanged.</p></section>
 <p class="note"><b>Evidence boundary.</b> All values are MODEL unless marked MEASURED. 0 prototypes. TRL 2 / MRL 1–2. Phononic protection is a HYPOTHESIS, excluded from success criteria. Companies named on this page are <b>candidates, not partners</b>: no contact, endorsement or partnership is implied. No result on this page has been validated: validation requires peer review, independent replication and experimental confirmation.</p>
 
 <p class="note"><b>Printable.</b> Use one sheet per lot. PDF version: <a href="../publications/2026-12-03-c7-fabrication/C7-Traveler-Cleanroom.pdf">C7 traveler (PDF)</a>.</p>
@@ -63,6 +64,6 @@
 <p class="note">Traceability TR-01 to TR-16 · Zenodo v8 <a href="https://doi.org/10.5281/zenodo.24788459">10.5281/zenodo.24788459</a></p>
 
 <footer class="fabfoot"><p>Traceability rows TR-01 to TR-16: <a href="traceability.html">traceability matrix</a>. Numbers recomputed by <a href="../validation/d1_validation.py">validation/d1_validation.py</a>. Source and history on <a href="https://github.com/diegoalonsok-png/carbon-quantum-lab">GitHub</a>. CC BY 4.0.</p></footer>
-</main>
+</details></main>
 </body>
 </html>
