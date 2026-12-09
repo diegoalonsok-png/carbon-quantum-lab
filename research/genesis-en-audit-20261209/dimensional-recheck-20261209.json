@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-09",
+  "scope": "Python analytical arithmetic; not a physical measurement",
+  "python": "3.13.5",
+  "qsw_us": 30.459207484708575,
+  "coherence_amplitude": [
+    0.9704455335485082,
+    0.9753099120283326
+  ],
+  "single_qubit_pure_dephasing_Favg": [
+    0.9901485111828361,
+    0.9917699706761108
+  ],
+  "two_qubit_identity_with_one_dephasing_channel_Favg": [
+    0.9881782134194033,
+    0.990123964811333
+  ],
+  "readout_equal_prior_poisson": 0.959047147289664,
+  "spectator_flip_100us": 0.0009995001666250085,
+  "rabi_pi_us": 9.505703422053232,
+  "electron_line_MHz": 2589.76,
+  "dipolar_prefactor_MHz_nm3": 52.066005877016615,
+  "binomial_upper95": 0.00014977539622296285,
+  "required_trials": [
+    29956,
+    299572
+  ],
+  "payload_MBps": [
+    13.061224489795919,
+    13.333333333333334
+  ],
+  "payload_TBday": [
+    1.1284897959183673,
+    1.152
+  ]
+}

@@ -1,0 +1,16 @@
+import math
+C = [math.exp(-t/1000) for t in (30,25)]
+QSW = -1000*math.log(.97)
+F1 = [(2+c)/3 for c in C]
+F2 = [(3+2*c)/5 for c in C]
+Pread = .5*sum(max(math.exp(-10)*10**k/math.factorial(k),
+                     math.exp(-2)*2**k/math.factorial(k)) for k in range(100))
+flip = -math.expm1(-.001)
+pi_us = 500/52.6
+f_MHz = 2870-28024*.01
+Ddip = 1e-7*(2.0028*9.2740100783e-24)**2/(6.62607015e-34)*1e21
+p_upper = -math.expm1(math.log(.05)/20000)
+N = [math.ceil(math.log(.05)/math.log1p(-p)) for p in (1e-4,1e-5)]
+B = [3200/t for t in (245,240)]
+TBday = [b*86400/1e6 for b in B]
+print(QSW, C, F1, F2, Pread, flip, pi_us, f_MHz, Ddip, p_upper, N, B, TBday)
