@@ -1,0 +1,157 @@
+{
+  "status": "MODEL ONLY",
+  "method": "Arithmetic recalculation in JavaScript from R14 hypotheses; cap10 copied from earlier exact count-state audit; no physical experiment",
+  "qsw_us": 30.459207484708575,
+  "zero_failure_samples_1e4": 29956,
+  "zero_failure_samples_1e5": 299572,
+  "probes": [
+    {
+      "probe_us": 10,
+      "accuracy": 0.7254256559532698,
+      "spectator_flip": 0.00009999500016666251,
+      "cycle_us": 65
+    },
+    {
+      "probe_us": 20,
+      "accuracy": 0.7674923813995134,
+      "spectator_flip": 0.0001999800013332667,
+      "cycle_us": 85
+    },
+    {
+      "probe_us": 40,
+      "accuracy": 0.8586069704836637,
+      "spectator_flip": 0.0003999200106656001,
+      "cycle_us": 125
+    },
+    {
+      "probe_us": 60,
+      "accuracy": 0.9087591471834857,
+      "spectator_flip": 0.0005998200359946007,
+      "cycle_us": 165
+    },
+    {
+      "probe_us": 100,
+      "accuracy": 0.9590471472896641,
+      "spectator_flip": 0.0009995001666250085,
+      "cycle_us": 245
+    },
+    {
+      "probe_us": 150,
+      "accuracy": 0.9850466514979056,
+      "spectator_flip": 0.0014988755622891258,
+      "cycle_us": 345
+    },
+    {
+      "probe_us": 250,
+      "accuracy": 0.9974185133822331,
+      "spectator_flip": 0.002496877602539876,
+      "cycle_us": 545
+    },
+    {
+      "probe_us": 400,
+      "accuracy": 0.9997853788500847,
+      "spectator_flip": 0.003992010656008528,
+      "cycle_us": 845
+    }
+  ],
+  "pulses": [
+    {
+      "pi_us": 0.1,
+      "rabi_MHz": 5,
+      "envelope14": 0.8451770815021163,
+      "envelope15": 0.7314026254428643
+    },
+    {
+      "pi_us": 0.25,
+      "rabi_MHz": 2,
+      "envelope14": 0.46622220150123556,
+      "envelope15": 0.3034694140764288
+    },
+    {
+      "pi_us": 0.5,
+      "rabi_MHz": 1,
+      "envelope14": 0.17922431715535164,
+      "envelope15": 0.09822314333703308
+    },
+    {
+      "pi_us": 1,
+      "rabi_MHz": 0.5,
+      "envelope14": 0.05176412125227762,
+      "envelope15": 0.026508604693083377
+    },
+    {
+      "pi_us": 2,
+      "rabi_MHz": 0.25,
+      "envelope14": 0.01346373408586631,
+      "envelope15": 0.006761581236341606
+    },
+    {
+      "pi_us": 5,
+      "rabi_MHz": 0.1,
+      "envelope14": 0.0021788391145197844,
+      "envelope15": 0.0010880327280244594
+    },
+    {
+      "pi_us": 10,
+      "rabi_MHz": 0.05,
+      "envelope14": 0.0005456013618209991,
+      "envelope15": 0.00027223032863645284
+    }
+  ],
+  "timing": [
+    {
+      "seed": 20261209,
+      "cycle_us": 245,
+      "gate_us": 25,
+      "coherence_amplitude": 0.9704455335485082,
+      "payload_MBps": 13.061224489795919,
+      "TB_day": 1.1284897959183673
+    },
+    {
+      "seed": 20261210,
+      "cycle_us": 240,
+      "gate_us": 20,
+      "coherence_amplitude": 0.9753099120283326,
+      "payload_MBps": 13.333333333333334,
+      "TB_day": 1.152
+    }
+  ],
+  "cap10": [
+    {
+      "seed": 20261209,
+      "nodes": 1,
+      "correct": 0.9841200858788252,
+      "wrong": 0.0000015658397190980012,
+      "abstain": 0.015878348281464352,
+      "conditional_correct": 0.9999984088961803,
+      "all_correct": 0.9841200858788252
+    },
+    {
+      "seed": 20261209,
+      "nodes": 50,
+      "correct": 0.9105447590586407,
+      "wrong": 2.545632864189975e-8,
+      "abstain": 0.08945521548504179,
+      "conditional_correct": 0.9999999720427495,
+      "all_correct": 0.009227094094381355
+    },
+    {
+      "seed": 20261210,
+      "nodes": 1,
+      "correct": 0.9800341014781409,
+      "wrong": 0.0000017286837288942319,
+      "abstain": 0.019964169838140058,
+      "conditional_correct": 0.9999982361015018,
+      "all_correct": 0.9800341014781409
+    },
+    {
+      "seed": 20261210,
+      "nodes": 50,
+      "correct": 0.9024565095365596,
+      "wrong": 1.855145701532336e-8,
+      "abstain": 0.09754347191199632,
+      "conditional_correct": 0.9999999794433787,
+      "all_correct": 0.00590628086586666
+    }
+  ]
+}

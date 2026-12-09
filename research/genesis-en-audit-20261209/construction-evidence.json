@@ -1,0 +1,68 @@
+[
+  {
+    "stage": "Formación de NV",
+    "reference": "Chen et al., Optica (2019)",
+    "doi": "10.1364/OPTICA.6.000662",
+    "scope": "Escritura individual de NV; no rendimiento de módulos calificados."
+  },
+  {
+    "stage": "Sustrato y coherencia",
+    "reference": "Balasubramanian et al., Nature Materials (2009)",
+    "doi": "10.1038/nmat2420",
+    "scope": "T₂ electrónico de 1,8 ms en el protocolo y material del experimento, no en puertas GENESIS."
+  },
+  {
+    "stage": "Espectroscopia",
+    "reference": "Felton et al., Physical Review B (2009)",
+    "doi": "10.1103/PhysRevB.79.075203",
+    "scope": "Caracterización hiperfina del NV, no certificado del cristal propuesto."
+  },
+  {
+    "stage": "Registro EN y control",
+    "reference": "Wu et al., npj Quantum Information (2019)",
+    "doi": "10.1038/s41534-019-0129-z",
+    "scope": "Procesador programable electrón–¹⁴N a temperatura ambiente; precedente directo."
+  },
+  {
+    "stage": "Control nuclear ¹⁵N",
+    "reference": "Hyperfine-enhanced gyromagnetic ratio, New Journal of Physics (2016)",
+    "doi": "10.1088/1367-2630/18/8/083016",
+    "scope": "Azz=3,03 MHz y Rabi nuclear de 52,6 kHz en las condiciones de ese ensayo."
+  },
+  {
+    "stage": "Inicialización nuclear",
+    "reference": "Jacques et al., Physical Review Letters (2009)",
+    "doi": "10.1103/PhysRevLett.102.057403",
+    "scope": "Polarización ¹⁵N superior al 98% bajo condiciones experimentales específicas."
+  },
+  {
+    "stage": "Verificación de carga",
+    "reference": "Hopper et al., Physical Review Applied (2020)",
+    "doi": "10.1103/PhysRevApplied.13.024016",
+    "scope": "Inicialización de carga con realimentación; no reset EN de 5 µs."
+  },
+  {
+    "stage": "Puertas",
+    "reference": "Rong et al., Nature Communications (2015)",
+    "doi": "10.1038/ncomms9748",
+    "scope": "Fidelidad promedio 0,999952(6) de un cúbit y 0,9920(1) de CNOT, no ciclo integral."
+  },
+  {
+    "stage": "Lectura electrónica",
+    "reference": "Shields et al., Physical Review Letters (2015)",
+    "doi": "10.1103/PhysRevLett.114.136402",
+    "scope": "Conversión espín–carga y lectura óptica; no lectura directa del núcleo."
+  },
+  {
+    "stage": "Lectura nuclear",
+    "reference": "Neumann et al., Science (2010)",
+    "doi": "10.1126/science.1189075",
+    "scope": "Medición proyectiva de un espín nuclear individual a temperatura ambiente."
+  },
+  {
+    "stage": "Paralelización",
+    "reference": "Cambria et al., Physical Review X (2025)",
+    "doi": "10.1103/jdzq-jbfz",
+    "scope": "Control y medición paralelos de 108 NV electrónicos en una muestra; no 50 registros EN."
+  }
+]
