@@ -1,0 +1,1517 @@
+Text extraction of the author-supplied 26-page revision 1.4 PDF, 9 December 2026. Layout and figures are not reproduced; this is not the original deposited PDF.
+
+<PARSED TEXT FOR PAGE: 1 / 26>
+                          C7–GENESIS DIAMOND
+Physical construction, mathematical foundations and stage-gated experimental
+   validation of a modular room-temperature quantum–classical instrument
+
+                     Diego Alonso Kurilo | Carbon Quantum Lab
+
+ 9 December 2026 | Technical preprint, revision 1.4 — integrated engineering
+                                   draft
+
+
+Contents
+Abstract                                                                                     2
+
+1. Scope and construction logic                                                              2
+
+2. Evidence ledger                                                                           3
+
+3. Physical architecture and interfaces                                                      4
+
+4. Diamond material and fabrication                                                          4
+
+5. Spin Hamiltonian and encoding                                                             6
+
+6. Quantum gates and open-system dynamics                                                    6
+
+7. Optical subsystem and photon acquisition                                                  7
+
+8. RF, microwave, timing and mechanical assembly                                             7
+
+9. Power, startup, fault handling and shutdown                                               8
+
+10. Logical instruction set and software                                                     9
+
+11. Readout mathematics and error model                                                      9
+
+12. Adaptive likelihood and stopping                                                        10
+
+13. Timing optimisation and coherence window                                                10
+
+14. Archived numerical evidence and current analytical audit                                11
+
+15. Classical CPU, FPGA, memory and storage                                                 12
+
+16. Industrial bill of materials and procurement                                            13
+
+17. Assembly, commissioning and experimental release gates                                  14
+
+18. Reproducibility, limitations and conclusion                                             15
+
+Appendix A. Detailed subsystem engineering requirements                                      15
+  Assembly and commissioning order . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+
+
+
+                                              1
+<PARSED TEXT FOR PAGE: 2 / 26>
+Appendix B. Proposed classical interface specification                                              17
+
+Appendix C. Mathematical and software verification matrix                                           18
+
+Appendix D. Reproducibility and new-seed sensitivity (9 December 2026)                              19
+
+19. Integrated engineering calculations (revision 1.4)                                          19
+  19.1 Static spin Hamiltonian and transition selection . . . . . . . . . . . . . . . . . . . . 19
+  19.2 Optical acquisition and nuclear survival . . . . . . . . . . . . . . . . . . . . . . . . 21
+  19.3 Reset carryover and common-mode failures . . . . . . . . . . . . . . . . . . . . . . 21
+  19.4 Logical controller and safe shutdown . . . . . . . . . . . . . . . . . . . . . . . . . . 22
+  19.5 Energy, thermal load and data transport . . . . . . . . . . . . . . . . . . . . . . . . 23
+  19.6 Construction programme and critical path . . . . . . . . . . . . . . . . . . . . . . . 24
+  19.7 Review and release conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25
+
+References                                                                                          26
+MODEL ONLY — TRL 2. Independent technical research; not peer reviewed. No institutional
+affiliation, fabricated GENESIS device, hardware measurement or quantum advantage is claimed.
+This document specifies a proposed research instrument, not a production-ready fabrication draw-
+ing. All costs are planning allowances, not quotations.
+
+
+Abstract
+A room-temperature hybrid research instrument is proposed around a single negatively charged
+nitrogen-vacancy (NV−) centre in electronic-grade single-crystal diamond. An electron spin and
+its intrinsic nitrogen nuclear spin form a local two-qubit register. The architecture integrates
+optical initialization and measurement, microwave and radio-frequency control, FPGA timing,
+classical data acquisition, adaptive statistical stopping and safe shutdown. The primary engineer-
+ing objective is to reproduce a single electron–nuclear register before commissioning replicated
+modules. An eventual five-bank system would contain fifty independently operated registers,
+rather than a globally entangled hundred-qubit processor. Numerical models archived in the
+project repository identify a sampled operating point at a hypothetical 245 µs cycle and expose
+failure under persistent state inversion and optical drift. The mathematical confidence target
+is conditional on calibrated likelihoods; it is not an experimental device fidelity. A procurement
+model, subsystem specifications, verification gates and falsifiable experimental requirements are
+presented. The nuclear–nuclear variant is expressly excluded from the prototype performance
+estimates. The principal outcome is a testable construction programme that can be stopped at
+the first failed physical gate.
+Keywords: nitrogen vacancy; diamond CVD; electron–nuclear spin; optical readout; adaptive
+likelihood ratio; FPGA; quantum decoherence; system engineering; experimental falsification.
+
+
+1. Scope and construction logic
+GENESIS-2 denotes one crystal with two effective spin qubits; GENESIS-10, -20, -50 and -100
+denote respectively 5, 10, 25 and 50 such registers. The first unit includes all essential interfaces
+of the eventual instrument, but it does not require the large host server, five optical sources or full
+rack infrastructure. One physical node must demonstrate controllable initialization, independent
+rotations, entanglement, readout, reset, reproducible cycle timing and safety interlocks before
+replication. The design requirement is a useful and scientifically characterized instrument, not a
+predetermined number of purchased crystals.
+The EN architecture has one NV electron and one nitrogen nuclear spin. The 2019 experimental
+reference uses ¹⁴N (I=1); the preferred future ¹⁵N (I=1/2) and enriched ¹²C substrate require
+their own characterization. The NN research line uses two nuclei (¹⁵N and ¹³C) with an electron
+
+
+                                                  2
+<PARSED TEXT FOR PAGE: 3 / 26>
+ancilla. Its R65.1 simulated CZ fidelities, readout times and 0.999 joint readout target do not
+transfer to EN. No inter-node quantum link is included. Local entanglement is permitted, but
+cross-node state correlations from shared noise are possible.
+The term compute–read–reset refers to a new preparation for every independent shot. It does not
+retain an unknown quantum state in classical RAM, prevent all decoherence or permit arbitrary
+coherent circuits to be split at a measurement boundary. It is applicable to separable workloads,
+repeated experiments, sampling and hybrid optimization with classical communication. Generic
+independent two-qubit circuits are efficiently simulated classically; a useful physical research
+application and a cost/energy benchmark are required before claiming computational value.
+
+
+2. Evidence ledger
+The literature establishes component precedents, not their simultaneous performance in the pro-
+posed apparatus. References are numbered throughout; the experimental scope is intentionally
+narrower than the proposed engineering specification.
+
+Ref.                             Published evidence               GENESIS limitation
+[1]                             Programmable electron–¹⁴N         First reproduction target;
+                                two-qubit processor under         does not certify ¹⁵N or 50
+                                ambient conditions (2019).        independent modules.
+[2]                             NV structure, spin physics        Model framework, not a
+                                and optical mechanisms            device acceptance test.
+                                (review).
+[3]                             Electron spin coherence           Sequence- and
+                                T₂=1.8 ms in isotopically         sample-dependent; does not
+                                engineered diamond.               establish T₂ during GENESIS
+                                                                  gates or illumination.
+[4]                              Single NV writing with           Does not guarantee
+                                 near-unity formation yield in    quantum-grade yield, isotopic
+                                 the reported protocol.           selection, lifetime or gate
+                                                                  fidelity.
+[5]                              Single nuclear-spin projective   Not direct optical observation
+                                 readout.                         of both spins at once.
+[6]                              Readout of multiple nuclear      Distinct register and optical
+                                 spins under ambient              back-action conditions.
+                                 conditions.
+[7]                              Electron spin-to-charge          Alternative optical sequence;
+                                 conversion readout.              must be timed and calibrated.
+[8]                              Single-/two-qubit average        Not full-cycle fidelity; not
+                                 gate fidelities 0.999952/0.992   evidence for a fault-tolerant
+                                 in a separate NV experiment.     GENESIS computer.
+[9]                              Parallel electronic-spin         Sensing demonstration, not a
+                                 measurements of 108 NV           50-crystal EN processor.
+                                 centres with patterned
+                                 illumination and EMCCD.
+[10]                             Custom diamond epitaxy,          Supplier capability only,
+                                 processing and few-centre NV     subject to quote and
+                                 generation offered by            qualification.
+                                 Fraunhofer IAF.
+
+
+
+
+                                               3
+<PARSED TEXT FOR PAGE: 4 / 26>
+3. Physical architecture and interfaces
+The instrument comprises a quantum module (QMOD), optical excitation and collection (OPT),
+magnetic/RF/microwave control (RFMW), timing/acquisition (DAQ), controller (CTRL), classical
+host (HOST), power and environmental system (PWR), and safety interlock (SAFE). The proposed
+50-node implementation uses five ten-node banks. Independent optical modulators and detectors
+preserve concurrent acquisition; shared laser, clock, power and host infrastructure introduce
+common-mode risks.
+
+Interface                        Signal or protocol                Acceptance condition
+HOST → FPGA                      PCIe DMA / job descriptor         Versioned instruction,
+                                                                   checksum, node mask,
+                                                                   bounded queue.
+FPGA → optical/RF                TTL trigger; DAC/IQ               Calibrated delay, jitter,
+                                 waveforms                         extinction and phase.
+Detector → FPGA                  TTL photon events or              Dead-time characterization,
+                                 digitized signal                  overflow flag, timestamp.
+FPGA → HOST                      DMA descriptors and data          Sequence continuity; CRC;
+                                 packets                           explicit loss counters.
+SAFE → actuators                 Hardwired enable/interlock        De-energize laser/RF on
+                                                                   unsafe condition
+                                                                   independently of CPU.
+Sensors → CTRL                   Temperature, optical power,       Timestamped telemetry;
+                                 supply and enclosure status       out-of-range inhibits
+                                                                   admission.
+
+
+
+4. Diamond material and fabrication
+Substrate specification (RFQ, not an accepted product). Single-crystal chemical vapour de-
+posited diamond (SCD), nominal 3 × 3 × 0.5 mm, electronic grade, polished optical faces; target
+enriched ¹²C ≥99.99% for an optimized variant. Record actual isotopic composition, nitrogen
+background, strain, surface termination, crystal cut and NV axis separately. A [100] surface and
+an NV [111] axis are distinct concepts. The NV axis belongs to the ⟨111⟩ family; the field and
+polarization must be aligned to the selected centre. One addressable NV− is required, not neces-
+sarily exactly one defect in the entire substrate. No specified inter-vacancy spacing is required
+for EN.
+Manufacturing sequence. (i) Grow or procure MPCVD epitaxial SCD. (ii) Introduce nitrogen
+through controlled growth or ion implantation; specify isotope and depth distribution. (iii) Create
+vacancies through qualified irradiation or localized laser writing. (iv) Anneal under a supplier-
+qualified atmosphere/temperature protocol to form NV centres. (v) Clean, terminate and polish
+as required without compromising the near-surface charge environment. (vi) Map centres using
+confocal photoluminescence and select a stable NV−. (vii) Package the substrate on a low-drift
+mount with microwave CPW and optical access. (viii) Serialize and characterize each accepted
+node. Exact dose, annealing and packaging drawings must be established by a qualified fabrica-
+tion facility; a generic process is not a transferable recipe.
+Metrology. Acquire emission spectrum, charge-state stability, photon count rates, saturation
+curves, Hanbury Brown–Twiss correlation, ODMR spectra, hyperfine splitting, Ramsey T₂*, Hahn-
+echo T₂, longitudinal T₁, control-dependent coherence, leakage and thermal drift. An isolated
+emitter candidate may satisfy g²(0)<0.5 under appropriate background correction; this is not
+sufficient to certify a two-qubit processor. Measure gate fidelity and four-state readout after as-
+sembly, not only on bare material. A certificate must include raw data, measurement uncertainty,
+protocol, serial number, mounting orientation, date and calibration version.
+
+
+                                                4
+<PARSED TEXT FOR PAGE: 5 / 26>
+                  HOST CPU / GACA / LATE                            Independent interlocks
+             accept · repeat · recalibrate · reject           E-stop / enclosure / power / thermal
+
+
+                                       job / calibration           status
+
+
+
+                             FPGA / QSW / credit / sequencer                      inhibit   hard inhibit / shutter
+
+
+
+                                              pulse                     trigger
+
+
+                                                                            532 nm source / AOM / shutter
+                                MW / RF IQ / CPW / magnet
+                                                                            shared per bank only at scale
+
+
+                                                    spin control            excitation
+
+
+                                      GENESIS-2 EN: NV− diamond
+                      gate               electron + nitrogen spin
+                                  nuclear-to-electron mapping and reset
+
+
+                                                                                                       results / telemetry
+
+
+
+                                    Objective / dichroic / filter
+
+
+
+
+               APD / SPAD / TDC
+             counts and time tags
+
+
+
+
+             FPGA / host classifier
+             4 outcomes + reject
+
+
+
+
+            DMA / ECC RAM / NVMe
+
+
+
+
+Figure 1: Closed-loop EN architecture. Independent safety chain; the detector provides counts,
+not decisions. Conceptual diagram, not a wiring drawing.
+
+
+
+
+                                                              5
+<PARSED TEXT FOR PAGE: 6 / 26>
+Candidate fabrication interlocutors include Fraunhofer IAF (custom diamond and NV processing)
+and Element Six (substrate RFQ). Fraunhofer’s application laboratory offers access to commercial
+diamond systems with up to four qubits [11]. Access conditions, compatibility and prices are not
+established. First seek access to an existing instrument or a one-node laboratory collaboration,
+then commission custom material if necessary.
+
+
+5. Spin Hamiltonian and encoding
+In frequency units (Hz), with dimensionless spin operators, a ground-state model is
+
+
+                 𝐻0 /ℎ = 𝐷𝑆𝑧2 + 𝛾𝑒 B ⋅ S − 𝛾𝑛 B ⋅ I + S𝑇 AI + 𝑄𝐼𝑧2 + 𝐸(𝑆𝑥2 − 𝑆𝑦2 ).              (1)
+
+Here D≈2.87 GHz is the zero-field splitting; signs of gyromagnetic ratios must be kept consis-
+tent with the chosen basis, A is the hyperfine tensor, Q is the ¹⁴N quadrupolar coefficient and
+E denotes a simplified transverse strain term. For ¹⁵N (I=1/2), the quadrupole term is omitted.
+The dimensions are 3×3=9 for ¹⁴N EN and 3×2=6 for ¹⁵N EN, before adding charge states or
+other nuclei. The computational subspace has dimension four. The NN 3×2×2=12-level space is
+distinct.
+The electron logical states may be selected as m_s=0 and −1, with two resolved nuclear levels
+defining the second qubit. Choose the nuclear pair to match the reproduced experimental se-
+quence. The spectral calibration determines actual transition frequencies. For a field aligned to
+the NV axis, the electron-only approximation gives f₋≈D−γ_e B (γ_e≈28.0 GHz/T in magnitude),
+before hyperfine and strain corrections. At 10 mT this is about 2.59 GHz; it is not a universal drive
+frequency. A 50 mT field would produce a substantially different resonance. The first instrument
+must scan ODMR and calibrate every addressed transition rather than reuse a nominal carrier.
+The drive model adds
+
+
+                               𝐻𝑑 /ℎ = 𝛾𝑒 BMW (𝑡) ⋅ S − 𝛾𝑛 BRF (𝑡) ⋅ I.                          (2)
+
+An IQ-modulated microwave/RF waveform determines amplitude, phase, envelope and frequency.
+In a resonant effective two-level approximation, an angular Rabi rate Ω produces rotation angle
+θ=∫Ω(t)dt. A rectangular π pulse takes tπ=π/Ω, provided the rotating-wave approximation, band-
+width and transition selectivity remain valid. For a full simulation, diagonalize H₀, compute all
+allowed and weak transitions and propagate the actual time-dependent field; include off-resonant
+coupling and leakage. A narrow spectral separation alone does not prove selectivity.
+
+
+6. Quantum gates and open-system dynamics
+The effective logical register uses the computational basis |00⟩, |01⟩, |10⟩, |11⟩. Rotations
+R_a(θ)=exp(−iθσ_a/2) and a calibrated entangling operation form a local universal gate set. In
+ideal logical notation:
+
+             1 1 1
+         𝐻 = √ (1 −1) , 𝐶𝑍 = diag(1, 1, 1, −1), 𝐶𝑁 𝑂𝑇 = (𝐼 ⊗ 𝐻)𝐶𝑍(𝐼 ⊗ 𝐻).                        (3)
+              2
+These matrices do not specify the physical microwave pulse sequence. The 2019 protocol [1] is the
+initial experimental reference. Compiling arbitrary gates requires measured transition frequen-
+cies, pulse calibration, local phase compensation, leakage checks and timing. Use H followed
+by CNOT on |00⟩ to generate the ideal Bell state (|00⟩+|11⟩)/√2. Verify measured coherences by
+tomography (multiple bases); Z populations alone are insufficient.
+
+
+
+                                                  6
+<PARSED TEXT FOR PAGE: 7 / 26>
+Full dynamics should be simulated using the calibrated Hamiltonian and measured relax-
+ation/dephasing channels:
+
+
+                         𝜌 ̇ = −𝑖[𝐻, 𝜌]/ℏ + ∑ (𝐿𝑘 𝜌𝐿†𝑘 − 12 {𝐿†𝑘 𝐿𝑘 , 𝜌}) .                   (4)
+                                             𝑘
+
+The existing EN engines use effective 4×4 density matrices, independent phase damping and
+phenomenological depolarization; they do not solve Eq. (4) on the full physical levels with mea-
+sured pulses. The phase-flip probability in the illustrative exponential model is (1−e^(−t/T₂))/2.
+A complete positive trace-preserving channel should be checked via a positive normalized Choi
+matrix, trace preservation and leakage accounting. For a trace-preserving channel on the four-
+dimensional logical subspace, average gate fidelity to an ideal unitary relates to entanglement
+fidelity by F_avg=(4F_ent+1)/5. If leakage is postselected, the success probability must be re-
+ported separately. Randomized benchmarking, interleaved benchmarking and tomography char-
+acterize different error properties; none alone measures total-cycle reliability.
+
+
+7. Optical subsystem and photon acquisition
+The primary source is a continuous-wave, single-mode 532 nm DPSS laser with an AOM for gated
+excitation. Suitable candidate RFQ families include Coherent OBIS and HÜBNER Cobolt; specific
+wavelength, linewidth, stability, power and fibre coupling are to be quoted. A high-NA objective,
+dichroic beamsplitter and long-pass filter collect red NV fluorescence, rejecting excitation leak-
+age. A silicon APD/SPAD photon-counting module provides a time-tagged or counted TTL signal.
+The first node uses a confocal stage with fine XYZ alignment. An HBT splitter and second detector
+may be used for single-emitter certification, not necessarily in every runtime channel. Optional
+SCC uses additional excitation wavelengths (e.g., 594 nm/red, protocol-specific) and a different
+readout sequence [7]. It is not assumed faster than fluorescence.
+The electronic spin influences fluorescence; nuclear spin is inferred via hyperfine-selective map-
+ping to the electronic interface. The order of electron and nuclear readout must be experimentally
+optimized, including electron reset, nuclear spectator survival and charge switching. An optical
+pulse does not transfer the full quantum wavefunction to the CPU. Measurements yield classical
+samples. A 100 µs probe in the current model is a hypothetical effective measurement window,
+not a published demonstrated high-fidelity single-shot fluorescence sequence. Photon rates dur-
+ing a long probe cannot be assumed to preserve initial spin contrast because optical pumping
+changes spin populations.
+For N_b=10 branches, requested branch power P_b and total splitter/delivery efficiency η,
+P_source≥N_b P_b/η. At P_b=1 mW and η=0.5, minimum source power is 20 mW before
+engineering margin. A 100 mW source is a proposed RFQ starting point, not a validated
+operating value. Each branch requires an independent shutter/modulator, power monitor,
+alignment and detector path. Measure optical isolation, switching transients, laser intensity
+fluctuations, extinction, coupling loss and common-mode effects. Five banks of ten do not
+guarantee independence.
+Photon energy is hc/λ (≈3.73×10⁻¹⁹ J at 532 nm). This does not determine detected fluores-
+cence rates, which depend on collection efficiency, excitation dynamics, branching and detector
+response. For ideal detector dead time t_d and incident rate r, the nonparalyzable approximation
+r_obs=r/(1+r t_d) is one diagnostic model; characterize actual detector behavior. Include dark
+counts, afterpulses and saturation. Raw time tags require separate bandwidth budgeting.
+
+
+8. RF, microwave, timing and mechanical assembly
+Use a low-phase-noise microwave synthesizer, IQ modulator or vector signal generator, arbitrary
+waveform generator (AWG/DAC), RF amplifier, attenuators, directional coupler, matched 50 Ω
+
+
+                                                 7
+<PARSED TEXT FOR PAGE: 8 / 26>
+transmission line and CPW or loop antenna. A separate RF generator/amplifier/coil addresses
+nuclear transitions as required. The permanent magnet or controlled electromagnet must allow
+field alignment and repeatable mounting. Use a field probe and temperature sensors; specify
+allowed drift after measuring gate sensitivity. Estimate average microwave power from measured
+forward/reflected power, duty cycle and losses, not nominal amplifier output alone.
+The prototype resides on a vibration-isolated optical breadboard with light-tight enclosure, stable
+mounts and thermal monitoring near the sample. Include ESD precautions, grounded shielding,
+cable strain relief, fibre cleaning/inspection, service access and separation of RF and sensitive
+detector cables. For larger banks, use modular replaceable optical trays, per-node serial numbers,
+connector labels and documented alignment fixtures. Environmental targets (e.g., 300 K nominal)
+are proposed; drift and vibration limits must be derived from calibration. Ambient temperature
+does not mean thermal control is unnecessary.
+A common low-jitter reference distributes timing to FPGA, DAC, microwave/RF synthesis and
+TDC. Clock resolution, trigger propagation, optical settling and integration duration are separate
+measurements. The FPGA schedules timestamped pulses and counts, checks reserved storage
+and halts on timeout. The prototype requires independent emergency interlocks; timing firmware
+cannot be the only safety barrier. Final electrical, laser, EMC and mechanical compliance must
+be assessed by qualified engineers under applicable standards, including IEC 60825-1 for laser
+safety where relevant.
+
+
+9. Power, startup, fault handling and shutdown
+Proposed power chain: mains disconnect and protective earth; circuit protection; UPS for
+host/controller where justified; isolated regulated DC supplies for timing, detectors and control;
+monitored laser and RF supplies; fans or controlled thermal management; emergency stop and
+hardwired laser/RF inhibit. Do not assign mains ratings or cooling loads before equipment
+selections. Calculate total input P_total=ΣP_i/η_i plus auxiliaries; almost all consumed electrical
+power eventually becomes local heat unless exported. For forced air, approximate thermal rise
+ΔT=P_heat/(ρ_air c_p V), then validate airflow and hotspots. UPS runtime and orderly data
+retention require a measured load and vendor discharge curve. Hardware interlocks must
+default to safe on loss of power, clock, enclosure integrity or controller heartbeat.
+
+State                            Entry/exit action                 Failure response
+OFF / POWER_ON                   Enable host, supplies and         Remain safe on missing rail,
+                                 telemetry; optical/RF             overtemperature or interlock.
+                                 inhibited.
+SELF_TEST                        Firmware checksum,                Latch fault; no excitation.
+                                 detector/clock/queue and
+                                 interlock checks.
+CALIBRATE                        Measure ODMR, power,              Reject unstable node;
+                                 reference states and reset;       service/recalibrate.
+                                 assign calibration ID.
+LOAD / ARM                       Validate instruction, reserve     Reject unsupported circuit or
+                                 packet credit, check QSW and      insufficient credit.
+                                 calibration age.
+INITIALIZE / COMPUTE             Prepare spins and execute         Watchdog abort and mark
+                                 timed gate list.                  invalid.
+MAP / READ                       Trigger bounded optical           Invalid on timeout, overflow,
+                                 sequence and capture              lost charge or saturation.
+                                 observations.
+STORE / RESET                    Commit classical packet,          Isolate if carryover or reset
+                                 prepare fresh state or mark       test fails.
+                                 reset failure.
+
+
+                                                8
+<PARSED TEXT FOR PAGE: 9 / 26>
+State                            Entry/exit action                      Failure response
+DECIDE                           Update likelihood, stop,               Never return forced confident
+                                 repeat or abstain.                     answer on budget exhaustion.
+DRAIN / DISABLE                  Stop admission, finish safe            On emergency, inhibit
+                                 operations, flush and verify           hazardous outputs
+                                 records, disable RF/laser.             immediately; recover journal
+                                                                        later.
+
+
+The normal shutdown order never takes precedence over personnel safety. Power loss may in-
+terrupt a shot; sequence IDs and journal records must distinguish an incomplete result from a
+completed computation. No physical spin state is retained after shutdown by design.
+
+
+10. Logical instruction set and software
+The host accepts a supported circuit or reference test, compiles local rotations and conditional
+gates into a timestamped pulse schedule, and allocates independent nodes. A job descriptor
+includes job_id, node_mask, circuit_id, basis, parameters, calibration_id, maximum shots, error
+allocation, deadline and data-retention policy. The firmware validates a signed/versioned cali-
+bration object and reserves space before arming. Example instruction order: PREPARE, RX_E,
+RY_N, ENTANGLE, BASIS_ROTATE, READ_E, MAP_N, READ_N, STORE, RESET, DECIDE. These
+names describe an intermediate representation, not a completed FPGA instruction set. Pulse
+timing, phase frames and readout order must be compiled from a qualified device description. A
+failure flag prevents admission or invalidates results.
+Python/PyTorch provides offline physics and statistical modelling; C++/Rust or equivalent host
+services provide bounded queues and job management; HDL or a verified FPGA pulse sequencer
+provides deterministic timing. The readout classifier may be implemented with a lookup table
+or fixed-point log-likelihood arithmetic; quantify quantization and overflow errors before deploy-
+ment. No Python interpreter should be assumed to supply hard real-time nanosecond control.
+Use driver-level DMA, bounded packet buffers, calibration/version metadata, testable firmware
+builds, immutable raw datasets and replay scripts. Compression (bit packing, LZ4 or Zstandard)
+acts on already-classical data; it is neither quantum decoding nor a way to recover amplitudes
+destroyed by measurement.
+
+
+11. Readout mathematics and error model
+For a provisional Poisson count model with mean μ_s=r_s t, the likelihood for state s is
+
+
+                        𝑃 (𝑘 ∣ 𝑠) = 𝑒−𝜇𝑠 𝜇𝑘𝑠 /𝑘!,       𝑠 ̂ = arg max 𝑃 (𝑘 ∣ 𝑠).                  (5)
+                                                                  𝑠
+
+The equal-prior binary classification accuracy is ½Σ_k max(P(k|0),P(k|1)). Bright and dark condi-
+tional errors are generally unequal. For two sequential bit measurements, the archived surrogate
+combines an asymmetric 2×2 classification matrix M with spectator-flip probability q(t):
+
+
+                           𝑅𝑥𝑦 = 𝑀𝑥1 𝑦1 [(1 − 𝑞)𝑀𝑥2 𝑦2 + 𝑞𝑀1−𝑥2 ,𝑦2 ].                            (6)
+
+A constant hazard λ gives q(t)=1−exp(−λt). This is illustrative; optical pumping, charge con-
+version, hyperfine dynamics and repeated readout may require a hidden Markov or quantum-
+instrument model instead. A state-transition matrix P for preparation and effective gates yields
+K=PR. Row sums must be one and entries nonnegative. The physical measurement should esti-
+mate four inputs and five outputs (00, 01, 10, 11, reject). Preserve full raw counts and estimate
+
+
+                                                    9
+<PARSED TEXT FOR PAGE: 10 / 26>
+uncertainty by held-out calibration; a correction matrix can estimate ensemble distributions but
+cannot guarantee recovery of an individual unknown state.
+A measured reset map is required. Define carryover as the conditional dependence of shot j+1
+on the state, outcome or optical history of shot j under identical commanded preparation. Com-
+pare alternating known states, varying idle time and photon dose; estimate a transition model
+and confidence intervals. If independence fails, do not apply iid stopping guarantees without an
+appropriate conditional model.
+
+
+12. Adaptive likelihood and stopping
+For deterministic known-class experiments with four possible hypotheses, define L_j(n)=Σ_i log
+K_{j,y_i}. Stop and accept j only if its likelihood exceeds every rival by threshold A. If the cali-
+brated conditional likelihood model is correct, each rival-to-true likelihood ratio is a nonnegative
+martingale; Ville’s inequality and a union bound control wrong acceptance. For m nodes and total
+error allocation ε:
+
+
+                             𝐴 = log(3𝑚/𝜖), 𝐿best − max 𝐿𝑗 ≥ 𝐴.                                 (7)
+                                                         𝑗≠best
+
+For m=50 and ε=10⁻⁵, A=16.52356076; for one node, A=12.61153775. The guarantee concerns
+unconditional wrong acceptance under the model, not conditional error among accepted results
+without accounting for abstention. It does not require inter-node independence for the union
+bound itself, but the individual likelihood guarantees must remain valid under shared/adaptive
+conditions. A cap of 50 shots returns inconclusive if the threshold is unmet. Known-answer
+calibration and cross-node reruns are necessary but their detection coverage must be quantified;
+a common bias can affect all nodes. An arbitrary stochastic quantum algorithm must estimate
+observables/distributions rather than force a deterministic answer through voting.
+For a symmetric binary correctness p and odd fixed shot count n, the majority error is
+
+                                             𝑛
+                                                    𝑛
+                                𝑃err =     ∑       ( )(1 − 𝑝)𝑘 𝑝𝑛−𝑘 .                           (8)
+                                         𝑘=(𝑛+1)/2
+                                                    𝑘
+
+The independent analytical check gives 11 and 9 shots for p=0.95 and 0.97 at ε=10⁻⁵ locally; 15
+and 13 respectively for the stricter 2×10⁻⁷ local allocation in a 50-node job. Sequential stopping
+is different from fixed voting and uses the full calibrated four-outcome likelihood in LATE. These
+numbers are not hardware requirements unless the assumed correctness model is verified.
+Zero errors in n independent jobs yield a one-sided 95% upper failure bound p_U=1−0.05^(1/n).
+For 20,000 jobs, p_U=1.49775×10⁻⁴. The minimum zero-failure sample count for target ε is
+
+
+                                 𝑛min = ⌈log(0.05)/ log(1 − 𝜖)⌉ .                               (9)
+
+It is 299,572 for 10⁻⁵ and 2,995,731 for 10⁻⁶. These counts require independent, representative
+trials and no unaccounted failures; a simulated dataset cannot certify a physical device.
+
+
+13. Timing optimisation and coherence window
+The Quantum Safety Window (QSW) is an admission rule for a specified coherence amplitude, not
+a sharp physical decoherence boundary. Under exponential decay C(t)=e^(−t/T₂),
+
+
+                                         𝑡max = −𝑇2 log 𝐶min .                                 (10)
+
+
+                                                  10
+<PARSED TEXT FOR PAGE: 11 / 26>
+At hypothetical T₂=1000 µs and C_min=0.97, t_max=30.459207 µs. The archived model admits
+gate time plus first mapping overhead ≤t_max. It does not enforce coherence throughout the
+entire readout; nuclear spectator survival is modelled separately. A measured control-dependent
+envelope, possibly stretched exponential, must replace Eq. (10) if appropriate. The shot objective
+is to minimize expected time to accepted output while imposing upper error and abstention limits,
+leakage, thermal duty cycle, QSW, reset and data constraints. In a synchronized m-node job the
+relevant completion time is max_i N_i τ_i, not the average local time. For continuous dispatch,
+throughput must also account for scheduling, shared resources and rejection.
+The archived grid spans 7 gate durations and 9 probe durations: 63 candidates; 27 rejected
+by QSW; 36 screened using 100 jobs per candidate. The sampled best among zero-error/zero-
+inconclusive screening cases is a 25 µs gate interval and 100 µs probe per bit, not a global op-
+timum. The selected logical cycle is 5 µs initialization +25 µs gates +2×(5 µs mapping+100
+µs probe)+5 µs reset =245 µs. Actual readout/initialization protocols and host blocking may re-
+quire additional time. The model’s gate error law 0.003+0.007(20/t_gate)², reset mixture 0.002,
+bright/dark rates 0.1/0.02 photons per µs, spectator hazard 10⁻⁵/µs and T₂=1 ms are hypothetical
+and not a jointly calibrated literature dataset.
+
+
+
+     Init           Map                                  Map N                                    Reset
+
+
+
+
+            Gates                 Read E                                    Read N
+
+
+
+    0                     50               100                   150             200                 250
+                                                 Time (µs)
+
+
+            Figure 2: Proposed timing budget, in microseconds; no measured device trace.
+
+
+
+14. Archived numerical evidence and current analytical audit
+The original model, sequential replay and LATE scripts and their JSON outputs are included in the
+companion archive. The new verify.py independently checks the archived grid, row normalization,
+optimum selection, timing sums, binomial bounds, procurement yield and bandwidth calculations.
+It is executed in this preparation. All three archived scripts were also rerun in isolated working
+directories with PyTorch 2.10.0+cpu; their parsed JSON outputs matched exactly except for the
+environment-dependent CPU timing field. This is a same-seed reproducibility check, not a new
+physical experiment. Archived results use PyTorch 2.10.0 CPU and seeds documented in the origi-
+nal scripts. A separate fresh-seed LATE run selected 20 µs gate time rather than 25 µs, indicating
+sensitivity of the sampled optimum to screening variability. See Appendix D. The separate queue
+model is not coupled to the stochastic physical cycle. Startup/shutdown labels are logical state
+labels only.
+
+LATE held-out
+case (20,000 jobs
+each)                                 Wrong jobs                       Inconclusive      Interpretation
+One node nominal                                   0                                 0   Mean 6.1974
+                                                                                         shots, 1.518363
+                                                                                         ms.
+
+
+
+                                                    11
+<PARSED TEXT FOR PAGE: 12 / 26>
+LATE held-out
+case (20,000 jobs
+each)                               Wrong jobs                 Inconclusive   Interpretation
+Fifty nodes                                    0                          0   7.969792 mean
+nominal                                                                       local shots;
+                                                                              13.33695 mean job
+                                                                              shots, 3.267553
+                                                                              ms.
+Persistent                                 978                            0   1,000 wrong local
+inversion, p=0.001                                                            outputs;
+                                                                              confidence can
+                                                                              amplify bias.
+Photon rate halved                            23                          3   Optical drift not
+                                                                              caught by QSW.
+T₂=100 µs, forced                              9                          0   QSW should
+run                                                                           refuse;
+                                                                              counterfactual
+                                                                              stress only.
+
+
+The nominal model’s confusion diagonal ranges from 0.865459 to 0.909388. The four-state matrix
+is not a measured detector confusion matrix. Zero nominal failures in one million local decisions
+correspond to only 20,000 complete job trials for the job metric; no claim of measured 99.999%
+is warranted. Both favorable and unfavorable cases must remain in the deposit. The external
+Gemini/Meta reviews supplied by the project owner are AI-assisted critiques, not peer review or
+certification. Their subjective success estimates are not reliability inputs. Their key actionable
+recommendations are optical q(t), measured confusion with rejection, tomography, reset and
+common-mode tests.
+
+
+15. Classical CPU, FPGA, memory and storage
+For m active nodes, elementary cycle τ and S bytes per shot, ideal maximum sample rate m/τ and
+payload rate B=mS/τ. A 64-byte proposed packet includes identifiers, timestamps, observed out-
+come, quality flags, calibration version, photon summary, status and checksum; exact bit layout
+and protocol remain to be frozen. A 2-bit outcome alone is insufficient for traceability. Keep raw
+photon time tags for calibration and sampled diagnostics; raw rates must be budgeted indepen-
+dently from 64-byte summaries.
+
+Cycle
+(hypothetical)              50-node shots/s              Payload MB/s         TB/day, continuous
+10 µs                             5,000,000                        320                    27.648
+100 µs                              500,000                         32                    2.7648
+245 µs                              204,082                     13.061                   1.12849
+1 ms                                 50,000                         3.2                  0.27648
+
+
+At 245 µs, nominal local accepted throughput is approximately 25,607/s under ideal continuous
+dispatch and the modeled mean 7.969792 shots; synchronized 50-node jobs are about 306/s at
+mean 3.267553 ms. Neither is demonstrated CPU or device throughput. A 64 MiB bank buffer
+(five banks =320 MiB) provides 25.69 s ideal aggregate stall tolerance at the 245 µs payload
+rate if loads are balanced; a bank’s actual credit limit may be reached sooner. Reserve packet
+space before quantum preparation. Explicitly account for in-flight packets and never overwrite
+unrecovered data. Under host outage or buffer exhaustion, stop admission; no quantum result
+should wait indefinitely for a free buffer.
+
+
+                                               12
+<PARSED TEXT FOR PAGE: 13 / 26>
+A single laboratory workstation with ECC where practical, NVMe and FPGA interface is sufficient
+as the initial candidate. For fifty nodes, propose a 64-core-class AMD EPYC/Intel Xeon server with
+512 GB ECC DDR5, five FPGA endpoints and PCIe DMA; upgrade only after measured bottlenecks.
+A 6 GB/s effective aggregate DMA assumption is a planning number, not measured. At 13.061
+MB/s, 512 decimal GB holds about 10.9 h before OS/metadata reservation if nothing is drained.
+Continuous logging demands SSD endurance, sustained write rate, thermal management, redun-
+dancy and retention policy. Benchmark the CPU classifier, memory copies, DMA and disk writes
+concurrently; report p50/p95/p99 latency, maximum queue depth, CPU usage and bytes lost.
+Compression ratios are data dependent; plan for incompressible streams. A conventional CPU is
+likely faster for direct mathematical evaluation of isolated two-qubit circuits; physical sampling
+applications must be justified independently.
+
+
+16. Industrial bill of materials and procurement
+Quantities below are functional subsystem counts, not final SKU selections. The prototype can
+use existing laboratory equipment. The 50-node configuration assumes five banks, one excita-
+tion source per bank and independent channels; optional SCC and redundant paths can change
+counts.
+
+Item / industrial
+designation                                      GENESIS-2                         GENESIS-100
+Selected NV− SCD                                            1                                   50
+substrate, serialized
+mount
+532 nm single-mode CW                                       1                                    5
+DPSS source
+1×10 visible optical                                        0                                    5
+splitter
+AOM/EOM + RF driver,                                        1                                   50
+branch shutter and
+monitor
+Fibre delivery, high-NA                                 1 set                              50 sets
+optics, dichroic/filter
+assembly
+Silicon APD/SPAD                                            1                                   50
+detection channel
+HBT certification station                           1 shared                             1 shared
+Microwave IQ/AWG/PA                                     1 set       50 interfaces, source sharing
+and CPW node interface                                                                       TBD
+RF nuclear control and                                  1 set       50 interfaces, source sharing
+magnetic fixture                                                                             TBD
+FPGA timing/DAQ +                                           1     5 banks, channel capacity TBD
+TDC + reference clock
+Local bank buffer                                          1                   5 × 64 MiB target
+CPU host, ECC RAM,                             1 workstation                     1 server initially
+DMA, NVMe
+Enclosure, thermal                                      1 set            5 modular banks + rack
+sensors, power, ground
+and interlocks
+Confocal                                              shared       shared + per-node alignment
+positioning/metrology,
+field probe, calibration
+tools
+
+
+
+                                               13
+<PARSED TEXT FOR PAGE: 14 / 26>
+Supplier candidates: Fraunhofer IAF and Element Six for material/processing; Coherent or HÜB-
+NER for laser sources; Excelitas for detection; AMD/Xilinx for FPGA; standard RF instrumentation
+vendors for synthesizers, AWGs and analyzers. No manufacturer is contracted. Request quotes
+with wavelength, optical power at sample, modulation bandwidth, noise, detector saturation, ac-
+quisition timing, support, lead time, acceptance tests and service terms. Include compliance,
+taxes, import, shipping and facility costs separately.
+
+                    50-node planning allocation (USD)                 Amount
+                    Fabrication, selection and rejected crystals      650,000
+                    Optical excitation/distribution                   250,000
+                    Detection and acquisition                         200,000
+                    RF/microwave and magnets                          200,000
+                    FPGA and electronics                              150,000
+                    Host and storage                                  150,000
+                    Mechanical/environmental/safety                   150,000
+                    Engineering, software, validation                 450,000
+                    Contingency                                       300,000
+                    Total                                          2,500,000
+
+
+A processed crystal allowance USD 4,000–15,000 is unquoted and may overlap with engineer-
+ing unless scope is defined. A first-node research planning range USD 45,000–135,000 and
+an expanded bank range USD 138,000–400,000 are inherited budget scenarios, not bids. Do
+not authorize either until access to an existing instrument and the BOM are quoted. At in-
+dependent yield y, the expected attempts for k successes are k/y. For y=0.7, k=50 and USD
+8,000 per attempt, the expected material processing spend is USD 571,429. A fixed lot meeting
+P[Binomial(m,0.7)≥50]≥0.95 requires m=81, with probability 0.957147 and cost USD 648,000.
+This consumes nearly the full USD 650,000 allowance; batch-correlated yield, rework and addi-
+tional packaging could invalidate it. No yield is known today.
+
+
+17. Assembly, commissioning and experimental release gates
+G0: establish rights, laboratory access, equipment quotes, safety plan and measured reference
+setup. Freeze the ¹⁴N reproduction protocol separately from ¹⁵N development. G1: accept one
+qualified centre and demonstrate controllable electron and nuclear states, selective transitions
+and optical readout at ambient conditions. G2: measure gates, Bell tomography, leakage, com-
+plete cycle and reset. G3: establish calibrated readout with rejection, q(t), drift detection, car-
+ryover and held-out statistical coverage. If G1–G3 fail, stop replication and diagnose. A useful
+single-node instrument is a legitimate outcome even if fifty nodes never become economical.
+G4: replicate first five then ten modules, compare separate sources with shared illumination; si-
+multaneously measure crosstalk, bank-level power drift, RF interference and shared clock failure.
+G5: only after ten-node evidence, scale through 25 to 50; perform 24-hour integrated stress with
+fault injection, recovery, queue accounting, thermal drift and data preservation. G6: compare
+representative workloads against optimized CPU/GPU at equal output accuracy, including total
+time, energy, cost, failure and rejection. No escalation based solely on simulation.
+
+Test ID                          Required measurement              Stop condition
+E1                               ODMR, isotope, charge,            Unstable centre, unresolved
+                                 T₁/T₂*, T₂ and                    transitions or insufficient
+                                 control-dependent envelope.       control window.
+E2                               Gate tomography/benchmark,        Entanglement/control not
+                                 Bell coherences, leakage and      reproduced; no reliable pulse
+                                 uncertainty.                      sequence.
+
+                                                14
+<PARSED TEXT FOR PAGE: 15 / 26>
+Test ID                          Required measurement              Stop condition
+E3                               Photon distributions, q(t) and    Wrong-confidence rate
+                                 four-state confusion with         incompatible with target or
+                                 reject; independent held-out      unmodelled drift.
+                                 tests.
+E4                               Reset fidelity/carryover,         Shot dependence or
+                                 time-tagged full-cycle latency,   unsafe/unbounded cycle.
+                                 repeat/abort behavior.
+E5                               Ten/50-node isolation,            Data loss, unresolved
+                                 common-mode drift, 24 h           correlated faults, safety or
+                                 stress, host backpressure,        economic failure.
+                                 shutdown.
+
+
+Numerical thresholds for gates, q and reset must be preregistered after the intended use case
+and error allocation are defined, but before acceptance datasets are collected. Report confidence
+intervals, sample sizes, unsuccessful nodes and rejected runs. For a Bell-state test, a measured
+fidelity lower confidence bound above 1/2 is an entanglement witness for the target Bell state
+under validated measurement assumptions; higher operational thresholds must be specified sep-
+arately. An observed zero error count is not a universal reliability guarantee.
+
+
+18. Reproducibility, limitations and conclusion
+The companion package preserves original Python/PyTorch models, JSON outputs and logs; ver-
+ify.py checks archived numerical relationships and emits SHA-256 hashes and audit.json. Run
+original scripts in a copy because they overwrite results.json; use the documented PyTorch CPU
+version and record hardware, OS and library versions. The analytical audit is supplemented by
+a new execution of all three archived scripts and an independent-seed LATE sensitivity run (Ap-
+pendix D). These are separate effective numerical models, not a coupled physical pipeline. Future
+work requires a 9-/6-level EN Hamiltonian with measured hyperfine/strain, optical charge dy-
+namics, a real conditional reset/readout model, firmware-in-the-loop timing and a coupled event
+scheduler. No hardware trace, final PCB, optical CAD, certified safety design, calibration dataset,
+industrial quote or completed integration test is supplied. The NN model remains a separate study
+and should have a separate deposit. Code/text licensing and DOI for the new deposit require au-
+thor confirmation; do not reuse a prior DOI. Publication as a technical preprint does not imply
+peer review.
+The engineering rationale is to reproduce a known physical building block, characterize every
+interface, measure the full compute–read–reset cycle and only then replicate. The sampled nu-
+merical optimum and adverse stress results are useful hypotheses for experiments, not evidence
+of a working machine. GENESIS should advance only when measured performance supports the
+next gate. The first milestone is a reproducible, safely controlled two-qubit register, not fifty
+crystals.
+
+
+Appendix A. Detailed subsystem engineering requirements
+The following proposed requirements are sufficient to structure procurement and preliminary
+design review. They are not final equipment selections or procurement commitments. An RFQ
+should identify acceptance evidence, lead time, warranty, service, installation and required oper-
+ator training. Component quantities and part numbers must be frozen only after G1–G3.
+
+
+
+
+                                                15
+<PARSED TEXT FOR PAGE: 16 / 26>
+Assembly                        Industrial component family       Required design record
+Material                        SCD/MPCVD substrate;              Isotope certificate, crystal cut,
+                                nitrogen source;                  NV axis, depth, serial number,
+                                implant/irradiation; vacuum       measured yield
+                                annealing; optical polish
+Optical launch                  CW DPSS, AOM driver, fibre        Optical budget and measured
+                                coupler, isolator where           excitation transient,
+                                needed, shutter, power meter      extinction, alignment
+Optical collection              High-NA objective, confocal       Collection efficiency, detector
+                                aperture, dichroic, spectral      transfer curve, timing,
+                                filters, APD/SPAD                 background and dark count
+Nuclear readout                 Hyperfine-selective mapping;      Four-input/five-output
+                                optical reset; optional SCC       confusion, nuclear survival,
+                                sources                           charge dynamics
+RF/MW                           Reference oscillator,             Spectrum, S-parameters,
+                                synthesizer, AWG, IQ              pulse envelopes,
+                                modulator, RF/MW PA,              amplitude/phase calibration,
+                                attenuator, coupler, CPW          thermal load
+Bias field                      Magnet, adjustable mount,         Field alignment, drift and
+                                field probe and magnetic          repeatability at crystal
+                                shielding as appropriate
+Acquisition                     TDC, FPGA, detector counters,     Clock/jitter, channel capacity,
+                                local RAM, DMA interface          event rate, dead time,
+                                                                  lost-event counters
+Host                            Workstation/server, ECC           Measured throughput, queue
+                                memory, NVMe, network,            depth, sustained storage,
+                                driver                            endurance, recovery
+Mechanical                      Optical breadboard, vibration     CAD and mounting tolerance
+                                isolation, XYZ stage,             after optics selection;
+                                enclosure, thermal sensors        vibration/temperature logs
+Electrical/safety               Disconnect, protection, earth,    Qualified wiring design, risk
+                                regulated DC, interlocks,         assessment, test and
+                                emergency stop, UPS as            commissioning records
+                                needed
+Software                        Compiler, calibration registry,   Versioned interfaces, unit
+                                scheduler, acquisition,           tests, fault injection,
+                                classifier, GACA, historian       regression datasets
+
+
+Assembly and commissioning order
+  1. Establish laboratory access, trained operators and safety boundaries. Perform electrical and
+     optical hazard assessments before energizing any source.
+  2. Qualify the material and locate a stable NV centre using confocal metrology. Record a ref-
+     erence optical image and centre coordinates; qualify the HBT setup separately.
+  3. Mount the crystal without obstructing optical access; characterize the optical path at low
+     excitation and align the bias field. Verify thermal and mechanical stability before pulse
+     tuning.
+  4. Characterize detector response, clock distribution, microwave and RF delivery with test
+     loads and instrumentation; measure the actual waveform at a representative node interface
+     where feasible.
+  5. Obtain ODMR and hyperfine spectra; establish an isotope-specific calibration object; cali-
+     brate initialization, rotations and entangling gates with a separate validation dataset.
+  6. Measure readout of all logical basis states and Bell-state coherences, including rejection,
+     optical back-action, reset and carryover. Only then optimize the complete measured cycle.
+
+
+                                               16
+<PARSED TEXT FOR PAGE: 17 / 26>
+  7. Integrate the FPGA/host interface with synthetic detector streams first. Exercise queue
+     exhaustion, lost events, aborts, power interruptions and normal shutdown before using the
+     quantum module.
+  8. Execute an end-to-end known-answer experiment under instrument monitoring. Archive
+     photon traces, pulses, timestamps, calibration IDs, errors and rejects. Freeze the first-node
+     report before ordering replicas.
+
+
+Appendix B. Proposed classical interface specification
+The following 64-byte record is an illustrative fixed-width little-endian format for throughput mod-
+elling, not an implemented transport standard. A packet must be reserved before a shot starts; a
+rejected or incomplete shot receives its own status and must not masquerade as valid data. The
+2-bit measurement field encodes a classical observed basis outcome, not a quantum state vector.
+
+Field                                                          Bytes   Purpose
+job ID                                                             8   Unique host task identifier
+sequence ID                                                        8   Monotonic sequence
+                                                                       within acquisition stream
+timestamp                                                          8   Common clock ticks; clock
+                                                                       ID in run metadata
+calibration ID                                                     8   Immutable calibration
+                                                                       version
+node ID                                                            2   Physical serial number
+                                                                       mapping
+circuit ID                                                         4   Compiled circuit reference
+shot index                                                         2   Repeat number
+basis ID                                                           1   Measurement basis
+outcome                                                            1   0–3; validity in status flags
+status/quality                                                     2   Reject, overflow, reset,
+                                                                       abort, timeout
+photon count 1                                                     4   First acquisition summary
+photon count 2                                                     4   Second acquisition
+                                                                       summary
+auxiliary/flags                                                    8   Versioned diagnostic or
+                                                                       pointer to raw data
+CRC32                                                              4   Transmission integrity
+                                                                       check
+Total                                                            64    Payload excludes transport
+                                                                       framing and raw time tags
+
+
+Proposed controller invariants: every admitted shot has an owned buffer credit; every committed
+packet has one unique sequence ID; a fault invalidates any unfinished measurement; a normal
+shutdown drains outstanding committed records; an emergency inhibit overrides data preser-
+vation. Calibration expiry prevents new admissions. An optical or RF power fault quarantines
+the affected bank rather than assuming the other channels remain independent. Explicit error
+counters, reset state, raw diagnostics and audit timestamps belong to run-level metadata.
+For an example raw acquisition budget, if each of 50 detectors produces r recorded events per
+second and each time tag consumes b bytes, the raw payload is 50rb bytes/s. At the purely
+illustrative values r=100,000/s and b=8, this is 40 MB/s in addition to other summaries; framing
+and calibration streams increase the requirement. The detector rate must be measured. Bit
+packing of the observed two-bit outcome is optional; compression of the complete packet stream
+must be lossless and verified by byte-for-byte roundtrip and integrity checks. No compression
+guarantee is used for capacity sizing.
+
+
+                                                17
+<PARSED TEXT FOR PAGE: 18 / 26>
+Appendix C. Mathematical and software verification matrix
+
+Engine / proposed module         Included evidence                 Required next acceptance test
+GEN-MATERIAL                     Literature and binomial yield     Supplier-qualified fabrication
+                                 audit                             yield and spectroscopy
+GEN-HAMILTONIAN / GATES          Eqs. (1–4), effective density     Full isotope-specific 9-/6-level
+                                 matrix engines                    calibrated pulse propagation,
+                                                                   leakage and measured
+                                                                   benchmarking
+GEN-LASER / PHOTON               Poisson classifier and optical    Measured time-dependent
+                                 budget                            photon distributions, charge
+                                                                   and q(t)
+GEN-READOUT / RESET              Four-class synthetic matrix;      Held-out confusion with
+                                 fresh-state assumption            rejection, carryover, physical
+                                                                   reset
+GEN-GACA                         Sequential likelihood model       Calibration uncertainty, drift
+                                 and error bounds                  monitor and adversarial tests
+                                                                   on measured samples
+GEN-LATE / QSW                   Timing grid; separate             Optimize measured complete
+                                 fresh-seed run                    cycles with robust confidence
+                                                                   and abstention constraints
+GEN-FPGA / BUFFER                Separate finite-credit queue      Firmware-in-the-loop
+                                 model                             hardware timing, concurrent
+                                                                   acquisition and overflow
+                                                                   recovery
+GEN-CPU / STORAGE                Throughput and capacity           Sustained joint benchmark,
+                                 calculations                      packet integrity, power loss
+                                                                   recovery
+GEN-50                           Independent-node numerical        Bank common-mode
+                                 samples                           disturbances, simultaneous
+                                                                   10-node and 50-node
+                                                                   experiments
+GEN-BENCH                        Archived batch CPU                Equal-accuracy end-to-end
+                                 matrix-update benchmark           CPU/GPU comparison, not
+                                                                   just gate updates
+GEN-ECONOMICS                    Procurement quantile and          Independent RFQs, facilities,
+                                 cost allocation                   yield, labor and uncertainty
+GEN-REPLAY                       Same-seed runs of three           Coupled event-driven
+                                 archived scripts                  instrument model, calibrated
+                                                                   hardware-in-loop and
+                                                                   complete measured replay
+
+
+The table separates existing scripts from proposed modules. No completed physical Hamiltonian
+engine, real-time firmware, complete optical CAD or integrated hardware simulation is implied
+by these names. For deterministic binary classification with known p, the expected log-likelihood
+drift per shot under the true hypothesis is (2p−1)log[p/(1−p)]. A rough estimate of mean shot
+count is the target log threshold divided by this drift; discrete overshoot, finite shot cap, four-
+state alternatives and calibration error require exact calculation or simulation. In the four-class
+problem, the drift against rival k is the Kullback–Leibler divergence of the true and rival obser-
+vation rows; the most difficult rival constrains convergence. A very short probe can reduce the
+divergence enough to increase total cycle time. Systematic model mismatch can instead make the
+wrong likelihood grow; increasing sample count cannot resolve that without measured calibration
+or an independent check.
+
+
+                                                18
+<PARSED TEXT FOR PAGE: 19 / 26>
+Appendix D. Reproducibility and new-seed sensitivity (9 De-
+cember 2026)
+Three original scripts were executed afresh with Python and PyTorch 2.10.0+cpu in separate di-
+rectories. The archived JSON and newly generated parsed JSON were equal for original/model.py,
+sequential/replay.py and late/late.py, excluding the original CPU microbenchmark timing record.
+See replay_check.json. The comparison does not imply hardware-independent bitwise repro-
+ducibility or a coupled physical pipeline. Archived code and output files are kept unchanged;
+the new-seed script is a separate copy with SEED changed from 20261209 to 20261210.
+
+LATE parameter                                        Archived seed 20261209     New seed 20261210
+Selected gate duration                                                 25 µs                   20 µs
+Selected probe per bit                                                100 µs                  100 µs
+Complete logical cycle                                                245 µs                  240 µs
+Nominal 50-node mean job time                                    3267.553 µs             3251.472 µs
+Nominal mean shots per node                                        7.969792                8.161543
+Nominal wrong jobs / inconclusive                                       0/0                     0/0
+Persistent fault wrong jobs / inconclusive                            978 / 0                 939 / 0
+Optical drift wrong jobs / inconclusive                                23 / 3                  24 / 4
+Forced low-coherence wrong jobs / inconclusive                          9/0                    12 / 1
+
+
+Each stress case comprises 20,000 simulated jobs. The fresh-seed run repeats the entire screen-
+ing process, so it changes both sampling seed and selected operating point. It is not an isolated
+validation of the original 25 µs operating point. The result supports a broad timing trade-off, not a
+stable precise optimum. Further validation should freeze candidate timings before held-out test-
+ing, increase sample size, report selection uncertainty, and measure physical rates rather than
+infer them from numerical fit. Do not pool both seeds as identical hardware trials. Neither run
+demonstrates the desired 10⁻⁵ physical failure bound.
+
+
+19. Integrated engineering calculations (revision 1.4)
+All calculations in this section were executed in Python with PyTorch 2.10.0+cpu, NumPy and
+SciPy. Inputs are illustrative, not measured. The executable calculate.py and machine-readable
+calculations.json accompany this report. These calculations supplement, rather than replace,
+the archived models. The static Hamiltonian does not propagate driven multi-level gates or opti-
+cal charge dynamics. The logical controller does not implement instrument timing or electrical
+interlocks.
+
+
+19.1 Static spin Hamiltonian and transition selection
+In frequency units use 𝐻/ℎ = 𝐷𝑆𝑧2 + 𝛾𝑒 𝐵𝑆𝑧 − 𝛾𝑛 𝐵𝐼𝑧 + 𝑄𝐼𝑧2 + 𝐴∥ 𝑆𝑧 𝐼𝑧 + 𝐴⟂ (𝑆𝑥 𝐼𝑥 + 𝑆𝑦 𝐼𝑦 ). The
+model uses D=2870 MHz, electron gyromagnetic ratio 28024 MHz/T and an axial field of 5, 10
+or 20 mT. For 14N the assumed axial/transverse couplings are −2.14/−2.70 MHz, Q=−5.01 MHz
+and nuclear gyromagnetic ratio +3.077 MHz/T; for 15N they are +3.03/+3.65 MHz, Q=0 and
+−4.316 MHz/T. These are illustrative inputs, not a measured tensor or certified reference sample.
+Spin dimensions are 9 and 6. Diagonalization uses complex128 Hermitian eigensolvers. Allowed
+lines are screened by the squared matrix element of 𝑆𝑥 (>10⁻⁵) and a 2–4 GHz frequency window.
+This is not a complete spectroscopy or selectivity test.
+
+
+
+
+                                                 19
+<PARSED TEXT FOR PAGE: 20 / 26>
+                                               Candidate lines
+Isotope / field                   Dimension    (MHz)                      Unitarity residual
+14N / 5mT                                  9   2727.743,                           1.69e-13
+                                               2729.888,
+                                               2732.025,
+                                               3007.982,
+                                               3010.128,
+                                               3012.265
+14N / 10mT                                 9   2587.623,                           3.75e-13
+                                               2589.768,
+                                               2591.905,
+                                               3148.102,
+                                               3150.247,
+                                               3152.385
+14N / 20mT                                 9   2307.383,                           2.99e-13
+                                               2309.528,
+                                               2311.665,
+                                               3428.342,
+                                               3430.487,
+                                               3432.625
+15N / 5mT                                  6   2728.370,                           3.47e-13
+                                               2731.397,
+                                               3008.610,
+                                               3011.637
+15N / 10mT                                 6   2588.250,                           2.53e-13
+                                               2591.278,
+                                               3148.730,
+                                               3151.757
+15N / 20mT                                 6   2308.010,                           4.94e-13
+                                               2311.038,
+                                               3428.970,
+                                               3431.997
+
+
+
+                    Static Hamiltonian: allowed microwave lines at 10 mT
+
+
+    15N
+
+
+
+
+    14N
+
+
+
+             2600       2700         2800           2900         3000      3100
+                                    Transition frequency (MHz)
+
+
+Figure 3: Calculated static microwave transition frequencies at 10 mT; not an ODMR measure-
+ment.
+
+A rectangular resonant pi pulse of duration 𝑡𝜋 has Rabi frequency 𝑓𝑅 = 1/(2𝑡𝜋 ). For an iso-
+
+
+                                             20
+<PARSED TEXT FOR PAGE: 21 / 26>
+lated unwanted two-level transition at detuning Δ, the upper envelope of excitation probability
+    2    2
+is 𝑓𝑅 /(𝑓𝑅 + Δ2 ). This is a conservative envelope, not the actual leakage of the full register.
+
+           Pi pulse (µs)   Rabi MHz    Envelope at 2.14 MHz       Envelope at 3.03 MHz
+                    0.1        5.000                  0.845177                  0.731403
+                   0.25        2.000                  0.466222                  0.303469
+                    0.5        1.000                  0.179224                  0.098223
+                      1        0.500                  0.051764                  0.026509
+                      2        0.250                  0.013464                  0.006762
+                      5        0.100                  0.002179                  0.001088
+                     10        0.050                  0.000546                  0.000272
+
+
+The trade-off is explicit: short pulses may excite neighbouring transitions, whereas long pulses
+consume the coherence budget. The QSW policy for T2=1000 µs and residual coherence 0.97
+admits at most 30.459 µs of gate plus first mapping. A complete driven simulation with pulse
+shaping and experimentally calibrated leakage remains necessary.
+
+
+19.2 Optical acquisition and nuclear survival
+The stationary Poisson model assumes bright and dark photon rates of 0.1 and 0.02 counts/µs.
+Binary equal-prior accuracy is 12 ∑𝑘 max[𝑝(𝑘|0), 𝑝(𝑘|1)]. Nuclear spectator-flip probability is as-
+                      −5
+sumed to be 1 − 𝑒−10 𝑡 with t in µs. Neither assumption is calibrated. Optical pumping, charge
+conversion, power dependence and detector afterpulsing require measurements.
+
+              Probe (µs)   Binary accuracy     Spectator flip    Illustrative cycle (µs)
+                      10          0.725426           0.000100                       65
+                      20          0.767492           0.000200                       85
+                      40          0.858607           0.000400                      125
+                      60          0.908759           0.000600                      165
+                     100          0.959047           0.001000                      245
+                     150          0.985047           0.001499                      345
+                     250          0.997419           0.002497                      545
+                     400          0.999785           0.003992                      845
+
+
+A separate archived optical-monitor test used 32 reference probes of 100 µs, nominal aggregate
+mean 320 photons and rejection at counts ≤225 or ≥425. The nominal single-monitor false-alarm
+probability is 2.542e−8. Across 20,000 simulated jobs of 50 nodes, the monitor rejected all jobs
+with a 50% photon-rate reduction; it did not recover their results. At a 20% reduction it rejected
+14,854 jobs. A 0.1% persistent inversion still produced 978 wrong accepted jobs, and drift com-
+mencing at shot 3 still produced three wrong accepted jobs. The added probe duration is at least
+3.2 ms if parallel, excluding reset and preparation. The monitor is a preflight check, not continu-
+ous protection. LATE’s H–CNOT–CNOT–H sequence is ideal identity, followed by noiseless basis
+encoding; it is not a Bell-state fidelity experiment. The original Bell test is separate.
+
+
+19.3 Reset carryover and common-mode failures
+A stationary binary error Markov model uses 𝑃 (𝐸𝑖+1 = 1|𝐸𝑖 = 𝑒) = 𝑐𝑒 + (1 − 𝑐)𝑝, with p=0.05
+and persistence c. A recursion over error count and last error computes the exact probability that
+at least eight of fifteen shots are wrong. This is an illustrative majority-vote counterexample, not
+the LATE sequential classifier or a physical reset map.
+
+
+
+                                                21
+<PARSED TEXT FOR PAGE: 22 / 26>
+                          1.00                                                                                                      0.004
+
+
+
+
+                                                                                                                                            Hypothetical spectator flip
+                          0.95
+                                                                                                                                    0.003
+   Binary accuracy
+
+
+
+                          0.90
+
+                                                                                                                                    0.002
+                          0.85
+
+                          0.80
+                                                                                                                                    0.001
+
+                          0.75
+                                                                                                                                    0.000
+                                                     0         50      100       150     200       250     300      350     400
+                                                                                   Probe duration (µs)
+
+
+           Figure 4: Model trade-off between binary readout accuracy and spectator disturbance.
+
+
+                                                                             Persistence c    Majority error
+                                                                                         0    1.8295734e-07
+                                                                                      0.01    3.3433225e-07
+                                                                                       0.1    1.0652964e-05
+                                                                                       0.5    0.0038255285
+                                                                                       0.9      0.041959333
+
+
+
+                                                               10⁻⁵ reference
+                                              10−2
+                     15-shot majority error
+
+
+
+
+                                              10−3
+
+                                              10−4
+
+                                              10−5
+
+                                              10−6
+
+                                              10−7
+                                                         0.0               0.2            0.4               0.6             0.8
+                                                                                    Markov error persistence c
+
+
+                                                 Figure 5: Effect of serially correlated errors on repeated measurement.
+
+For 50 nodes and five banks, under independent node and bank fault events with probabilities p
+and b, the probability of at least one fault is 1 − (1 − 𝑝)50 (1 − 𝑏)5 . This bounds neither wrong
+acceptance nor actual device reliability unless each fault is defined and measured. Example
+scenarios:
+
+                                                     Node fault probability       Bank fault probability   Any fault probability
+                                                                        0e+00                     0e+00                        -0
+                                                                        0e+00                      1e-06              4.99999e-06
+                                                                        0e+00                      1e-04          0.00049990001
+                                                                        0e+00                      1e-03              0.00499001
+                                                                         1e-06                    0e+00            4.9998775e-05
+                                                                         1e-06               22    1e-06           5.4998515e-05
+                                                                         1e-06                     1e-04          0.00054987379
+                                                                         1e-06                     1e-03           0.0050397593
+<PARSED TEXT FOR PAGE: 23 / 26>
+                                                                                              OFF / safe inhibit
+
+
+
+
+                                                                                        BOOT / self-test / calibration
+
+
+
+
+                                                                                       Ready, credit, interlock, QSW?
+
+
+                                                                                                 yes
+
+
+
+                                                                    Prepare → gates → map / read → reset
+
+
+                                                                                                                          repeat
+
+
+
+                      Store raw record / classify / update LLR        Hardware trip: inhibit immediately             no
+
+
+
+
+                                                           Accept / repeat / reject?
+
+
+                                                                                       accept / abstain
+
+
+
+                                                                                  Stop admission / drain / disable
+
+
+
+
+Figure 6: Proposed controller state machine, including feedback and independent hardware trip.
+This is a specification, not a timing trace.
+
+
+repeated likelihood calculations. In a safety trip the physical inhibit must operate independently;
+orderly buffer draining never delays hazard removal.
+
+                 Scenario                            Emission allowed                             Stored record                    Final state
+                 nominal                             yes                                                                      1    OFF
+                 interlock open                      no                                                                       0    OFF
+                 detector unready                    no                                                                       0    OFF
+                 buffer full                         no                                                                       0    OFF
+                 coherence low                       no                                                                       0    OFF
+                 flagged drift                       yes                                                                      1    OFF
+
+
+A stored record in the drift case is diagnostic data, not an accepted result. All four admission-
+block tests passed assertions. The integrated event-driven stochastic and hardware-in-the-loop
+replay remains outstanding.
+
+
+19.5 Energy, thermal load and data transport
+Illustrative wall-power scenarios are 350 W for one node and 2500 W for fifty nodes, excluding
+any separately powered facility cooling. They are planning assumptions, not equipment measure-
+ments. The energy per attempted job is power times modeled job duration; energy per accepted
+result must divide total energy by actual accepted count, including rejected work, idle time and
+calibration. Almost all electrical power is assumed to become local heat.
+
+                                                        Probe                                                              Energy/attempt
+       Nodes         Power (W)                   overhead (ms)                                         Job (ms)                       (J)        Jobs/s ideal
+             1                     350                                       0                            1.518                       0.531          658.76
+
+
+
+                                                                                23
+<PARSED TEXT FOR PAGE: 24 / 26>
+                                           Probe                        Energy/attempt
+        Nodes          Power (W)    overhead (ms)            Job (ms)              (J)        Jobs/s ideal
+             1               350               3.2              4.718           1.651             211.95
+            50              2500                 0              3.268           8.169             306.04
+            50              2500               3.2              6.468          16.169             154.62
+
+
+The assumed heat loads correspond to 1194 and 8530 BTU/h respectively; HVAC selection re-
+quires measured load, ambient constraints and margin. For a 10 K air temperature rise, with
+density 1.2 kg/m³ and heat capacity 1005 J/(kg K), the ideal airflow is 0.029 and 0.207 m³/s re-
+spectively. These are heat balance estimates, not fan or enclosure specifications.
+For 64 bytes per shot, the ideal data rate is 64N/τ, with τ in seconds. Buffer duration is allocated
+capacity divided by payload rate; this assumes balanced banks and no reserved overhead.
+
+                  Nodes     Cycle (µs)    Shots/s        MB/s      TB/day    Buffer (s)
+                        1          240      4167       0.267     0.02304      251.658
+                        1          245      4082       0.261     0.02257      256.901
+                        5          240     20833       1.333     0.11520       50.332
+                        5          245     20408       1.306     0.11285       51.380
+                       10          240     41667       2.667     0.23040       25.166
+                       10          245     40816       2.612     0.22570       25.690
+                       25          240    104167       6.667     0.57600       30.199
+                       25          245    102041       6.531     0.56424       30.828
+                       50          240    208333      13.333     1.15200       25.166
+                       50          245    204082      13.061     1.12849       25.690
+                      100          240    416667      26.667     2.30400       25.166
+                      100          245    408163      26.122     2.25698       25.690
+                      500          240   2083333     133.333    11.52000       25.166
+                      500          245   2040816     130.612    11.28490       25.690
+
+
+19.6 Construction programme and critical path
+The deterministic CPM assumes a qualified existing laboratory, parallel procurement and suffi-
+cient staff. Times are weeks from authorization, not vendor commitments. Earliest starts are
+calculated by forward pass and latest starts by backward pass. A–C–D–E–F–H–I–J is critical (34
+weeks); 8–16 weeks of planning contingency yields a scenario of 42–50 weeks. No cleanroom
+construction is included.
+
+                 ID   Work package              Duration     ES    EF   LS   LF    Float
+                 A    Requirements / safety              3     0    3    0     3          0
+                 B    Diamond procurement                6     3    9    9    15          6
+                 C    Optics / electronics               8     3   11    3    11          0
+                 D    Mechanical integration             4    11   15   11    15          0
+                 E    ODMR qualification                 3    15   18   15    18          0
+                 F    Pulse control                      4    18   22   18    22          0
+                 G    Bell tomography                    3    22   25   24    27          2
+                 H    Readout / reset                    5    22   27   22    27          0
+                 I    Integrated replay                  3    27   30   27    30          0
+                 J    Held-out validation                4    30   34   30    34          0
+
+
+
+
+                                                    24
+<PARSED TEXT FOR PAGE: 25 / 26>
+            Requirements          3
+
+    Diamond procurement                     9
+
+       Optics / electronics                     11
+
+   Mechanical integration                              15
+
+       ODMR qualification                                   18
+
+             Pulse control                                           22
+
+         Bell tomography                                                  25
+
+           Readout / reset                                                      27
+
+        Integrated replay                                                             30
+
+       Held-out validation                                                                 34
+
+
+                              0       5     10       15       20        25           30    35
+                                             Weeks from project authorization
+
+
+                 Figure 7: Critical path schedule: dark bars are zero-float tasks.
+
+
+                 One-node work package                  Low (USD)     High (USD)
+                 Diamond and qualification                   5,000         15,000
+                 Optics and detectors                       12,000         32,000
+                 MW/RF and magnetic control                  8,000         22,000
+                 FPGA/DAQ and host                           5,000         15,000
+                 Mounts, enclosure and interlocks            5,000         16,000
+                 Integration and external laboratory        10,000         35,000
+                 Direct subtotal                            45,000        135,000
+                 20% contingency                             9,000         27,000
+                 Planning total                             54,000        162,000
+
+
+All values are unquoted allowances; taxes, import duties, building and long-term staffing are ex-
+cluded. A facility-access alternative of 200–500 hours at an assumed USD 100–200/hour gives
+USD 20–100k before sample fabrication and specialist overhead; not additive to overlapping
+bench costs. Fraunhofer IAF offers relevant services [10,11], but access, exact capability, price
+and dates require a formal RFQ. For a hypothetical 70% independent material yield, 81 attempts
+give P(at least 50 accepted)=0.957147, compared with 0.941252 for 80. A fixed lot at USD
+8,000/attempt costs USD 648,000; this is not the expected cost of a stop-on-success policy.
+
+
+19.7 Review and release conditions
+Require a versioned requirements traceability matrix, interface control document, calibrated in-
+strument records, uncertainty budget, FMEA and safety approval before energization. Prototype
+acceptance must use measured ODMR, hyperfine spectra, electronic and nuclear Rabi, Ramsey,
+Hahn echo, T1, pulse leakage, Bell tomography with confidence intervals, 4×5 readout matrix in-
+cluding rejection, q(t,power), reset transition matrix and full hardware latency. Perform held-out
+tests with preregistered criteria. Zero failures in 299572 independent jobs are required to bound
+a 1e−5 error probability at one-sided 95% confidence; this cannot establish independence or
+
+
+                                                25
+<PARSED TEXT FOR PAGE: 26 / 26>
+compensate for drift. No scaling before single-node gates and a measured 5–10-node pilot. Com-
+pare identical workloads against optimized classical computing, including power and cost. Engi-
+neering drawings, instrument quotations, full driven Hamiltonian and measured optical charge
+dynamics remain outstanding. No institutional approval or peer review is implied.
+
+
+References
+[1] Wu, Y. et al. (2019). A programmable two-qubit solid-state quantum processor under ambient
+conditions. npj Quantum Information, 5, 9. https://doi.org/10.1038/s41534-019-0129-z
+[2] Doherty, M. W. et al. (2013). The nitrogen-vacancy colour centre in diamond. Physics Reports,
+528, 1–45. https://doi.org/10.1016/j.physrep.2013.02.001
+[3] Balasubramanian, G. et al. (2009). Ultralong spin coherence time in isotopically engineered
+diamond. Nature Materials, 8, 383–387. https://doi.org/10.1038/nmat2420
+[4] Chen, Y.-C. et al. (2019). Laser writing of individual nitrogen-vacancy defects in diamond with
+near-unity yield. Optica, 6, 662–667. https://doi.org/10.1364/OPTICA.6.000662
+[5] Neumann, P. et al. (2010). Single-shot readout of a single nuclear spin. Science, 329, 542–544.
+https://doi.org/10.1126/science.1189075
+[6] Dréau, A. et al. (2013). Single-shot readout of multiple nuclear spin qubits in diamond under
+ambient conditions. Physical Review Letters, 110, 060502. https://doi.org/10.1103/PhysRevLett.110.060502
+[7] Shields, B. J. et al. (2015). Efficient readout of a single spin state in diamond via spin-to-charge
+conversion. Physical Review Letters, 114, 136402. https://doi.org/10.1103/PhysRevLett.114.136402
+[8] Rong, X. et al. (2015). Experimental fault-tolerant universal quantum gates with solid-state
+spins under ambient conditions. Nature Communications, 6, 8748. https://doi.org/10.1038/ncomms9748
+[9] Cambria, M., Chand, S., Reiter, C. M., & Kolkowitz, S. (2025). Scalable parallel
+measurement of individual nitrogen-vacancy centers. Physical Review X, 15, 031015.
+https://doi.org/10.1103/jdzq-jbfz
+[10] Fraunhofer IAF. Epitaxy and processing of NV diamond. Diamond synthesis — institute page
+(industrial capability; not a quotation).
+[11] Fraunhofer IAF. Application laboratory for quantum computing. Application laboratory —
+institute page (access and compatibility subject to agreement).
+Data and code: Carbon Quantum Lab research repository. The companion archive includes the
+original code, outputs, analytical audit, same-seed comparison and new-seed LATE results. No
+physical data are supplied.
+
+
+
+
+                                                 26
