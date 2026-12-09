@@ -1,8 +1,0 @@
-C7-RT SPIN12 v0.1 local validation log
-Command: python -m pytest -q
-Result: 5 passed in 0.22 s
-Command: python c7_rt_spin12.py
-Result: completed; Hermiticity error 0; eigensystem residual 9.24074943052428e-13
-Command: python validate_independent.py
-Result: PASS; independent SciPy eigensystem residual 1.0298994956082245e-12; orthogonality error 4.710277668571965e-16
-Scope: static 12-level Hamiltonian and transition matrix elements only. No Lindblad, T1/T2, finite calibrated gates, SPAM, optical readout, fabrication yield, or device validation.

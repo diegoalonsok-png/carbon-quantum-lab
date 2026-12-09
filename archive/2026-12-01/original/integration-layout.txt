@@ -1,4 +1,0 @@
-tu-repo/
-  ai/chip/chip_config.json
-  ai/chip/chip_dataset.csv
-  ai/chip/chip_pytorch.py

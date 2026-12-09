@@ -1,0 +1,1850 @@
+{
+  "schema": 1,
+  "source_snapshot": "5305eee301658548b0311e22c1490c98641db608",
+  "scope": "All tracked Python, notebook and JavaScript files, relevant ancestor documentation/dependency files and selected GENESIS audit inputs/outputs. No sources inside binary archives extracted. Full repository archive provides all tracked companion data and binary archives.",
+  "counts": {
+    "python": 264,
+    "notebook": 1,
+    "javascript": 3,
+    "source_files": 268,
+    "companion_files": 38
+  },
+  "files": [
+    {
+      "path": "ai/chip/benchmark_v2.py",
+      "git_blob_sha": "9fb56ef1cbf09bf5d083fcc417486abedd33ed50",
+      "bytes": 3197,
+      "kind": "source"
+    },
+    {
+      "path": "ai/chip/benchmark_v3.py",
+      "git_blob_sha": "8dd2a6c0a1f9ce3f9766feb95321f983ff7181f4",
+      "bytes": 4234,
+      "kind": "source"
+    },
+    {
+      "path": "ai/chip/chip_pytorch_original.py",
+      "git_blob_sha": "18611a583fd9db6f94f59c6144d909843787a31c",
+      "bytes": 3733,
+      "kind": "source"
+    },
+    {
+      "path": "ai/chip/chip_recursive_original.py",
+      "git_blob_sha": "58556a356b664ee106ea7f41e60c0b963f369d7d",
+      "bytes": 3138,
+      "kind": "source"
+    },
+    {
+      "path": "ai/chip/requirements.txt",
+      "git_blob_sha": "e1127989bce85460280d6234d4d3ab7ba397ea3c",
+      "bytes": 78,
+      "kind": "companion"
+    },
+    {
+      "path": "archive/2026-12-01/original/Chip-Pytorch (1).py",
+      "git_blob_sha": "7d912d540fe3d770424a9a06ed2a179c1689873b",
+      "bytes": 3734,
+      "kind": "source"
+    },
+    {
+      "path": "archive/2026-12-01/original/Chip-Pytorch.py",
+      "git_blob_sha": "7d912d540fe3d770424a9a06ed2a179c1689873b",
+      "bytes": 3734,
+      "kind": "source"
+    },
+    {
+      "path": "archive/2026-12-01/original/Chip-Pytorch(1).py",
+      "git_blob_sha": "7d912d540fe3d770424a9a06ed2a179c1689873b",
+      "bytes": 3734,
+      "kind": "source"
+    },
+    {
+      "path": "archive/2026-12-01/original/Chip-Recursive.py",
+      "git_blob_sha": "58556a356b664ee106ea7f41e60c0b963f369d7d",
+      "bytes": 3138,
+      "kind": "source"
+    },
+    {
+      "path": "ci/check_genesis_research_lock.py",
+      "git_blob_sha": "e759787b595876ab2533499646045f1e9473e30b",
+      "bytes": 1132,
+      "kind": "source"
+    },
+    {
+      "path": "ci/check_site.py",
+      "git_blob_sha": "ec26b99d8b6aadabc3832f0c98fa653c92f0b253",
+      "bytes": 7347,
+      "kind": "source"
+    },
+    {
+      "path": "ci/maintain_site.py",
+      "git_blob_sha": "f45edc860081022be94e3d525fd91524fb5b9d68",
+      "bytes": 5842,
+      "kind": "source"
+    },
+    {
+      "path": "CITATION.cff",
+      "git_blob_sha": "f2949a0259b797c9823c5a34f6d22f6da82b3895",
+      "bytes": 5712,
+      "kind": "companion"
+    },
+    {
+      "path": "engineering/revF/screen.py",
+      "git_blob_sha": "6a26bdd7d6a7b4bd027e4d2ce385f4d901a8a70f",
+      "bytes": 585,
+      "kind": "source"
+    },
+    {
+      "path": "engines/C7-Angle-Notch-Engine-v1.1.py",
+      "git_blob_sha": "fd18b6a36c579a610f69e2059679652a93bec9cd",
+      "bytes": 17391,
+      "kind": "source"
+    },
+    {
+      "path": "publications/2026-12-03-c7-v9.1/C7-Chip-Achievement-Engine-v9.1.py",
+      "git_blob_sha": "6257d53c1a7e390d75116eda0241c2cb98cec433",
+      "bytes": 6897,
+      "kind": "source"
+    },
+    {
+      "path": "publications/2026-12-03-c7-v9/C7-Chip-Achievement-Engine.py",
+      "git_blob_sha": "93696e36789d4e34c8ad333570385db802813b0e",
+      "bytes": 5251,
+      "kind": "source"
+    },
+    {
+      "path": "publications/2026-12-04-c7-v9.2/C7-P0-PyTorch.py",
+      "git_blob_sha": "7e7eefc90dc1023361efc90e21c3fe10f3795f13",
+      "bytes": 929,
+      "kind": "source"
+    },
+    {
+      "path": "publications/2026-12-04-c7-v9.3/C7-Chip-Achievement-Engine-v9.3.py",
+      "git_blob_sha": "8b1d05372e568ca65a1a1cfb1c2ca199250c2fd8",
+      "bytes": 8158,
+      "kind": "source"
+    },
+    {
+      "path": "publications/zenodo-v8/c7_v8_engines.py",
+      "git_blob_sha": "c1c8ddc922edf17d478d0093d97b11e6cce537d1",
+      "bytes": 9794,
+      "kind": "source"
+    },
+    {
+      "path": "publications/zenodo-v8/README.md",
+      "git_blob_sha": "03ccd3c5322a7b41a1ce5d1e7b64b01ca810417d",
+      "bytes": 3284,
+      "kind": "companion"
+    },
+    {
+      "path": "README.md",
+      "git_blob_sha": "9fe5fba3dc1b569258ad820d13237fdaec08cf6e",
+      "bytes": 11127,
+      "kind": "companion"
+    },
+    {
+      "path": "research/abc_bands.py",
+      "git_blob_sha": "11e37ea18c66b46b20489a119092d2e1f11a8c9a",
+      "bytes": 1938,
+      "kind": "source"
+    },
+    {
+      "path": "research/ambient-audit/Modelo-Chip-Diamante-Realista.py",
+      "git_blob_sha": "53a6254a8c5a09ca1d72fbe8b4841289fe0480e1",
+      "bytes": 11876,
+      "kind": "source"
+    },
+    {
+      "path": "research/archive_benchmarks.py",
+      "git_blob_sha": "34a7b5530da601faa3531abaa4168242cb949950",
+      "bytes": 1829,
+      "kind": "source"
+    },
+    {
+      "path": "research/build_benchmark_index.py",
+      "git_blob_sha": "d0f12243291222e911c5a90b1b4f077c040f2833",
+      "bytes": 2052,
+      "kind": "source"
+    },
+    {
+      "path": "research/c4_prototypes.py",
+      "git_blob_sha": "b3a2c6c08013ba15571c27111d3cc9b26544ec74",
+      "bytes": 3376,
+      "kind": "source"
+    },
+    {
+      "path": "research/c7_v6_robust.py",
+      "git_blob_sha": "09503c26900450a5850ab93e2053855d160edd03",
+      "bytes": 1449,
+      "kind": "source"
+    },
+    {
+      "path": "research/c7-chain-v04/c7_chain.py",
+      "git_blob_sha": "1e637096698c0d7ee55b1ad0f2d074c87be50842",
+      "bytes": 3405,
+      "kind": "source"
+    },
+    {
+      "path": "research/c7-chain-v04/c7_fem3d.py",
+      "git_blob_sha": "175181f6950c27c06a5045fdaaa60c6639508197",
+      "bytes": 2905,
+      "kind": "source"
+    },
+    {
+      "path": "research/c7-chain-v04/c7_geometry.py",
+      "git_blob_sha": "a0e4a9cca70d722b60d6b403d4ee52abb8c8108e",
+      "bytes": 4199,
+      "kind": "source"
+    },
+    {
+      "path": "research/c7-chain-v04/c7_integrated.py",
+      "git_blob_sha": "2ba616a0459fa135737a4e658224642dbe89dab0",
+      "bytes": 9919,
+      "kind": "source"
+    },
+    {
+      "path": "research/c7-chain-v04/c7_spin_strain.py",
+      "git_blob_sha": "addec79ad3ff1784dca4b204eb657d12b7b21791",
+      "bytes": 2392,
+      "kind": "source"
+    },
+    {
+      "path": "research/c7-chain-v04/c7_vector_odmr.py",
+      "git_blob_sha": "a410b75ea978816eae6b72f9f307e151df01476c",
+      "bytes": 3766,
+      "kind": "source"
+    },
+    {
+      "path": "research/c7-chain-v04/README.md",
+      "git_blob_sha": "effae27f6d4066b05161771be354e2d93a758125",
+      "bytes": 2580,
+      "kind": "companion"
+    },
+    {
+      "path": "research/c7-chain-v04/requirements.txt",
+      "git_blob_sha": "bacea65c8e35346189487fe7352077c6845130a1",
+      "bytes": 41,
+      "kind": "companion"
+    },
+    {
+      "path": "research/c7-original-bridge/c7_original_bridge.py",
+      "git_blob_sha": "3f47c207914d946dffd03516473df967b9e4ca67",
+      "bytes": 5730,
+      "kind": "source"
+    },
+    {
+      "path": "research/c7-original-bridge/README.md",
+      "git_blob_sha": "c69cb6fe7660a39838c8569b4d93057ee509141a",
+      "bytes": 1416,
+      "kind": "companion"
+    },
+    {
+      "path": "research/c7/c7_screen.py",
+      "git_blob_sha": "0526caf1f590a335b0163d0ec77e8699533489f9",
+      "bytes": 1742,
+      "kind": "source"
+    },
+    {
+      "path": "research/c7/today/c7_v6_robust_original.py",
+      "git_blob_sha": "9c027cce85960cf20312126e9299508940cd067f",
+      "bytes": 2011,
+      "kind": "source"
+    },
+    {
+      "path": "research/c7/today/Pytorch-Escenarios-Chip-C7-V2.py",
+      "git_blob_sha": "9282692711dec65addabb28e4fe9f330ad67e5b2",
+      "bytes": 5584,
+      "kind": "source"
+    },
+    {
+      "path": "research/c7/v2/c7_charge_audit.py",
+      "git_blob_sha": "0cbe82d6b59f988691dfbf2f6ccba785c884bf38",
+      "bytes": 2072,
+      "kind": "source"
+    },
+    {
+      "path": "research/c7/v2/original/Simulaciones-C7-V2-Geometrico.py",
+      "git_blob_sha": "fdd8f9808fbefe403a0c5977702de110796950f1",
+      "bytes": 10342,
+      "kind": "source"
+    },
+    {
+      "path": "research/c7/v6/Simulaciones-C7-V6-Carga.py",
+      "git_blob_sha": "97fe5ba0212859d4cdbeda6705b3c1e627f2647c",
+      "bytes": 812,
+      "kind": "source"
+    },
+    {
+      "path": "research/c7/v6/Simulaciones-C7-V6-Orientacion.py",
+      "git_blob_sha": "081100c8ce5fc2789d5158b7a347c3308bf72f1c",
+      "bytes": 654,
+      "kind": "source"
+    },
+    {
+      "path": "research/c7/v6/Simulaciones-C7-V6-Vertical.py",
+      "git_blob_sha": "a8ceb19e11c18ae4cd7ce9bda325a30cc8b18404",
+      "bytes": 1567,
+      "kind": "source"
+    },
+    {
+      "path": "research/c7/v7/README.md",
+      "git_blob_sha": "513a61416bd15c10be48df988e173a0291a273a5",
+      "bytes": 928,
+      "kind": "companion"
+    },
+    {
+      "path": "research/c7/v7/Simulaciones-C7-V7-Carga.py",
+      "git_blob_sha": "500f4337a74bc1e8be4a5b03c38a917f836c2243",
+      "bytes": 1937,
+      "kind": "source"
+    },
+    {
+      "path": "research/c7/v7/Simulaciones-C7-V7-Compuerta.py",
+      "git_blob_sha": "53ec22a703fe72adfaaf23dbe01ef2782fd957f6",
+      "bytes": 6660,
+      "kind": "source"
+    },
+    {
+      "path": "research/c7/v7/Simulaciones-C7-V7-Construccion.py",
+      "git_blob_sha": "5261a9d12a5b47fe16b5421b90828a6f3cba123b",
+      "bytes": 2815,
+      "kind": "source"
+    },
+    {
+      "path": "research/c7/v7/Simulaciones-C7-V7-Orientacion.py",
+      "git_blob_sha": "0de58eb7d648be3a83f2626a6c1c4705dabf681c",
+      "bytes": 2723,
+      "kind": "source"
+    },
+    {
+      "path": "research/c7/v7/Simulaciones-C7-V7-Rendimiento.py",
+      "git_blob_sha": "43c990845a6e348b9ac88235ae220456f7b64334",
+      "bytes": 2277,
+      "kind": "source"
+    },
+    {
+      "path": "research/c7/v7/Simulaciones-C7-V7-Vertical.py",
+      "git_blob_sha": "7df30fd3b319e3b920022d7e5c32b612757a0ebb",
+      "bytes": 3468,
+      "kind": "source"
+    },
+    {
+      "path": "research/coupled_bounds.py",
+      "git_blob_sha": "ad237630229e373f29c7f854bfa430d843cd1471",
+      "bytes": 3082,
+      "kind": "source"
+    },
+    {
+      "path": "research/daily_register.py",
+      "git_blob_sha": "69f5d31ea39ea4485b3d3643e4bdd5b0a1babb32",
+      "bytes": 2267,
+      "kind": "source"
+    },
+    {
+      "path": "research/dephasing_bounds.py",
+      "git_blob_sha": "44f9402369da1ce2678b425789305c1ccd3ff976",
+      "bytes": 1969,
+      "kind": "source"
+    },
+    {
+      "path": "research/design_robustness.py",
+      "git_blob_sha": "7f3c5e9702485c63678dcfdcd798885c1573f6ae",
+      "bytes": 3063,
+      "kind": "source"
+    },
+    {
+      "path": "research/dev/coherence_interface_v3.py",
+      "git_blob_sha": "4a2f5f3359f642f8e4d4c44bd3bb318f9df705b5",
+      "bytes": 1283,
+      "kind": "source"
+    },
+    {
+      "path": "research/dev/coherence_sensitivity.py",
+      "git_blob_sha": "0c706788395dc87e3de990fbb94e22ee1b63960d",
+      "bytes": 2005,
+      "kind": "source"
+    },
+    {
+      "path": "research/diamond_c6.py",
+      "git_blob_sha": "1104bb5cf2a93d44c153b72d213641271cd81984",
+      "bytes": 3261,
+      "kind": "source"
+    },
+    {
+      "path": "research/diamond_v15.py",
+      "git_blob_sha": "17f4f1f3a12f20aff5d0fe1b6a970431f32602d2",
+      "bytes": 3345,
+      "kind": "source"
+    },
+    {
+      "path": "research/diamond_v16.py",
+      "git_blob_sha": "94a26d6b27cee149eeafe08f7f4d2acd6ac88b89",
+      "bytes": 4013,
+      "kind": "source"
+    },
+    {
+      "path": "research/diamond_v17.py",
+      "git_blob_sha": "8763e024c190d94e41cf6626f29386655662259c",
+      "bytes": 3345,
+      "kind": "source"
+    },
+    {
+      "path": "research/electrostatic.py",
+      "git_blob_sha": "928efdc3219a40f9542fa16c8a1e36495219e3cd",
+      "bytes": 2319,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis-en-audit-20261209/audit.py",
+      "git_blob_sha": "d89908cb008eeaa87c444714696bf5f6d624bbdb",
+      "bytes": 2941,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis-en-audit-20261209/construction-calculations.json",
+      "git_blob_sha": "9c49938a160d796b135729a88cc2cd3e6c1cbc6f",
+      "bytes": 3890,
+      "kind": "companion"
+    },
+    {
+      "path": "research/genesis-en-audit-20261209/construction-evidence.json",
+      "git_blob_sha": "81b0c93c8bbc70d17c7055db4a5a3c72506b02cd",
+      "bytes": 2660,
+      "kind": "companion"
+    },
+    {
+      "path": "research/genesis-en-audit-20261209/evidence.json",
+      "git_blob_sha": "bbdc353094b964c8f7acb921b652039417f9fa3b",
+      "bytes": 4212,
+      "kind": "companion"
+    },
+    {
+      "path": "research/genesis-en-audit-20261209/README.md",
+      "git_blob_sha": "5a786df0bc510e82de20e7a441be00123da60449",
+      "bytes": 1241,
+      "kind": "companion"
+    },
+    {
+      "path": "research/genesis-en-audit-20261209/recheck-results.json",
+      "git_blob_sha": "66dbcfc112cc235cfb4594d0ef62f16c1d22ae77",
+      "bytes": 1723,
+      "kind": "companion"
+    },
+    {
+      "path": "research/genesis-en-audit-20261209/recheck.py",
+      "git_blob_sha": "00f5a4e3f3a62ec65d366d2eb0312f48ccb670a3",
+      "bytes": 2448,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis-en-audit-20261209/results.json",
+      "git_blob_sha": "4ea777d32da46c6dd16b505db1247318fd2b8e08",
+      "bytes": 16912,
+      "kind": "companion"
+    },
+    {
+      "path": "research/genesis/d100/run.py",
+      "git_blob_sha": "f4b3bbb10fc8918b93500a6316ae94083e8ff8bc",
+      "bytes": 861,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis/d101/run.py",
+      "git_blob_sha": "3887041e0f42c4494b8bb4df24a88a76c08f8142",
+      "bytes": 607,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis/d102/run.py",
+      "git_blob_sha": "dc4b59db3ebe4f76291a9248c0a5db3cc19a998e",
+      "bytes": 500,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis/d103/run.py",
+      "git_blob_sha": "68ef43b5bcefdd4989bc8f2e10086001174b95e9",
+      "bytes": 804,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis/d104/run.py",
+      "git_blob_sha": "30c36c06049e509551a3c61ca8f661bfda79980e",
+      "bytes": 782,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis/d105/run.py",
+      "git_blob_sha": "6cf7a79eb9802fe2d75bdc7dad0a3934a06e22fb",
+      "bytes": 827,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis/d106/run.py",
+      "git_blob_sha": "7b3201ab70311af677010ec007af83488cc7f0f0",
+      "bytes": 825,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis/d107/run.py",
+      "git_blob_sha": "ff25cd6b73701a623d475732d7f56c9136e6338b",
+      "bytes": 511,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis/d108/run.py",
+      "git_blob_sha": "a9d6a1e75b0a46ddffc32951cd66ecd09d72ea30",
+      "bytes": 689,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis/d110/run.py",
+      "git_blob_sha": "86b37fa5bae8a6226c606a5ca37d88a47450819b",
+      "bytes": 813,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis/d111/run.py",
+      "git_blob_sha": "24a1e064db67ab7bb798e4af93baf81ed7f03094",
+      "bytes": 732,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis/d112/run.py",
+      "git_blob_sha": "9dead46dde3456329b006e906344ebd7ba560098",
+      "bytes": 1009,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis/d113/run.py",
+      "git_blob_sha": "88342657e21b1894eece4078732df234aadccc6c",
+      "bytes": 648,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis/d95/run.py",
+      "git_blob_sha": "09a29dee8c6d8082602957fe1ef33c0708ef30b0",
+      "bytes": 615,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis/d96/run.py",
+      "git_blob_sha": "482899f5418923df069e60bae8a0e87da61635ba",
+      "bytes": 139,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis/d99/run.py",
+      "git_blob_sha": "6701e173dfe2c7ca3c296695f6c53b84843c32f7",
+      "bytes": 758,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis/omega11/run.py",
+      "git_blob_sha": "4d1e3bffa40ada3d6d01778c3c1aba448c350671",
+      "bytes": 861,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis/omega12/run.py",
+      "git_blob_sha": "44eba7dc1b4a08a703e71bae624de7c561dce406",
+      "bytes": 862,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis/omega13/run.py",
+      "git_blob_sha": "ca027a6083bbcd6123acf4603ddefae99b7cd662",
+      "bytes": 1259,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis/omega14/run.py",
+      "git_blob_sha": "841a79f259899e803525cc77cb486d2682be674f",
+      "bytes": 1479,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis/omega16/run.py",
+      "git_blob_sha": "2e67107127f4503ecf2f48c53e75c145cbe23646",
+      "bytes": 947,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis/omega17/run.py",
+      "git_blob_sha": "a8d6149dbf4a6bf6dd5d372d9c93f40264e1293a",
+      "bytes": 1220,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis/omega2/run.py",
+      "git_blob_sha": "71f373c057c06c8f15cecd523b9dd82d4c5955cb",
+      "bytes": 597,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis/omega3/run.py",
+      "git_blob_sha": "710ff0e3831732b1035aae9f85b9067f879fc62a",
+      "bytes": 1135,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis/omega8/run.py",
+      "git_blob_sha": "c988231ff7187627ab1dac2df43f851e5b01549f",
+      "bytes": 717,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis/omega9/run.py",
+      "git_blob_sha": "9ebb7ef723443604f7dba0c3103b8e1c7202c232",
+      "bytes": 1188,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis100-20261208/genesis_stress.py",
+      "git_blob_sha": "eb8a6999a2a77a4a434ac69e69424727be79ef2a",
+      "bytes": 3536,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis100-20261208/late-qsw/late.py",
+      "git_blob_sha": "73bb02e542136efeaaaba5bf2cb4a7a67f5a8310",
+      "bytes": 4657,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis100-20261208/late-qsw/README.md",
+      "git_blob_sha": "976325584a0b6a26d82aaa3be8ab4dcc32e5f2f1",
+      "bytes": 3878,
+      "kind": "companion"
+    },
+    {
+      "path": "research/genesis100-20261208/model.py",
+      "git_blob_sha": "0d3b56a7e133ae5c782a22c4d2227b7954e372de",
+      "bytes": 3250,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis100-20261208/r13/monitor.py",
+      "git_blob_sha": "e2a2175c8f08012f35d24a1377de892e9cf1d433",
+      "bytes": 2853,
+      "kind": "source"
+    },
+    {
+      "path": "research/genesis100-20261208/r13/README.md",
+      "git_blob_sha": "f9272ce5f4e0c60a3231a6a9695799b2e26215d9",
+      "bytes": 1131,
+      "kind": "companion"
+    },
+    {
+      "path": "research/genesis100-20261208/README.md",
+      "git_blob_sha": "8b243d4f7c9cf0cb2b6ecc6f1b8dbcee9243a7b4",
+      "bytes": 1904,
+      "kind": "companion"
+    },
+    {
+      "path": "research/genesis100-20261208/sequential/README.md",
+      "git_blob_sha": "1df24e3edfd92a2b4a8db290be7acb10f28531f2",
+      "bytes": 1227,
+      "kind": "companion"
+    },
+    {
+      "path": "research/genesis100-20261208/sequential/replay.py",
+      "git_blob_sha": "3bd610dcf325bc4c4fceb151b8e99409e4c7be75",
+      "bytes": 4782,
+      "kind": "source"
+    },
+    {
+      "path": "research/geometry_pareto.py",
+      "git_blob_sha": "d5dc88c8854e1a1d6f86e042fe87816f273b6c0a",
+      "bytes": 2609,
+      "kind": "source"
+    },
+    {
+      "path": "research/hartree_screening.py",
+      "git_blob_sha": "1cdbac1304181f3d6104ce516deca78e55291bee",
+      "bytes": 1907,
+      "kind": "source"
+    },
+    {
+      "path": "research/multiobjective.py",
+      "git_blob_sha": "0714493b2032c2a3e8c3f3ba4356e6001ec5a096",
+      "bytes": 3232,
+      "kind": "source"
+    },
+    {
+      "path": "research/multitone-2026-12-05/c7_four_qubit_lindblad.py",
+      "git_blob_sha": "47c86ccfab5f1090077f02c36b93cc1030a121fb",
+      "bytes": 3893,
+      "kind": "source"
+    },
+    {
+      "path": "research/multitone-2026-12-05/c7_four_qubit_selectivity.py",
+      "git_blob_sha": "bff3446630f6049df62424d7276825ddcd284194",
+      "bytes": 4538,
+      "kind": "source"
+    },
+    {
+      "path": "research/multitone-2026-12-05/c7_four_qubit_thermal.py",
+      "git_blob_sha": "8f0a2f04cc645e384e2ce467a954296d4767b32f",
+      "bytes": 4855,
+      "kind": "source"
+    },
+    {
+      "path": "research/multitone-2026-12-05/README.md",
+      "git_blob_sha": "29b265db0683860b2abfe7bc63c5ee6270de275b",
+      "bytes": 1721,
+      "kind": "companion"
+    },
+    {
+      "path": "research/multitone-2026-12-05/requirements.txt",
+      "git_blob_sha": "871c966c09f89af68c058514f0f7ecce9f1578d3",
+      "bytes": 27,
+      "kind": "companion"
+    },
+    {
+      "path": "research/nv_strip.js",
+      "git_blob_sha": "3b53a3f25ae3303fb50e2b3a273f87e96ee3a403",
+      "bytes": 1679,
+      "kind": "source"
+    },
+    {
+      "path": "research/optical_thermal.py",
+      "git_blob_sha": "42f29a7376c641bbae2abdc322bc9f0b0b1768c9",
+      "bytes": 2357,
+      "kind": "source"
+    },
+    {
+      "path": "research/package_checksums.py",
+      "git_blob_sha": "9ecd6093d292b573d372acc502263c2757a5e5b5",
+      "bytes": 534,
+      "kind": "source"
+    },
+    {
+      "path": "research/qpu_benchmark.py",
+      "git_blob_sha": "df99811af73d3635586126f2c206fecbcf4aa801",
+      "bytes": 3013,
+      "kind": "source"
+    },
+    {
+      "path": "research/recovered-20261209/CITATIONS.bib",
+      "git_blob_sha": "db39183624f908de8a5f1b4586d1d76a7a1953b9",
+      "bytes": 1447,
+      "kind": "companion"
+    },
+    {
+      "path": "research/recovered-20261209/CITATIONS.ris",
+      "git_blob_sha": "08408ae19d9b0f181ac6dea15400cdc30c6bc094",
+      "bytes": 1180,
+      "kind": "companion"
+    },
+    {
+      "path": "research/recovered-20261209/DOI-REGISTER.json",
+      "git_blob_sha": "1ddd66f1ad9ea6451bcb631adb001aea9fecf490",
+      "bytes": 1594,
+      "kind": "companion"
+    },
+    {
+      "path": "research/recovered-20261209/EN/fresh-seed/late.py",
+      "git_blob_sha": "e08229d0dbbd0e0e3ca451595fb9b1dd8d86b91b",
+      "bytes": 4658,
+      "kind": "source"
+    },
+    {
+      "path": "research/recovered-20261209/EN/fresh-seed/results.json",
+      "git_blob_sha": "11d8e7d4a7c4935fa92c9cc40719b6c5f37cf297",
+      "bytes": 24145,
+      "kind": "companion"
+    },
+    {
+      "path": "research/recovered-20261209/EN/late.py",
+      "git_blob_sha": "8c43ff6dde8ca948f3ae07dfd623f18229ca9d89",
+      "bytes": 4658,
+      "kind": "source"
+    },
+    {
+      "path": "research/recovered-20261209/EN/original/model.py",
+      "git_blob_sha": "0d3b56a7e133ae5c782a22c4d2227b7954e372de",
+      "bytes": 3250,
+      "kind": "source"
+    },
+    {
+      "path": "research/recovered-20261209/EN/results.json",
+      "git_blob_sha": "fc6cf9c1d607440bdb9880eab1da25ee1e144730",
+      "bytes": 24160,
+      "kind": "companion"
+    },
+    {
+      "path": "research/recovered-20261209/README.md",
+      "git_blob_sha": "b23cad4e992a84f0f35687274308051d4001f617",
+      "bytes": 5174,
+      "kind": "companion"
+    },
+    {
+      "path": "research/recovered-20261209/RESEARCH-LOCK.json",
+      "git_blob_sha": "5c1e3b3428e802d3a1b5864141cab88d414416a5",
+      "bytes": 16854,
+      "kind": "companion"
+    },
+    {
+      "path": "research/recovered-20261209/RESEARCH-LOCK.md",
+      "git_blob_sha": "18f0615f17f3b6d96a6aa2c7cff65063ccd1d812",
+      "bytes": 1566,
+      "kind": "companion"
+    },
+    {
+      "path": "research/reproduce_models.py",
+      "git_blob_sha": "e53eaebbf6bfcfb88a5881716cb01fe00e9624df",
+      "bytes": 2095,
+      "kind": "source"
+    },
+    {
+      "path": "research/reproduce-quick.ipynb",
+      "git_blob_sha": "0113562bfcc6e8673757dea4552f5c469e1de98e",
+      "bytes": 1869,
+      "kind": "source"
+    },
+    {
+      "path": "research/robust_gate.py",
+      "git_blob_sha": "3623ce06ec5d7e2bb7cf76ae92aeec4381aea587",
+      "bytes": 2580,
+      "kind": "source"
+    },
+    {
+      "path": "research/spin_coupling_screen.py",
+      "git_blob_sha": "31e567b4e4a76f42fd57e9bf5fa0c8374ffabdc1",
+      "bytes": 1817,
+      "kind": "source"
+    },
+    {
+      "path": "simulaciones_torch_v14.py",
+      "git_blob_sha": "2c151c116628112166c7881b07e13b3a16f4f527",
+      "bytes": 5982,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/c7_v10_spin36_drag.py",
+      "git_blob_sha": "f213ed1d77272bf548d2b9e769394847562bed9b",
+      "bytes": 5970,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/c7_v10_spin36_static.py",
+      "git_blob_sha": "19ab6e4a83e8784896b2ddd27bc8555ac6acf2aa",
+      "bytes": 1627,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/c7_rt_register.py",
+      "git_blob_sha": "62eed03703548de0a09aeb5cbbac5ee5424256af",
+      "bytes": 1915,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/engines/c7_rt_spin12.py",
+      "git_blob_sha": "78de1d88df7e1a105a52807d51d7209edf2d2b9d",
+      "bytes": 4049,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/engines/test_c7_rt_spin12.py",
+      "git_blob_sha": "d99c80dcde851b321657664b67de4358b3146b96",
+      "bytes": 964,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/engines/validate_independent.py",
+      "git_blob_sha": "4d01bdd41292a07c4f93434ee28b1e5505ae2ef8",
+      "bytes": 838,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D80/dephasing.py",
+      "git_blob_sha": "f2d2c6496c1e8069011a7ec9b00e013920f02ae1",
+      "bytes": 1195,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D80/run.py",
+      "git_blob_sha": "835c2417624e31e14028336144894799d2edf97e",
+      "bytes": 2878,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D81/run.py",
+      "git_blob_sha": "219ef21352e6a9a4ca60b5122c0a31ce7d164979",
+      "bytes": 1902,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D90a/run.py",
+      "git_blob_sha": "f8def035319148fd1346da9eb427a93eec971e6d",
+      "bytes": 4146,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D91a/run.py",
+      "git_blob_sha": "58082693db91f1618b1d571f5df8c3256cd0ceef",
+      "bytes": 3936,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D91a/sensitivity.py",
+      "git_blob_sha": "292faab78f00eb51e35273f99bc34454bb0bfa41",
+      "bytes": 1118,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D91b/run.py",
+      "git_blob_sha": "b6c8dfc0409dbc709de9f61d1fc944b6a0f238bf",
+      "bytes": 4579,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D92a/run.py",
+      "git_blob_sha": "d4fc9557c36e3f8b97fe9a1dd06c36b3643dca10",
+      "bytes": 4361,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D92b/run.py",
+      "git_blob_sha": "9cb9f5a3ddd4ee90fe242984a046a804119aa444",
+      "bytes": 3096,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D92c/run.py",
+      "git_blob_sha": "219b5cbbb987054671195d639fe6a0da758f0a1f",
+      "bytes": 5220,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D92d/run.py",
+      "git_blob_sha": "9b504e53be7d8d0a092c8d6a3d5596f325a4dc91",
+      "bytes": 5558,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D93a/run.py",
+      "git_blob_sha": "4d9d668f941d11a3c281ea8e4f857cc6da95674b",
+      "bytes": 4603,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D93b/run.py",
+      "git_blob_sha": "6cb88b5942c6846289ee616d99a175cbec58bf3b",
+      "bytes": 4275,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D94a/run.py",
+      "git_blob_sha": "6f6e83d53649af4364b966b5171c6542b46c5c0a",
+      "bytes": 2519,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D95a/run.py",
+      "git_blob_sha": "3296db0e2df51283da607bbee37a19d66aac8121",
+      "bytes": 3435,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D95b/run.py",
+      "git_blob_sha": "0397d5b6f5a35dd7b5bd2b2d1d7b8cfe6e521c18",
+      "bytes": 2825,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D95concept/screen.py",
+      "git_blob_sha": "18dd431fadae744f189d0ce2d21a092ebff3a8bd",
+      "bytes": 2181,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/C7-RT/README.md",
+      "git_blob_sha": "04b0ff5acff0dcd8aacee2bd6f571e41152808d7",
+      "bytes": 4406,
+      "kind": "companion"
+    },
+    {
+      "path": "site/c7-speculation/diamond-code/crystal.py",
+      "git_blob_sha": "87db89c2ade8099d2165270db84463c37ecde823",
+      "bytes": 1157,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/diamond-code/cycle_r2.py",
+      "git_blob_sha": "7a60b4e05f636248cde34504bf82c7562ba8e39c",
+      "bytes": 480,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/diamond-code/dfs_reset.py",
+      "git_blob_sha": "3d48f15c385118d85da1b9972be78d925cf7984a",
+      "bytes": 1574,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/diamond-code/dipolar_audit.py",
+      "git_blob_sha": "b16ac5b2f50ed13b9885f8b34b5b1afb3de00197",
+      "bytes": 452,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/diamond-code/genesis_full_r3.py",
+      "git_blob_sha": "1bfec9bef81a710fd5c28acfa7c3b15943003ed4",
+      "bytes": 2100,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/diamond-code/genesis_r10.py",
+      "git_blob_sha": "579818e71f896cf18c6f7922cb46907f97485379",
+      "bytes": 1617,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/diamond-code/genesis_r13.py",
+      "git_blob_sha": "66256b5e07e8cff26810a322f603ab3ac3c180c4",
+      "bytes": 889,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/diamond-code/genesis_r141.py",
+      "git_blob_sha": "c644888c00f2d2bbb1e3e37ef70f179c180c9178",
+      "bytes": 3479,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/diamond-code/genesis_r8.py",
+      "git_blob_sha": "4f9dfed809b282dd661a53749e6d56ca9b8ca3b4",
+      "bytes": 2736,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/diamond-code/genesis_r9.py",
+      "git_blob_sha": "f3f9d2f6cc884e09db2124c0ea8edf6143300045",
+      "bytes": 1859,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/diamond-code/half_adder.py",
+      "git_blob_sha": "84f7de37f24433768bf2caecf169c0b72430f35c",
+      "bytes": 531,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/diamond-code/latency.py",
+      "git_blob_sha": "ce69ad14d21dca45645ebe15b4b68803d2fe0ff8",
+      "bytes": 509,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/diamond-code/master_r2.py",
+      "git_blob_sha": "782af4d01a8f575e9bde8558919e4a58a1a6bb91",
+      "bytes": 502,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/diamond-code/mathematical_correction.py",
+      "git_blob_sha": "79df3e159ecc61b01664f2a6f7cb45f2a69b5721",
+      "bytes": 303,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/diamond-code/p100-requirements.txt",
+      "git_blob_sha": "d59d856f1cc6c05962ca6bd4f14dd3315acd207c",
+      "bytes": 13,
+      "kind": "companion"
+    },
+    {
+      "path": "site/c7-speculation/diamond-code/p100.py",
+      "git_blob_sha": "014577dce7a6612eea69c95bf4588e68e7efbd55",
+      "bytes": 4616,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/diamond-code/pair_isolation_r2.py",
+      "git_blob_sha": "5b87833bf7d841918c398be7c275e6e6fa4b9f94",
+      "bytes": 401,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/diamond-code/photonic_r2.py",
+      "git_blob_sha": "60e93bf09cb3deeef58b35ff9c99485262c58444",
+      "bytes": 525,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/diamond-code/r142_charge.py",
+      "git_blob_sha": "7861dcab93b6daa3ca8f5a185beeaeee06d88414",
+      "bytes": 1074,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/diamond-code/r15_optical.py",
+      "git_blob_sha": "83ff03f0b22740604f1148ca8d48c00c0aa8edf0",
+      "bytes": 1915,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/diamond-code/requirements.txt",
+      "git_blob_sha": "6bad10388ecb1eefd890a797d833976a5e631541",
+      "bytes": 12,
+      "kind": "companion"
+    },
+    {
+      "path": "site/c7-speculation/diamond-code/reset_gate.py",
+      "git_blob_sha": "fa1594ca96d4465f20fca5c429786ebd9b94596c",
+      "bytes": 1658,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/diamond-code/selectivity_r2.py",
+      "git_blob_sha": "7a3d716a3319fa147d8b870a08c0b3bbf299bd99",
+      "bytes": 325,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/diamond-code/xor.py",
+      "git_blob_sha": "0b81ad2195bb694b946dc422540a92032527a85f",
+      "bytes": 800,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/fabrication/fabrication_screen.py",
+      "git_blob_sha": "3a18b228f88cf17299a42a78db2db38cced33f45",
+      "bytes": 1150,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/material-possibilities/archive-20261206/Alpha032/dynamic.py",
+      "git_blob_sha": "1751f4cfef96324f0bd8276676f7d04c5beee5d0",
+      "bytes": 2603,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/material-possibilities/archive-20261206/Alpha033/README.md",
+      "git_blob_sha": "adde5b14ab2456f5c6ff28c84572b427875a06e2",
+      "bytes": 671,
+      "kind": "companion"
+    },
+    {
+      "path": "site/c7-speculation/material-possibilities/archive-20261206/Alpha033/unified.py",
+      "git_blob_sha": "205841275e937028ea7677023b17f628624f2b2f",
+      "bytes": 1523,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/material-possibilities/archive-20261206/Alpha034/phase_opt.py",
+      "git_blob_sha": "53c151f3689e404bfef391d6c5ea7a777d6e70bc",
+      "bytes": 2481,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/material-possibilities/archive-20261206/Alpha034/validate.py",
+      "git_blob_sha": "e0be8337a22057cc08296843140f711097212f85",
+      "bytes": 803,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/material-possibilities/archive-20261206/Alpha035/lindblad.py",
+      "git_blob_sha": "f2654604d64b9e8c9033ab6b1228f21a55dcb6cf",
+      "bytes": 3690,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/material-possibilities/archive-20261206/Alpha036/README.md",
+      "git_blob_sha": "ef6239ae845202974d1684ca4bb41a0fbd51385e",
+      "bytes": 978,
+      "kind": "companion"
+    },
+    {
+      "path": "site/c7-speculation/material-possibilities/archive-20261206/Alpha036/sensitivity.py",
+      "git_blob_sha": "e476b224c2f7ff6c4d140a24d7ee64b9312cc0e8",
+      "bytes": 700,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/material-possibilities/archive-20261206/Alpha037/noise037.py",
+      "git_blob_sha": "24b353aa9dc275665b8d5e339f67577fd56da117",
+      "bytes": 1705,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/material-possibilities/archive-20261206/external/meta/Ablation-035.py",
+      "git_blob_sha": "f91d6ca2eb7b5502d820b05cc9dd1a174055a15b",
+      "bytes": 2715,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/material-possibilities/archive-20261206/external/meta/Validate-Sign-Complete.py",
+      "git_blob_sha": "3faa9308e40d2171b5eacbc89063f76623343eb7",
+      "bytes": 3469,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/material-possibilities/archive-20261206/shared/benchmark_corrected.py",
+      "git_blob_sha": "471c938d818a36b6555239c9a8988d047be3aa43",
+      "bytes": 9462,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/material-possibilities/archive-20261206/shared/dynamic_fixed.py",
+      "git_blob_sha": "9e90e3117b84b6dfa67a94c3f28fbcc0729d8b96",
+      "bytes": 5579,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/material-possibilities/archive-20261206/shared/track_fixed.py",
+      "git_blob_sha": "68e174615871449a6d3caec7e9c944dfbaefa0ca",
+      "bytes": 2893,
+      "kind": "source"
+    },
+    {
+      "path": "site/c7-speculation/material-possibilities/README.md",
+      "git_blob_sha": "312554a7cf6ee71ac18c8731f522e6474fe0c82e",
+      "bytes": 7009,
+      "kind": "companion"
+    },
+    {
+      "path": "site/c7-speculation/validate.py",
+      "git_blob_sha": "a629ec7f5ffd8dfd980f51086e6cc4b4306c7506",
+      "bytes": 3324,
+      "kind": "source"
+    },
+    {
+      "path": "site/cql-home-controls.js",
+      "git_blob_sha": "f64f633dc13eedd1d3baa13846e8f54cf2c81d5f",
+      "bytes": 1026,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-academic-layout-20261208/generate_atlas.js",
+      "git_blob_sha": "814e32d2bf6a4d246210df6e9e2aaa8a08d3e489",
+      "bytes": 10333,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-direct-readout-20261208/c7_dual_laser.py",
+      "git_blob_sha": "a7aeb96d281fea55a15228d65203b62c5a400206",
+      "bytes": 1924,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-direct-readout-20261208/feasibility_bounds.py",
+      "git_blob_sha": "dd9e3a942169e6852a526f56ac6f3111868088a9",
+      "bytes": 1865,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-direct-readout-20261208/genesis_cpu50.py",
+      "git_blob_sha": "35480f564d4a87a47fe18fc8b376efa40f396f2c",
+      "bytes": 2629,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-direct-readout-20261208/genesis_dual_laser_cycle.py",
+      "git_blob_sha": "4bd0f7bc4e1c7d0937bdf9219cf927673356ee0b",
+      "bytes": 2903,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-direct-readout-20261208/genesis_end_to_end.py",
+      "git_blob_sha": "3036192fc555726b0baa1ddb0dbdcf8aff94598b",
+      "bytes": 3105,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-direct-readout-20261208/genesis_layout_engine.py",
+      "git_blob_sha": "1be23ca2485079071d6f79609eebec006d581d56",
+      "bytes": 3474,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-direct-readout-20261208/genesis_parallel50.py",
+      "git_blob_sha": "cade61325f734a94331dd05b6d02dc7296507db9",
+      "bytes": 2153,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-direct-readout-20261208/genesis_r55.py",
+      "git_blob_sha": "09b5f4e0fafd98102211463d81d54c08b0b5a5df",
+      "bytes": 583,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-direct-readout-20261208/genesis_r56_integral.py",
+      "git_blob_sha": "2614828dffbf1fe7eb8657ad836828456acc4f97",
+      "bytes": 3289,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-direct-readout-20261208/genesis_r57_multilevel.py",
+      "git_blob_sha": "21ba8b5cb04af6cf449c6dc19f5a812a366c0950",
+      "bytes": 3086,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-direct-readout-20261208/genesis_r57_stress.py",
+      "git_blob_sha": "8964438bd3571d505f73d3a685ce88a83abd1e11",
+      "bytes": 3594,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-direct-readout-20261208/genesis_r58_audit.py",
+      "git_blob_sha": "bbe7aa0fd39ccdf659619360351c5721a30330cf",
+      "bytes": 2427,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-direct-readout-20261208/genesis_r59_readout.py",
+      "git_blob_sha": "ef4e9eff26eaff843dcf4e11c6acedf0760a6cac",
+      "bytes": 2262,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-direct-readout-20261208/genesis_r60.py",
+      "git_blob_sha": "b6c3c77005ba195fef988dbf06c4db9a0dd1e850",
+      "bytes": 5387,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-direct-readout-20261208/genesis_r61_benchmark.py",
+      "git_blob_sha": "32a7b4cb8b93686c6a3ff5b3f1261269d21562f4",
+      "bytes": 3932,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-direct-readout-20261208/genesis_r62_torch.py",
+      "git_blob_sha": "81393eb66ccfc2efc007a7e39a5b909f9c304552",
+      "bytes": 9620,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-direct-readout-20261208/genesis_r63_repeat.py",
+      "git_blob_sha": "44f4f4fd96e24e8cafe6930b8832fe26032d3f97",
+      "bytes": 1678,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-direct-readout-20261208/genesis_r64_audit.py",
+      "git_blob_sha": "c7a37b91a2efa47d449554a792100dff5fb3455c",
+      "bytes": 1389,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-direct-readout-20261208/genesis_r65_interface.py",
+      "git_blob_sha": "d326c81108a6c17ddd3ef4ce51b80d192e93f1b7",
+      "bytes": 5883,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-direct-readout-20261208/genesis_r65_review.py",
+      "git_blob_sha": "759ad4e92cc3de0b68a8edf45a84c673724b4eef",
+      "bytes": 3458,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-direct-readout-20261208/genesis_variational50.py",
+      "git_blob_sha": "d68a99a07bcf960d04532f842cd84e4087fc77cb",
+      "bytes": 1379,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-r49-redundancy-20261208/genesis_r49.py",
+      "git_blob_sha": "592bc72c8b497ae060ab43cf1418a0709207ee3d",
+      "bytes": 251,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-r50-distributed-20261208/genesis_r50.py",
+      "git_blob_sha": "ef783fe3175aae0fac35189a83a4facf6c8c3a5a",
+      "bytes": 2914,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-r51-100-20261208/genesis_r51.py",
+      "git_blob_sha": "0f34ac109ef82dc2792968445c9243dce686e46d",
+      "bytes": 400,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-r52-validation-20261208/genesis_r52.py",
+      "git_blob_sha": "c20fe1f63c9967d697c5bb6ee809fa01a70fa4f5",
+      "bytes": 4455,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-research-20261208/construction_model.py",
+      "git_blob_sha": "3a2a7f0e63899ec3680ae26eb8ad4a4a2f6c4989",
+      "bytes": 3052,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-research-20261208/critical_path.py",
+      "git_blob_sha": "d4f5f01ef44dab7e0b2688451252cbe49ce53a1a",
+      "bytes": 3038,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-research-20261208/cycle_model.py",
+      "git_blob_sha": "2733e706f74b42002b0c890477b0469a08c8e1eb",
+      "bytes": 6710,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-research-20261208/cycle_thresholds.py",
+      "git_blob_sha": "336e11a284ed2adb2e3a27837478a611e38f2d33",
+      "bytes": 378,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-research-20261208/drift_channel.py",
+      "git_blob_sha": "b1f7bd01dc2757fdba4796fa533fa3109b007ea3",
+      "bytes": 1116,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-research-20261208/engineering_extension.py",
+      "git_blob_sha": "2801ff10cc40c17ef3f3a55330daf42993bf9812",
+      "bytes": 2943,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-research-20261208/optical_budget.py",
+      "git_blob_sha": "9f6b79cacf029a5f010275a2b3db184f4a927933",
+      "bytes": 1065,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-research-20261208/optical_reset_budget.py",
+      "git_blob_sha": "6d3a8be7f73dd6bfecdbc4f425756f92cc604b5b",
+      "bytes": 3467,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-research-20261208/reset_aggregation_extended.py",
+      "git_blob_sha": "8ea2fbff0731f7416ec910d6cb02a565c3c790b0",
+      "bytes": 1398,
+      "kind": "source"
+    },
+    {
+      "path": "site/genesis-research-20261208/reset_aggregation.py",
+      "git_blob_sha": "f00124de8ab38686ce9db2a0e6e57c00a6d0863c",
+      "bytes": 1461,
+      "kind": "source"
+    },
+    {
+      "path": "site/python-source-manifest-20261209.json",
+      "git_blob_sha": "326b37d9341e0ff3a7d1269393394751dd83b737",
+      "bytes": 86203,
+      "kind": "companion"
+    },
+    {
+      "path": "software/cql-reference/cql_reference/__init__.py",
+      "git_blob_sha": "b869ccd1e55647c01549985fabbdbcc3fda436c9",
+      "bytes": 2714,
+      "kind": "source"
+    },
+    {
+      "path": "software/cql-reference/pyproject.toml",
+      "git_blob_sha": "29d823960f1c515368ad0a259c8be549caaa0ab1",
+      "bytes": 325,
+      "kind": "companion"
+    },
+    {
+      "path": "software/cql-reference/README.md",
+      "git_blob_sha": "c0b1dd90b029e5fdbc6c0ebf296a12166ba12cc8",
+      "bytes": 1622,
+      "kind": "companion"
+    },
+    {
+      "path": "software/cql-reference/tests/test_reference.py",
+      "git_blob_sha": "a2ff683a8220e91e6c4117fe5957c41221873b6c",
+      "bytes": 2601,
+      "kind": "source"
+    },
+    {
+      "path": "validation/audit_document_concordance.py",
+      "git_blob_sha": "ade503a100068c37280ed7f2b1a3429ee5643dff",
+      "bytes": 4130,
+      "kind": "source"
+    },
+    {
+      "path": "validation/benchmark_reference.py",
+      "git_blob_sha": "92780d53752a6c2e8afacd0b197a582c1e0abb2e",
+      "bytes": 1600,
+      "kind": "source"
+    },
+    {
+      "path": "validation/c7_angle_notch_reference.py",
+      "git_blob_sha": "60860c7c9485489ab8a6bfb9e2fd0dc7d0029f57",
+      "bytes": 2280,
+      "kind": "source"
+    },
+    {
+      "path": "validation/c7_finite_pulse_charge.py",
+      "git_blob_sha": "29456efdedffe9dec7c997f30db436b2c8fd4197",
+      "bytes": 2505,
+      "kind": "source"
+    },
+    {
+      "path": "validation/c7_four_qubit_echo.py",
+      "git_blob_sha": "94f069ea231cb685f39c6b5967e5ef935891b297",
+      "bytes": 4900,
+      "kind": "source"
+    },
+    {
+      "path": "validation/c7_four_qubit_finite_control.py",
+      "git_blob_sha": "b7c22f838f16adc884276dd311b4cea7cbf8a874",
+      "bytes": 3039,
+      "kind": "source"
+    },
+    {
+      "path": "validation/c7_open_system_reference.py",
+      "git_blob_sha": "b88d79ee7c3b3fce96e79387cb0449836c3ccd3d",
+      "bytes": 3864,
+      "kind": "source"
+    },
+    {
+      "path": "validation/c7_quadrature_convergence.py",
+      "git_blob_sha": "9b296b954032caf123eae7980e391faf3d42ba34",
+      "bytes": 2622,
+      "kind": "source"
+    },
+    {
+      "path": "validation/c7_ring_range_audit.py",
+      "git_blob_sha": "b4df91679abfcf08d183dddcc02fbc3e56711e41",
+      "bytes": 1853,
+      "kind": "source"
+    },
+    {
+      "path": "validation/c7_site_log_validate.py",
+      "git_blob_sha": "074a41928aa1a692e023c06aed417bbe6084ec15",
+      "bytes": 3280,
+      "kind": "source"
+    },
+    {
+      "path": "validation/c7_v22_vertical_pairs.py",
+      "git_blob_sha": "0c1705f01af0341a45fd8f6d0e7d680b482b3bf7",
+      "bytes": 14696,
+      "kind": "source"
+    },
+    {
+      "path": "validation/c7_v6_engines_check.py",
+      "git_blob_sha": "3fcce0cebe1a5ea6ef5069df5b24916fe347bd72",
+      "bytes": 7137,
+      "kind": "source"
+    },
+    {
+      "path": "validation/c7_validation.py",
+      "git_blob_sha": "5e9967a99eaed476c40700b421be2b24856da84e",
+      "bytes": 10414,
+      "kind": "source"
+    },
+    {
+      "path": "validation/d1_validation.py",
+      "git_blob_sha": "38d58e8e3f4651c3ff9729fb117abdf72d5c92ef",
+      "bytes": 3999,
+      "kind": "source"
+    },
+    {
+      "path": "validation/errata_analytic_checks.py",
+      "git_blob_sha": "b59ca4287380825cd5ebcf5ba6213d71a5477dc9",
+      "bytes": 2084,
+      "kind": "source"
+    },
+    {
+      "path": "validation/fig_c7_v7_chip.py",
+      "git_blob_sha": "50736ac14560c3c32312261b5cfb69d3edc27177",
+      "bytes": 9458,
+      "kind": "source"
+    },
+    {
+      "path": "validation/fig_c7v71_schematic.py",
+      "git_blob_sha": "5d9981783b685b73ea046def384c1673f078c443",
+      "bytes": 8534,
+      "kind": "source"
+    },
+    {
+      "path": "validation/fig_J_distribution_v6.py",
+      "git_blob_sha": "b52585a128f5f81cd72cb3d2c488332fa0569d3b",
+      "bytes": 2266,
+      "kind": "source"
+    },
+    {
+      "path": "validation/genesis_d80_d81_independent_check.py",
+      "git_blob_sha": "7c1c94b0050e63276a029903c4337b4204333657",
+      "bytes": 4026,
+      "kind": "source"
+    },
+    {
+      "path": "validation/genesis-memory-20261208/genesis_adaptive_r15.py",
+      "git_blob_sha": "ccf6dce4964a6b40619627516ad1cc6ae0c309bc",
+      "bytes": 6200,
+      "kind": "source"
+    },
+    {
+      "path": "validation/genesis-memory-20261208/genesis_memory_test.py",
+      "git_blob_sha": "2fc3219107cb0917be63544746d7b87a4c0f9dd0",
+      "bytes": 2456,
+      "kind": "source"
+    },
+    {
+      "path": "validation/genesis-memory-20261208/genesis_r16_audit.py",
+      "git_blob_sha": "a646646b0bc79b8a0c8e91f37147725ba4e898cb",
+      "bytes": 1365,
+      "kind": "source"
+    },
+    {
+      "path": "validation/genesis-memory-20261208/genesis_r16_robust.py",
+      "git_blob_sha": "3214803bc80633aa7e5b86afe6178ce8cb066003",
+      "bytes": 2513,
+      "kind": "source"
+    },
+    {
+      "path": "validation/genesis-memory-20261208/genesis_r16.py",
+      "git_blob_sha": "b34ecf2943edf1c5db6507ca93dfa1cfa8b2694d",
+      "bytes": 4659,
+      "kind": "source"
+    },
+    {
+      "path": "validation/genesis-memory-20261208/genesis_r17_spacing.py",
+      "git_blob_sha": "28aa6f5ee62a35103ea2effdf2212bb6e0158fea",
+      "bytes": 2394,
+      "kind": "source"
+    },
+    {
+      "path": "validation/genesis-memory-20261208/genesis_r18_rf.py",
+      "git_blob_sha": "940e3d952213fa65f0d139455466dd16af61718a",
+      "bytes": 4607,
+      "kind": "source"
+    },
+    {
+      "path": "validation/genesis-memory-20261208/genesis_r18_sensitivity.py",
+      "git_blob_sha": "cfdad065069598fbc6df16a2bcd981931d7bed72",
+      "bytes": 826,
+      "kind": "source"
+    },
+    {
+      "path": "validation/genesis-memory-20261208/README.md",
+      "git_blob_sha": "44d6a3abeed43f33e8fe219811c3c9ac862cce43",
+      "bytes": 1446,
+      "kind": "companion"
+    },
+    {
+      "path": "validation/ghz_statistics_reference.py",
+      "git_blob_sha": "681281b4e415694765588115723823e2d67e30e6",
+      "bytes": 2005,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hbn_dimer_p2.py",
+      "git_blob_sha": "eb497aa1ffc4dcb7301d9c6e4b43890b257f2870",
+      "bytes": 2487,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hbn_dimer_p3.py",
+      "git_blob_sha": "c827245cc0803c1ad7e676e6ec47e9221000ba90",
+      "bytes": 2446,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hbn_dimer_p4_torch.py",
+      "git_blob_sha": "a5f23fb4dc66f8503c6622fa6795c777b91f5e2c",
+      "bytes": 6054,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hbn_moire_photonic_p0.py",
+      "git_blob_sha": "284c26c5933bf9a16a36d368cf7f94d4e7b67354",
+      "bytes": 977,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hbn_moire_photonic_p1.py",
+      "git_blob_sha": "7b7b26973d1d19aa5da1c4bfa466c074c3e0a399",
+      "bytes": 1257,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hbn_p10_read.py",
+      "git_blob_sha": "27a8766ade5e5d1961c19791de5dd2ce5143e6e8",
+      "bytes": 1964,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hbn_p11_repeat.py",
+      "git_blob_sha": "e587ad3cf3e26118b3d3e63eb1974aac557a5f8c",
+      "bytes": 3630,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hbn_p12.py",
+      "git_blob_sha": "300907d47add48e3cf9a0d94ea82bbb7981b26cb",
+      "bytes": 3589,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hbn_p13_modulation.py",
+      "git_blob_sha": "25208bcbe10768fee1f7ecccc0485e8e6ff4ef58",
+      "bytes": 3178,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hbn_p14_full_sweep.py",
+      "git_blob_sha": "72a8e0fc2d6815675717817a68bafdbce1fc83c1",
+      "bytes": 1393,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hbn_p14_parallel.py",
+      "git_blob_sha": "cee84ea5d432c0df2368f689f4112b190968f8e3",
+      "bytes": 5994,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hbn_p14.py",
+      "git_blob_sha": "e21af74bfa685ad3fe8b0ef6a48030be8819a2d0",
+      "bytes": 6021,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hbn_p15_parked.py",
+      "git_blob_sha": "1ff19cd9df11dacd1f244c0bde82ecbd539a2c0b",
+      "bytes": 3789,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hbn_p16.py",
+      "git_blob_sha": "9451cbaffd50c378bafd60203fce0b0fd08dfab1",
+      "bytes": 2027,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hbn_p17_willow.py",
+      "git_blob_sha": "0dd793b72c7780131208f1ccca23bece54476c56",
+      "bytes": 1378,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hbn_p17.py",
+      "git_blob_sha": "18ddcd17033d53cdf8cdcb1851c488bcb8a09559",
+      "bytes": 2952,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hbn_p18.py",
+      "git_blob_sha": "b921a1863c89f94f47e83b2d812be519da320915",
+      "bytes": 7564,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hbn_p19_memory.py",
+      "git_blob_sha": "e9a7b174fd7fec1132cd4f1fc070040bd958c50a",
+      "bytes": 3975,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hbn_p20_transfer.py",
+      "git_blob_sha": "f156b05a84baa5a88104bebe0115b9970e089b16",
+      "bytes": 5500,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hbn_p25b_hh.py",
+      "git_blob_sha": "9a0ce922954f599b2954ad8ba3004a15a09d2792",
+      "bytes": 6269,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hbn_p5_state_audit.py",
+      "git_blob_sha": "376536371e4e699c212794f5a26733264037bc17",
+      "bytes": 1975,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hbn_p6_address.py",
+      "git_blob_sha": "653a995efdc020c7f72bec03d36d50569d8b1f00",
+      "bytes": 4717,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hbn_p7_memory.py",
+      "git_blob_sha": "801c4dbec48de863f76306ee18509d37f71734b5",
+      "bytes": 4094,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hbn_p8.py",
+      "git_blob_sha": "667f914a27bd23f27a35ec853cd38c146c80f8f9",
+      "bytes": 8651,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hbn_p9.py",
+      "git_blob_sha": "75a6b5183792fa782badd594d5364bf7ec4e7431",
+      "bytes": 2320,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hybrid_review_figures.py",
+      "git_blob_sha": "f09c93e4848d5b93761cf3a6eeeda1f30c115beb",
+      "bytes": 9850,
+      "kind": "source"
+    },
+    {
+      "path": "validation/hybrid_validation.py",
+      "git_blob_sha": "8acbe5f40a9ba70d88ae9f2ad6ffd1bede2f8e35",
+      "bytes": 9856,
+      "kind": "source"
+    },
+    {
+      "path": "validation/plot_p8_p9.py",
+      "git_blob_sha": "f872a6f99125e0fda6a1bbe9e92d0f222658c6e7",
+      "bytes": 2300,
+      "kind": "source"
+    },
+    {
+      "path": "validation/preflight_thermal_check.py",
+      "git_blob_sha": "f6b4b4d5e13746ccc57c6f0fdf9eacd99587c547",
+      "bytes": 2651,
+      "kind": "source"
+    },
+    {
+      "path": "validation/proposals/c7_v8_engines.py",
+      "git_blob_sha": "c1c8ddc922edf17d478d0093d97b11e6cce537d1",
+      "bytes": 9794,
+      "kind": "source"
+    },
+    {
+      "path": "validation/proposals/proposals_model.py",
+      "git_blob_sha": "948b3ae6ca29ed78e5ae24ef42a59d3b8eab339e",
+      "bytes": 9158,
+      "kind": "source"
+    },
+    {
+      "path": "validation/proposals/three_engines.py",
+      "git_blob_sha": "2a451e91503889ce32219f2aa4ba0568e2bf5f97",
+      "bytes": 10095,
+      "kind": "source"
+    },
+    {
+      "path": "validation/run_all.py",
+      "git_blob_sha": "101ab8a654700675e7b07fce6cd0470e8b074b5a",
+      "bytes": 5378,
+      "kind": "source"
+    },
+    {
+      "path": "validation/spin1_static_reference.py",
+      "git_blob_sha": "a0824dd604d67961d12b2bffb0300e60aadca493",
+      "bytes": 2100,
+      "kind": "source"
+    },
+    {
+      "path": "validation/torch_spin1_check.py",
+      "git_blob_sha": "0883bc1c0f6193df63fb5780c6b20b401de0e57a",
+      "bytes": 1427,
+      "kind": "source"
+    }
+  ]
+}
