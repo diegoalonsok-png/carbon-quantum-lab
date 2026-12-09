@@ -17,6 +17,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: python ci/check_site.py
+      - run: python ci/maintain_site.py --check
   live:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
