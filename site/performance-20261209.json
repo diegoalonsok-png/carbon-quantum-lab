@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-09",
+  "snapshot": "4e7bcce890050908a3c1fafed53f2cae27066ea4",
+  "scope": "Static payload and DOM optimization. No live Core Web Vitals measurement.",
+  "dossier_before_characters": 772088,
+  "dossier_after_characters": 330979,
+  "externalized_assets": [
+    "site/assets/dossier-20261209/abc-gap-legacy-field.svg",
+    "site/assets/dossier-20261209/coherence-leakage.svg",
+    "site/assets/dossier-20261209/phase-labels-legacy.svg",
+    "site/assets/dossier-20261209/cq-006-drawing-1.svg"
+  ],
+  "plot_count": 3,
+  "drawing_count": 1,
+  "homepage_unchanged": true,
+  "notes": "SVG source content preserved; large figures requested lazily instead of embedded in initial document. Historical original remains in Git. Browser visual/HTTP verification pending."
+}
