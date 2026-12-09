@@ -10,7 +10,9 @@ import xml.etree.ElementTree as ET
 BASE="https://diegoalonsok-png.github.io/carbon-quantum-lab/"
 HIST={"legacy-index.html","site/c7-v2-manuscript-en.html","site/c7-v2-manuscript-es.html","site/c7-v5-manuscript-en.html","site/edition-b7.html","site/edition-b7-en.html","site/edition-b7-es.html"}
 VAR={"qpu","c7-64","c7-ring","c7-compute","c7-harmony","c7-angle","c7-angle-notch","object-c7-ring","object-c7-64"}
+CURRENT_GENESIS = frozenset(["site/genesis-research-20261208/index.html","site/genesis-research-20261208/cycle-validation.html","site/genesis-research-20261208/reset-separated-execution.html"])
 def state(p):
+    if p in CURRENT_GENESIS: return None
     if p.startswith("site/c7-speculation/"): return "EXPLORATORY / ESPECULACIÓN"
     if p in HIST or p.startswith(("site/archive/","afternoon-2026-12-01/")) or p.startswith("site/edition-b7"): return "HISTORICAL / HISTÓRICO"
     if p.startswith("site/") and (Path(p).stem.removesuffix("-es").removesuffix("-en") in VAR or "genesis" in p.lower()): return "NON-PRIORITY / NO PRIORITARIA"
