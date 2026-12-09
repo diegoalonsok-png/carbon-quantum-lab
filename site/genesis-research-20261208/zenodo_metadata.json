@@ -18,7 +18,14 @@
     "Choi matrix",
     "spin-to-charge conversion"
   ],
-  "doi": null,
+  "doi": "10.5281/zenodo.24989416",
   "related_identifier_proposed": "10.5281/zenodo.24832293 (verify prior record)",
-  "license_proposed": "CC BY 4.0 for original text/data; MIT for original code, subject to author rights confirmation"
+  "license_proposed": "CC BY 4.0 for original text/data; MIT for original code, subject to author rights confirmation",
+  "concept_doi": "10.5281/zenodo.24989415",
+  "record_url": "https://zenodo.org/records/24989416",
+  "deposit_version": "v1",
+  "publication_date": "2026-12-09",
+  "publication_evidence": "Published record shown in author-supplied screenshot; independent public retrieval and file-level concordance pending.",
+  "resource_type": "Publication / Report",
+  "record_license_displayed": "CC BY 4.0"
 }
