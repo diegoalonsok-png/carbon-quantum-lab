@@ -5,7 +5,7 @@ import re, posixpath
 from html import escape
 from html.parser import HTMLParser
 import xml.etree.ElementTree as ET
-from check_site import BASE, state, local
+from check_site import BASE, state, local, FROZEN_METADATA_EXCEPTIONS
 
 NS="http://www.sitemaps.org/schemas/sitemap/0.9"
 START="<!-- cql-status-banner:start -->"
@@ -82,7 +82,7 @@ def main():
         s=f.read_text(encoding="utf-8");u=s
         try:
             label=state(rel)
-            if label:u=stamp(u,rel,label)
+            if label and rel not in FROZEN_METADATA_EXCEPTIONS:u=stamp(u,rel,label)
             if rel in allowed:u=canonical(u,base+rel)
         except ValueError as e:errors.append(rel+": "+str(e))
         if u!=s:

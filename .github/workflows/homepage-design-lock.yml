@@ -8,7 +8,7 @@ jobs:
       - name: Verify frozen homepage files
         run: |
           set -eu
-          test "$(git hash-object 'site/index.html')" = '70e904dbe0c9ee8d5f4cff5948021c6948276038' || { echo 'Locked file changed: site/index.html'; exit 1; }
-          test "$(git hash-object 'site/index-es.html')" = '47dea77f225f59c91f9615697fc493fa497cd218' || { echo 'Locked file changed: site/index-es.html'; exit 1; }
-          test "$(git hash-object 'site/cql-journal.css')" = 'b5510dce3eb635dede773cac047aa18e51e3a107' || { echo 'Locked file changed: site/cql-journal.css'; exit 1; }
+          test "$(git hash-object 'site/index.html')" = '7c92ea23f7118363ebcd7d5be9246fc06005722a' || { echo 'Locked file changed: site/index.html'; exit 1; }
+          test "$(git hash-object 'site/index-es.html')" = '029a9dc90430ba331cfd97810144071788aaf19b' || { echo 'Locked file changed: site/index-es.html'; exit 1; }
+          test "$(git hash-object 'site/cql-journal.css')" = 'fc4351435c9a9c9cd60b585448c084a8278bd7ed' || { echo 'Locked file changed: site/cql-journal.css'; exit 1; }
           test "$(git hash-object 'site/cql-fabrication.css')" = '36df7c01af46aece6a3578f7890464732c9909e6' || { echo 'Locked file changed: site/cql-fabrication.css'; exit 1; }

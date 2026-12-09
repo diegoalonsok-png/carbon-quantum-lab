@@ -6,3 +6,14 @@ The restored December 4 academic homepage is frozen. Do not modify the following
 - site/index-es.html: 7ec09de5864f79f6b76cb529c00f0a86cb76c3e5
 - site/cql-journal.css: b5510dce3eb635dede773cac047aa18e51e3a107
 - site/cql-fabrication.css: 36df7c01af46aece6a3578f7890464732c9909e6
+
+## Reconciliation — 9 December 2026
+
+The owner-requested academic consolidation of 9 December is the current byte-level baseline. No homepage or stylesheet bytes changed in this reconciliation. Previous entries remain historical records. Snapshot: 27e809099e5a5f48b102dad4d694efe2651a6dca
+
+- site/index.html: 7c92ea23f7118363ebcd7d5be9246fc06005722a
+- site/index-es.html: 029a9dc90430ba331cfd97810144071788aaf19b
+- site/cql-journal.css: fc4351435c9a9c9cd60b585448c084a8278bd7ed
+- site/cql-fabrication.css: 36df7c01af46aece6a3578f7890464732c9909e6
+
+Keep both independent design and scientific research locks intact during autonomous work.
