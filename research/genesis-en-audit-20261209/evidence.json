@@ -1,0 +1,100 @@
+[
+  {
+    "stage": "Fabricación y selección",
+    "work": "Chen et al. (2019), Optica",
+    "doi": "10.1364/OPTICA.6.000662",
+    "evidence": "Escritura de defectos NV individuales.",
+    "limit": "No mide rendimiento de registros EN aptos."
+  },
+  {
+    "stage": "Pureza y coherencia",
+    "work": "Balasubramanian et al. (2009), Nature Materials",
+    "doi": "10.1038/nmat2420",
+    "evidence": "T₂ electrónico de 1,8 ms en diamante isotópicamente diseñado.",
+    "limit": "No certifica T₂ durante compuertas ni 1 ms en GENESIS."
+  },
+  {
+    "stage": "Inicialización nuclear",
+    "work": "Jacques et al. (2009), PRL",
+    "doi": "10.1103/PhysRevLett.102.057403",
+    "evidence": "Polarización de ¹⁵N superior al 98% a temperatura ambiente.",
+    "limit": "No certifica preparación conjunta de 5 µs."
+  },
+  {
+    "stage": "Inicialización de carga",
+    "work": "Hopper et al. (2020), PR Applied",
+    "doi": "10.1103/PhysRevApplied.13.024016",
+    "evidence": "Feedback de carga NV en tiempo real.",
+    "limit": "No certifica reset EN de 5 µs ni independencia."
+  },
+  {
+    "stage": "Registro, pulsos y cálculo",
+    "work": "Wu et al. (2019), npj Quantum Information",
+    "doi": "10.1038/s41534-019-0129-z",
+    "evidence": "Procesador programable electrón–¹⁴N a temperatura ambiente.",
+    "limit": "No certifica arquitectura ¹⁵N o tiempos R14."
+  },
+  {
+    "stage": "Control ¹⁵N",
+    "work": "Hyperfine-enhanced gyromagnetic ratio (2016), New J Phys",
+    "doi": "10.1088/1367-2630/18/8/083016",
+    "evidence": "Control e inicialización/lectura de electrón NV y núcleo ¹⁵N.",
+    "limit": "Caracterización de transiciones del nodo pendiente."
+  },
+  {
+    "stage": "Compuertas",
+    "work": "Rong et al. (2015), Nature Communications",
+    "doi": "10.1038/ncomms9748",
+    "evidence": "Fidelidades medias de puertas de uno/dos cúbits 0,999952/0,992.",
+    "limit": "No son fidelidades completas de ciclo GENESIS."
+  },
+  {
+    "stage": "Medición electrónica",
+    "work": "Shields et al. (2015), PRL",
+    "doi": "10.1103/PhysRevLett.114.136402",
+    "evidence": "Conversión espín–carga electrónica y lectura de carga a temperatura ambiente.",
+    "limit": "No garantiza clasificación de cuatro estados ni 100 µs."
+  },
+  {
+    "stage": "Mapeo y lectura nuclear",
+    "work": "Neumann et al. (2010), Science",
+    "doi": "10.1126/science.1189075",
+    "evidence": "Lectura proyectiva de un espín nuclear a temperatura ambiente.",
+    "limit": "No es lectura simultánea directa de dos espines; medir supervivencia."
+  },
+  {
+    "stage": "Fotodetector y FPGA",
+    "work": "Robust all-optical single-shot readout (2021), Nature Communications",
+    "doi": "10.1038/s41467-020-20755-3",
+    "evidence": "Lectura óptica, APD y control FPGA en laboratorio.",
+    "limit": "No valida las tasas Poisson ni la latencia R14."
+  },
+  {
+    "stage": "Reset y perturbación",
+    "work": "Error corrected spin-state readout in a nanodiamond (2019), npj QI",
+    "doi": "10.1038/s41534-019-0126-2",
+    "evidence": "Control de ¹⁴N y lectura repetida; despolarización nuclear por excitación óptica.",
+    "limit": "Reset activo y correlación deben medirse; no se presume ausencia de memoria."
+  },
+  {
+    "stage": "Decisión adaptativa",
+    "work": "Real-time adaptive estimation of decoherence timescales (2024), PR Applied",
+    "doi": "10.1103/PhysRevApplied.21.024026",
+    "evidence": "Estimación adaptativa experimental de tiempos de decoherencia de un NV.",
+    "limit": "No valida el clasificador LATE de cuatro hipótesis."
+  },
+  {
+    "stage": "CPU y adquisición",
+    "work": "FELIX: The New Readout System for the ATLAS Detector (2019), IEEE",
+    "doi": "10.1109/NSS/MIC42101.2019.9060037",
+    "evidence": "Precedente tecnológico de adquisición clásica y enlace detector-host.",
+    "limit": "No es transferencia cuántica ni prueba del rendimiento GENESIS."
+  },
+  {
+    "stage": "Escalado",
+    "work": "Cambria et al. (2025), PRX",
+    "doi": "10.1103/jdzq-jbfz",
+    "evidence": "Control y medición paralelos de 108 centros NV electrónicos.",
+    "limit": "No demuestra 50 registros EN operativos ni correlación nula."
+  }
+]

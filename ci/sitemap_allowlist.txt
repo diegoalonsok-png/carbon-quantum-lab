@@ -11,3 +11,4 @@ site/genesis-research-20261208/index.html
 site/genesis-research-20261208/cycle-validation.html
 site/genesis-research-20261208/reset-separated-execution.html
 site/genesis-en-research.html
+site/genesis-en-audit-20261209.html
