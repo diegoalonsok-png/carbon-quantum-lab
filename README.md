@@ -7,7 +7,15 @@
 
 **Academic site:** [English](https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index.html) (reference edition) · [Español](https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index-es.html) (translation)
 
-**Current version: C7 v7.1** (site Sections 5.5–5.6). Window J ≥ 45 kHz; orientation addressing at about 17–18 MHz/mT with B = 3–5 mT along [111]; phosphorus doping with single-shot charge pre-selection; yield 0.29–0.33 per occupied site; first demonstration by molecular ¹⁵N₂⁺ implantation, with about ten coupled pairs expected from about 500 sites.
+## Current research reference — GENESIS DIAMOND EN (9 December 2026)
+
+**Start here for new modular-computing work:** [EN research centre](site/genesis-en-research.html) · [Original motors and results](research/genesis100-20261208/README.md) · [Published engineering preprint V1, DOI 10.5281/zenodo.24992785](https://doi.org/10.5281/zenodo.24992785).
+
+The EN prototype programme uses one NV electron and its intrinsic nitrogen nucleus, terminal optical measurement, classical CPU storage, active reset and adaptive stopping. The author requests optimisation within the first ten executions; the archived LATE study used a 50-shot cap. Do not substitute earlier NN parameters for EN. Start with one experimentally characterized module; fifty independent modules are not an entangled 100-qubit processor. MODEL ONLY / TRL 2.
+
+The [NN numerical report v2](https://doi.org/10.5281/zenodo.24990329) and [C7-1 Route M](site/object-c7-1.html) remain separate research programmes. Both recent publication statuses were evidenced by author screenshots; exact deposited-file concordance remains pending. Preserve original papers, archived outputs and version identifiers.
+
+**Historical C7 design state: v7.1** (site Sections 5.5–5.6). Window J ≥ 45 kHz; orientation addressing at about 17–18 MHz/mT with B = 3–5 mT along [111]; phosphorus doping with single-shot charge pre-selection; yield 0.29–0.33 per occupied site; first demonstration by molecular ¹⁵N₂⁺ implantation, with about ten coupled pairs expected from about 500 sites.
 
 | Preprint / report (not peer reviewed) | PDF |
 |---|---|
