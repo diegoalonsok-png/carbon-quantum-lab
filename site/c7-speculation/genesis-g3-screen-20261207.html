@@ -1,4 +1,8 @@
-<!doctype html><html lang="es"><meta charset="utf-8"><meta name="robots" content="noindex"><title>G3 — screening 300 K</title><link rel="stylesheet" href="../cql-journal.css"><main><h1>GENESIS G3 — 7 December 2026</h1><p>MODEL ONLY · TRL 2 · No DOI. Executed Python/SciPy deterministic screening: 30 Hubbard dimers and 451 angles. No random seed required. No fabricated or measured device.</p><p>U=0.4 eV, t=0.02 eV: J=3.96078054 meV, charge admixture 0.00970966, isolated site occupation 0.99956353, projected thermal singlet probability 0.27981036, ideal sqrt SWAP 0.26103868 ps. Maximum projected singlet probability across grid 0.46447312. At 5 degrees L=2.819847 nm, Coulomb proxy 0.1276633 eV, occupation proxy 0.92194836. No microscopic band calculation or gate validation.</p><pre>import numpy as np
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>G3 — screening 300 K</title><link rel="stylesheet" href="../cql-journal.css"></head><body>
+<!-- cql-status-banner:start -->
+<aside id="cql-archive-status" role="note" style="padding:12px;border-bottom:1px solid #888"><strong>EXPLORATORY / ESPECULACIÓN</strong> · Not the current experimental protocol / No es el protocolo experimental vigente. <a href="../index.html">C7-1</a></aside>
+<!-- cql-status-banner:end -->
+<main><h1>GENESIS G3 — 7 December 2026</h1><p>MODEL ONLY · TRL 2 · No DOI. Executed Python/SciPy deterministic screening: 30 Hubbard dimers and 451 angles. No random seed required. No fabricated or measured device.</p><p>U=0.4 eV, t=0.02 eV: J=3.96078054 meV, charge admixture 0.00970966, isolated site occupation 0.99956353, projected thermal singlet probability 0.27981036, ideal sqrt SWAP 0.26103868 ps. Maximum projected singlet probability across grid 0.46447312. At 5 degrees L=2.819847 nm, Coulomb proxy 0.1276633 eV, occupation proxy 0.92194836. No microscopic band calculation or gate validation.</p><pre>import numpy as np
 from scipy.linalg import eigh
 from scipy.special import expit
 kT=8.617333262e-5*300
@@ -11,4 +15,4 @@ for U in [.04,.08,.2,.357,.4,.5]:
 for a in np.linspace(.5,5,451):
  L=.246/(2*np.sin(np.deg2rad(a/2)))
  U=1.439964/(4*L)
- print(a,L,U,expit(U/(2*kT)))</pre><p>Thermal singlet estimate is projected onto the lowest singlet and three triplets; higher charge states omitted. Next: full finite temperature spectrum, continuum trilayer Hamiltonian and self-consistent electrostatics.</p></main></html>
+ print(a,L,U,expit(U/(2*kT)))</pre><p>Thermal singlet estimate is projected onto the lowest singlet and three triplets; higher charge states omitted. Next: full finite temperature spectrum, continuum trilayer Hamiltonian and self-consistent electrostatics.</p></main></body></html>
