@@ -98,9 +98,10 @@
       "title": "Extended T2 times of shallow implanted NV in chemically mechanically polished diamond",
       "journal": "Applied Physics Letters 126, 054001 (2025)",
       "doi": "10.1063/5.0244913",
-      "observable": "Shallow implanted NVs at depths ≤34 nm in chemically mechanically polished diamond; Ramsey and Hahn-echo characterisation.",
+      "observable": "For identically implanted and annealed 15NV samples, the published CMP versus ICP-RIE comparison reports a 340 µs increase in median Hahn T2; the preprint reported 355 µs. Shallow implantation depth ≤34 nm.",
       "application": "C7-1; surface processing and coherence.",
-      "limitation": "Does not validate the combined C7 implantation, doping and surface process or every proposed depth."
+      "limitation": "Increase in median, not absolute median; not a measured C7 coherence time or validation of the proposed 5–10 nm process.",
+      "reference_verified_on": "2026-12-09"
     },
     {
       "id": "EB-011",
