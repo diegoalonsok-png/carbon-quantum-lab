@@ -1,6 +1,6 @@
 {
-  "snapshot": "1ad022bbd118182603f90c55afe04303eea4d0a7",
-  "scope": "All tracked .py/.ipynb/.js/.jl/.m/.cpp/.rs/.ts source files in snapshot plus new executed recheck.py, not ZIP-internal sources",
+  "snapshot": "356b368261767a8ec54a82fd61e80c4bcbe50033",
+  "scope": "All 268 tracked Python, Jupyter and JavaScript source files in the pinned snapshot. Includes site-audit utilities; excludes sources embedded only in historical binary archives.",
   "python_count": 264,
   "additional_count": 4,
   "records": [
@@ -8,7 +8,7 @@
       "path": "ai/chip/benchmark_v2.py",
       "bytes": 3197,
       "git_blob_sha": "9fb56ef1cbf09bf5d083fcc417486abedd33ed50",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -16,7 +16,7 @@
       "path": "ai/chip/benchmark_v3.py",
       "bytes": 4234,
       "git_blob_sha": "8dd2a6c0a1f9ce3f9766feb95321f983ff7181f4",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -24,7 +24,7 @@
       "path": "ai/chip/chip_pytorch_original.py",
       "bytes": 3733,
       "git_blob_sha": "18611a583fd9db6f94f59c6144d909843787a31c",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -32,7 +32,7 @@
       "path": "ai/chip/chip_recursive_original.py",
       "bytes": 3138,
       "git_blob_sha": "58556a356b664ee106ea7f41e60c0b963f369d7d",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -40,7 +40,7 @@
       "path": "archive/2026-12-01/original/Chip-Pytorch (1).py",
       "bytes": 3734,
       "git_blob_sha": "7d912d540fe3d770424a9a06ed2a179c1689873b",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -48,7 +48,7 @@
       "path": "archive/2026-12-01/original/Chip-Pytorch.py",
       "bytes": 3734,
       "git_blob_sha": "7d912d540fe3d770424a9a06ed2a179c1689873b",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -56,7 +56,7 @@
       "path": "archive/2026-12-01/original/Chip-Pytorch(1).py",
       "bytes": 3734,
       "git_blob_sha": "7d912d540fe3d770424a9a06ed2a179c1689873b",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -64,7 +64,7 @@
       "path": "archive/2026-12-01/original/Chip-Recursive.py",
       "bytes": 3138,
       "git_blob_sha": "58556a356b664ee106ea7f41e60c0b963f369d7d",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -72,31 +72,31 @@
       "path": "ci/check_genesis_research_lock.py",
       "bytes": 1132,
       "git_blob_sha": "e759787b595876ab2533499646045f1e9473e30b",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
     {
       "path": "ci/check_site.py",
-      "bytes": 7347,
-      "git_blob_sha": "ec26b99d8b6aadabc3832f0c98fa653c92f0b253",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "bytes": 8617,
+      "git_blob_sha": "0bb6133d604502022d7fdfdc52aed2b770f61c2b",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
-      "verification": "inventory only; see individual validation records"
+      "verification": "Executed by CQL site audit, passed at 356b368"
     },
     {
       "path": "ci/maintain_site.py",
-      "bytes": 5842,
-      "git_blob_sha": "f45edc860081022be94e3d525fd91524fb5b9d68",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "bytes": 5912,
+      "git_blob_sha": "82ee5bbade2b2d2a3329a10f6a27dc9ad1eee96b",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
-      "verification": "inventory only; see individual validation records"
+      "verification": "Executed by CQL site audit, passed at 356b368"
     },
     {
       "path": "engineering/revF/screen.py",
       "bytes": 585,
       "git_blob_sha": "6a26bdd7d6a7b4bd027e4d2ce385f4d901a8a70f",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -104,7 +104,7 @@
       "path": "engines/C7-Angle-Notch-Engine-v1.1.py",
       "bytes": 17391,
       "git_blob_sha": "fd18b6a36c579a610f69e2059679652a93bec9cd",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -112,7 +112,7 @@
       "path": "publications/2026-12-03-c7-v9.1/C7-Chip-Achievement-Engine-v9.1.py",
       "bytes": 6897,
       "git_blob_sha": "6257d53c1a7e390d75116eda0241c2cb98cec433",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -120,7 +120,7 @@
       "path": "publications/2026-12-03-c7-v9/C7-Chip-Achievement-Engine.py",
       "bytes": 5251,
       "git_blob_sha": "93696e36789d4e34c8ad333570385db802813b0e",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -128,7 +128,7 @@
       "path": "publications/2026-12-04-c7-v9.2/C7-P0-PyTorch.py",
       "bytes": 929,
       "git_blob_sha": "7e7eefc90dc1023361efc90e21c3fe10f3795f13",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -136,7 +136,7 @@
       "path": "publications/2026-12-04-c7-v9.3/C7-Chip-Achievement-Engine-v9.3.py",
       "bytes": 8158,
       "git_blob_sha": "8b1d05372e568ca65a1a1cfb1c2ca199250c2fd8",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -144,7 +144,7 @@
       "path": "publications/zenodo-v8/c7_v8_engines.py",
       "bytes": 9794,
       "git_blob_sha": "c1c8ddc922edf17d478d0093d97b11e6cce537d1",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -152,7 +152,7 @@
       "path": "research/abc_bands.py",
       "bytes": 1938,
       "git_blob_sha": "11e37ea18c66b46b20489a119092d2e1f11a8c9a",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -160,7 +160,7 @@
       "path": "research/ambient-audit/Modelo-Chip-Diamante-Realista.py",
       "bytes": 11876,
       "git_blob_sha": "53a6254a8c5a09ca1d72fbe8b4841289fe0480e1",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -168,7 +168,7 @@
       "path": "research/archive_benchmarks.py",
       "bytes": 1829,
       "git_blob_sha": "34a7b5530da601faa3531abaa4168242cb949950",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -176,7 +176,7 @@
       "path": "research/build_benchmark_index.py",
       "bytes": 2052,
       "git_blob_sha": "d0f12243291222e911c5a90b1b4f077c040f2833",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -184,7 +184,7 @@
       "path": "research/c4_prototypes.py",
       "bytes": 3376,
       "git_blob_sha": "b3a2c6c08013ba15571c27111d3cc9b26544ec74",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -192,7 +192,7 @@
       "path": "research/c7_v6_robust.py",
       "bytes": 1449,
       "git_blob_sha": "09503c26900450a5850ab93e2053855d160edd03",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -200,7 +200,7 @@
       "path": "research/c7-chain-v04/c7_chain.py",
       "bytes": 3405,
       "git_blob_sha": "1e637096698c0d7ee55b1ad0f2d074c87be50842",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -208,7 +208,7 @@
       "path": "research/c7-chain-v04/c7_fem3d.py",
       "bytes": 2905,
       "git_blob_sha": "175181f6950c27c06a5045fdaaa60c6639508197",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -216,7 +216,7 @@
       "path": "research/c7-chain-v04/c7_geometry.py",
       "bytes": 4199,
       "git_blob_sha": "a0e4a9cca70d722b60d6b403d4ee52abb8c8108e",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -224,7 +224,7 @@
       "path": "research/c7-chain-v04/c7_integrated.py",
       "bytes": 9919,
       "git_blob_sha": "2ba616a0459fa135737a4e658224642dbe89dab0",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -232,7 +232,7 @@
       "path": "research/c7-chain-v04/c7_spin_strain.py",
       "bytes": 2392,
       "git_blob_sha": "addec79ad3ff1784dca4b204eb657d12b7b21791",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -240,7 +240,7 @@
       "path": "research/c7-chain-v04/c7_vector_odmr.py",
       "bytes": 3766,
       "git_blob_sha": "a410b75ea978816eae6b72f9f307e151df01476c",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -248,7 +248,7 @@
       "path": "research/c7-original-bridge/c7_original_bridge.py",
       "bytes": 5730,
       "git_blob_sha": "3f47c207914d946dffd03516473df967b9e4ca67",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -256,7 +256,7 @@
       "path": "research/c7/c7_screen.py",
       "bytes": 1742,
       "git_blob_sha": "0526caf1f590a335b0163d0ec77e8699533489f9",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -264,7 +264,7 @@
       "path": "research/c7/today/c7_v6_robust_original.py",
       "bytes": 2011,
       "git_blob_sha": "9c027cce85960cf20312126e9299508940cd067f",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -272,7 +272,7 @@
       "path": "research/c7/today/Pytorch-Escenarios-Chip-C7-V2.py",
       "bytes": 5584,
       "git_blob_sha": "9282692711dec65addabb28e4fe9f330ad67e5b2",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -280,7 +280,7 @@
       "path": "research/c7/v2/c7_charge_audit.py",
       "bytes": 2072,
       "git_blob_sha": "0cbe82d6b59f988691dfbf2f6ccba785c884bf38",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -288,7 +288,7 @@
       "path": "research/c7/v2/original/Simulaciones-C7-V2-Geometrico.py",
       "bytes": 10342,
       "git_blob_sha": "fdd8f9808fbefe403a0c5977702de110796950f1",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -296,7 +296,7 @@
       "path": "research/c7/v6/Simulaciones-C7-V6-Carga.py",
       "bytes": 812,
       "git_blob_sha": "97fe5ba0212859d4cdbeda6705b3c1e627f2647c",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -304,7 +304,7 @@
       "path": "research/c7/v6/Simulaciones-C7-V6-Orientacion.py",
       "bytes": 654,
       "git_blob_sha": "081100c8ce5fc2789d5158b7a347c3308bf72f1c",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -312,7 +312,7 @@
       "path": "research/c7/v6/Simulaciones-C7-V6-Vertical.py",
       "bytes": 1567,
       "git_blob_sha": "a8ceb19e11c18ae4cd7ce9bda325a30cc8b18404",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -320,7 +320,7 @@
       "path": "research/c7/v7/Simulaciones-C7-V7-Carga.py",
       "bytes": 1937,
       "git_blob_sha": "500f4337a74bc1e8be4a5b03c38a917f836c2243",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -328,7 +328,7 @@
       "path": "research/c7/v7/Simulaciones-C7-V7-Compuerta.py",
       "bytes": 6660,
       "git_blob_sha": "53ec22a703fe72adfaaf23dbe01ef2782fd957f6",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -336,7 +336,7 @@
       "path": "research/c7/v7/Simulaciones-C7-V7-Construccion.py",
       "bytes": 2815,
       "git_blob_sha": "5261a9d12a5b47fe16b5421b90828a6f3cba123b",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -344,7 +344,7 @@
       "path": "research/c7/v7/Simulaciones-C7-V7-Orientacion.py",
       "bytes": 2723,
       "git_blob_sha": "0de58eb7d648be3a83f2626a6c1c4705dabf681c",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -352,7 +352,7 @@
       "path": "research/c7/v7/Simulaciones-C7-V7-Rendimiento.py",
       "bytes": 2277,
       "git_blob_sha": "43c990845a6e348b9ac88235ae220456f7b64334",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -360,7 +360,7 @@
       "path": "research/c7/v7/Simulaciones-C7-V7-Vertical.py",
       "bytes": 3468,
       "git_blob_sha": "7df30fd3b319e3b920022d7e5c32b612757a0ebb",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -368,7 +368,7 @@
       "path": "research/coupled_bounds.py",
       "bytes": 3082,
       "git_blob_sha": "ad237630229e373f29c7f854bfa430d843cd1471",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -376,7 +376,7 @@
       "path": "research/daily_register.py",
       "bytes": 2267,
       "git_blob_sha": "69f5d31ea39ea4485b3d3643e4bdd5b0a1babb32",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -384,7 +384,7 @@
       "path": "research/dephasing_bounds.py",
       "bytes": 1969,
       "git_blob_sha": "44f9402369da1ce2678b425789305c1ccd3ff976",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -392,7 +392,7 @@
       "path": "research/design_robustness.py",
       "bytes": 3063,
       "git_blob_sha": "7f3c5e9702485c63678dcfdcd798885c1573f6ae",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -400,7 +400,7 @@
       "path": "research/dev/coherence_interface_v3.py",
       "bytes": 1283,
       "git_blob_sha": "4a2f5f3359f642f8e4d4c44bd3bb318f9df705b5",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -408,7 +408,7 @@
       "path": "research/dev/coherence_sensitivity.py",
       "bytes": 2005,
       "git_blob_sha": "0c706788395dc87e3de990fbb94e22ee1b63960d",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -416,7 +416,7 @@
       "path": "research/diamond_c6.py",
       "bytes": 3261,
       "git_blob_sha": "1104bb5cf2a93d44c153b72d213641271cd81984",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -424,7 +424,7 @@
       "path": "research/diamond_v15.py",
       "bytes": 3345,
       "git_blob_sha": "17f4f1f3a12f20aff5d0fe1b6a970431f32602d2",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -432,7 +432,7 @@
       "path": "research/diamond_v16.py",
       "bytes": 4013,
       "git_blob_sha": "94a26d6b27cee149eeafe08f7f4d2acd6ac88b89",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -440,7 +440,7 @@
       "path": "research/diamond_v17.py",
       "bytes": 3345,
       "git_blob_sha": "8763e024c190d94e41cf6626f29386655662259c",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -448,7 +448,7 @@
       "path": "research/electrostatic.py",
       "bytes": 2319,
       "git_blob_sha": "928efdc3219a40f9542fa16c8a1e36495219e3cd",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -456,7 +456,7 @@
       "path": "research/genesis-en-audit-20261209/audit.py",
       "bytes": 2941,
       "git_blob_sha": "d89908cb008eeaa87c444714696bf5f6d624bbdb",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -464,7 +464,7 @@
       "path": "research/genesis/d100/run.py",
       "bytes": 861,
       "git_blob_sha": "f4b3bbb10fc8918b93500a6316ae94083e8ff8bc",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -472,7 +472,7 @@
       "path": "research/genesis/d101/run.py",
       "bytes": 607,
       "git_blob_sha": "3887041e0f42c4494b8bb4df24a88a76c08f8142",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -480,7 +480,7 @@
       "path": "research/genesis/d102/run.py",
       "bytes": 500,
       "git_blob_sha": "dc4b59db3ebe4f76291a9248c0a5db3cc19a998e",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -488,7 +488,7 @@
       "path": "research/genesis/d103/run.py",
       "bytes": 804,
       "git_blob_sha": "68ef43b5bcefdd4989bc8f2e10086001174b95e9",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -496,7 +496,7 @@
       "path": "research/genesis/d104/run.py",
       "bytes": 782,
       "git_blob_sha": "30c36c06049e509551a3c61ca8f661bfda79980e",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -504,7 +504,7 @@
       "path": "research/genesis/d105/run.py",
       "bytes": 827,
       "git_blob_sha": "6cf7a79eb9802fe2d75bdc7dad0a3934a06e22fb",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -512,7 +512,7 @@
       "path": "research/genesis/d106/run.py",
       "bytes": 825,
       "git_blob_sha": "7b3201ab70311af677010ec007af83488cc7f0f0",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -520,7 +520,7 @@
       "path": "research/genesis/d107/run.py",
       "bytes": 511,
       "git_blob_sha": "ff25cd6b73701a623d475732d7f56c9136e6338b",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -528,7 +528,7 @@
       "path": "research/genesis/d108/run.py",
       "bytes": 689,
       "git_blob_sha": "a9d6a1e75b0a46ddffc32951cd66ecd09d72ea30",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -536,7 +536,7 @@
       "path": "research/genesis/d110/run.py",
       "bytes": 813,
       "git_blob_sha": "86b37fa5bae8a6226c606a5ca37d88a47450819b",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -544,7 +544,7 @@
       "path": "research/genesis/d111/run.py",
       "bytes": 732,
       "git_blob_sha": "24a1e064db67ab7bb798e4af93baf81ed7f03094",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -552,7 +552,7 @@
       "path": "research/genesis/d112/run.py",
       "bytes": 1009,
       "git_blob_sha": "9dead46dde3456329b006e906344ebd7ba560098",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -560,7 +560,7 @@
       "path": "research/genesis/d113/run.py",
       "bytes": 648,
       "git_blob_sha": "88342657e21b1894eece4078732df234aadccc6c",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -568,7 +568,7 @@
       "path": "research/genesis/d95/run.py",
       "bytes": 615,
       "git_blob_sha": "09a29dee8c6d8082602957fe1ef33c0708ef30b0",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -576,7 +576,7 @@
       "path": "research/genesis/d96/run.py",
       "bytes": 139,
       "git_blob_sha": "482899f5418923df069e60bae8a0e87da61635ba",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -584,7 +584,7 @@
       "path": "research/genesis/d99/run.py",
       "bytes": 758,
       "git_blob_sha": "6701e173dfe2c7ca3c296695f6c53b84843c32f7",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -592,7 +592,7 @@
       "path": "research/genesis/omega11/run.py",
       "bytes": 861,
       "git_blob_sha": "4d1e3bffa40ada3d6d01778c3c1aba448c350671",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -600,7 +600,7 @@
       "path": "research/genesis/omega12/run.py",
       "bytes": 862,
       "git_blob_sha": "44eba7dc1b4a08a703e71bae624de7c561dce406",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -608,7 +608,7 @@
       "path": "research/genesis/omega13/run.py",
       "bytes": 1259,
       "git_blob_sha": "ca027a6083bbcd6123acf4603ddefae99b7cd662",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -616,7 +616,7 @@
       "path": "research/genesis/omega14/run.py",
       "bytes": 1479,
       "git_blob_sha": "841a79f259899e803525cc77cb486d2682be674f",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -624,7 +624,7 @@
       "path": "research/genesis/omega16/run.py",
       "bytes": 947,
       "git_blob_sha": "2e67107127f4503ecf2f48c53e75c145cbe23646",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -632,7 +632,7 @@
       "path": "research/genesis/omega17/run.py",
       "bytes": 1220,
       "git_blob_sha": "a8d6149dbf4a6bf6dd5d372d9c93f40264e1293a",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -640,7 +640,7 @@
       "path": "research/genesis/omega2/run.py",
       "bytes": 597,
       "git_blob_sha": "71f373c057c06c8f15cecd523b9dd82d4c5955cb",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -648,7 +648,7 @@
       "path": "research/genesis/omega3/run.py",
       "bytes": 1135,
       "git_blob_sha": "710ff0e3831732b1035aae9f85b9067f879fc62a",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -656,7 +656,7 @@
       "path": "research/genesis/omega8/run.py",
       "bytes": 717,
       "git_blob_sha": "c988231ff7187627ab1dac2df43f851e5b01549f",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -664,7 +664,7 @@
       "path": "research/genesis/omega9/run.py",
       "bytes": 1188,
       "git_blob_sha": "9ebb7ef723443604f7dba0c3103b8e1c7202c232",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -672,7 +672,7 @@
       "path": "research/genesis100-20261208/genesis_stress.py",
       "bytes": 3536,
       "git_blob_sha": "eb8a6999a2a77a4a434ac69e69424727be79ef2a",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -680,7 +680,7 @@
       "path": "research/genesis100-20261208/late-qsw/late.py",
       "bytes": 4657,
       "git_blob_sha": "73bb02e542136efeaaaba5bf2cb4a7a67f5a8310",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -688,7 +688,7 @@
       "path": "research/genesis100-20261208/model.py",
       "bytes": 3250,
       "git_blob_sha": "0d3b56a7e133ae5c782a22c4d2227b7954e372de",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -696,7 +696,7 @@
       "path": "research/genesis100-20261208/r13/monitor.py",
       "bytes": 2853,
       "git_blob_sha": "e2a2175c8f08012f35d24a1377de892e9cf1d433",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -704,7 +704,7 @@
       "path": "research/genesis100-20261208/sequential/replay.py",
       "bytes": 4782,
       "git_blob_sha": "3bd610dcf325bc4c4fceb151b8e99409e4c7be75",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -712,7 +712,7 @@
       "path": "research/geometry_pareto.py",
       "bytes": 2609,
       "git_blob_sha": "d5dc88c8854e1a1d6f86e042fe87816f273b6c0a",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -720,7 +720,7 @@
       "path": "research/hartree_screening.py",
       "bytes": 1907,
       "git_blob_sha": "1cdbac1304181f3d6104ce516deca78e55291bee",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -728,7 +728,7 @@
       "path": "research/multiobjective.py",
       "bytes": 3232,
       "git_blob_sha": "0714493b2032c2a3e8c3f3ba4356e6001ec5a096",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -736,7 +736,7 @@
       "path": "research/multitone-2026-12-05/c7_four_qubit_lindblad.py",
       "bytes": 3893,
       "git_blob_sha": "47c86ccfab5f1090077f02c36b93cc1030a121fb",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -744,7 +744,7 @@
       "path": "research/multitone-2026-12-05/c7_four_qubit_selectivity.py",
       "bytes": 4538,
       "git_blob_sha": "bff3446630f6049df62424d7276825ddcd284194",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -752,7 +752,7 @@
       "path": "research/multitone-2026-12-05/c7_four_qubit_thermal.py",
       "bytes": 4855,
       "git_blob_sha": "8f0a2f04cc645e384e2ce467a954296d4767b32f",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -760,7 +760,7 @@
       "path": "research/nv_strip.js",
       "bytes": 1679,
       "git_blob_sha": "3b53a3f25ae3303fb50e2b3a273f87e96ee3a403",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "JavaScript",
       "verification": "inventory only; see individual validation records"
     },
@@ -768,7 +768,7 @@
       "path": "research/optical_thermal.py",
       "bytes": 2357,
       "git_blob_sha": "42f29a7376c641bbae2abdc322bc9f0b0b1768c9",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -776,7 +776,7 @@
       "path": "research/package_checksums.py",
       "bytes": 534,
       "git_blob_sha": "9ecd6093d292b573d372acc502263c2757a5e5b5",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -784,7 +784,7 @@
       "path": "research/qpu_benchmark.py",
       "bytes": 3013,
       "git_blob_sha": "df99811af73d3635586126f2c206fecbcf4aa801",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -792,7 +792,7 @@
       "path": "research/recovered-20261209/EN/fresh-seed/late.py",
       "bytes": 4658,
       "git_blob_sha": "e08229d0dbbd0e0e3ca451595fb9b1dd8d86b91b",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -800,7 +800,7 @@
       "path": "research/recovered-20261209/EN/late.py",
       "bytes": 4658,
       "git_blob_sha": "8c43ff6dde8ca948f3ae07dfd623f18229ca9d89",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -808,7 +808,7 @@
       "path": "research/recovered-20261209/EN/original/model.py",
       "bytes": 3250,
       "git_blob_sha": "0d3b56a7e133ae5c782a22c4d2227b7954e372de",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -816,7 +816,7 @@
       "path": "research/reproduce_models.py",
       "bytes": 2095,
       "git_blob_sha": "e53eaebbf6bfcfb88a5881716cb01fe00e9624df",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -824,7 +824,7 @@
       "path": "research/reproduce-quick.ipynb",
       "bytes": 1869,
       "git_blob_sha": "0113562bfcc6e8673757dea4552f5c469e1de98e",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Notebook",
       "verification": "inventory only; see individual validation records"
     },
@@ -832,7 +832,7 @@
       "path": "research/robust_gate.py",
       "bytes": 2580,
       "git_blob_sha": "3623ce06ec5d7e2bb7cf76ae92aeec4381aea587",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -840,7 +840,7 @@
       "path": "research/spin_coupling_screen.py",
       "bytes": 1817,
       "git_blob_sha": "31e567b4e4a76f42fd57e9bf5fa0c8374ffabdc1",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -848,7 +848,7 @@
       "path": "simulaciones_torch_v14.py",
       "bytes": 5982,
       "git_blob_sha": "2c151c116628112166c7881b07e13b3a16f4f527",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -856,7 +856,7 @@
       "path": "site/c7-speculation/c7_v10_spin36_drag.py",
       "bytes": 5970,
       "git_blob_sha": "f213ed1d77272bf548d2b9e769394847562bed9b",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -864,7 +864,7 @@
       "path": "site/c7-speculation/c7_v10_spin36_static.py",
       "bytes": 1627,
       "git_blob_sha": "19ab6e4a83e8784896b2ddd27bc8555ac6acf2aa",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -872,7 +872,7 @@
       "path": "site/c7-speculation/C7-RT/c7_rt_register.py",
       "bytes": 1915,
       "git_blob_sha": "62eed03703548de0a09aeb5cbbac5ee5424256af",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -880,7 +880,7 @@
       "path": "site/c7-speculation/C7-RT/engines/c7_rt_spin12.py",
       "bytes": 4049,
       "git_blob_sha": "78de1d88df7e1a105a52807d51d7209edf2d2b9d",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -888,7 +888,7 @@
       "path": "site/c7-speculation/C7-RT/engines/test_c7_rt_spin12.py",
       "bytes": 964,
       "git_blob_sha": "d99c80dcde851b321657664b67de4358b3146b96",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -896,7 +896,7 @@
       "path": "site/c7-speculation/C7-RT/engines/validate_independent.py",
       "bytes": 838,
       "git_blob_sha": "4d01bdd41292a07c4f93434ee28b1e5505ae2ef8",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -904,7 +904,7 @@
       "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D80/dephasing.py",
       "bytes": 1195,
       "git_blob_sha": "f2d2c6496c1e8069011a7ec9b00e013920f02ae1",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -912,7 +912,7 @@
       "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D80/run.py",
       "bytes": 2878,
       "git_blob_sha": "835c2417624e31e14028336144894799d2edf97e",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -920,7 +920,7 @@
       "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D81/run.py",
       "bytes": 1902,
       "git_blob_sha": "219ef21352e6a9a4ca60b5122c0a31ce7d164979",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -928,7 +928,7 @@
       "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D90a/run.py",
       "bytes": 4146,
       "git_blob_sha": "f8def035319148fd1346da9eb427a93eec971e6d",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -936,7 +936,7 @@
       "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D91a/run.py",
       "bytes": 3936,
       "git_blob_sha": "58082693db91f1618b1d571f5df8c3256cd0ceef",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -944,7 +944,7 @@
       "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D91a/sensitivity.py",
       "bytes": 1118,
       "git_blob_sha": "292faab78f00eb51e35273f99bc34454bb0bfa41",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -952,7 +952,7 @@
       "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D91b/run.py",
       "bytes": 4579,
       "git_blob_sha": "b6c8dfc0409dbc709de9f61d1fc944b6a0f238bf",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -960,7 +960,7 @@
       "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D92a/run.py",
       "bytes": 4361,
       "git_blob_sha": "d4fc9557c36e3f8b97fe9a1dd06c36b3643dca10",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -968,7 +968,7 @@
       "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D92b/run.py",
       "bytes": 3096,
       "git_blob_sha": "9cb9f5a3ddd4ee90fe242984a046a804119aa444",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -976,7 +976,7 @@
       "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D92c/run.py",
       "bytes": 5220,
       "git_blob_sha": "219b5cbbb987054671195d639fe6a0da758f0a1f",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -984,7 +984,7 @@
       "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D92d/run.py",
       "bytes": 5558,
       "git_blob_sha": "9b504e53be7d8d0a092c8d6a3d5596f325a4dc91",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -992,7 +992,7 @@
       "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D93a/run.py",
       "bytes": 4603,
       "git_blob_sha": "4d9d668f941d11a3c281ea8e4f857cc6da95674b",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1000,7 +1000,7 @@
       "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D93b/run.py",
       "bytes": 4275,
       "git_blob_sha": "6cb88b5942c6846289ee616d99a175cbec58bf3b",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1008,7 +1008,7 @@
       "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D94a/run.py",
       "bytes": 2519,
       "git_blob_sha": "6f6e83d53649af4364b966b5171c6542b46c5c0a",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1016,7 +1016,7 @@
       "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D95a/run.py",
       "bytes": 3435,
       "git_blob_sha": "3296db0e2df51283da607bbee37a19d66aac8121",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1024,7 +1024,7 @@
       "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D95b/run.py",
       "bytes": 2825,
       "git_blob_sha": "0397d5b6f5a35dd7b5bd2b2d1d7b8cfe6e521c18",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1032,7 +1032,7 @@
       "path": "site/c7-speculation/C7-RT/genesis-20261206/source/D95concept/screen.py",
       "bytes": 2181,
       "git_blob_sha": "18dd431fadae744f189d0ce2d21a092ebff3a8bd",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1040,7 +1040,7 @@
       "path": "site/c7-speculation/diamond-code/crystal.py",
       "bytes": 1157,
       "git_blob_sha": "87db89c2ade8099d2165270db84463c37ecde823",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1048,7 +1048,7 @@
       "path": "site/c7-speculation/diamond-code/cycle_r2.py",
       "bytes": 480,
       "git_blob_sha": "7a60b4e05f636248cde34504bf82c7562ba8e39c",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1056,7 +1056,7 @@
       "path": "site/c7-speculation/diamond-code/dfs_reset.py",
       "bytes": 1574,
       "git_blob_sha": "3d48f15c385118d85da1b9972be78d925cf7984a",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1064,7 +1064,7 @@
       "path": "site/c7-speculation/diamond-code/dipolar_audit.py",
       "bytes": 452,
       "git_blob_sha": "b16ac5b2f50ed13b9885f8b34b5b1afb3de00197",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1072,7 +1072,7 @@
       "path": "site/c7-speculation/diamond-code/genesis_full_r3.py",
       "bytes": 2100,
       "git_blob_sha": "1bfec9bef81a710fd5c28acfa7c3b15943003ed4",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1080,7 +1080,7 @@
       "path": "site/c7-speculation/diamond-code/genesis_r10.py",
       "bytes": 1617,
       "git_blob_sha": "579818e71f896cf18c6f7922cb46907f97485379",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1088,7 +1088,7 @@
       "path": "site/c7-speculation/diamond-code/genesis_r13.py",
       "bytes": 889,
       "git_blob_sha": "66256b5e07e8cff26810a322f603ab3ac3c180c4",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1096,7 +1096,7 @@
       "path": "site/c7-speculation/diamond-code/genesis_r141.py",
       "bytes": 3479,
       "git_blob_sha": "c644888c00f2d2bbb1e3e37ef70f179c180c9178",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1104,7 +1104,7 @@
       "path": "site/c7-speculation/diamond-code/genesis_r8.py",
       "bytes": 2736,
       "git_blob_sha": "4f9dfed809b282dd661a53749e6d56ca9b8ca3b4",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1112,7 +1112,7 @@
       "path": "site/c7-speculation/diamond-code/genesis_r9.py",
       "bytes": 1859,
       "git_blob_sha": "f3f9d2f6cc884e09db2124c0ea8edf6143300045",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1120,7 +1120,7 @@
       "path": "site/c7-speculation/diamond-code/half_adder.py",
       "bytes": 531,
       "git_blob_sha": "84f7de37f24433768bf2caecf169c0b72430f35c",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1128,7 +1128,7 @@
       "path": "site/c7-speculation/diamond-code/latency.py",
       "bytes": 509,
       "git_blob_sha": "ce69ad14d21dca45645ebe15b4b68803d2fe0ff8",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1136,7 +1136,7 @@
       "path": "site/c7-speculation/diamond-code/master_r2.py",
       "bytes": 502,
       "git_blob_sha": "782af4d01a8f575e9bde8558919e4a58a1a6bb91",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1144,7 +1144,7 @@
       "path": "site/c7-speculation/diamond-code/mathematical_correction.py",
       "bytes": 303,
       "git_blob_sha": "79df3e159ecc61b01664f2a6f7cb45f2a69b5721",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1152,7 +1152,7 @@
       "path": "site/c7-speculation/diamond-code/p100.py",
       "bytes": 4616,
       "git_blob_sha": "014577dce7a6612eea69c95bf4588e68e7efbd55",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1160,7 +1160,7 @@
       "path": "site/c7-speculation/diamond-code/pair_isolation_r2.py",
       "bytes": 401,
       "git_blob_sha": "5b87833bf7d841918c398be7c275e6e6fa4b9f94",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1168,7 +1168,7 @@
       "path": "site/c7-speculation/diamond-code/photonic_r2.py",
       "bytes": 525,
       "git_blob_sha": "60e93bf09cb3deeef58b35ff9c99485262c58444",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1176,7 +1176,7 @@
       "path": "site/c7-speculation/diamond-code/r142_charge.py",
       "bytes": 1074,
       "git_blob_sha": "7861dcab93b6daa3ca8f5a185beeaeee06d88414",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1184,7 +1184,7 @@
       "path": "site/c7-speculation/diamond-code/r15_optical.py",
       "bytes": 1915,
       "git_blob_sha": "83ff03f0b22740604f1148ca8d48c00c0aa8edf0",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1192,7 +1192,7 @@
       "path": "site/c7-speculation/diamond-code/reset_gate.py",
       "bytes": 1658,
       "git_blob_sha": "fa1594ca96d4465f20fca5c429786ebd9b94596c",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1200,7 +1200,7 @@
       "path": "site/c7-speculation/diamond-code/selectivity_r2.py",
       "bytes": 325,
       "git_blob_sha": "7a3d716a3319fa147d8b870a08c0b3bbf299bd99",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1208,7 +1208,7 @@
       "path": "site/c7-speculation/diamond-code/xor.py",
       "bytes": 800,
       "git_blob_sha": "0b81ad2195bb694b946dc422540a92032527a85f",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1216,7 +1216,7 @@
       "path": "site/c7-speculation/fabrication/fabrication_screen.py",
       "bytes": 1150,
       "git_blob_sha": "3a18b228f88cf17299a42a78db2db38cced33f45",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1224,7 +1224,7 @@
       "path": "site/c7-speculation/material-possibilities/archive-20261206/Alpha032/dynamic.py",
       "bytes": 2603,
       "git_blob_sha": "1751f4cfef96324f0bd8276676f7d04c5beee5d0",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1232,7 +1232,7 @@
       "path": "site/c7-speculation/material-possibilities/archive-20261206/Alpha033/unified.py",
       "bytes": 1523,
       "git_blob_sha": "205841275e937028ea7677023b17f628624f2b2f",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1240,7 +1240,7 @@
       "path": "site/c7-speculation/material-possibilities/archive-20261206/Alpha034/phase_opt.py",
       "bytes": 2481,
       "git_blob_sha": "53c151f3689e404bfef391d6c5ea7a777d6e70bc",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1248,7 +1248,7 @@
       "path": "site/c7-speculation/material-possibilities/archive-20261206/Alpha034/validate.py",
       "bytes": 803,
       "git_blob_sha": "e0be8337a22057cc08296843140f711097212f85",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1256,7 +1256,7 @@
       "path": "site/c7-speculation/material-possibilities/archive-20261206/Alpha035/lindblad.py",
       "bytes": 3690,
       "git_blob_sha": "f2654604d64b9e8c9033ab6b1228f21a55dcb6cf",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1264,7 +1264,7 @@
       "path": "site/c7-speculation/material-possibilities/archive-20261206/Alpha036/sensitivity.py",
       "bytes": 700,
       "git_blob_sha": "e476b224c2f7ff6c4d140a24d7ee64b9312cc0e8",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1272,7 +1272,7 @@
       "path": "site/c7-speculation/material-possibilities/archive-20261206/Alpha037/noise037.py",
       "bytes": 1705,
       "git_blob_sha": "24b353aa9dc275665b8d5e339f67577fd56da117",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1280,7 +1280,7 @@
       "path": "site/c7-speculation/material-possibilities/archive-20261206/external/meta/Ablation-035.py",
       "bytes": 2715,
       "git_blob_sha": "f91d6ca2eb7b5502d820b05cc9dd1a174055a15b",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1288,7 +1288,7 @@
       "path": "site/c7-speculation/material-possibilities/archive-20261206/external/meta/Validate-Sign-Complete.py",
       "bytes": 3469,
       "git_blob_sha": "3faa9308e40d2171b5eacbc89063f76623343eb7",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1296,7 +1296,7 @@
       "path": "site/c7-speculation/material-possibilities/archive-20261206/shared/benchmark_corrected.py",
       "bytes": 9462,
       "git_blob_sha": "471c938d818a36b6555239c9a8988d047be3aa43",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1304,7 +1304,7 @@
       "path": "site/c7-speculation/material-possibilities/archive-20261206/shared/dynamic_fixed.py",
       "bytes": 5579,
       "git_blob_sha": "9e90e3117b84b6dfa67a94c3f28fbcc0729d8b96",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1312,7 +1312,7 @@
       "path": "site/c7-speculation/material-possibilities/archive-20261206/shared/track_fixed.py",
       "bytes": 2893,
       "git_blob_sha": "68e174615871449a6d3caec7e9c944dfbaefa0ca",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1320,7 +1320,7 @@
       "path": "site/c7-speculation/validate.py",
       "bytes": 3324,
       "git_blob_sha": "a629ec7f5ffd8dfd980f51086e6cc4b4306c7506",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1328,7 +1328,7 @@
       "path": "site/cql-home-controls.js",
       "bytes": 1026,
       "git_blob_sha": "f64f633dc13eedd1d3baa13846e8f54cf2c81d5f",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "JavaScript",
       "verification": "inventory only; see individual validation records"
     },
@@ -1336,7 +1336,7 @@
       "path": "site/genesis-academic-layout-20261208/generate_atlas.js",
       "bytes": 10333,
       "git_blob_sha": "814e32d2bf6a4d246210df6e9e2aaa8a08d3e489",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "JavaScript",
       "verification": "inventory only; see individual validation records"
     },
@@ -1344,7 +1344,7 @@
       "path": "site/genesis-direct-readout-20261208/c7_dual_laser.py",
       "bytes": 1924,
       "git_blob_sha": "a7aeb96d281fea55a15228d65203b62c5a400206",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1352,7 +1352,7 @@
       "path": "site/genesis-direct-readout-20261208/feasibility_bounds.py",
       "bytes": 1865,
       "git_blob_sha": "dd9e3a942169e6852a526f56ac6f3111868088a9",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1360,7 +1360,7 @@
       "path": "site/genesis-direct-readout-20261208/genesis_cpu50.py",
       "bytes": 2629,
       "git_blob_sha": "35480f564d4a87a47fe18fc8b376efa40f396f2c",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1368,7 +1368,7 @@
       "path": "site/genesis-direct-readout-20261208/genesis_dual_laser_cycle.py",
       "bytes": 2903,
       "git_blob_sha": "4bd0f7bc4e1c7d0937bdf9219cf927673356ee0b",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1376,7 +1376,7 @@
       "path": "site/genesis-direct-readout-20261208/genesis_end_to_end.py",
       "bytes": 3105,
       "git_blob_sha": "3036192fc555726b0baa1ddb0dbdcf8aff94598b",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1384,7 +1384,7 @@
       "path": "site/genesis-direct-readout-20261208/genesis_layout_engine.py",
       "bytes": 3474,
       "git_blob_sha": "1be23ca2485079071d6f79609eebec006d581d56",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1392,7 +1392,7 @@
       "path": "site/genesis-direct-readout-20261208/genesis_parallel50.py",
       "bytes": 2153,
       "git_blob_sha": "cade61325f734a94331dd05b6d02dc7296507db9",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1400,7 +1400,7 @@
       "path": "site/genesis-direct-readout-20261208/genesis_r55.py",
       "bytes": 583,
       "git_blob_sha": "09b5f4e0fafd98102211463d81d54c08b0b5a5df",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1408,7 +1408,7 @@
       "path": "site/genesis-direct-readout-20261208/genesis_r56_integral.py",
       "bytes": 3289,
       "git_blob_sha": "2614828dffbf1fe7eb8657ad836828456acc4f97",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1416,7 +1416,7 @@
       "path": "site/genesis-direct-readout-20261208/genesis_r57_multilevel.py",
       "bytes": 3086,
       "git_blob_sha": "21ba8b5cb04af6cf449c6dc19f5a812a366c0950",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1424,7 +1424,7 @@
       "path": "site/genesis-direct-readout-20261208/genesis_r57_stress.py",
       "bytes": 3594,
       "git_blob_sha": "8964438bd3571d505f73d3a685ce88a83abd1e11",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1432,7 +1432,7 @@
       "path": "site/genesis-direct-readout-20261208/genesis_r58_audit.py",
       "bytes": 2427,
       "git_blob_sha": "bbe7aa0fd39ccdf659619360351c5721a30330cf",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1440,7 +1440,7 @@
       "path": "site/genesis-direct-readout-20261208/genesis_r59_readout.py",
       "bytes": 2262,
       "git_blob_sha": "ef4e9eff26eaff843dcf4e11c6acedf0760a6cac",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1448,7 +1448,7 @@
       "path": "site/genesis-direct-readout-20261208/genesis_r60.py",
       "bytes": 5387,
       "git_blob_sha": "b6c3c77005ba195fef988dbf06c4db9a0dd1e850",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1456,7 +1456,7 @@
       "path": "site/genesis-direct-readout-20261208/genesis_r61_benchmark.py",
       "bytes": 3932,
       "git_blob_sha": "32a7b4cb8b93686c6a3ff5b3f1261269d21562f4",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1464,7 +1464,7 @@
       "path": "site/genesis-direct-readout-20261208/genesis_r62_torch.py",
       "bytes": 9620,
       "git_blob_sha": "81393eb66ccfc2efc007a7e39a5b909f9c304552",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1472,7 +1472,7 @@
       "path": "site/genesis-direct-readout-20261208/genesis_r63_repeat.py",
       "bytes": 1678,
       "git_blob_sha": "44f4f4fd96e24e8cafe6930b8832fe26032d3f97",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1480,7 +1480,7 @@
       "path": "site/genesis-direct-readout-20261208/genesis_r64_audit.py",
       "bytes": 1389,
       "git_blob_sha": "c7a37b91a2efa47d449554a792100dff5fb3455c",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1488,7 +1488,7 @@
       "path": "site/genesis-direct-readout-20261208/genesis_r65_interface.py",
       "bytes": 5883,
       "git_blob_sha": "d326c81108a6c17ddd3ef4ce51b80d192e93f1b7",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1496,7 +1496,7 @@
       "path": "site/genesis-direct-readout-20261208/genesis_r65_review.py",
       "bytes": 3458,
       "git_blob_sha": "759ad4e92cc3de0b68a8edf45a84c673724b4eef",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1504,7 +1504,7 @@
       "path": "site/genesis-direct-readout-20261208/genesis_variational50.py",
       "bytes": 1379,
       "git_blob_sha": "d68a99a07bcf960d04532f842cd84e4087fc77cb",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1512,7 +1512,7 @@
       "path": "site/genesis-r49-redundancy-20261208/genesis_r49.py",
       "bytes": 251,
       "git_blob_sha": "592bc72c8b497ae060ab43cf1418a0709207ee3d",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1520,7 +1520,7 @@
       "path": "site/genesis-r50-distributed-20261208/genesis_r50.py",
       "bytes": 2914,
       "git_blob_sha": "ef783fe3175aae0fac35189a83a4facf6c8c3a5a",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1528,7 +1528,7 @@
       "path": "site/genesis-r51-100-20261208/genesis_r51.py",
       "bytes": 400,
       "git_blob_sha": "0f34ac109ef82dc2792968445c9243dce686e46d",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1536,7 +1536,7 @@
       "path": "site/genesis-r52-validation-20261208/genesis_r52.py",
       "bytes": 4455,
       "git_blob_sha": "c20fe1f63c9967d697c5bb6ee809fa01a70fa4f5",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1544,7 +1544,7 @@
       "path": "site/genesis-research-20261208/construction_model.py",
       "bytes": 3052,
       "git_blob_sha": "3a2a7f0e63899ec3680ae26eb8ad4a4a2f6c4989",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1552,7 +1552,7 @@
       "path": "site/genesis-research-20261208/critical_path.py",
       "bytes": 3038,
       "git_blob_sha": "d4f5f01ef44dab7e0b2688451252cbe49ce53a1a",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1560,7 +1560,7 @@
       "path": "site/genesis-research-20261208/cycle_model.py",
       "bytes": 6710,
       "git_blob_sha": "2733e706f74b42002b0c890477b0469a08c8e1eb",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1568,7 +1568,7 @@
       "path": "site/genesis-research-20261208/cycle_thresholds.py",
       "bytes": 378,
       "git_blob_sha": "336e11a284ed2adb2e3a27837478a611e38f2d33",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1576,7 +1576,7 @@
       "path": "site/genesis-research-20261208/drift_channel.py",
       "bytes": 1116,
       "git_blob_sha": "b1f7bd01dc2757fdba4796fa533fa3109b007ea3",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1584,7 +1584,7 @@
       "path": "site/genesis-research-20261208/engineering_extension.py",
       "bytes": 2943,
       "git_blob_sha": "2801ff10cc40c17ef3f3a55330daf42993bf9812",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1592,7 +1592,7 @@
       "path": "site/genesis-research-20261208/optical_budget.py",
       "bytes": 1065,
       "git_blob_sha": "9f6b79cacf029a5f010275a2b3db184f4a927933",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1600,7 +1600,7 @@
       "path": "site/genesis-research-20261208/optical_reset_budget.py",
       "bytes": 3467,
       "git_blob_sha": "6d3a8be7f73dd6bfecdbc4f425756f92cc604b5b",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1608,7 +1608,7 @@
       "path": "site/genesis-research-20261208/reset_aggregation_extended.py",
       "bytes": 1398,
       "git_blob_sha": "8ea2fbff0731f7416ec910d6cb02a565c3c790b0",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1616,7 +1616,7 @@
       "path": "site/genesis-research-20261208/reset_aggregation.py",
       "bytes": 1461,
       "git_blob_sha": "f00124de8ab38686ce9db2a0e6e57c00a6d0863c",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1624,7 +1624,7 @@
       "path": "software/cql-reference/cql_reference/__init__.py",
       "bytes": 2714,
       "git_blob_sha": "b869ccd1e55647c01549985fabbdbcc3fda436c9",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1632,7 +1632,7 @@
       "path": "software/cql-reference/tests/test_reference.py",
       "bytes": 2601,
       "git_blob_sha": "a2ff683a8220e91e6c4117fe5957c41221873b6c",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1640,7 +1640,7 @@
       "path": "validation/audit_document_concordance.py",
       "bytes": 4130,
       "git_blob_sha": "ade503a100068c37280ed7f2b1a3429ee5643dff",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1648,7 +1648,7 @@
       "path": "validation/benchmark_reference.py",
       "bytes": 1600,
       "git_blob_sha": "92780d53752a6c2e8afacd0b197a582c1e0abb2e",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1656,7 +1656,7 @@
       "path": "validation/c7_angle_notch_reference.py",
       "bytes": 2280,
       "git_blob_sha": "60860c7c9485489ab8a6bfb9e2fd0dc7d0029f57",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1664,7 +1664,7 @@
       "path": "validation/c7_finite_pulse_charge.py",
       "bytes": 2505,
       "git_blob_sha": "29456efdedffe9dec7c997f30db436b2c8fd4197",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1672,7 +1672,7 @@
       "path": "validation/c7_four_qubit_echo.py",
       "bytes": 4900,
       "git_blob_sha": "94f069ea231cb685f39c6b5967e5ef935891b297",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1680,7 +1680,7 @@
       "path": "validation/c7_four_qubit_finite_control.py",
       "bytes": 3039,
       "git_blob_sha": "b7c22f838f16adc884276dd311b4cea7cbf8a874",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1688,7 +1688,7 @@
       "path": "validation/c7_open_system_reference.py",
       "bytes": 3864,
       "git_blob_sha": "b88d79ee7c3b3fce96e79387cb0449836c3ccd3d",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1696,7 +1696,7 @@
       "path": "validation/c7_quadrature_convergence.py",
       "bytes": 2622,
       "git_blob_sha": "9b296b954032caf123eae7980e391faf3d42ba34",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1704,7 +1704,7 @@
       "path": "validation/c7_ring_range_audit.py",
       "bytes": 1853,
       "git_blob_sha": "b4df91679abfcf08d183dddcc02fbc3e56711e41",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1712,7 +1712,7 @@
       "path": "validation/c7_site_log_validate.py",
       "bytes": 3280,
       "git_blob_sha": "074a41928aa1a692e023c06aed417bbe6084ec15",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1720,7 +1720,7 @@
       "path": "validation/c7_v22_vertical_pairs.py",
       "bytes": 14696,
       "git_blob_sha": "0c1705f01af0341a45fd8f6d0e7d680b482b3bf7",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1728,7 +1728,7 @@
       "path": "validation/c7_v6_engines_check.py",
       "bytes": 7137,
       "git_blob_sha": "3fcce0cebe1a5ea6ef5069df5b24916fe347bd72",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1736,7 +1736,7 @@
       "path": "validation/c7_validation.py",
       "bytes": 10414,
       "git_blob_sha": "5e9967a99eaed476c40700b421be2b24856da84e",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1744,7 +1744,7 @@
       "path": "validation/d1_validation.py",
       "bytes": 3999,
       "git_blob_sha": "38d58e8e3f4651c3ff9729fb117abdf72d5c92ef",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1752,7 +1752,7 @@
       "path": "validation/errata_analytic_checks.py",
       "bytes": 2084,
       "git_blob_sha": "b59ca4287380825cd5ebcf5ba6213d71a5477dc9",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1760,7 +1760,7 @@
       "path": "validation/fig_c7_v7_chip.py",
       "bytes": 9458,
       "git_blob_sha": "50736ac14560c3c32312261b5cfb69d3edc27177",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1768,7 +1768,7 @@
       "path": "validation/fig_c7v71_schematic.py",
       "bytes": 8534,
       "git_blob_sha": "5d9981783b685b73ea046def384c1673f078c443",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1776,7 +1776,7 @@
       "path": "validation/fig_J_distribution_v6.py",
       "bytes": 2266,
       "git_blob_sha": "b52585a128f5f81cd72cb3d2c488332fa0569d3b",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1784,7 +1784,7 @@
       "path": "validation/genesis_d80_d81_independent_check.py",
       "bytes": 4026,
       "git_blob_sha": "7c1c94b0050e63276a029903c4337b4204333657",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1792,7 +1792,7 @@
       "path": "validation/genesis-memory-20261208/genesis_adaptive_r15.py",
       "bytes": 6200,
       "git_blob_sha": "ccf6dce4964a6b40619627516ad1cc6ae0c309bc",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1800,7 +1800,7 @@
       "path": "validation/genesis-memory-20261208/genesis_memory_test.py",
       "bytes": 2456,
       "git_blob_sha": "2fc3219107cb0917be63544746d7b87a4c0f9dd0",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1808,7 +1808,7 @@
       "path": "validation/genesis-memory-20261208/genesis_r16_audit.py",
       "bytes": 1365,
       "git_blob_sha": "a646646b0bc79b8a0c8e91f37147725ba4e898cb",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1816,7 +1816,7 @@
       "path": "validation/genesis-memory-20261208/genesis_r16_robust.py",
       "bytes": 2513,
       "git_blob_sha": "3214803bc80633aa7e5b86afe6178ce8cb066003",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1824,7 +1824,7 @@
       "path": "validation/genesis-memory-20261208/genesis_r16.py",
       "bytes": 4659,
       "git_blob_sha": "b34ecf2943edf1c5db6507ca93dfa1cfa8b2694d",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1832,7 +1832,7 @@
       "path": "validation/genesis-memory-20261208/genesis_r17_spacing.py",
       "bytes": 2394,
       "git_blob_sha": "28aa6f5ee62a35103ea2effdf2212bb6e0158fea",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1840,7 +1840,7 @@
       "path": "validation/genesis-memory-20261208/genesis_r18_rf.py",
       "bytes": 4607,
       "git_blob_sha": "940e3d952213fa65f0d139455466dd16af61718a",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1848,7 +1848,7 @@
       "path": "validation/genesis-memory-20261208/genesis_r18_sensitivity.py",
       "bytes": 826,
       "git_blob_sha": "cfdad065069598fbc6df16a2bcd981931d7bed72",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1856,7 +1856,7 @@
       "path": "validation/ghz_statistics_reference.py",
       "bytes": 2005,
       "git_blob_sha": "681281b4e415694765588115723823e2d67e30e6",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1864,7 +1864,7 @@
       "path": "validation/hbn_dimer_p2.py",
       "bytes": 2487,
       "git_blob_sha": "eb497aa1ffc4dcb7301d9c6e4b43890b257f2870",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1872,7 +1872,7 @@
       "path": "validation/hbn_dimer_p3.py",
       "bytes": 2446,
       "git_blob_sha": "c827245cc0803c1ad7e676e6ec47e9221000ba90",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1880,7 +1880,7 @@
       "path": "validation/hbn_dimer_p4_torch.py",
       "bytes": 6054,
       "git_blob_sha": "a5f23fb4dc66f8503c6622fa6795c777b91f5e2c",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1888,7 +1888,7 @@
       "path": "validation/hbn_moire_photonic_p0.py",
       "bytes": 977,
       "git_blob_sha": "284c26c5933bf9a16a36d368cf7f94d4e7b67354",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1896,7 +1896,7 @@
       "path": "validation/hbn_moire_photonic_p1.py",
       "bytes": 1257,
       "git_blob_sha": "7b7b26973d1d19aa5da1c4bfa466c074c3e0a399",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1904,7 +1904,7 @@
       "path": "validation/hbn_p10_read.py",
       "bytes": 1964,
       "git_blob_sha": "27a8766ade5e5d1961c19791de5dd2ce5143e6e8",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1912,7 +1912,7 @@
       "path": "validation/hbn_p11_repeat.py",
       "bytes": 3630,
       "git_blob_sha": "e587ad3cf3e26118b3d3e63eb1974aac557a5f8c",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1920,7 +1920,7 @@
       "path": "validation/hbn_p12.py",
       "bytes": 3589,
       "git_blob_sha": "300907d47add48e3cf9a0d94ea82bbb7981b26cb",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1928,7 +1928,7 @@
       "path": "validation/hbn_p13_modulation.py",
       "bytes": 3178,
       "git_blob_sha": "25208bcbe10768fee1f7ecccc0485e8e6ff4ef58",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1936,7 +1936,7 @@
       "path": "validation/hbn_p14_full_sweep.py",
       "bytes": 1393,
       "git_blob_sha": "72a8e0fc2d6815675717817a68bafdbce1fc83c1",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1944,7 +1944,7 @@
       "path": "validation/hbn_p14_parallel.py",
       "bytes": 5994,
       "git_blob_sha": "cee84ea5d432c0df2368f689f4112b190968f8e3",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1952,7 +1952,7 @@
       "path": "validation/hbn_p14.py",
       "bytes": 6021,
       "git_blob_sha": "e21af74bfa685ad3fe8b0ef6a48030be8819a2d0",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1960,7 +1960,7 @@
       "path": "validation/hbn_p15_parked.py",
       "bytes": 3789,
       "git_blob_sha": "1ff19cd9df11dacd1f244c0bde82ecbd539a2c0b",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1968,7 +1968,7 @@
       "path": "validation/hbn_p16.py",
       "bytes": 2027,
       "git_blob_sha": "9451cbaffd50c378bafd60203fce0b0fd08dfab1",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1976,7 +1976,7 @@
       "path": "validation/hbn_p17_willow.py",
       "bytes": 1378,
       "git_blob_sha": "0dd793b72c7780131208f1ccca23bece54476c56",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1984,7 +1984,7 @@
       "path": "validation/hbn_p17.py",
       "bytes": 2952,
       "git_blob_sha": "18ddcd17033d53cdf8cdcb1851c488bcb8a09559",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -1992,7 +1992,7 @@
       "path": "validation/hbn_p18.py",
       "bytes": 7564,
       "git_blob_sha": "b921a1863c89f94f47e83b2d812be519da320915",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -2000,7 +2000,7 @@
       "path": "validation/hbn_p19_memory.py",
       "bytes": 3975,
       "git_blob_sha": "e9a7b174fd7fec1132cd4f1fc070040bd958c50a",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -2008,7 +2008,7 @@
       "path": "validation/hbn_p20_transfer.py",
       "bytes": 5500,
       "git_blob_sha": "f156b05a84baa5a88104bebe0115b9970e089b16",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -2016,7 +2016,7 @@
       "path": "validation/hbn_p25b_hh.py",
       "bytes": 6269,
       "git_blob_sha": "9a0ce922954f599b2954ad8ba3004a15a09d2792",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -2024,7 +2024,7 @@
       "path": "validation/hbn_p5_state_audit.py",
       "bytes": 1975,
       "git_blob_sha": "376536371e4e699c212794f5a26733264037bc17",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -2032,7 +2032,7 @@
       "path": "validation/hbn_p6_address.py",
       "bytes": 4717,
       "git_blob_sha": "653a995efdc020c7f72bec03d36d50569d8b1f00",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -2040,7 +2040,7 @@
       "path": "validation/hbn_p7_memory.py",
       "bytes": 4094,
       "git_blob_sha": "801c4dbec48de863f76306ee18509d37f71734b5",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -2048,7 +2048,7 @@
       "path": "validation/hbn_p8.py",
       "bytes": 8651,
       "git_blob_sha": "667f914a27bd23f27a35ec853cd38c146c80f8f9",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -2056,7 +2056,7 @@
       "path": "validation/hbn_p9.py",
       "bytes": 2320,
       "git_blob_sha": "75a6b5183792fa782badd594d5364bf7ec4e7431",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -2064,7 +2064,7 @@
       "path": "validation/hybrid_review_figures.py",
       "bytes": 9850,
       "git_blob_sha": "f09c93e4848d5b93761cf3a6eeeda1f30c115beb",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -2072,7 +2072,7 @@
       "path": "validation/hybrid_validation.py",
       "bytes": 9856,
       "git_blob_sha": "8acbe5f40a9ba70d88ae9f2ad6ffd1bede2f8e35",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -2080,7 +2080,7 @@
       "path": "validation/plot_p8_p9.py",
       "bytes": 2300,
       "git_blob_sha": "f872a6f99125e0fda6a1bbe9e92d0f222658c6e7",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -2088,7 +2088,7 @@
       "path": "validation/preflight_thermal_check.py",
       "bytes": 2651,
       "git_blob_sha": "f6b4b4d5e13746ccc57c6f0fdf9eacd99587c547",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -2096,7 +2096,7 @@
       "path": "validation/proposals/c7_v8_engines.py",
       "bytes": 9794,
       "git_blob_sha": "c1c8ddc922edf17d478d0093d97b11e6cce537d1",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -2104,7 +2104,7 @@
       "path": "validation/proposals/proposals_model.py",
       "bytes": 9158,
       "git_blob_sha": "948b3ae6ca29ed78e5ae24ef42a59d3b8eab339e",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -2112,7 +2112,7 @@
       "path": "validation/proposals/three_engines.py",
       "bytes": 10095,
       "git_blob_sha": "2a451e91503889ce32219f2aa4ba0568e2bf5f97",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -2120,7 +2120,7 @@
       "path": "validation/run_all.py",
       "bytes": 5378,
       "git_blob_sha": "101ab8a654700675e7b07fce6cd0470e8b074b5a",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -2128,7 +2128,7 @@
       "path": "validation/spin1_static_reference.py",
       "bytes": 2100,
       "git_blob_sha": "a0824dd604d67961d12b2bffb0300e60aadca493",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -2136,7 +2136,7 @@
       "path": "validation/torch_spin1_check.py",
       "bytes": 1427,
       "git_blob_sha": "0883bc1c0f6193df63fb5780c6b20b401de0e57a",
-      "revision": "1ad022bbd118182603f90c55afe04303eea4d0a7",
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "inventory only; see individual validation records"
     },
@@ -2144,7 +2144,7 @@
       "path": "research/genesis-en-audit-20261209/recheck.py",
       "bytes": 2448,
       "git_blob_sha": "00f5a4e3f3a62ec65d366d2eb0312f48ccb670a3",
-      "revision": null,
+      "revision": "356b368261767a8ec54a82fd61e80c4bcbe50033",
       "kind": "Python",
       "verification": "executed with Python 3.13.5, 9 Dec 2026; analytical and exact statistical audit"
     }
