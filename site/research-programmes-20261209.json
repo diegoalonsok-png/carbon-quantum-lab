@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-09",
+  "snapshot": "7df0240e57231589a798a08b38dc12875cf1a843",
+  "records": [
+    {
+      "id": "CQL-GENESIS-EN-R14-20261209",
+      "name": "GENESIS EN — electron–nuclear register",
+      "status": "Current computational programme; MODEL ONLY / TRL 2",
+      "page": "genesis-en-research.html",
+      "audit": "genesis-en-audit-20261209.html",
+      "doi": "10.5281/zenodo.24992785",
+      "external": "10.1038/s41534-019-0129-z",
+      "scope": "One NV electron plus intrinsic nitrogen; reproduce 14N precedent before 15N. 50 independent registers, not a coherent 100-qubit processor.",
+      "criterion": "Demonstrate a calibrated single-node cycle; quantify rejection, conditional error and reset correlations before scaling."
+    },
+    {
+      "id": "CQL-GENESIS-NN-R65-20261208",
+      "name": "GENESIS NN — nuclear–nuclear register",
+      "status": "Separate numerical comparator",
+      "page": "genesis-research-20261208/index.html",
+      "audit": "genesis-research-20261208/cycle-validation.html",
+      "doi": "10.5281/zenodo.24990329",
+      "external": "10.1126/science.1189075",
+      "scope": "15N and 13C nuclear spins with NV electron ancilla; parameters and timings do not transfer to EN.",
+      "criterion": "Measure control, optical back-action and reset on the actual register."
+    },
+    {
+      "id": "CQL-C7-1-ROUTE-M-C4",
+      "name": "C7-1 — dipolar NV-pair register",
+      "status": "Separate proposed experimental route",
+      "page": "object-c7-1.html",
+      "audit": "physical-parameters.html",
+      "doi": null,
+      "external": null,
+      "scope": "Molecular implantation route; independent of electron–nuclear EN.",
+      "criterion": "Run 0 and stage-gated P2–P5 criteria in the current protocol; no transfer of GENESIS performance."
+    },
+    {
+      "id": "CQL-GENESIS-NETWORK-R14-20261207",
+      "name": "GENESIS network / MBQC R14 (7 December)",
+      "status": "Exploratory historical network architecture",
+      "page": "c7-genesis-diamond-r14.html",
+      "audit": null,
+      "doi": null,
+      "external": null,
+      "scope": "Photonic links and multinuclear memory; not EN R14 engineering draft of 9 December.",
+      "criterion": "Separate heralding, reset and memory lifetime evidence; no shared performance claims."
+    },
+    {
+      "id": "CQL-HYBRID-NV-ABC",
+      "name": "Hybrid NV–graphene sensing",
+      "status": "Separate feasibility study",
+      "page": "downloads/preprints/2026-12-06/hybrid-NV-graphene-review.pdf",
+      "audit": "physical-parameters.html",
+      "doi": null,
+      "external": null,
+      "scope": "Sensing a gate-tunable ABC graphene channel, not quantum computation.",
+      "criterion": "Calibrate signal, noise, standoff and integration time against experimental controls."
+    }
+  ],
+  "doi_note": "EN and NN identifiers author-confirmed; exact deposited-file comparison pending. Cite other programmes separately."
+}
