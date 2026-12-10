@@ -1,0 +1,93 @@
+{
+ "error_budget": {
+  "reference": 494.0,
+  "ideal_charge_assignment": 446.0,
+  "ideal_circuit": 329.0999999999999,
+  "contrast_doubled": 120.0,
+  "ideal_readout": 38.149999999999864,
+  "contrast_025": 840.05
+ },
+ "time_budget": {
+  "fast_10us": {
+   "s 0.93": {
+    "runs_one": 319.0,
+    "runs_fifty": 622.0,
+    "seconds_fifty": 0.0134352
+   },
+   "s 0.81": {
+    "runs_one": 477.0,
+    "runs_fifty": 933.4999999999995,
+    "seconds_fifty": 0.02016359999999999
+   },
+   "run_us": 21.6
+  },
+  "slow_7600us": {
+   "s 0.93": {
+    "runs_one": 209.0,
+    "runs_fifty": 409.04999999999995,
+    "seconds_fifty": 3.1135249799999998
+   },
+   "s 0.81": {
+    "runs_one": 316.0,
+    "runs_fifty": 596.2999999999997,
+    "seconds_fifty": 4.538797079999998
+   },
+   "run_us": 7611.6
+  },
+  "camera_70ms": {
+   "s 0.93": {
+    "runs_one": 209.0,
+    "runs_fifty": 409.04999999999995,
+    "seconds_fifty": 28.633499999999994
+   },
+   "s 0.81": {
+    "runs_one": 316.0,
+    "runs_fifty": 596.2999999999997,
+    "seconds_fifty": 41.74099999999998
+   },
+   "run_us": 70000.0
+  }
+ },
+ "verification": {
+  "jobs": 29956,
+  "mean_runs": 186.50555,
+  "hours_at_7_6ms": 11.812696300846467,
+  "hours_at_21_6us": 0.0510249115416
+ },
+ "cutting": {
+  "0": {
+   "runs": 34139.352428495775,
+   "days_fifty_registers_10ms": 7.902627876966614e-05
+  },
+  "1": {
+   "runs": 307254.17185646197,
+   "days_fifty_registers_10ms": 0.0007112365089269953
+  },
+  "2": {
+   "runs": 2765287.5467081578,
+   "days_fifty_registers_10ms": 0.006401128580342958
+  },
+  "3": {
+   "runs": 24887587.92037342,
+   "days_fifty_registers_10ms": 0.05761015722308662
+  },
+  "4": {
+   "runs": 223988291.28336078,
+   "days_fifty_registers_10ms": 0.5184914150077796
+  },
+  "5": {
+   "runs": 2015894621.550247,
+   "days_fifty_registers_10ms": 4.666422735070017
+  }
+ },
+ "H2": {
+  "ideal_runs": 916566.890625,
+  "runs": 33984477.79199112,
+  "hours_fifty_registers_7_6ms": 1.4370902842306643
+ },
+ "sensing_gain_50": 7.0710678118654755,
+ "grover4": {
+  "quantum_queries": 1,
+  "classical_mean_queries": 2.25
+ }
+}

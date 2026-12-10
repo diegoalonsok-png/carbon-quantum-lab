@@ -1,0 +1,96 @@
+\documentclass[aps,pra,reprint,superscriptaddress]{revtex4-2}
+\usepackage{amsmath,amssymb,graphicx,amsthm}
+\usepackage[T1]{fontenc}\usepackage{lmodern}\usepackage[colorlinks,allcolors=blue]{hyperref}
+\newtheorem{theorem}{Theorem}\newtheorem{proposition}[theorem]{Proposition}
+\begin{document}
+\title{Sequential readout of independent electron--nuclear spin registers in diamond}
+\author{Diego A. Kurilo}\email{diegoalonsok@gmail.com}
+\affiliation{Carbon Quantum Lab, independent research, Buenos Aires, Argentina}
+\date{10 December 2026 --- preprint for author and external review}
+\begin{abstract}
+We analyse a register of two spins, the electron and the $^{15}$N nucleus of a single nitrogen-vacancy centre in diamond, whose outcome is inferred by sequential hypothesis testing on repeated optical measurements. Spin-to-charge conversion at 594 and 638 nm provides a binary measurement of contrast $C=0.34$ at room temperature. A likelihood-ratio stopping rule bounds the error of $M$ independent registers by $\varepsilon$, at a cost in repetitions that scales approximately as $C^{-2}\ln(3M/\varepsilon)$. For $M=50$ and $\varepsilon=10^{-4}$, with measured values of readout contrast and circuit success, the model requires 213--322 repetitions at the 95th percentile. Hyperfine mixing in the excited state opposes two requirements: nuclear polarisation by optical pumping, efficient near 51 mT, and nuclear survival during readout. Alternating the spin that is read removes the conflict, at 419--624 repetitions. The registers are not mutually entangled, no computational advantage is claimed, and no device has been built.
+\end{abstract}
+\maketitle
+\section{Introduction}
+The electron and nuclear spins of a nitrogen-vacancy (NV) centre form a two-qubit register that operates at room temperature. Programmable two-qubit circuits \cite{Wu2019}, a two-qubit gate fidelity of 0.992 \cite{Rong2015} and decoherence-protected gates \cite{vanderSar2012} have been demonstrated. A three-qubit search on a commercial NV processor at ambient conditions has also been reported \cite{Gemsheim2026}. Optical readout remains the limiting operation. Conventional fluorescence detection requires averaging over many preparations, whereas spin-to-charge conversion brings the readout noise to within a factor of three of the projection limit \cite{Shields2015}. Adaptive rules that end a measurement once a prescribed confidence is reached have been applied to a single charge readout \cite{DAnjou2016}, and 108 NV centres have been measured in parallel \cite{Cambria2025}.
+
+We combine these elements in a modular design of $M$ independent registers, each stopped by a sequential test, and derive its error bound, its cost in repetitions and its operating field. All results are calculated. An earlier version of the design \cite{Kurilo2026} assumed near-unit single-shot readout; that assumption is withdrawn here.
+\section{Register}
+For a field $B$ along the NV axis, the ground-state Hamiltonian of the electron ($S=1$) and the $^{15}$N nucleus ($I=1/2$) is
+\begin{equation}
+\frac{H}{h}=DS_z^2+\gamma_eBS_z+\gamma_nBI_z+A_\parallel S_zI_z+A_\perp(S_xI_x+S_yI_y),
+\end{equation}
+with $D=2870$ MHz, $A_\parallel=3.03$ MHz and $A_\perp=3.65$ MHz \cite{Felton2009}. The register is the subspace $m_s\in\{0,-1\}$, $m_I=\pm1/2$. A conditional gate rotates the electron by $\pi$ for one nuclear state only. The off-resonant branch completes a full turn if
+\begin{equation}
+\Omega=A_\parallel/\sqrt3=1.75\ \text{MHz},\quad t_g=1/(2\Omega)=286\ \text{ns}.
+\end{equation}
+Within a two-level electron model, and averaged over quasi-static Gaussian dephasing with $T_2^*=2\ \mu$s, the gate fidelity up to local phases is 0.995. It rises to 0.9998 for $T_2^*=10\ \mu$s.
+\section{Measurement}
+Two-colour readout is a binary measurement with effects
+\begin{equation}
+E_1=\beta_0|0\rangle\langle0|+\beta_1|{-1}\rangle\langle{-1}|,\quad E_0=\mathbb 1-E_1.
+\end{equation}
+Shields \emph{et al.} measured $\beta_0=0.162$ and $\beta_1=0.504$ at room temperature \cite{Shields2015}. The contrast is $C=\beta_1-\beta_0=0.342$ and the single-shot fidelity at equal priors $(1+C)/2=0.67$. The readout noise $\sigma_R=[(\beta_0+\beta_1)(2-\beta_0-\beta_1)]^{1/2}/C=2.76$ agrees with the reported $2.76\pm0.09$.
+
+Let $x\in\{00,01,10,11\}$ be the correct outcome and $o$ the recorded pair of bits. With circuit success $s$, modelled as depolarisation $\eta=\frac43(1-s)$, and nuclear flip probability $q$ during the first readout,
+\begin{multline}
+K(o|x)=\sum_y\Big[(1-\eta)\delta_{xy}+\frac\eta4\Big]p(o_e|y_e)\\\times\big[(1-q)p(o_n|y_n)+q\,p(o_n|\bar y_n)\big],
+\end{multline}
+where $p$ follows from $E_0$ and $E_1$, corrected for a charge-assignment error of 1.9\% \cite{DAnjou2016}. Measured algorithm success probabilities range from 0.81 to 0.93 \cite{Wu2019}; we take these limits for $s$ and assume $q=0.02$.
+\section{Sequential inference}
+The circuit is assumed to have a deterministic outcome and successive runs to be independent. After $n$ runs,
+\begin{equation}
+\Lambda_n(x,y)=\sum_{i=1}^n\ln\frac{K(o_i|x)}{K(o_i|y)}.
+\end{equation}
+A register stops at the first $n$ for which some $x$ satisfies $\Lambda_n(x,y)\geq A$ for every $y\neq x$, with $A=\ln(3M/\varepsilon)$.
+\begin{theorem}
+If $K$ is the true distribution, the probability that at least one of $M$ registers stops at an incorrect outcome is at most $\varepsilon$.
+\end{theorem}
+\begin{proof}
+Let $x$ be correct. For each $y\neq x$, $e^{\Lambda_n(y,x)}$ is a non-negative martingale with unit mean. Stopping at $y$ requires $\Lambda_n(y,x)\geq A$, which by Ville's inequality has probability at most $e^{-A}$. Summing over three alternatives and $M$ registers gives $3Me^{-A}=\varepsilon$.
+\end{proof}
+\begin{proposition}
+To leading order, $\mathbb E[N]\simeq\ln(3M/\varepsilon)/\min_{y\neq x}D_{\mathrm{KL}}(K_x\|K_y)$.
+\end{proposition}
+This is Wald's identity with the overshoot neglected. It gives 55--81 runs for $M=1$; simulation gives 66--97 (Table~\ref{t}). Since $D_{\mathrm{KL}}\propto C^2$ at small contrast, doubling the contrast divides the runs by about four, whereas replication adds only a logarithm. Repetition raises statistical confidence and leaves $T_2$ unchanged.
+\begin{table}[b]
+\caption{\label{t}Runs required for $\varepsilon=10^{-4}$, from 50\,000 simulated registers. Ranges: $s=0.93$ to $s=0.81$.}
+\begin{ruledtabular}\begin{tabular}{rrr}
+$M$&Mean per register&Last register, 95th percentile\\
+1&66--97&109--162\\10&79--116&171--254\\50&88--129&213--322\end{tabular}\end{ruledtabular}
+\end{table}
+\section{Replication}
+Given one valid register, replication requires no quantum link, and the theorem extends to $M$ copies at logarithmic cost. The dipolar coupling between registers at distance $r$ is at most $2D_0/r^3$ with $D_0=52.04$ MHz nm$^3$, that is, 0.10 Hz at 1 $\mu$m. Optical addressing, microwave cross-talk and uniformity remain open.
+\begin{proposition}
+The joint state of $M$ independent registers is a product state and is simulated classically with resources linear in $M$.
+\end{proposition}
+One hundred spins in fifty registers are therefore not equivalent to a processor of one hundred entangled qubits.
+\section{Operating field}
+Each optical cycle visits the excited state, where $|0,-\frac12\rangle$ and $|{-1},+\frac12\rangle$ cross near 51 mT. There optical pumping polarises $^{15}$N above 98\% \cite{Jacques2009}; by the same mechanism it destroys an unknown nuclear state. Figure~\ref{f} shows the flip probability per cycle, obtained by diagonalising the excited-state Hamiltonian ($D=1420$ MHz, lifetime 12 ns) with the $^{14}$N hyperfine constant \cite{Hopper2018} scaled to $^{15}$N, 56 MHz. It is $1.4\times10^{-3}$ at 6 mT, 0.20 at 51 mT and $6\times10^{-5}$ at 250 mT. Ionisation is omitted, so these values are lower estimates: nuclear depolarisation times of 4.7 $\mu$s at 6.1 mT \cite{Chakraborty2017} and 16.6 $\mu$s under 594 nm light at 2.8 mT \cite{Rao2019} have been measured.
+\begin{figure}[t]
+\includegraphics[width=\columnwidth]{nuclear-flip-en.png}
+\caption{\label{f}Calculated nuclear flip probability per optical cycle. Single-shot nuclear readout has been demonstrated above 250 mT \cite{Neumann2010}.}
+\end{figure}
+
+Two regimes follow. Near 51 mT the nucleus is polarised optically, and the electron and the nucleus are read in alternate runs. Above 250 mT joint readout is possible, with the nucleus initialised by measurement. The first uses only demonstrated operations and is adopted here. Fifty registers then require 419--624 runs at the 95th percentile. Correlations between the two bits are not recorded, so the circuit outcome must be deterministic.
+\section{Discussion}
+The proposal reduces to the validation of one register. Its critical assumption is $q$: with $q=0.20$ and $s=0.81$, joint readout requires 797 runs, and at $q=1/2$ the nuclear bit carries no information. Four limitations remain. The optical model has no charge dynamics. Persistent errors are not reduced by repetition. Parallel spin-to-charge conversion has been applied to one centre at a time, with a shot duration near 70 ms \cite{Cambria2025}, so fifty simultaneous conversions are unproven. Circuits with random outcomes require estimation rather than hypothesis testing. The measured inputs come from different samples and fields, and their combination in one device has not been tested.
+\section*{Data and code}
+Programs and numerical results are in the \href{https://github.com/diegoalonsok-png/carbon-quantum-lab/tree/main/validation}{public repository} (\texttt{machine\_theory}, \texttt{published\_benchmarks} and \texttt{alternating\_readout}, 10 December 2026). Computational checks and drafting were carried out with AI assistance; they are not independent review.
+\begin{thebibliography}{16}
+\bibitem{Wu2019}Y. Wu \emph{et al.}, npj Quantum Inf. \textbf{5}, 9 (2019), \href{https://doi.org/10.1038/s41534-019-0129-z}{doi:10.1038/s41534-019-0129-z}.
+\bibitem{Rong2015}X. Rong \emph{et al.}, Nat. Commun. \textbf{6}, 8748 (2015), \href{https://doi.org/10.1038/ncomms9748}{doi:10.1038/ncomms9748}.
+\bibitem{vanderSar2012}T. van der Sar \emph{et al.}, Nature \textbf{484}, 82 (2012), \href{https://doi.org/10.1038/nature10900}{doi:10.1038/nature10900}.
+\bibitem{Gemsheim2026}S. Gemsheim \emph{et al.}, \href{https://arxiv.org/abs/2609.13022}{arXiv:2609.13022} (2026).
+\bibitem{Shields2015}B. J. Shields \emph{et al.}, Phys. Rev. Lett. \textbf{114}, 136402 (2015), \href{https://doi.org/10.1103/PhysRevLett.114.136402}{doi:10.1103/PhysRevLett.114.136402}.
+\bibitem{DAnjou2016}B. D'Anjou \emph{et al.}, Phys. Rev. X \textbf{6}, 011017 (2016), \href{https://doi.org/10.1103/PhysRevX.6.011017}{doi:10.1103/PhysRevX.6.011017}.
+\bibitem{Cambria2025}M. Cambria \emph{et al.}, Phys. Rev. X \textbf{15}, 031015 (2025), \href{https://doi.org/10.1103/jdzq-jbfz}{doi:10.1103/jdzq-jbfz}.
+\bibitem{Kurilo2026}D. A. Kurilo, Zenodo (2026), \href{https://doi.org/10.5281/zenodo.24992785}{doi:10.5281/zenodo.24992785}.
+\bibitem{Felton2009}S. Felton \emph{et al.}, Phys. Rev. B \textbf{79}, 075203 (2009), \href{https://doi.org/10.1103/PhysRevB.79.075203}{doi:10.1103/PhysRevB.79.075203}.
+\bibitem{Jacques2009}V. Jacques \emph{et al.}, Phys. Rev. Lett. \textbf{102}, 057403 (2009), \href{https://doi.org/10.1103/PhysRevLett.102.057403}{doi:10.1103/PhysRevLett.102.057403}.
+\bibitem{Hopper2018}D. A. Hopper \emph{et al.}, \href{https://arxiv.org/abs/1809.05237}{arXiv:1809.05237} (2018).
+\bibitem{Chakraborty2017}T. Chakraborty, J. Zhang, and D. Suter, New J. Phys. \textbf{19}, 073030 (2017), \href{https://doi.org/10.1088/1367-2630/aa7727}{doi:10.1088/1367-2630/aa7727}.
+\bibitem{Rao2019}K. R. K. Rao, Y. Wang, J. Zhang, and D. Suter, \href{https://arxiv.org/abs/1902.10513}{arXiv:1902.10513} (2019).
+\bibitem{Neumann2010}P. Neumann \emph{et al.}, Science \textbf{329}, 542 (2010), \href{https://doi.org/10.1126/science.1189075}{doi:10.1126/science.1189075}.
+\end{thebibliography}
+\end{document}
