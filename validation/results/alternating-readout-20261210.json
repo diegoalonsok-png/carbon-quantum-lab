@@ -1,0 +1,119 @@
+{
+ "success 0.93": {
+  "joint, flip 0.02": {
+   "1": {
+    "mean": 65.9161,
+    "p95_last": 110.0,
+    "unresolved": 0,
+    "wrong": 1
+   },
+   "50": {
+    "mean": 87.7879,
+    "p95_last": 216.04999999999995,
+    "unresolved": 0,
+    "wrong": 0
+   }
+  },
+  "joint, flip 0.2": {
+   "1": {
+    "mean": 145.4256,
+    "p95_last": 264.0,
+    "unresolved": 0,
+    "wrong": 2
+   },
+   "50": {
+    "mean": 198.4366,
+    "p95_last": 558.0999999999999,
+    "unresolved": 0,
+    "wrong": 0
+   }
+  },
+  "joint, flip 0.4": {
+   "1": {
+    "mean": 1300.6589,
+    "p95_last": 2389.0,
+    "unresolved": 0,
+    "wrong": 0
+   },
+   "50": {
+    "mean": 1794.49565,
+    "p95_last": 5134.949999999996,
+    "unresolved": 0,
+    "wrong": 0
+   }
+  },
+  "alternating": {
+   "1": {
+    "mean": 126.04385,
+    "p95_last": 209.0,
+    "unresolved": 0,
+    "wrong": 1
+   },
+   "50": {
+    "mean": 167.77045,
+    "p95_last": 419.1999999999998,
+    "unresolved": 0,
+    "wrong": 0
+   }
+  }
+ },
+ "success 0.81": {
+  "joint, flip 0.02": {
+   "1": {
+    "mean": 97.4617,
+    "p95_last": 163.0,
+    "unresolved": 0,
+    "wrong": 0
+   },
+   "50": {
+    "mean": 130.3196,
+    "p95_last": 323.0999999999999,
+    "unresolved": 0,
+    "wrong": 0
+   }
+  },
+  "joint, flip 0.2": {
+   "1": {
+    "mean": 212.1213,
+    "p95_last": 385.0,
+    "unresolved": 0,
+    "wrong": 1
+   },
+   "50": {
+    "mean": 291.33885,
+    "p95_last": 795.1499999999999,
+    "unresolved": 0,
+    "wrong": 1
+   }
+  },
+  "joint, flip 0.4": {
+   "1": {
+    "mean": 1893.9264,
+    "p95_last": 3483.0,
+    "unresolved": 0,
+    "wrong": 1
+   },
+   "50": {
+    "mean": 2626.12205,
+    "p95_last": 7442.849999999999,
+    "unresolved": 0,
+    "wrong": 0
+   }
+  },
+  "alternating": {
+   "1": {
+    "mean": 187.086,
+    "p95_last": 312.0,
+    "unresolved": 0,
+    "wrong": 1
+   },
+   "50": {
+    "mean": 251.986,
+    "p95_last": 624.2499999999998,
+    "unresolved": 0,
+    "wrong": 0
+   }
+  }
+ },
+ "joint, flip 0.5": "never resolves: the second bit carries no information"
+}
