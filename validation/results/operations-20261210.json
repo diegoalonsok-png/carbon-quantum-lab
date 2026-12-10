@@ -1,0 +1,47 @@
+{
+ "levels_51mT": {
+  "electron_lines_MHz": [
+   1438.9611784267288,
+   1441.9896285045531
+  ],
+  "nuclear_ms0_kHz": 223.19458237718527,
+  "nuclear_msm1_kHz": 2805.255495447227,
+  "min_label_purity": 0.999996783939126
+ },
+ "gate_fidelity_vs_detuning_sigma": {
+  "10 kHz": 0.9999627435517338,
+  "25 kHz": 0.9997672128454088,
+  "50 kHz": 0.9990697881854962,
+  "60 kHz": 0.9986612853412338,
+  "112.5 kHz": 0.9953163532271849
+ },
+ "kHz_per_uT": 28.03,
+ "kHz_per_K": 75.0,
+ "photons_7_6ms": {
+  "nv_minus": 5.472,
+  "nv0": 0.38
+ },
+ "offresonant_excitation_detuning_MHz_for_1e_3": 55.339859052946636,
+ "scheduler": {
+  "slot_us": 21.6,
+  "round_ms": {
+   "fast": 1.58,
+   "accurate": 8.68,
+   "camera": 63.08
+  },
+  "total_s": {
+   "fast": [
+    0.98276,
+    1.47572
+   ],
+   "accurate": [
+    3.5501199999999997,
+    5.17328
+   ],
+   "camera": [
+    25.799719999999997,
+    37.59568
+   ]
+  }
+ }
+}

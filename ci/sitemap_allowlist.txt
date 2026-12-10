@@ -28,3 +28,11 @@ site/diamond-machine-es.html
 site/pre-submission-review-20261206.html
 site/research-roadmap.html
 site/research-roadmap-es.html
+site/operational-architecture.html
+site/operational-architecture-es.html
+site/publications-es.html
+site/object-c7-1-es.html
+site/physical-parameters-es.html
+site/mathematical-errata-es.html
+site/research-integrity-es.html
+site/archived-dossier.html
