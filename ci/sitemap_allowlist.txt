@@ -23,3 +23,5 @@ site/scientific-reference.html
 site/experimental-benchmarks.html
 site/mathematical-errata.html
 site/research-register.html
+site/diamond-machine.html
+site/diamond-machine-es.html
