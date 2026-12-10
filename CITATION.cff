@@ -68,7 +68,7 @@ preferred-citation:
   authors:
     - family-names: Kurilo
       given-names: Diego A.
-    orcid: "https://orcid.org/0009-0004-3527-1588"
+      orcid: "https://orcid.org/0009-0004-3527-1588"
   publisher:
     name: Zenodo
   version: "v8"
