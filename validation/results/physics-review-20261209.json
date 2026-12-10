@@ -1,0 +1,55 @@
+{
+  "status": "MODEL ONLY",
+  "D0_MHz_nm3": 52.04001236608396,
+  "parallel_axes": {
+    "J_kHz": -246.70820677147276,
+    "f1_MHz": 2799.9374999999977,
+    "f2_MHz": 2799.9374999999977,
+    "resonant_exchange_kHz": 123.35410338613428,
+    "note": "transitions coincide: not individually addressable"
+  },
+  "mixed_axes": {
+    "2.0 mT": {
+      "J_kHz": -69.35900776943527,
+      "separation_MHz": 38.82258224389943
+    },
+    "2.5 mT": {
+      "J_kHz": -66.18664876759794,
+      "separation_MHz": 48.98158731238436
+    },
+    "3.0 mT": {
+      "J_kHz": -63.02001232643306,
+      "separation_MHz": 59.32104242752712
+    }
+  },
+  "mixed_threshold_45kHz_nm": 8.529309807906792,
+  "mixed_random_direction": {
+    "median_abs_J_kHz": 73.80163784432625,
+    "fraction_above_45kHz": 0.66325
+  },
+  "gate_sigma20kHz": {
+    "T2=100us": {
+      "no_echo": 0.634781374874062,
+      "simultaneous_echo": 0.9311496327062901
+    },
+    "T2=300us": {
+      "no_echo": 0.6524767131172811,
+      "simultaneous_echo": 0.9754285589500344
+    },
+    "T2=650us": {
+      "no_echo": 0.6574901239533808,
+      "simultaneous_echo": 0.988048491971866
+    }
+  },
+  "planning": {
+    "P_at_least_5_of_529": 0.42686538855106904,
+    "sites_for_90_percent": 985,
+    "p_site_assumed": 0.0081
+  },
+  "genesis_mean_shots": {
+    "archived_readout_contrast": 5.47315,
+    "contrast 0.6": 19.868,
+    "contrast 0.45": 37.5487,
+    "contrast 0.36": 57.7208
+  }
+}
