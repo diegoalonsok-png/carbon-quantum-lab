@@ -1,0 +1,57 @@
+{
+ "moire": {
+  "period_nm": 4.78283,
+  "J_kHz": 475.643,
+  "tCZ_us": 1.05121,
+  "F_avg_dephasing_T2_38us": 0.978321
+ },
+ "ring": {
+  "radius_nm": 19.5984,
+  "J_kHz": 15.4193,
+  "hop_kHz": 7.70963,
+  "nearest": [
+   0.987539,
+   322.75
+  ],
+  "all": [
+   0.651566,
+   149.25
+  ],
+  "mean_transfer_disorder_1kHz": 0.604859,
+  "mean_transfer_disorder_3kHz": 0.349958,
+  "mean_transfer_disorder_10kHz": 0.0717577,
+  "mean_transfer_disorder_100kHz": 0.00412526
+ },
+ "magic": {
+  "angle_deg": 54.7356,
+  "J0_kHz": 6.505,
+  "tol_deg_1kHz": 3.11408,
+  "P_abs_J_below_1kHz_sigma_0.5nm": 0.969032,
+  "P_abs_J_below_1kHz_sigma_1nm": 0.72447,
+  "P_abs_J_below_1kHz_sigma_2nm": 0.43736,
+  "P_abs_J_below_1kHz_sigma_3nm": 0.32652
+ },
+ "capacitor": {
+  "signal_uV_per_electron": 160.218,
+  "kTC_noise_electrons": 12.7026,
+  "repetitions_SNR5_one_electron": 4033.89
+ },
+ "array": {
+  "independent_gain_25": 5.0,
+  "ring12_diameter_um": 3.8637,
+  "ring12_highest_harmonic": 6.0
+ },
+ "compute": {
+  "J_kHz": [
+   6.505,
+   13.01
+  ],
+  "tCZ_us": [
+   38.432,
+   76.864
+  ]
+ },
+ "vector": {
+  "sigma_component_over_sigma_axis": 0.866025
+ }
+}

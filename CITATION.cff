@@ -6,6 +6,7 @@ type: software
 authors:
   - family-names: Kurilo
     given-names: Diego A.
+    orcid: "https://orcid.org/0009-0004-3527-1588"
     affiliation: "Independent researcher, Buenos Aires, Argentina"
     email: diegoalonsok@gmail.com
 repository-code: "https://github.com/diegoalonsok-png/carbon-quantum-lab"
@@ -64,6 +65,7 @@ preferred-citation:
   authors:
     - family-names: Kurilo
       given-names: Diego A.
+    orcid: "https://orcid.org/0009-0004-3527-1588"
   publisher:
     name: Zenodo
   version: "v8"
@@ -75,6 +77,7 @@ references:
     authors:
       - family-names: Kurilo
         given-names: Diego A.
+    orcid: "https://orcid.org/0009-0004-3527-1588"
     year: 2026
     version: "v2"
     doi: 10.5281/zenodo.24990329
@@ -84,6 +87,7 @@ references:
     authors:
       - family-names: Kurilo
         given-names: Diego A.
+    orcid: "https://orcid.org/0009-0004-3527-1588"
     year: 2026
     version: "V1"
     doi: 10.5281/zenodo.24992785
@@ -93,6 +97,7 @@ references:
     authors:
       - family-names: Kurilo
         given-names: Diego A.
+    orcid: "https://orcid.org/0009-0004-3527-1588"
     year: 2026
     doi: 10.5281/zenodo.24783183
     url: "https://github.com/diegoalonsok-png/carbon-quantum-lab/blob/main/publications/manuscripts/B-c7-vertical-pairs/C7-vertical-pairs.pdf"
@@ -101,6 +106,7 @@ references:
     authors:
       - family-names: Kurilo
         given-names: Diego A.
+    orcid: "https://orcid.org/0009-0004-3527-1588"
     year: 2026
     doi: 10.5281/zenodo.24783183
     url: "https://github.com/diegoalonsok-png/carbon-quantum-lab/blob/main/publications/manuscripts/A-hybrid-sensor/hybrid-NV-graphene-sensor.pdf"
@@ -109,6 +115,7 @@ references:
     authors:
       - family-names: Kurilo
         given-names: Diego A.
+    orcid: "https://orcid.org/0009-0004-3527-1588"
     year: 2026
     doi: 10.5281/zenodo.24783183
     url: "https://github.com/diegoalonsok-png/carbon-quantum-lab/blob/main/publications/2026-12-03-validation-note/CQL-TN-2026-01-validation.pdf"
