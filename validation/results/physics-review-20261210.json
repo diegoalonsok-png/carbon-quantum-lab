@@ -1,0 +1,190 @@
+{
+ "status": "MODEL ONLY",
+ "pulses": {
+  "2 MHz": {
+   "nitrogen_unpolarised": 0.5928393856643387,
+   "nitrogen_polarised": 0.9930167508646528
+  },
+  "3 MHz": {
+   "nitrogen_unpolarised": 0.6455401675696083,
+   "nitrogen_polarised": 0.9884029484607784
+  },
+  "5 MHz": {
+   "nitrogen_unpolarised": 0.746376149176186,
+   "nitrogen_polarised": 0.9735748519537115
+  },
+  "8 MHz": {
+   "nitrogen_unpolarised": 0.8435539237294156,
+   "nitrogen_polarised": 0.9457825369508939
+  },
+  "12 MHz": {
+   "nitrogen_unpolarised": 0.8113958977560889,
+   "nitrogen_polarised": 0.8966392099580599
+  }
+ },
+ "best_with_T2": {
+  "100 us": {
+   "nitrogen_unpolarised": 0.7953471442172734,
+   "nitrogen_polarised": 0.9362685831255251
+  },
+  "300 us": {
+   "nitrogen_unpolarised": 0.8268778148735513,
+   "nitrogen_polarised": 0.973385930632196
+  },
+  "650 us": {
+   "nitrogen_unpolarised": 0.8357791160909005,
+   "nitrogen_polarised": 0.9838643849012975
+  }
+ },
+ "fabrication": {
+  "straggle_2.5_nm": {
+   "median_separation_nm": 5.440351020759469,
+   "usable_fraction_of_pairs": 0.569185,
+   "molecules_at_pair_yield_0.001": 14042,
+   "molecules_at_pair_yield_0.01": 1403,
+   "molecules_at_pair_yield_0.04": 350
+  },
+  "straggle_3.5_nm": {
+   "median_separation_nm": 7.604876161987624,
+   "usable_fraction_of_pairs": 0.4239725,
+   "molecules_at_pair_yield_0.001": 18853,
+   "molecules_at_pair_yield_0.01": 1884,
+   "molecules_at_pair_yield_0.04": 470
+  },
+  "straggle_5.0_nm": {
+   "median_separation_nm": 10.871334134242154,
+   "usable_fraction_of_pairs": 0.23932,
+   "molecules_at_pair_yield_0.001": 33400,
+   "molecules_at_pair_yield_0.01": 3339,
+   "molecules_at_pair_yield_0.04": 834
+  }
+ },
+ "machine": {
+  "contrast 0.6": {
+   "1 modules": {
+    "mean_per_module": 18.10194,
+    "median_until_last_module": 17.0,
+    "p95_until_last_module": 29.0,
+    "wrong": 1,
+    "simulated_modules": 50000
+   },
+   "10 modules": {
+    "mean_per_module": 21.13694,
+    "median_until_last_module": 32.0,
+    "p95_until_last_module": 45.0,
+    "wrong": 0,
+    "simulated_modules": 50000
+   },
+   "50 modules": {
+    "mean_per_module": 23.95224,
+    "median_until_last_module": 43.0,
+    "p95_until_last_module": 56.0,
+    "wrong": 0,
+    "simulated_modules": 50000
+   }
+  },
+  "contrast 0.34": {
+   "1 modules": {
+    "mean_per_module": 60.42622,
+    "median_until_last_module": 56.0,
+    "p95_until_last_module": 100.0,
+    "wrong": 0,
+    "simulated_modules": 50000
+   },
+   "10 modules": {
+    "mean_per_module": 73.61146,
+    "median_until_last_module": 112.0,
+    "p95_until_last_module": 159.0,
+    "wrong": 0,
+    "simulated_modules": 50000
+   },
+   "50 modules": {
+    "mean_per_module": 80.23282,
+    "median_until_last_module": 149.0,
+    "p95_until_last_module": 196.04999999999995,
+    "wrong": 0,
+    "simulated_modules": 50000
+   }
+  },
+  "contrast 0.15": {
+   "1 modules": {
+    "mean_per_module": 319.3819,
+    "median_until_last_module": 298.0,
+    "p95_until_last_module": 535.0,
+    "wrong": 2,
+    "simulated_modules": 50000
+   },
+   "10 modules": {
+    "mean_per_module": 380.20642,
+    "median_until_last_module": 585.0,
+    "p95_until_last_module": 831.0,
+    "wrong": 0,
+    "simulated_modules": 50000
+   },
+   "50 modules": {
+    "mean_per_module": 423.90598,
+    "median_until_last_module": 791.0,
+    "p95_until_last_module": 1019.0999999999999,
+    "wrong": 0,
+    "simulated_modules": 50000
+   }
+  }
+ },
+ "assumptions": "circuit infidelity mixing 0.03, nuclear flip during first readout 0.02, deterministic answer, independent repetitions",
+ "error_vs_repetitions": {
+  "k": [
+   1,
+   2,
+   4,
+   6,
+   8,
+   10,
+   15,
+   20,
+   30,
+   40,
+   60,
+   80,
+   100,
+   120,
+   140,
+   160
+  ],
+  "contrast 0.6": [
+   0.3809175,
+   0.381294,
+   0.219158,
+   0.1322025,
+   0.08140649999999999,
+   0.050671999999999995,
+   0.013392500000000002,
+   0.005494499999999999,
+   0.0006825000000000001,
+   7.999999999999999e-05,
+   1e-06,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "contrast 0.34": [
+   0.5612505,
+   0.5612905,
+   0.46007050000000005,
+   0.38618850000000005,
+   0.327894,
+   0.2812235,
+   0.1818745,
+   0.1363095,
+   0.06954,
+   0.036443500000000004,
+   0.0104385,
+   0.003069,
+   0.000904,
+   0.00028700000000000004,
+   8.65e-05,
+   2.3999999999999997e-05
+  ]
+ }
+}
