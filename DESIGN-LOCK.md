@@ -17,3 +17,10 @@ The owner-requested academic consolidation of 9 December is the current byte-lev
 - site/cql-fabrication.css: 36df7c01af46aece6a3578f7890464732c9909e6
 
 Keep both independent design and scientific research locks intact during autonomous work.
+
+## Owner-authorized redesign — 9 December 2026 (22:08, Buenos Aires)
+
+The owner explicitly authorized a redesign of the homepage to raise its academic standard. The former homepage is preserved in full, unabridged, as site/c4-reference-study.html and site/c4-reference-study-es.html; former section anchors redirect there. Stylesheets cql-journal.css and cql-fabrication.css are unchanged. This is the current baseline.
+
+- site/index.html: b4bb98b7547f2c6a6738c444e0ae5cc744a18057
+- site/index-es.html: 94310d307c4d98b427335164518b1b1be4cf216c
