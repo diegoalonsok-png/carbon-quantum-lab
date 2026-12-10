@@ -22,5 +22,5 @@ Keep both independent design and scientific research locks intact during autonom
 
 The owner explicitly authorized a redesign of the homepage to raise its academic standard. The former homepage is preserved in full, unabridged, as site/c4-reference-study.html and site/c4-reference-study-es.html; former section anchors redirect there. Stylesheets cql-journal.css and cql-fabrication.css are unchanged. This is the current baseline.
 
-- site/index.html: 18db52e7d593f360ec10e33c96626926729df086
-- site/index-es.html: 62771c044b5312ebdb65eb10ec52aed0db3807a6
+- site/index.html: 74ccbeb3de350e43203d4786f0c24b8948788e1d
+- site/index-es.html: d8748d2c5aec81f1ed28aaf6e6c9c0caeccf03bd
