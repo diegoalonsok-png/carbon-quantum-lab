@@ -1,0 +1,102 @@
+{
+  "channel": [
+    [
+      0.9093878063365437,
+      0.03591062712399958,
+      0.04599851426272617,
+      0.008703052276734229
+    ],
+    [
+      0.05803092172231931,
+      0.8872675117382217,
+      0.009983086945164657,
+      0.044718479594295646
+    ],
+    [
+      0.06835486874169792,
+      0.009747027064512644,
+      0.8870314518575698,
+      0.034866652336221104
+    ],
+    [
+      0.011574637142735395,
+      0.06652725866347503,
+      0.05643937152474845,
+      0.8654587326690402
+    ]
+  ],
+  "labels": [
+    "00",
+    "01",
+    "10",
+    "11"
+  ],
+  "assumptions": "iid archived synthetic LATE channel; uniform deterministic hypotheses; fixed n; no calibration",
+  "threshold": 0.9999,
+  "results": [
+    {
+      "n": 1,
+      "forced_error": 0.11271362434965754,
+      "coverage": 0,
+      "conditional_error": null
+    },
+    {
+      "n": 2,
+      "forced_error": 0.09377191473507857,
+      "coverage": 0,
+      "conditional_error": null
+    },
+    {
+      "n": 3,
+      "forced_error": 0.022057479583683242,
+      "coverage": 0,
+      "conditional_error": null
+    },
+    {
+      "n": 4,
+      "forced_error": 0.013515141245160985,
+      "coverage": 0.6209639267288366,
+      "conditional_error": 0.00003002042526095555
+    },
+    {
+      "n": 5,
+      "forced_error": 0.004638509203149196,
+      "coverage": 0.7438518954407793,
+      "conditional_error": 0.000020309176959724816
+    },
+    {
+      "n": 6,
+      "forced_error": 0.002375463841100444,
+      "coverage": 0.88563980409134,
+      "conditional_error": 0.000008833216611994634
+    },
+    {
+      "n": 7,
+      "forced_error": 0.0010131796182814836,
+      "coverage": 0.9368969673214991,
+      "conditional_error": 0.000003860413752248806
+    },
+    {
+      "n": 8,
+      "forced_error": 0.00044569857042629925,
+      "coverage": 0.9691454648030456,
+      "conditional_error": 0.0000022358800160956736
+    },
+    {
+      "n": 9,
+      "forced_error": 0.00022276605356620437,
+      "coverage": 0.9869998728944027,
+      "conditional_error": 9.611657783664156e-7
+    },
+    {
+      "n": 10,
+      "forced_error": 0.00008656155471376193,
+      "coverage": 0.9934043117965596,
+      "conditional_error": 6.335346631766447e-7
+    }
+  ],
+  "packet_bytes": 64,
+  "round_us": 245,
+  "records_per_second": 204081.63265306124,
+  "bytes_per_second": 13061224.48979592
+}
