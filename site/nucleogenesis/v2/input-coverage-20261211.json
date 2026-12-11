@@ -1,0 +1,11 @@
+{
+  "source_blob": "ce12b2c4a574ecbe64344d03d7e5183f8dcab143",
+  "source_bytes": 472648,
+  "evaluated_records": 2550,
+  "available_pairs": {
+    "Sn": 2393,
+    "S2n": 2301,
+    "Qalpha": 2377
+  },
+  "status": "Input coverage audit executed in JavaScript; not a Python benchmark or a fit."
+}
