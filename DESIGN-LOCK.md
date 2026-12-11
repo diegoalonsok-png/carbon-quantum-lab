@@ -31,3 +31,10 @@ The owner asked to raise the homepage to the register of a leading research univ
 
 - site/index.html: f17993781adb144fb0fd5ff792209c30de3f828e
 - site/index-es.html: f42523998440c39fc9c7b77bde9dbc63f565a6b1
+
+## Owner-authorized author statement — 11 December 2026 (13:10, Buenos Aires)
+
+Footer author statement added at the owner's request: architect with a specialisation in urban planning (Universidad de Flores, 2008), researcher of the Vitruvian tradition, academic books (Vitruvius critical edition, Biblos, Persia and Ancient Judaism; no novels), ORCID in the official iD format.
+
+- site/index.html: 89c6c165de0184746640c5f48d63501e6c238728
+- site/index-es.html: e6ce0748592f1902a2793a906105f78b3286fc30
