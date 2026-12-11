@@ -1,0 +1,26 @@
+{
+  "inputs": {
+    "p0": 0.162,
+    "p1": 0.504,
+    "magnetic_kHz_per_uT": 28,
+    "thermal_abs_kHz_per_K": 75
+  },
+  "detuning_kHz": {
+    "old_uncorrelated": 72.77643849488652,
+    "new_uncorrelated": 47.623759826372385,
+    "new_worst_correlation": 67.35,
+    "robust_uncorrelated": 34.50829610398056,
+    "robust_worst_correlation": 48.650000000000006
+  },
+  "iid_binary_readout": {
+    "ten_shot_error": 0.11459721782738,
+    "fifty_independent_bits_ten_shot_any_error": 0.997724671452607,
+    "minimum_fixed_shots_one_bit_1e-4": 96,
+    "minimum_fixed_shots_50_bits_joint_1e-4": 147
+  },
+  "zero_failure_trials_95pct": {
+    "0.01": 299,
+    "0.0001": 29956,
+    "2e-06": 1497865
+  }
+}
