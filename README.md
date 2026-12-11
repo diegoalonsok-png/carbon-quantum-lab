@@ -11,6 +11,8 @@
 
 Before modifying Carbon Quantum Lab, read the [master continuity guide](site/CARBON-MEMORIA-MAESTRA.md) ([web edition](site/carbon-memoria-maestra.html)). The author requests preservation of R14/LATE-QSW and all research tracks, not substitution by later readout comparators. [New integrity manifest](research/CARBON-CONTINUITY-LOCK.json); [pinned reference](https://github.com/diegoalonsok-png/carbon-quantum-lab/blob/d4270224ec1c13a301f6e062bfa3ad7975e97277/site/CARBON-MEMORIA-MAESTRA.md). Add dated research notes without modifying frozen files.
 
+**Continuity addendum — 11 December:** [GENESIS Q→B, variable active modules and dual-wavelength optical acquisition](site/genesis-qb-20261211/index.html). Author specifies 1–50 active modules, two readout wavelengths per pair, classical CPU storage and independent reset. [Pinned addendum](https://github.com/diegoalonsok-png/carbon-quantum-lab/tree/db70c927593780684f4123363bef24e429b4e5cb/site/genesis-qb-20261211). No change to the frozen master guide.
+
 ## Current research reference — GENESIS DIAMOND EN (9 December 2026)
 
 **Start here for new modular-computing work:** [EN research centre](site/genesis-en-research.html) · [Original motors and results](research/genesis100-20261208/README.md) · [Published engineering preprint V1, DOI 10.5281/zenodo.24992785](https://doi.org/10.5281/zenodo.24992785).
