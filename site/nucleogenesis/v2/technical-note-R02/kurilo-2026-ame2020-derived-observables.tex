@@ -14,12 +14,12 @@
 \author{Diego A. Kurilo\\[2pt]
 \small Carbon Quantum Lab (independent research programme), Buenos Aires, Argentina\\
 \small ORCID: \href{https://orcid.org/0009-0004-3527-1588}{0009-0004-3527-1588}}
-\date{Technical note CNL-R02 \quad 11 December 2026 \quad Not peer reviewed}
+\date{Technical note CNL-R02, version 2 \quad 11 December 2026 \quad Not peer reviewed}
 \begin{document}
 \maketitle
 
 \begin{abstract}
-One- and two-neutron separation energies ($S_n$, $S_{2n}$) and alpha-decay energies ($Q_\alpha$) are routinely recomputed from atomic mass tables, with uncertainties propagated as if the tabulated masses were independent. We provide a dependency-free Python pipeline that derives these quantities from the AME2020 mass table, excluding extrapolated masses, and we test it against the evaluated reaction-energy tables published with AME2020. Of \num{3558} nuclide records, \num{2550} carry non-extrapolated masses and yield \num{7071} derived values (\num{2393} $S_n$, \num{2301} $S_{2n}$, \num{2377} $Q_\alpha$). Every derived value agrees with the evaluated table to within \SI{0.0011}{keV}, which is the rounding of the published tables, and no difference exceeds the evaluated uncertainty. The uncertainties are a different matter. Propagation without mass covariances overestimates the evaluated uncertainty by more than 10\,\% for 15.8\,\%, 11.4\,\% and 25.2\,\% of the $S_n$, $S_{2n}$ and $Q_\alpha$ values, and by factors up to 111, 47 and 141. For $Q_\alpha$ of nuclei with $A\geq 150$, more than half of the values are affected. The diagonal approximation never underestimates the evaluated uncertainty by more than 6.2\,\%. The note makes no new physical claim. Its contribution is a verified, reproducible reference implementation and a quantitative statement of when the common independence assumption is inadequate.
+One- and two-neutron separation energies ($S_n$, $S_{2n}$) and alpha-decay energies ($Q_\alpha$) are routinely recomputed from atomic mass tables, with uncertainties propagated as if the tabulated masses were independent. We provide a dependency-free Python pipeline that derives these quantities from the AME2020 mass table, excluding extrapolated masses, and we test it against the evaluated reaction-energy tables published with AME2020. Of \num{3558} nuclide records, \num{2550} carry non-extrapolated masses and yield \num{7071} derived values (\num{2393} $S_n$, \num{2301} $S_{2n}$, \num{2377} $Q_\alpha$). Every derived value agrees with the evaluated table to within \SI{0.0011}{keV}, which is the rounding of the published tables, and no difference exceeds the evaluated uncertainty. The uncertainties are a different matter. Propagation without mass covariances overestimates the evaluated uncertainty by more than 10\,\% for 15.8\,\%, 11.4\,\% and 25.2\,\% of the $S_n$, $S_{2n}$ and $Q_\alpha$ values, and by factors up to 111, 47 and 141. For $Q_\alpha$ of nuclei with $A\geq 150$, more than half of the values are affected. The diagonal approximation never underestimates the evaluated uncertainty by more than 6.2\,\%. Inverting the evaluated uncertainties gives the correlation coefficient between the two masses of each observable: all \num{7065} implied coefficients are compatible with $|\rho|\le 1$ once the rounding of every printed uncertainty is taken into account, no well-determined coefficient is below $-0.1$, and for $Q_\alpha$ with $A\ge150$ one quarter exceed 0.9. The note makes no new physical claim. Its contribution is a verified, reproducible reference implementation and a quantitative statement of when the common independence assumption is inadequate.
 \end{abstract}
 
 \section{Introduction}
@@ -57,7 +57,7 @@ $Q_\alpha$ & \num{2377} & 0.0010 & 25.2\,\% & 15.0\,\% & 6.54 & 141.4 \\
 
 \paragraph{Uncertainties.} The median of $R$ is 1.000 for the three observables: for most nuclides the masses involved are, to good approximation, uncorrelated. The distribution, however, has a long upper tail (Fig.~\ref{fig:ratio}). The largest ratios occur for $S_n$ of $^{130}$I and $^{128}$I ($R=111$ and 109), $S_{2n}$ of $^{26}$O ($R=47$), and $Q_\alpha$ of $^{105}$Te and $^{252}$Es ($R=141$ and 139). For $Q_\alpha$ the effect depends strongly on mass number: $R>1.1$ for 5.1\,\% of the \num{1360} values with $A<150$ and for 52.0\,\% of the \num{1017} values with $A\geq150$ (median $R=1.16$ in the latter group).
 
-\paragraph{Lower tail.} The ratio falls below 0.999 in 73 cases, with a minimum of 0.938 ($S_n$ of $^4$He). Eleven of these are explained by the rounding of the published uncertainties; the others indicate small anticorrelations that the diagonal formula cannot represent. In no case does the diagonal approximation underestimate the evaluated uncertainty by more than 6.2\,\%.
+\paragraph{Lower tail.} The ratio falls below 0.999 in 73 cases, with a minimum of 0.938 ($S_n$ of $^4$He); in no case does the diagonal approximation underestimate the evaluated uncertainty by more than 6.2\,\%. Section~\ref{sec:rho} shows that almost all of these cases are explained by the rounding of the printed uncertainties.
 
 \begin{figure}[ht]
 \centering
@@ -66,8 +66,21 @@ $Q_\alpha$ & \num{2377} & 0.0010 & 25.2\,\% & 15.0\,\% & 6.54 & 141.4 \\
 \label{fig:ratio}
 \end{figure}
 
+\section{Implied correlations and internal consistency}\label{sec:rho}
+If the correlation of the neutron and $^4$He masses with the others is neglected (their uncertainties are below \SI{0.001}{keV}), the evaluated uncertainty of each observable fixes the correlation coefficient $\rho$ between the two nuclide masses involved,
+\begin{equation}
+\rho = \frac{\sigma_1^2 + \sigma_2^2 + \sigma_\text{ref}^2 - \sigma_\text{AME}^2}{2\,\sigma_1\sigma_2},
+\end{equation}
+where $\sigma_\text{ref}$ is $\sigma_n$, $2\sigma_n$ or $\sigma_\alpha$. Because every printed uncertainty is rounded, we evaluate $\rho$ at all corners of the rounding intervals of $\sigma_1$, $\sigma_2$, $\sigma_\text{ref}$ and $\sigma_\text{AME}$ and report the resulting interval. A coefficient outside $[-1,1]$ for every corner would reveal an internal inconsistency of the published tables.
+
+\paragraph{Consistency.} All \num{7065} pairs with non-zero mass uncertainties are compatible with $|\rho|\le1$. Fourteen central values lie outside this range before rounding is considered; all belong to nuclides with $A\le18$ in which one of the two masses is known to better than \SI{0.0003}{keV}, so that the rounding interval of $\rho$ is wide. The published mass and reaction-energy tables are therefore mutually consistent at the precision at which they are printed.
+
+\paragraph{Distribution.} Restricting to the pairs whose rounding interval for $\rho$ is narrower than 0.1 (\num{2322} $S_n$, \num{2227} $S_{2n}$, \num{2301} $Q_\alpha$), the median $\rho$ is below $10^{-3}$ for every observable, while $\rho>0.9$ holds for 7.5\,\%, 2.7\,\% and 11.3\,\% of the values respectively. No well-determined coefficient is below $-0.1$. For $Q_\alpha$ the contrast between light and heavy nuclei is sharp: $\rho>0.9$ for 0.6\,\% of \num{1290} pairs with $A<150$ and for 24.8\,\% of \num{1011} pairs with $A\ge150$ (median $\rho=0.33$).
+
+\paragraph{Ratios below one.} Of the 69 cases with $R<0.999$ and non-zero mass uncertainties, 65 are compatible with $\rho=0$ within rounding. Across all pairs, the rounding interval lies entirely below zero for eight pairs, with $|\rho|\le0.065$ in every case; the largest are $S_{2n}$ of $^{172}$Tm ($\rho=-0.065$) and $S_n$, $S_{2n}$ of $^{37}$Cl ($\rho=-0.026$, $-0.042$). Small negative correlations of this size can arise in a least-squares adjustment when two masses are linked through a third, but they are negligible for any practical use of the uncertainties.
+
 \section{Discussion}
-The overestimation is what one expects when two masses are determined largely by the same measurement. A precisely measured reaction or decay energy fixes the mass difference between two nuclides much better than either absolute mass, so their uncertainties are strongly and positively correlated, and the uncertainty of their difference is small. Treating the masses as independent discards this information. The concentration of large ratios in $Q_\alpha$ for heavy nuclei is consistent with masses linked through measured alpha-decay chains. Neither interpretation is tested here beyond this pattern; the note establishes the size and the distribution of the effect, not its microscopic cause in each case.
+The overestimation is what one expects when two masses are determined largely by the same measurement. A precisely measured reaction or decay energy fixes the mass difference between two nuclides much better than either absolute mass, so their uncertainties are strongly and positively correlated, and the uncertainty of their difference is small. Treating the masses as independent discards this information. The concentration of large ratios, and of implied correlations close to unity, in $Q_\alpha$ for heavy nuclei is consistent with masses linked through measured alpha-decay chains. This interpretation is not tested nuclide by nuclide, which would require the AME input data or covariance matrix; the note establishes the size and the distribution of the effect, not its microscopic cause in each case.
 
 Two practical conclusions follow. First, a recomputation from the mass table reproduces the evaluated values exactly and may be used where the evaluated tables do not cover the required selection. Second, its quadrature uncertainties are conservative, never short by more than 6.2\,\% in this data set, but may be too large by one to two orders of magnitude. Wherever the uncertainty enters a fit, a weighting or a statistical test, the evaluated tables, or the AME covariance information, should be preferred; this applies in particular to $Q_\alpha$ for $A\geq150$.
 
@@ -75,7 +88,14 @@ Two practical conclusions follow. First, a recomputation from the mass table rep
 Only ground-state values and only the three observables listed are examined. The evaluated uncertainties are taken as the reference without reconstructing the AME covariance matrix. Input files were obtained from mirrors whose integrity was verified by agreement between independent copies and by internal consistency, not by comparison with the IAEA distribution, which was not reachable from the computing environment. No laboratory measurement was made.
 
 \section{Reproducibility and data availability}\label{sec:repro}
-The scripts are \texttt{ame2020\_observables.py} (values), \texttt{ame2020\_uncertainty\_diagonal.py} (values and diagonal uncertainties) and \texttt{ame2020\_official\_comparison.py} (comparison). They are available, with the per-nuclide comparison table and its summary, in the Carbon Quantum Lab repository, directory \url{https://github.com/diegoalonsok-png/carbon-quantum-lab/tree/main/site/nucleogenesis/v2}. The same directory contains the earlier JavaScript outputs; the Python scripts reproduce them exactly. The engines run with Python~3.8 or later and require no external package.
+The scripts are:
+\begin{itemize}\setlength\itemsep{0pt}
+\item \texttt{ame2020\_observables.py}: derived values;
+\item \texttt{ame2020\_uncertainty\_diagonal.py}: values and diagonal uncertainties;
+\item \texttt{ame2020\_official\_comparison.py}: comparison with the evaluated tables;
+\item \texttt{ame2020\_implied\_correlation.py}: implied correlations and consistency check.
+\end{itemize}
+They are available, with the per-nuclide comparison and correlation tables and their summaries, in the Carbon Quantum Lab repository, directory \url{https://github.com/diegoalonsok-png/carbon-quantum-lab/tree/main/site/nucleogenesis/v2}. The same directory contains the earlier JavaScript outputs; the Python scripts reproduce them exactly. The engines run with Python~3.8 or later and require no external package.
 
 \section*{Statement on assistance}
 Computational checks and drafting were carried out with AI assistance. The author is responsible for the content.
