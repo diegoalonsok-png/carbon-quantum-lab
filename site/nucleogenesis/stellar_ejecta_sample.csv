@@ -1,0 +1,7 @@
+initial_mass_Msun,metallicity_Z,channel,C_Msun,N_Msun,O_Msun
+2,.0001,wind,.02356,.00003870,.009952
+4,.0001,wind,.001988,.01019,.004080
+12,.0001,wind_plus_SN,.1226,.0002164,.2828
+15,.0001,wind_plus_SN,.1646,.0003050,1.176
+20,.0001,wind_plus_SN,.1956,.02320,2.043
+25,.0001,wind_plus_SN,.2037,.02813,.7062
