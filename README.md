@@ -7,6 +7,10 @@
 
 **Academic site:** [English](https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index.html) (reference edition) · [Español](https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index-es.html) (translation)
 
+## 🔒 Mandatory continuity reference — 11 December 2026
+
+Before modifying Carbon Quantum Lab, read the [master continuity guide](site/CARBON-MEMORIA-MAESTRA.md) ([web edition](site/carbon-memoria-maestra.html)). The author requests preservation of R14/LATE-QSW and all research tracks, not substitution by later readout comparators. [New integrity manifest](research/CARBON-CONTINUITY-LOCK.json); [pinned reference](https://github.com/diegoalonsok-png/carbon-quantum-lab/blob/d4270224ec1c13a301f6e062bfa3ad7975e97277/site/CARBON-MEMORIA-MAESTRA.md). Add dated research notes without modifying frozen files.
+
 ## Current research reference — GENESIS DIAMOND EN (9 December 2026)
 
 **Start here for new modular-computing work:** [EN research centre](site/genesis-en-research.html) · [Original motors and results](research/genesis100-20261208/README.md) · [Published engineering preprint V1, DOI 10.5281/zenodo.24992785](https://doi.org/10.5281/zenodo.24992785).
