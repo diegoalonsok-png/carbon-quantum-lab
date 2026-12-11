@@ -1,0 +1,24 @@
+{
+  "source_blob": "ce12b2c4a574ecbe64344d03d7e5183f8dcab143",
+  "method": "Diagonal approximation: mass covariance omitted; shared reference mass coefficient squared; not exact AME uncertainty. Executed in JS.",
+  "observables": {
+    "Sn": {
+      "n": 2393,
+      "median_keV": 9.939820380348932,
+      "p90_keV": 67.60197500216691,
+      "max_keV": 982.3207342707337
+    },
+    "S2n": {
+      "n": 2301,
+      "median_keV": 10.182781779769218,
+      "p90_keV": 64.8173145137501,
+      "max_keV": 1063.7492888405493
+    },
+    "Qalpha": {
+      "n": 2377,
+      "median_keV": 10.368360430776894,
+      "p90_keV": 74.03768938197963,
+      "max_keV": 943.629657254382
+    }
+  }
+}
