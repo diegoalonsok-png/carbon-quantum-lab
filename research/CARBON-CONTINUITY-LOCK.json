@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "created": "2026-12-11",
+  "archive_branch": "archive/carbon-memoria-maestra-20261211-locked",
+  "archive_commit": "d4270224ec1c13a301f6e062bfa3ad7975e97277",
+  "policy": "Owner requested no change, removal or rename without explicit authorization. Future developments must be dated addenda. Existing GENESIS lock remains untouched. Editorial and integrity check; no administrative branch protection verified.",
+  "algorithm": "git blob SHA-1",
+  "files": {
+    "site/CARBON-MEMORIA-MAESTRA.md": "8f03bf9b4c511710354beea5b5d5ac76ca89ba06",
+    "site/carbon-memoria-maestra.html": "92094023f41b4f623715ce474944b8e14444f27e",
+    "site/reset_coherence.py": "b1500fc07784e732ca326d7447814672a491b888",
+    "site/reset_coherence.csv": "83fd2c6e4977805cbaeaa3fda36d314dc843c1f4"
+  }
+}
