@@ -24,3 +24,10 @@ The owner explicitly authorized a redesign of the homepage to raise its academic
 
 - site/index.html: 5b13807c650e12a3d27453b398a2937561ae9af9
 - site/index-es.html: cac3b8e505f082d94552cf0a1811cb5219f7439f
+
+## Owner-authorized academic revision — 11 December 2026
+
+The owner asked to raise the homepage to the register of a leading research university. Text-only corrections; layout and stylesheets unchanged: title "Spin registers in diamond at room temperature" (no claim of quantum computation), analytically derived error bound, precise citation of Cambria et al. 2025, preprint status wording, ORCID in the footer, internal continuity document no longer linked from the homepage footer (the document itself is unchanged under its continuity lock). Preprint links now open scholarly landing pages (site/preprints/) with citation metadata and the PDF.
+
+- site/index.html: f17993781adb144fb0fd5ff792209c30de3f828e
+- site/index-es.html: f42523998440c39fc9c7b77bde9dbc63f565a6b1

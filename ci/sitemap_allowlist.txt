@@ -36,3 +36,6 @@ site/physical-parameters-es.html
 site/mathematical-errata-es.html
 site/research-integrity-es.html
 site/archived-dossier.html
+site/preprints/sequential-readout-2026-12-10.html
+site/preprints/c7-1-two-qubit-register-2026-12-10.html
+site/preprints/hybrid-nv-graphene-2026-12-06.html
