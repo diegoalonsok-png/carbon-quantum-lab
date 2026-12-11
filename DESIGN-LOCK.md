@@ -38,3 +38,10 @@ Footer author statement added at the owner's request: architect with a specialis
 
 - site/index.html: 89c6c165de0184746640c5f48d63501e6c238728
 - site/index-es.html: e6ce0748592f1902a2793a906105f78b3286fc30
+
+## Owner-authorized citation correction — 11 December 2026 (15:30, Buenos Aires)
+
+The owner asked to raise the academic standard of the whole site. Text-only corrections; layout and stylesheets unchanged. The homepage cited GENESIS DIAMOND version 1 (10.5281/zenodo.24992785), whose readout-dependent results version 2 states should not be cited. The programme card, the selected-publications entry and "How to cite" now point to version 2 (10.5281/zenodo.25032510), with version 1 kept as a dated, superseded reference; "How to cite" now lists the current proposal first and keeps C7 v8 with its v14 erratum for the C7-1 register.
+
+- site/index.html: 6e71d2e1fed7872cedc4993bc416426c77baffa3
+- site/index-es.html: 01e3062aa868569437a1a5ede549c3c4a5be2f6a

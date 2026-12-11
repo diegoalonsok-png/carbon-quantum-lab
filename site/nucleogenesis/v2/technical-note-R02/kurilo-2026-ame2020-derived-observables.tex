@@ -14,7 +14,7 @@
 \author{Diego A. Kurilo\\[2pt]
 \small Carbon Quantum Lab (independent research programme), Buenos Aires, Argentina\\
 \small ORCID: \href{https://orcid.org/0009-0004-3527-1588}{0009-0004-3527-1588}}
-\date{Technical note CNL-R02, version 3 \quad 11 December 2026 \quad Not peer reviewed}
+\date{Technical note CNL-R02, version 3.1 \quad 11 December 2026 \quad Not peer reviewed}
 \begin{document}
 \maketitle
 
@@ -28,7 +28,7 @@ The Atomic Mass Evaluation AME2020 \cite{ame1,ame2} publishes recommended atomic
 This note checks a recomputation against the evaluated tables and measures, across the whole table, the size of the error introduced by the independence assumption. The work belongs to the computational annex \emph{Cosmic Nucleogenesis} of Carbon Quantum Lab, where these observables serve as reference energies; it replaces the earlier status ``independent Python reproduction pending'' by an executed and archived check.
 
 \section{Data}
-The mass table is \texttt{mass\_1.mas20.txt} (AME2020, release of 3 March 2021), obtained from the OpenMC repository mirror (Git blob \texttt{ce12b2c4}, SHA-256 \texttt{e8599c6d\ldots 2a3307}). The evaluated reaction-energy tables \texttt{rct1.mas20} (SHA-256 \texttt{e6ba1d22\ldots 18e90}) and \texttt{rct2.mas20} (SHA-256 \texttt{de2d6409\ldots 97f16}) were obtained from two independent open-source repositories that distribute them; both copies are byte-identical. The official source for all three files is the Atomic Mass Data Center (IAEA Nuclear Data Services); a direct comparison with the IAEA files is recommended to any user of this pipeline. The mass table contains \num{3558} nuclide records, of which \num{1008} have extrapolated masses or uncertainties (marked \texttt{\#}). The remaining \num{2550} records are used.
+The mass table is \texttt{mass\_1.mas20.txt} (AME2020, release of 3 March 2021), obtained from the OpenMC repository mirror (Git blob \texttt{ce12b2c4}, SHA-256 \texttt{e8599c6d\ldots 2a3307}). The evaluated reaction-energy tables \texttt{rct1.mas20} (SHA-256 \texttt{e6ba1d22\ldots 18e90}) and \texttt{rct2.mas20} (SHA-256 \texttt{de2d6409\ldots 97f16}) were obtained from two independent open-source repositories that distribute them; both copies are byte-identical. All three files are byte-identical (same SHA-256) to the files distributed by the Atomic Mass Data Center at the IAEA Nuclear Data Services (\texttt{mass\_1.mas20.txt}, \texttt{rct1.mas20.txt}, \texttt{rct2.mas20.txt}), checked on 11 December 2026. The mass table contains \num{3558} nuclide records, of which \num{1008} have extrapolated masses or uncertainties (marked \texttt{\#}). The remaining \num{2550} records are used.
 
 \section{Method}
 With $\Delta(Z,N)$ the atomic mass excess and $\Delta_n$, $\Delta_\alpha$ the mass excesses of the neutron and of $^4$He,
@@ -89,7 +89,7 @@ The distribution also qualifies the evaluators' guidance. The largest effects ar
 Two practical conclusions follow. First, a recomputation from the mass table reproduces the evaluated values exactly and may be used where the evaluated tables do not cover the required selection. Second, its quadrature uncertainties are conservative, never short by more than 6.2\,\% in this data set, but may be too large by one to two orders of magnitude. Wherever the uncertainty enters a weighting or a statistical test, the evaluated tables, or the AME covariance information, should be preferred; this applies in particular to $Q_\alpha$ for $A\geq150$. A tension between a new measurement and the evaluation can be understated by the same factor $R$ if the evaluation's uncertainty is recomputed in quadrature. For global mass-model calibration, where theoretical uncertainties dominate by orders of magnitude, the effect is immaterial \cite{neufcourt}.
 
 \section{Limitations}
-Only ground-state values and only the three observables listed are examined. The evaluated uncertainties are taken as the reference; the correlation coefficients that the Atomic Mass Data Center distributes \cite{ame2} were not used, so the implied coefficients of Section~\ref{sec:rho} are inferred, not compared with the published ones. Input files were obtained from mirrors whose integrity was verified by agreement between independent copies and by internal consistency, not by comparison with the IAEA distribution, which was not reachable from the computing environment. No laboratory measurement was made.
+Only ground-state values and only the three observables listed are examined. The evaluated uncertainties are taken as the reference; the correlation coefficients that the Atomic Mass Data Center distributes \cite{ame2} were not used, so the implied coefficients of Section~\ref{sec:rho} are inferred, not compared with the published ones. The Atomic Mass Data Center now also lists a later evaluation (AME2026); the present results refer to AME2020 only. No laboratory measurement was made.
 
 \section{Reproducibility and data availability}\label{sec:repro}
 The scripts are:
