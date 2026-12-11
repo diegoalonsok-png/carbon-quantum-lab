@@ -15,6 +15,8 @@ Before modifying Carbon Quantum Lab, read the [master continuity guide](site/CAR
 
 **Optical validation addendum:** [Dual-channel spin readout and capture window — author proposal, external DOI evidence and executed timing engine](site/genesis-optical-validation-20261211/index.html). Two independently selective readout channels per EN pair are a hypothesis, not demonstrated simultaneous readout. Compare against SCC sequential mapping; preserve R14.
 
+**Permanent research programme — periodic table and Cosmic Nucleogenesis:** [Public module](site/nucleogenesis/index.html) · [Preservation instruction](site/nucleogenesis/PRESERVATION.md). Keep the full atlas, pyramids, mathematical developments and code accessible independently of GENESIS updates.
+
 ## Current research reference — GENESIS DIAMOND EN (9 December 2026)
 
 **Start here for new modular-computing work:** [EN research centre](site/genesis-en-research.html) · [Original motors and results](research/genesis100-20261208/README.md) · [Published engineering preprint V1, DOI 10.5281/zenodo.24992785](https://doi.org/10.5281/zenodo.24992785).
