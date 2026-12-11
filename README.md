@@ -13,6 +13,8 @@ Before modifying Carbon Quantum Lab, read the [master continuity guide](site/CAR
 
 **Continuity addendum — 11 December:** [GENESIS Q→B, variable active modules and dual-wavelength optical acquisition](site/genesis-qb-20261211/index.html). Author specifies 1–50 active modules, two readout wavelengths per pair, classical CPU storage and independent reset. [Pinned addendum](https://github.com/diegoalonsok-png/carbon-quantum-lab/tree/db70c927593780684f4123363bef24e429b4e5cb/site/genesis-qb-20261211). No change to the frozen master guide.
 
+**Optical validation addendum:** [Dual-channel spin readout and capture window — author proposal, external DOI evidence and executed timing engine](site/genesis-optical-validation-20261211/index.html). Two independently selective readout channels per EN pair are a hypothesis, not demonstrated simultaneous readout. Compare against SCC sequential mapping; preserve R14.
+
 ## Current research reference — GENESIS DIAMOND EN (9 December 2026)
 
 **Start here for new modular-computing work:** [EN research centre](site/genesis-en-research.html) · [Original motors and results](research/genesis100-20261208/README.md) · [Published engineering preprint V1, DOI 10.5281/zenodo.24992785](https://doi.org/10.5281/zenodo.24992785).
