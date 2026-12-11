@@ -1,0 +1,88 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{siunitx}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\sisetup{group-separator={,},group-minimum-digits=4,group-digits=integer}
+\title{Reproducible derivation of neutron separation and alpha-decay energies from the AME2020 mass table: validation against the evaluated tables and the effect of neglecting mass covariances}
+\author{Diego A. Kurilo\\[2pt]
+\small Carbon Quantum Lab (independent research programme), Buenos Aires, Argentina\\
+\small ORCID: \href{https://orcid.org/0009-0004-3527-1588}{0009-0004-3527-1588}}
+\date{Technical note CNL-R02 \quad 11 December 2026 \quad Not peer reviewed}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+One- and two-neutron separation energies ($S_n$, $S_{2n}$) and alpha-decay energies ($Q_\alpha$) are routinely recomputed from atomic mass tables, with uncertainties propagated as if the tabulated masses were independent. We provide a dependency-free Python pipeline that derives these quantities from the AME2020 mass table, excluding extrapolated masses, and we test it against the evaluated reaction-energy tables published with AME2020. Of \num{3558} nuclide records, \num{2550} carry non-extrapolated masses and yield \num{7071} derived values (\num{2393} $S_n$, \num{2301} $S_{2n}$, \num{2377} $Q_\alpha$). Every derived value agrees with the evaluated table to within \SI{0.0011}{keV}, which is the rounding of the published tables, and no difference exceeds the evaluated uncertainty. The uncertainties are a different matter. Propagation without mass covariances overestimates the evaluated uncertainty by more than 10\,\% for 15.8\,\%, 11.4\,\% and 25.2\,\% of the $S_n$, $S_{2n}$ and $Q_\alpha$ values, and by factors up to 111, 47 and 141. For $Q_\alpha$ of nuclei with $A\geq 150$, more than half of the values are affected. The diagonal approximation never underestimates the evaluated uncertainty by more than 6.2\,\%. The note makes no new physical claim. Its contribution is a verified, reproducible reference implementation and a quantitative statement of when the common independence assumption is inadequate.
+\end{abstract}
+
+\section{Introduction}
+The Atomic Mass Evaluation AME2020 \cite{ame1,ame2} publishes recommended atomic mass excesses together with tables of derived reaction and separation energies. The derived tables are computed inside the least-squares adjustment, so their uncertainties include the correlations between masses that share experimental input. Users who need these quantities for nuclides, combinations or selections not tabulated often recompute them from the mass table and combine the mass uncertainties in quadrature. This note checks such a recomputation against the evaluated tables and measures the size of the error introduced by the independence assumption. The work belongs to the computational annex \emph{Cosmic Nucleogenesis} of Carbon Quantum Lab, where these observables serve as reference energies; it replaces the earlier status ``independent Python reproduction pending'' by an executed and archived check.
+
+\section{Data}
+The mass table is \texttt{mass\_1.mas20.txt} (AME2020, release of 3 March 2021), obtained from the OpenMC repository mirror (Git blob \texttt{ce12b2c4}, SHA-256 \texttt{e8599c6d\ldots 2a3307}). The evaluated reaction-energy tables \texttt{rct1.mas20} (SHA-256 \texttt{e6ba1d22\ldots 18e90}) and \texttt{rct2.mas20} (SHA-256 \texttt{de2d6409\ldots 97f16}) were obtained from two independent open-source repositories that distribute them; both copies are byte-identical. The official source for all three files is the Atomic Mass Data Center (IAEA Nuclear Data Services); a direct comparison with the IAEA files is recommended to any user of this pipeline. The mass table contains \num{3558} nuclide records, of which \num{1008} have extrapolated masses or uncertainties (marked \texttt{\#}). The remaining \num{2550} records are used.
+
+\section{Method}
+With $\Delta(Z,N)$ the atomic mass excess and $\Delta_n$, $\Delta_\alpha$ the mass excesses of the neutron and of $^4$He,
+\begin{align}
+S_n(Z,N)    &= \Delta(Z,N-1) + \Delta_n - \Delta(Z,N),\\
+S_{2n}(Z,N) &= \Delta(Z,N-2) + 2\Delta_n - \Delta(Z,N),\\
+Q_\alpha(Z,N) &= \Delta(Z,N) - \Delta(Z-2,N-2) - \Delta_\alpha .
+\end{align}
+Each quantity is a linear combination $\sum_i c_i \Delta_i$ and is computed only when all masses involved are non-extrapolated. The diagonal uncertainty is $\sigma_\text{diag} = \big(\sum_i c_i^2 \sigma_i^2\big)^{1/2}$, where the coefficients of a nuclide that appears more than once are summed before squaring (for example $^8$Be$\,\to\,{}^4$He$\,+\,{}^4$He, where $c_\alpha=-2$). Derived values are matched by $(Z,N)$ to the evaluated tables, excluding evaluated entries that are extrapolated or not calculable. For each match we record the difference $x_\text{derived}-x_\text{AME}$ and the ratio $R=\sigma_\text{diag}/\sigma_\text{AME}$. The pipeline uses the Python standard library only; the scripts are listed in Section~\ref{sec:repro}.
+
+\section{Results}
+\begin{table}[ht]
+\centering
+\caption{Derived observables against the evaluated AME2020 tables. $R=\sigma_\text{diag}/\sigma_\text{AME}$; $p_{95}$ is the 95th percentile.}
+\label{tab:res}
+\begin{tabular}{lrrrrrr}
+\toprule
+ & $n$ & max $|\Delta x|$ (keV) & $R>1.1$ & $R>2$ & $p_{95}(R)$ & max $R$ \\
+\midrule
+$S_n$      & \num{2393} & 0.0010 & 15.8\,\% & 8.7\,\%  & 6.16 & 111.5 \\
+$S_{2n}$   & \num{2301} & 0.0010 & 11.4\,\% & 4.0\,\%  & 1.76 & 46.6 \\
+$Q_\alpha$ & \num{2377} & 0.0010 & 25.2\,\% & 15.0\,\% & 6.54 & 141.4 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Values.} All \num{7071} derived values agree with the evaluated tables to within \SI{0.0011}{keV}, consistent with the four decimal places of the published tables, and none differs by more than its evaluated uncertainty (Table~\ref{tab:res}). The derived set covers every evaluated $S_n$ and $S_{2n}$ entry (apart from the trivial free-neutron $S_n$). The evaluated $Q_\alpha$ table contains 96 further entries. In 95 of them both parent and daughter masses are extrapolated while the decay energy itself is known from the decay, and the remaining entry is the trivial $Q_\alpha(^4\text{He})=0$. A mass-table recomputation cannot reproduce such entries by construction.
+
+\paragraph{Uncertainties.} The median of $R$ is 1.000 for the three observables: for most nuclides the masses involved are, to good approximation, uncorrelated. The distribution, however, has a long upper tail (Fig.~\ref{fig:ratio}). The largest ratios occur for $S_n$ of $^{130}$I and $^{128}$I ($R=111$ and 109), $S_{2n}$ of $^{26}$O ($R=47$), and $Q_\alpha$ of $^{105}$Te and $^{252}$Es ($R=141$ and 139). For $Q_\alpha$ the effect depends strongly on mass number: $R>1.1$ for 5.1\,\% of the \num{1360} values with $A<150$ and for 52.0\,\% of the \num{1017} values with $A\geq150$ (median $R=1.16$ in the latter group).
+
+\paragraph{Lower tail.} The ratio falls below 0.999 in 73 cases, with a minimum of 0.938 ($S_n$ of $^4$He). Eleven of these are explained by the rounding of the published uncertainties; the others indicate small anticorrelations that the diagonal formula cannot represent. In no case does the diagonal approximation underestimate the evaluated uncertainty by more than 6.2\,\%.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\textwidth]{sigma_ratio_by_A.png}
+\caption{Ratio of the diagonal uncertainty to the evaluated AME2020 uncertainty for each derived value, against mass number. The grey line marks agreement. Each panel states the number of nuclides plotted and the share with ratio above 1.1. Inputs: AME2020 mass and reaction-energy tables; extrapolated masses excluded.}
+\label{fig:ratio}
+\end{figure}
+
+\section{Discussion}
+The overestimation is what one expects when two masses are determined largely by the same measurement. A precisely measured reaction or decay energy fixes the mass difference between two nuclides much better than either absolute mass, so their uncertainties are strongly and positively correlated, and the uncertainty of their difference is small. Treating the masses as independent discards this information. The concentration of large ratios in $Q_\alpha$ for heavy nuclei is consistent with masses linked through measured alpha-decay chains. Neither interpretation is tested here beyond this pattern; the note establishes the size and the distribution of the effect, not its microscopic cause in each case.
+
+Two practical conclusions follow. First, a recomputation from the mass table reproduces the evaluated values exactly and may be used where the evaluated tables do not cover the required selection. Second, its quadrature uncertainties are conservative, never short by more than 6.2\,\% in this data set, but may be too large by one to two orders of magnitude. Wherever the uncertainty enters a fit, a weighting or a statistical test, the evaluated tables, or the AME covariance information, should be preferred; this applies in particular to $Q_\alpha$ for $A\geq150$.
+
+\section{Limitations}
+Only ground-state values and only the three observables listed are examined. The evaluated uncertainties are taken as the reference without reconstructing the AME covariance matrix. Input files were obtained from mirrors whose integrity was verified by agreement between independent copies and by internal consistency, not by comparison with the IAEA distribution, which was not reachable from the computing environment. No laboratory measurement was made.
+
+\section{Reproducibility and data availability}\label{sec:repro}
+The scripts are \texttt{ame2020\_observables.py} (values), \texttt{ame2020\_uncertainty\_diagonal.py} (values and diagonal uncertainties) and \texttt{ame2020\_official\_comparison.py} (comparison). They are available, with the per-nuclide comparison table and its summary, in the Carbon Quantum Lab repository, directory \url{https://github.com/diegoalonsok-png/carbon-quantum-lab/tree/main/site/nucleogenesis/v2}. The same directory contains the earlier JavaScript outputs; the Python scripts reproduce them exactly. The engines run with Python~3.8 or later and require no external package.
+
+\section*{Statement on assistance}
+Computational checks and drafting were carried out with AI assistance. The author is responsible for the content.
+
+\begin{thebibliography}{9}
+\bibitem{ame1} W.~J. Huang, M.~Wang, F.~G. Kondev, G.~Audi and S.~Naimi, The AME 2020 atomic mass evaluation (I). Evaluation of input data, and adjustment procedures, \emph{Chinese Physics C} \textbf{45}, 030002 (2021). \url{https://doi.org/10.1088/1674-1137/abddb0}
+\bibitem{ame2} M.~Wang, W.~J. Huang, F.~G. Kondev, G.~Audi and S.~Naimi, The AME 2020 atomic mass evaluation (II). Tables, graphs and references, \emph{Chinese Physics C} \textbf{45}, 030003 (2021). \url{https://doi.org/10.1088/1674-1137/abddaf}
+\end{thebibliography}
+
+\end{document}

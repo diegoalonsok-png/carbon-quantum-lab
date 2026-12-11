@@ -45,3 +45,7 @@ The AME approximation yields total electronic binding of neutral uranium 762.670
 Download the official source above, install numpy, and run:
 `python ame2020_benchmark.py mass_1.mas20.txt > results.json`
 Verify source hash, selected record count and all fold scores. Next: compare against modern nuclear mass models; use charge-state experiments and isotope-shift data for causal tests; separate stellar abundance inference from mass-systematics inference. Main remains untouched pending review.
+
+
+## Update 11 December 2026 — Python reproduction executed (CNL-R02)
+The Python engines in this folder were executed on the full mass table (same Git blob) and reproduce the JavaScript results above exactly (fold RMSE differences below 5e-7 MeV). The derived observables were validated against the evaluated AME2020 tables rct1/rct2: see `technical-note-R02/` and `ame2020_official_comparison_summary.json`. The text above is kept as the original record.

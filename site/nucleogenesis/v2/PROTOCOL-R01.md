@@ -27,3 +27,6 @@ The OpenMC AME2020 mirror (blob ce12b2c4a574ecbe64344d03d7e5183f8dcab143) was pa
 - Duflo-Zuker: https://doi.org/10.1103/PhysRevC.52.R23
 
 References are inherited from the external AI review and require bibliographic verification before submission.
+
+
+Update 11 December 2026: the Python reproducers were executed on the full source and agree exactly with the JavaScript outputs; external validation against the evaluated AME2020 tables is reported in technical note CNL-R02 (`technical-note-R02/`). Model-table comparison and temporal validation remain pending.
