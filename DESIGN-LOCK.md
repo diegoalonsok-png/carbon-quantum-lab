@@ -153,3 +153,6 @@ Owner requested more academic literature, diagrams and online Python checks with
 
 ## GENESIS repetition window — 12 December 2026
 Owner-requested additive DOI-backed repetition study, with Zhao et al. 2024 figure 3B visual estimate (~1300 same-state interrogations), clear distinction from fresh EN runs, two Python engines and conditional fixed/sequential analysis. Preserve all original research and Nucleosynthesis. Full-site lock baseline `49ab4ae6cf09ab77d3abd128da5526555fa52659`; merge commit required to retain ancestor. No hardware results claimed.
+
+## Coherence by observation — supplementary evidence
+Added Kalb 2016, Wolters 2013, Kofman–Kurizki 2000 and Hopper 2018 references. Distinguish Zeno subspace protection from readout and complete reset. Thirty readouts are a precedent, not a universal ceiling. Corrected current addendum classification. Full site baseline `e5e18fde5fa994f8d08027bcfa9f3f491093695f`; merge commit required. No original research deleted.
