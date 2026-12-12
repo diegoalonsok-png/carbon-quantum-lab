@@ -90,3 +90,12 @@ The original 1 December portal (snapshot 0ca14e28333c3f3f9d2502c34bdeac17d529276
 - site/index-es.html: 8c93284cd62e812f9c61259d29f4b0328b000552
 - site/cql-journal.css: fc4351435c9a9c9cd60b585448c084a8278bd7ed
 - site/cql-fabrication.css: 36df7c01af46aece6a3578f7890464732c9909e6
+
+## Owner-authorized GENESIS and experimental-literature clarification — 12 December 2026
+
+Preserve the present visual design and ten distinct research dossiers. Add a prominent explanation of the proposed reset-separated two-spin laser readout cycle and the 99.99% decision target, with no claim of experimental achievement or quantum-state storage in CPU. Cite verified external literature per proposal and state scope limits. No protected scientific files changed.
+
+- site/index.html: 28e3a104fd22e0890da26c0337576e04ec25b88c
+- site/index-es.html: b5786694eab9f12490b8d418cf47ea932f7e6ced
+- site/cql-journal.css: fc4351435c9a9c9cd60b585448c084a8278bd7ed
+- site/cql-fabrication.css: 36df7c01af46aece6a3578f7890464732c9909e6
