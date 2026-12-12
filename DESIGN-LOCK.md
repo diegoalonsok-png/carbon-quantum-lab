@@ -135,3 +135,9 @@ Owner instruction: reorganize, never remove information. Added concise orientati
 
 ## Full-site preservation checkpoint — 12 December 2026
 Owner requested that the complete site remain unchanged. The entire `site/` tree is now checked against commit `c49360a3fa913d9b88fdc36cfe68c6250a39ebf1` by the Complete scientific site lock workflow. Independent recovery branch: `archive/site-academic-20261212-c49360a3`. Existing numerical, continuity and homepage locks remain active. This is change detection, not a repository write prohibition. No automation or assistant may change the frozen site or its reference without explicit owner authorization. An authorized future edition must preserve existing research, document its diff and update this baseline deliberately after validation. Scientific evidence supplements may be prepared outside the frozen site tree without modifying the public presentation.
+
+## Authorized academic evidence expansion — 12 December 2026
+Owner requested enriching the entire site with academic documentation. Two bilingual evidence-atlas pages, contextual links to all ten existing programme articles and publication catalogue links were added. Original ten article texts and the complete C.4 notebook remain intact in both languages; nucleosynthesis files unchanged. Twenty-four DOI references are organized by scientific scope, with third-party results, proposed laboratory tests and limitations. The previous c49360a3 archive remains available. Complete-site lock now uses ancestor `f0e840e2fb613c2fc66a84089b2b2705dfc68412`; preserve this ancestor by using a merge commit, not squash. No further site modifications without owner authorization.
+
+- site/index.html: b26ca315f9877351e580a927180dd0ba4ff2691a
+- site/index-es.html: 2af902f457b9fb2f0f0983a427731e5468cd61c1
