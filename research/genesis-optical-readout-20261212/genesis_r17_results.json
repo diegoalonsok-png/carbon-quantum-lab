@@ -1,0 +1,42 @@
+{
+  "synthetic": true,
+  "scenarios": [
+    {
+      "shots": 30000,
+      "accepted": 29991,
+      "rejected": 9,
+      "wrong": 3,
+      "mean_bins": 65.40303333333334,
+      "p95_bins": 108,
+      "mu0": 0.4,
+      "mu1": 0.1
+    },
+    {
+      "shots": 30000,
+      "accepted": 0,
+      "rejected": 30000,
+      "wrong": 0,
+      "mean_bins": 200,
+      "p95_bins": 200,
+      "mu0": 0.2,
+      "mu1": 0.15
+    },
+    {
+      "shots": 30000,
+      "accepted": 30000,
+      "rejected": 0,
+      "wrong": 1,
+      "mean_bins": 15.932366666666667,
+      "p95_bins": 25,
+      "mu0": 0.8,
+      "mu1": 0.05
+    }
+  ],
+  "storage": {
+    "recovered": 1000,
+    "corrupt": 0,
+    "median_commit_ms": 1.4417484999995622,
+    "p95_commit_ms": 2.299151549994249,
+    "elapsed_s": 1.5816099099999974
+  }
+}
