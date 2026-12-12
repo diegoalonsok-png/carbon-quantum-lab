@@ -34,3 +34,8 @@ jobs:
               subprocess.run(['node','--check','-'], input=script,text=True,check=True)
           print('Figures, registry and browser JavaScript syntax verified; browser execution not tested.')
           PY
+
+      - name: GENESIS finite and sequential repetition checks
+        run: |
+          python site/genesis-repetition-20261212/sequential_limit.py > /tmp/cql-sequential.json
+          python site/genesis-repetition-20261212/repetition_tradeoff.py > /tmp/cql-tradeoff.json
