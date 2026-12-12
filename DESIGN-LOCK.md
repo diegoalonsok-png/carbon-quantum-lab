@@ -141,3 +141,6 @@ Owner requested enriching the entire site with academic documentation. Two bilin
 
 - site/index.html: b26ca315f9877351e580a927180dd0ba4ff2691a
 - site/index-es.html: 2af902f457b9fb2f0f0983a427731e5468cd61c1
+
+## Foundational research evidence extension — 12 December 2026
+Owner requested equivalent academic documentation for earlier theses. Added a bilingual supplementary page with six research groups, 22 DOI references (21 not in the main evidence atlas), physical hypotheses, equations, experimental precedents, limitations and proposed tests. Existing experimental atlases link to it. Original research pages, homepage, styles and nucleosynthesis annex unchanged. Complete-site lock baseline: `33382ffaab84905e002559aa648d143b693ce0f4`. Merge with a merge commit to preserve this ancestor. Existing frozen editions remain available; no further site edits without authorization.
