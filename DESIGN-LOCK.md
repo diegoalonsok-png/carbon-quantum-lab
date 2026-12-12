@@ -132,3 +132,6 @@ Owner instruction: reorganize, never remove information. Added concise orientati
 - site/index-es.html: ab8a7936bea4a649e1aaefa6e2579d605ea1dce4
 - site/cql-journal.css: fc4351435c9a9c9cd60b585448c084a8278bd7ed
 - site/cql-fabrication.css: 36df7c01af46aece6a3578f7890464732c9909e6
+
+## Full-site preservation checkpoint — 12 December 2026
+Owner requested that the complete site remain unchanged. The entire `site/` tree is now checked against commit `c49360a3fa913d9b88fdc36cfe68c6250a39ebf1` by the Complete scientific site lock workflow. Independent recovery branch: `archive/site-academic-20261212-c49360a3`. Existing numerical, continuity and homepage locks remain active. This is change detection, not a repository write prohibition. No automation or assistant may change the frozen site or its reference without explicit owner authorization. An authorized future edition must preserve existing research, document its diff and update this baseline deliberately after validation. Scientific evidence supplements may be prepared outside the frozen site tree without modifying the public presentation.
