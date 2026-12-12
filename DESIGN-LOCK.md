@@ -124,3 +124,11 @@ Owner-directed change: maintain full C.4 content and nucleosynthesis unchanged; 
 - site/index-es.html: f41298813bf798b0334f9d831d3722c3fac20c97
 - site/cql-journal.css: fc4351435c9a9c9cd60b585448c084a8278bd7ed
 - site/cql-fabrication.css: 36df7c01af46aece6a3578f7890464732c9909e6
+
+## Reorganization without scientific deletion — 12 December 2026
+Owner instruction: reorganize, never remove information. Added concise orientation and a reversible native disclosure around the byte-identical restored C.4 notebook. All ten full programme articles, all previous anchors and linked resources remain. Direct fragments reveal the notebook; print expands it. No scientific claims or nucleosynthesis content modified.
+
+- site/index.html: dce85e5eda8d67302a02ec533afea4908e4877c2
+- site/index-es.html: ab8a7936bea4a649e1aaefa6e2579d605ea1dce4
+- site/cql-journal.css: fc4351435c9a9c9cd60b585448c084a8278bd7ed
+- site/cql-fabrication.css: 36df7c01af46aece6a3578f7890464732c9909e6
