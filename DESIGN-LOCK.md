@@ -116,3 +116,11 @@ Owner requested recovery of lost visible research. Restore full C.4 notebook in 
 - site/index-es.html: 7d5766ddddaa5d83b6c52bed22664a45a2a1fa62
 - site/cql-journal.css: fc4351435c9a9c9cd60b585448c084a8278bd7ed
 - site/cql-fabrication.css: 36df7c01af46aece6a3578f7890464732c9909e6
+
+## Laboratory reconstruction — 12 December 2026
+Owner-directed change: maintain full C.4 content and nucleosynthesis unchanged; place the GENESIS EN priority thesis on a separate page, with marked access from the programme index. Distinguish decision correctness from coherence. Recover eight original GENESIS NN atlas SVGs, with provenance and model-only captions. No protected research dossier altered. Keep Python as supporting reproducibility rather than the scientific identity.
+
+- site/index.html: 2a61d4305ccf009c4e6caaa1adb7860a854b20a7
+- site/index-es.html: f41298813bf798b0334f9d831d3722c3fac20c97
+- site/cql-journal.css: fc4351435c9a9c9cd60b585448c084a8278bd7ed
+- site/cql-fabrication.css: 36df7c01af46aece6a3578f7890464732c9909e6
