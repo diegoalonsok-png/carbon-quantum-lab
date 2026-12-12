@@ -1,0 +1,97 @@
+{
+  "scope": "analytic sensitivity; no device data",
+  "min_T2_us": 984.923853158717,
+  "timing": [
+    {
+      "T2_us": 250,
+      "window_us": 7.614801871177144,
+      "margin_us": -22.385198128822857,
+      "passes": false
+    },
+    {
+      "T2_us": 500,
+      "window_us": 15.229603742354287,
+      "margin_us": -14.770396257645713,
+      "passes": false
+    },
+    {
+      "T2_us": 750,
+      "window_us": 22.844405613531432,
+      "margin_us": -7.155594386468568,
+      "passes": false
+    },
+    {
+      "T2_us": 1000,
+      "window_us": 30.459207484708575,
+      "margin_us": 0.45920748470857475,
+      "passes": true
+    },
+    {
+      "T2_us": 1250,
+      "window_us": 38.074009355885714,
+      "margin_us": 8.074009355885714,
+      "passes": true
+    },
+    {
+      "T2_us": 1500,
+      "window_us": 45.688811227062864,
+      "margin_us": 15.688811227062864,
+      "passes": true
+    },
+    {
+      "T2_us": 2000,
+      "window_us": 60.91841496941715,
+      "margin_us": 30.91841496941715,
+      "passes": true
+    }
+  ],
+  "zero_failure": [
+    {
+      "target": 0.01,
+      "n": 299,
+      "upper": 0.00996914679289927
+    },
+    {
+      "target": 0.001,
+      "n": 2995,
+      "upper": 0.0009997444209011422
+    },
+    {
+      "target": 0.0001,
+      "n": 29956,
+      "upper": 0.00009999941531978724
+    },
+    {
+      "target": 0.00001,
+      "n": 299572,
+      "upper": 0.000009999990970054557
+    }
+  ],
+  "archived_20000_upper": 0.00014977539622296285,
+  "common_mode": [
+    {
+      "common": 0,
+      "local": 0.0001,
+      "modules": 50,
+      "job_error": 0.004987769576991172
+    },
+    {
+      "common": 0.0001,
+      "local": 0.0001,
+      "modules": 50,
+      "job_error": 0.005087270800033473
+    },
+    {
+      "common": 0.001,
+      "local": 0.0001,
+      "modules": 50,
+      "job_error": 0.005982781807414181
+    },
+    {
+      "common": 0.01,
+      "local": 0.0001,
+      "modules": 50,
+      "job_error": 0.014937891881221261
+    }
+  ]
+}
