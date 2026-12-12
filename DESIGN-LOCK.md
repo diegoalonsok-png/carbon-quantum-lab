@@ -72,3 +72,12 @@ Restore the scholarly reading style of the 5 December C.4 edition (reference sna
 - site/index-es.html: c58cf01b9feac3bc7a70893caadf13d63e5bd34f
 - site/cql-journal.css: fc4351435c9a9c9cd60b585448c084a8278bd7ed
 - site/cql-fabrication.css: 36df7c01af46aece6a3578f7890464732c9909e6
+
+## Owner-authorized separation and clarification of physical proposals — 12 December 2026
+
+Both homepages now distinguish ten entries, including separate C7-1, C7-Ring and C7-64 proposals, with physical scope and proposed experimental or observational tests. Summaries are checked for consistency with their linked dossiers; this is not independent scientific validation. Maintain distinct assumptions, outcomes, and model identities. Existing links, caveats, figures and research files preserved. Future autonomous tasks must preserve this editorial baseline.
+
+- site/index.html: a73bca25e52843d31f02176aafa280cca6e0cd43
+- site/index-es.html: 3e576bd5a44af5edc9e31eb2bea9680762a70307
+- site/cql-journal.css: fc4351435c9a9c9cd60b585448c084a8278bd7ed
+- site/cql-fabrication.css: 36df7c01af46aece6a3578f7890464732c9909e6
