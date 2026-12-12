@@ -1,0 +1,91 @@
+{
+  "synthetic": true,
+  "seed": 20261212,
+  "version": "R36",
+  "source_blob": "a2a20c941c7bae3e4953d0ea8bf32b2698391463",
+  "runtime_seconds": 27.25760517799972,
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sqlite": "3.46.1"
+  },
+  "scenarios": [
+    {
+      "name": "nominal",
+      "n": 1000,
+      "T2_us": 2440,
+      "delay_us": 0.01,
+      "mu0": 0.4,
+      "mu1": 0.1,
+      "C": 0.9999918033122813,
+      "accepted": 1000,
+      "rejected": 0,
+      "wrong": 0,
+      "lower95": 0.9970087504549047,
+      "decoded_C": 1.0017983829094554,
+      "median_commit_ms": 1.3694989993382478
+    },
+    {
+      "name": "longer_delay",
+      "n": 500,
+      "T2_us": 2440,
+      "delay_us": 1,
+      "mu0": 0.4,
+      "mu1": 0.1,
+      "C": 0.9991806637082878,
+      "accepted": 499,
+      "rejected": 1,
+      "wrong": 0,
+      "lower95": 0.9905477177919249,
+      "decoded_C": 0.9928789664280881,
+      "median_commit_ms": 1.3718649997827015
+    },
+    {
+      "name": "high_contrast",
+      "n": 500,
+      "T2_us": 4340,
+      "delay_us": 0.01,
+      "mu0": 0.8,
+      "mu1": 0.05,
+      "C": 0.9999953917156871,
+      "accepted": 500,
+      "rejected": 0,
+      "wrong": 0,
+      "lower95": 0.9940264484836504,
+      "decoded_C": 1.0000499987500624,
+      "median_commit_ms": 1.237619999301387
+    },
+    {
+      "name": "low_contrast",
+      "n": 500,
+      "T2_us": 2440,
+      "delay_us": 0.01,
+      "mu0": 0.2,
+      "mu1": 0.15,
+      "C": 0.9999918033122813,
+      "accepted": 0,
+      "rejected": 500,
+      "wrong": 0,
+      "lower95": 0,
+      "decoded_C": null,
+      "median_commit_ms": 1.3137924997863593
+    }
+  ],
+  "events": 2500,
+  "fragments": 5000,
+  "corrupt": 0,
+  "partial_previous_run": {
+    "events": 8000,
+    "fragments": 16000,
+    "bad_hashes": 0,
+    "status": "timeout; not complete rerun"
+  },
+  "crash": {
+    "exit_code": 77,
+    "committed_fragments_before_restart": 1,
+    "complete_events_before_restart": 0,
+    "resumed_event_verified": true
+  },
+  "note": "Summary transcribed from actual completed results; not the full original JSON. C first equals C last for every scenario. No physical power failure or measured coherence. Missing simulated fragment regenerated deterministically, not physically recovered. Unconstrained estimates above 1 retained. No distinct DOI confirmed."
+}
