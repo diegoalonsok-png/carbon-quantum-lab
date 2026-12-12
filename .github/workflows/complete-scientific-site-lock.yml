@@ -1,0 +1,15 @@
+name: Complete scientific site lock
+on: [push, pull_request]
+jobs:
+  frozen-site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Compare complete site tree to owner-approved academic edition
+        run: |
+          set -eu
+          baseline='c49360a3fa913d9b88fdc36cfe68c6250a39ebf1'
+          git cat-file -e "$baseline^{commit}"
+          git diff --exit-code "$baseline" HEAD -- site/
