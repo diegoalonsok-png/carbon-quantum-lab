@@ -1,0 +1,36 @@
+name: Academic Python reference checks
+on: [push, pull_request]
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python site/academic-lab/academic_checks.py --self-test
+      - run: python site/academic-lab/academic_checks.py --case all
+      - run: node --check site/academic-lab/worker.js
+      - name: Verify figure XML and reference registry
+        run: |
+          python - <<'PY'
+          import json, csv, pathlib, xml.etree.ElementTree as ET
+          from html.parser import HTMLParser
+          root=pathlib.Path('site/academic-lab')
+          for f in root.glob('*.svg'):
+              ET.parse(f)
+          assert len(list(root.glob('*.svg')))==5
+          j=json.loads(pathlib.Path('site/literature-register.json').read_text())
+          with open('site/literature-register.csv', newline='', encoding='utf-8') as f:
+              c=list(csv.DictReader(f))
+          assert len(c)==len(j['entries'])==86
+          assert len({r['doi'].lower() for r in c})==86
+          assert sum(not e['title'] for e in j['entries'])==23
+          for a,b in zip(c,j['entries']):
+              assert a['doi']==b['doi'] and a['title']==b['title']
+          import re, subprocess
+          scripts=re.findall(r'<script>(.*?)</script>',(root/'index.html').read_text(),re.S)
+          for script in scripts:
+              subprocess.run(['node','--check','-'], input=script,text=True,check=True)
+          print('Figures, registry and browser JavaScript syntax verified; browser execution not tested.')
+          PY
