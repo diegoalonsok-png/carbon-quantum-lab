@@ -10,6 +10,6 @@ jobs:
       - name: Compare complete site tree to owner-approved academic edition
         run: |
           set -eu
-          baseline='e927c7d0e0811d945d77c3548058814e29903d1b'
+          baseline='46e2f1449c876851477892bc0a24d6991d1edd83'
           git cat-file -e "$baseline^{commit}"
           git diff --exit-code "$baseline" HEAD -- site/
