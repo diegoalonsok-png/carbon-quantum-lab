@@ -45,3 +45,12 @@ The owner asked to raise the academic standard of the whole site. Text-only corr
 
 - site/index.html: 6e71d2e1fed7872cedc4993bc416426c77baffa3
 - site/index-es.html: 01e3062aa868569437a1a5ede549c3c4a5be2f6a
+
+## Owner-authorized restoration — 12 December 2026
+
+Restore the academic front pages from the 9 December 17:07 Buenos Aires snapshot (63f8a1a9d55d256b5530c797a01956afa39e1398), with only a dated correction notice and access to later independent research including Cosmic Nucleogenesis. Preserve all current research, archives, stylesheets, and scientific continuity locks. Previous site snapshot: archive/pre-restore-homepage-20261212. No scientific conclusions are restored as current where superseded by errata. Future research belongs in separate dossiers; no redesign or cross-model substitution without explicit owner authorization.
+
+- site/index.html: 52f76244d7b74f2705e2653fce030257e66859d9
+- site/index-es.html: dabb73d2040b4b97e19bdfc74b2b72c1986031d8
+- site/cql-journal.css: fc4351435c9a9c9cd60b585448c084a8278bd7ed
+- site/cql-fabrication.css: 36df7c01af46aece6a3578f7890464732c9909e6
