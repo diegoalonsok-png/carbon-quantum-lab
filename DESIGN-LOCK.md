@@ -54,3 +54,12 @@ Restore the academic front pages from the 9 December 17:07 Buenos Aires snapshot
 - site/index-es.html: dabb73d2040b4b97e19bdfc74b2b72c1986031d8
 - site/cql-journal.css: fc4351435c9a9c9cd60b585448c084a8278bd7ed
 - site/cql-fabrication.css: 36df7c01af46aece6a3578f7890464732c9909e6
+
+## Owner-authorized project separation — 12 December 2026
+
+At the author's request, replace the front-page reading sequence with a concise independent project directory in both languages, retaining the restored complete notebook at site/research-notebook-20261209.html and its Spanish counterpart. Preserve historical anchors, scientific files, all models, all errata, Cosmic Nucleogenesis and existing scientific integrity locks. Use separate project dossiers and do not transfer assumptions or results across models. No stylesheet changes. A separate C7-1 Run 0 brief summarizes the existing protocol without changing endpoints.
+
+- site/index.html: 5dad6a5a5cce9d3d74d7efd8213fa2da39fd0f70
+- site/index-es.html: f8a3b61fe7d6508372b07926233ad62da014dc38
+- site/cql-journal.css: fc4351435c9a9c9cd60b585448c084a8278bd7ed
+- site/cql-fabrication.css: 36df7c01af46aece6a3578f7890464732c9909e6
