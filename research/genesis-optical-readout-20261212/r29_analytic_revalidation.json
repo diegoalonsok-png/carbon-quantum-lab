@@ -1,0 +1,97 @@
+{
+  "synthetic": true,
+  "model": "ideal Bell preparation, independent Markovian pure dephasing, fixed complete reset",
+  "verification": "Analytical reference values independently recomputed; local R29 rerun matched archived JSON content exactly.",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "parameter_cases": 12,
+  "tabulated_rows": 72,
+  "unique_cases_meeting_target": 2,
+  "rows_meeting_target": 12,
+  "rows": [
+    {
+      "T2_us": 400,
+      "delay_us": 0.01,
+      "C": 0.9999500012499791,
+      "F": 0.9999750006249896,
+      "target_met": false
+    },
+    {
+      "T2_us": 400,
+      "delay_us": 0.1,
+      "C": 0.9995001249791693,
+      "F": 0.9997500624895846,
+      "target_met": false
+    },
+    {
+      "T2_us": 400,
+      "delay_us": 1,
+      "C": 0.9950124791926823,
+      "F": 0.9975062395963412,
+      "target_met": false
+    },
+    {
+      "T2_us": 400,
+      "delay_us": 10,
+      "C": 0.951229424500714,
+      "F": 0.975614712250357,
+      "target_met": false
+    },
+    {
+      "T2_us": 2440,
+      "delay_us": 0.01,
+      "C": 0.9999918033122815,
+      "F": 0.9999959016561408,
+      "target_met": true
+    },
+    {
+      "T2_us": 2440,
+      "delay_us": 0.1,
+      "C": 0.9999180361461055,
+      "F": 0.9999590180730528,
+      "target_met": false
+    },
+    {
+      "T2_us": 2440,
+      "delay_us": 1,
+      "C": 0.9991806637082881,
+      "F": 0.999590331854144,
+      "target_met": false
+    },
+    {
+      "T2_us": 2440,
+      "delay_us": 10,
+      "C": 0.9918367802119474,
+      "F": 0.9959183901059737,
+      "target_met": false
+    },
+    {
+      "T2_us": 4340,
+      "delay_us": 0.01,
+      "C": 0.9999953917156873,
+      "F": 0.9999976958578436,
+      "target_met": true
+    },
+    {
+      "T2_us": 4340,
+      "delay_us": 0.1,
+      "C": 0.999953918112494,
+      "F": 0.9999769590562471,
+      "target_met": false
+    },
+    {
+      "T2_us": 4340,
+      "delay_us": 1,
+      "C": 0.9995392766725146,
+      "F": 0.9997696383362573,
+      "target_met": false
+    },
+    {
+      "T2_us": 4340,
+      "delay_us": 10,
+      "C": 0.9954023069683977,
+      "F": 0.9977011534841989,
+      "target_met": false
+    }
+  ]
+}
