@@ -41,3 +41,5 @@ site/preprints/c7-1-two-qubit-register-2026-12-10.html
 site/preprints/hybrid-nv-graphene-2026-12-06.html
 site/research-priority.html
 site/research-priority-es.html
+site/experimental-evidence-atlas.html
+site/experimental-evidence-atlas-es.html
