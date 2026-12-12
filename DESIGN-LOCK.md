@@ -63,3 +63,12 @@ At the author's request, replace the front-page reading sequence with a concise 
 - site/index-es.html: f8a3b61fe7d6508372b07926233ad62da014dc38
 - site/cql-journal.css: fc4351435c9a9c9cd60b585448c084a8278bd7ed
 - site/cql-fabrication.css: 36df7c01af46aece6a3578f7890464732c9909e6
+
+## Owner-authorized laboratory editorial restoration — 12 December 2026
+
+Restore the scholarly reading style of the 5 December C.4 edition (reference snapshot 0a1c09a67792fe866576cd2b33bf7d16adef51fc) while retaining all eight current research dossiers, existing links, historical anchor redirects, corrected models, publications, experimental proposals and scientific continuity locks. Organize by physical research programmes, emphasizing proposed laboratory tests and keeping computational methods in a supporting role. Move the existing device maturity and evidence statement to Scope and methodology without changing its substance. Existing conceptual figures are not photographs of fabricated prototypes. Page-local styles only; shared stylesheets and scientific files unchanged. Future autonomous tasks must preserve this baseline.
+
+- site/index.html: ef41ef0293e5e7ff774b2133502cc983aa550245
+- site/index-es.html: c58cf01b9feac3bc7a70893caadf13d63e5bd34f
+- site/cql-journal.css: fc4351435c9a9c9cd60b585448c084a8278bd7ed
+- site/cql-fabrication.css: 36df7c01af46aece6a3578f7890464732c9909e6
