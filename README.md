@@ -162,3 +162,5 @@ Publicación científica abierta y defensiva elegida por el autor; no equivale a
 
 ## GENESIS-100 R54
 [English machine article](site/genesis-100-article-20261208/index.html) · [Direct laser capture](site/genesis-direct-readout-20261208/index.html) · [DOI evidence](site/academic-evidence-20261208/index.html). MODEL ONLY / TRL 2.
+
+**Prospective validation addendum — 12 December:** [EN timing sensitivity, exact statistical validation and common-mode failures](site/validation-bounds-20261212/index.html) · [Python](site/validation-bounds-20261212/audit.py) · [JSON](site/validation-bounds-20261212/results.json). Analytic bounds only; R14/LATE-QSW unchanged.
