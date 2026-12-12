@@ -8,7 +8,7 @@ jobs:
       - name: Verify frozen homepage files
         run: |
           set -eu
-          test "$(git hash-object 'site/index.html')" = '2a61d4305ccf009c4e6caaa1adb7860a854b20a7' || { echo 'Locked file changed: site/index.html'; exit 1; }
-          test "$(git hash-object 'site/index-es.html')" = 'f41298813bf798b0334f9d831d3722c3fac20c97' || { echo 'Locked file changed: site/index-es.html'; exit 1; }
+          test "$(git hash-object 'site/index.html')" = 'dce85e5eda8d67302a02ec533afea4908e4877c2' || { echo 'Locked file changed: site/index.html'; exit 1; }
+          test "$(git hash-object 'site/index-es.html')" = 'ab8a7936bea4a649e1aaefa6e2579d605ea1dce4' || { echo 'Locked file changed: site/index-es.html'; exit 1; }
           test "$(git hash-object 'site/cql-journal.css')" = 'fc4351435c9a9c9cd60b585448c084a8278bd7ed' || { echo 'Locked file changed: site/cql-journal.css'; exit 1; }
           test "$(git hash-object 'site/cql-fabrication.css')" = '36df7c01af46aece6a3578f7890464732c9909e6' || { echo 'Locked file changed: site/cql-fabrication.css'; exit 1; }

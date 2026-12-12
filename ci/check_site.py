@@ -13,6 +13,9 @@ VAR={"qpu","c7-64","c7-ring","c7-compute","c7-harmony","c7-angle","c7-angle-notc
 CURRENT_GENESIS = frozenset(["site/genesis-classical-interconnect-20261212/index.html","site/genesis-en-coherence-20261212.html","site/genesis-optical-validation-20261211/index.html","site/genesis-qb-20261211/index.html","site/genesis-en-audit-20261209.html","site/genesis-en-research.html","site/genesis-research-20261208/index.html","site/genesis-research-20261208/cycle-validation.html","site/genesis-research-20261208/reset-separated-execution.html"])
 FROZEN_METADATA_EXCEPTIONS = frozenset(["site/genesis-100-article-20261208/index-es.html","site/genesis-100-article-20261208/index.html","site/genesis-academic-layout-20261208/index.html","site/genesis-asqr-r60-20261208/index.html","site/genesis-direct-readout-20261208/index.html","site/genesis-r19-r30-20261208/index.html","site/genesis-r48-parallel-20261208/index.html","site/genesis-r49-redundancy-20261208/index.html","site/genesis-r50-distributed-20261208/index.html","site/genesis-r51-100-20261208/index.html","site/genesis-r52-validation-20261208/index.html","site/genesis-research-20261208/constructive-feasibility.html","site/genesis-research-20261208/critical-path.html","site/genesis-research-20261208/optical-reset-budget.html","site/genesis-single-cycle-20261208/index.html"])
 def state(p):
+    # Nucleosynthesis is an independent research programme, not a GENESIS device variant.
+    # Preserve its existing metadata; all other link and sitemap checks still apply.
+    if p.startswith("site/nucleogenesis/"): return None
     if p in CURRENT_GENESIS: return None
     if p.startswith("site/c7-speculation/"): return "EXPLORATORY / ESPECULACIÓN"
     if p in HIST or p.startswith(("site/archive/","afternoon-2026-12-01/")) or p.startswith("site/edition-b7"): return "HISTORICAL / HISTÓRICO"
