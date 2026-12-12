@@ -99,3 +99,12 @@ Preserve the present visual design and ten distinct research dossiers. Add a pro
 - site/index-es.html: b5786694eab9f12490b8d418cf47ea932f7e6ced
 - site/cql-journal.css: fc4351435c9a9c9cd60b585448c084a8278bd7ed
 - site/cql-fabrication.css: 36df7c01af46aece6a3578f7890464732c9909e6
+
+## 12 December 2026 — Historical navigation maintenance
+
+Restored chapter anchors as a collapsed historical index, preserving existing design and redirect targets. No research dossiers modified.
+
+- site/index.html: 81c5ae9ca2260f75a0bc65863c4db08e2b547115
+- site/index-es.html: 812eff008760ce1036567eb8235660ea6e397990
+- site/cql-journal.css: fc4351435c9a9c9cd60b585448c084a8278bd7ed
+- site/cql-fabrication.css: 36df7c01af46aece6a3578f7890464732c9909e6
