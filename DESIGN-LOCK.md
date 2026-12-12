@@ -81,3 +81,12 @@ Both homepages now distinguish ten entries, including separate C7-1, C7-Ring and
 - site/index-es.html: 3e576bd5a44af5edc9e31eb2bea9680762a70307
 - site/cql-journal.css: fc4351435c9a9c9cd60b585448c084a8278bd7ed
 - site/cql-fabrication.css: 36df7c01af46aece6a3578f7890464732c9909e6
+
+## Owner-authorized recovery of the original visual identity — 12 December 2026
+
+The original 1 December portal (snapshot 0ca14e28333c3f3f9d2502c34bdeac17d529276c) supplies the navy masthead, CQL emblem, ivory background, historic hybrid sensor drawing and chapter index. This explicitly supersedes the prior prohibition on changes to the masthead. The schematic is labelled historical and does not describe the current GENESIS or C7 designs. Both pages retain ten independent research proposals and add 55 direct links per language to original research chapters, proposed experiments, figures, publications and data. All existing links and scientific content remain intact; no scientific dossiers or shared stylesheets modified. Do not alter this editorial design or hide content in autonomous work without explicit owner authorization.
+
+- site/index.html: f5863b298eaadce14380857976d55344b4a73b99
+- site/index-es.html: 8c93284cd62e812f9c61259d29f4b0328b000552
+- site/cql-journal.css: fc4351435c9a9c9cd60b585448c084a8278bd7ed
+- site/cql-fabrication.css: 36df7c01af46aece6a3578f7890464732c9909e6
