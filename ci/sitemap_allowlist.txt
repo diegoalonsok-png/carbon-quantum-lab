@@ -46,3 +46,4 @@ site/experimental-evidence-atlas-es.html
 site/foundational-evidence.html
 site/literature-register.html
 site/academic-lab/index.html
+site/genesis-repetition-20261212/index.html
