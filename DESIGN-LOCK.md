@@ -108,3 +108,11 @@ Restored chapter anchors as a collapsed historical index, preserving existing de
 - site/index-es.html: 812eff008760ce1036567eb8235660ea6e397990
 - site/cql-journal.css: fc4351435c9a9c9cd60b585448c084a8278bd7ed
 - site/cql-fabrication.css: 36df7c01af46aece6a3578f7890464732c9909e6
+
+## Full research content restoration — 12 December 2026
+Owner requested recovery of lost visible research. Restore full C.4 notebook in each homepage with original tables and figures, explicit historical scope and corrections, and preserve all current project dossiers. Do not replace the full scientific body with summaries.
+
+- site/index.html: 609ccfc2369b6872c4e9e1d2b7c762f1e2333b55
+- site/index-es.html: 7d5766ddddaa5d83b6c52bed22664a45a2a1fa62
+- site/cql-journal.css: fc4351435c9a9c9cd60b585448c084a8278bd7ed
+- site/cql-fabrication.css: 36df7c01af46aece6a3578f7890464732c9909e6
