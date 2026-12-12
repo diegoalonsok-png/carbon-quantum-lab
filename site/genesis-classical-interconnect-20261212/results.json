@@ -1,0 +1,109 @@
+{
+  "classification": "analytical examples, not hardware measurements",
+  "feedforward_joint": {
+    "10": 0.5,
+    "11": 0,
+    "00": 0,
+    "01": 0.5
+  },
+  "bell_vs_classical": {
+    "bell_ZZ": 1,
+    "mixture_ZZ": 1,
+    "bell_XX": 1,
+    "mixture_XX": 0
+  },
+  "T2_required_ms_at_25us": 249.98749979168377,
+  "cycle_rate_50_at_245us": 204081.6326530612,
+  "jobs_per_second_7_to_10": [
+    20408.163265306124,
+    29154.51895043732
+  ],
+  "sampling_overhead_examples": [
+    {
+      "cuts": 1,
+      "independent_CNOT": 9,
+      "LOCC_specific_protocol": 4
+    },
+    {
+      "cuts": 2,
+      "independent_CNOT": 81,
+      "LOCC_specific_protocol": 16
+    },
+    {
+      "cuts": 5,
+      "independent_CNOT": 59049,
+      "LOCC_specific_protocol": 1024
+    },
+    {
+      "cuts": 10,
+      "independent_CNOT": 3486784401,
+      "LOCC_specific_protocol": 1048576
+    }
+  ],
+  "polarization_model": [
+    {
+      "retention": 0,
+      "assumed_pump": 0.2,
+      "after_reset": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "retention": 0.9,
+      "assumed_pump": 0.2,
+      "after_reset": [
+        0.18,
+        0.3096,
+        0.402912,
+        0.47009664,
+        0.518469581,
+        0.553298098,
+        0.578374631,
+        0.596429734,
+        0.609429409,
+        0.618789174
+      ]
+    },
+    {
+      "retention": 0.99,
+      "assumed_pump": 0.2,
+      "after_reset": [
+        0.198,
+        0.354816,
+        0.479014272,
+        0.577379303,
+        0.655284408,
+        0.716985251,
+        0.765852319,
+        0.804555037,
+        0.835207589,
+        0.859484411
+      ]
+    },
+    {
+      "retention": 1,
+      "assumed_pump": 0.2,
+      "after_reset": [
+        0.2,
+        0.36,
+        0.488,
+        0.5904,
+        0.67232,
+        0.737856,
+        0.7902848,
+        0.83222784,
+        0.865782272,
+        0.892625818
+      ]
+    }
+  ]
+}
