@@ -1,0 +1,304 @@
+{
+  "synthetic": true,
+  "seed": 20261212,
+  "bins": 200,
+  "threshold": 9.903437551286085,
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sqlite": "3.46.1"
+  },
+  "crash_recovery": {
+    "exit_code": 77,
+    "partial_fragments": 1,
+    "completed_events_before_restart": 0,
+    "resumed_event_verified": true
+  },
+  "scenarios": [
+    {
+      "name": "nominal",
+      "cycles": 1000,
+      "T2_us": 2440.0,
+      "delay_us": 0.01,
+      "mu0": 0.4,
+      "mu1": 0.1,
+      "C_first": 0.9999918033122813,
+      "C_last": 0.9999918033122813,
+      "C_min": 0.9999918033122813,
+      "C_max": 0.9999918033122813,
+      "target_met_model": true,
+      "accepted": 1000,
+      "rejected": 0,
+      "wrong_accepted": 0,
+      "correct": 1000,
+      "correct_all_fraction": 1.0,
+      "one_sided_95_lower_success": 0.9970087504549047,
+      "events_recovered": 1000,
+      "fragments_recovered": 2000,
+      "corrupt": 0,
+      "truth_tomography": {
+        "correlations": {
+          "XX": 1.0,
+          "YY": -1.0,
+          "XY": 0.07,
+          "YX": 0.05,
+          "ZZ": 1.0
+        },
+        "C": 1.0017983829094554,
+        "F": 1.0
+      },
+      "decoded_tomography": {
+        "correlations": {
+          "XX": 1.0,
+          "YY": -1.0,
+          "XY": 0.07,
+          "YX": 0.05,
+          "ZZ": 1.0
+        },
+        "C": 1.0017983829094554,
+        "F": 1.0
+      },
+      "basis_counts": {
+        "XX": {
+          "all": 200,
+          "accepted": 200
+        },
+        "YY": {
+          "all": 200,
+          "accepted": 200
+        },
+        "XY": {
+          "all": 200,
+          "accepted": 200
+        },
+        "YX": {
+          "all": 200,
+          "accepted": 200
+        },
+        "ZZ": {
+          "all": 200,
+          "accepted": 200
+        }
+      },
+      "median_commit_verify_ms": 1.3694989993382478,
+      "p95_commit_verify_ms": 2.3430346515851834,
+      "worker_processes": 4
+    },
+    {
+      "name": "longer_delay",
+      "cycles": 500,
+      "T2_us": 2440.0,
+      "delay_us": 1.0,
+      "mu0": 0.4,
+      "mu1": 0.1,
+      "C_first": 0.9991806637082878,
+      "C_last": 0.9991806637082878,
+      "C_min": 0.9991806637082878,
+      "C_max": 0.9991806637082878,
+      "target_met_model": false,
+      "accepted": 499,
+      "rejected": 1,
+      "wrong_accepted": 0,
+      "correct": 499,
+      "correct_all_fraction": 0.998,
+      "one_sided_95_lower_success": 0.9905477177919249,
+      "events_recovered": 500,
+      "fragments_recovered": 1000,
+      "corrupt": 0,
+      "truth_tomography": {
+        "correlations": {
+          "XX": 1.0,
+          "YY": -0.98,
+          "XY": 0.04,
+          "YX": 0.12,
+          "ZZ": 1.0
+        },
+        "C": 0.9932270636667127,
+        "F": 0.995
+      },
+      "decoded_tomography": {
+        "correlations": {
+          "XX": 1.0,
+          "YY": -0.98,
+          "XY": 0.04,
+          "YX": 0.1111111111111111,
+          "ZZ": 1.0
+        },
+        "C": 0.9928789664280881,
+        "F": 0.995
+      },
+      "basis_counts": {
+        "XX": {
+          "all": 100,
+          "accepted": 100
+        },
+        "YY": {
+          "all": 100,
+          "accepted": 100
+        },
+        "XY": {
+          "all": 100,
+          "accepted": 100
+        },
+        "YX": {
+          "all": 100,
+          "accepted": 99
+        },
+        "ZZ": {
+          "all": 100,
+          "accepted": 100
+        }
+      },
+      "median_commit_verify_ms": 1.3718649997827015,
+      "p95_commit_verify_ms": 3.0650751504254,
+      "worker_processes": 2
+    },
+    {
+      "name": "high_contrast",
+      "cycles": 500,
+      "T2_us": 4340.0,
+      "delay_us": 0.01,
+      "mu0": 0.8,
+      "mu1": 0.05,
+      "C_first": 0.9999953917156871,
+      "C_last": 0.9999953917156871,
+      "C_min": 0.9999953917156871,
+      "C_max": 0.9999953917156871,
+      "target_met_model": true,
+      "accepted": 500,
+      "rejected": 0,
+      "wrong_accepted": 0,
+      "correct": 500,
+      "correct_all_fraction": 1.0,
+      "one_sided_95_lower_success": 0.9940264484836504,
+      "events_recovered": 500,
+      "fragments_recovered": 1000,
+      "corrupt": 0,
+      "truth_tomography": {
+        "correlations": {
+          "XX": 1.0,
+          "YY": -1.0,
+          "XY": -0.1,
+          "YX": 0.08,
+          "ZZ": 1.0
+        },
+        "C": 1.0000499987500624,
+        "F": 1.0
+      },
+      "decoded_tomography": {
+        "correlations": {
+          "XX": 1.0,
+          "YY": -1.0,
+          "XY": -0.1,
+          "YX": 0.08,
+          "ZZ": 1.0
+        },
+        "C": 1.0000499987500624,
+        "F": 1.0
+      },
+      "basis_counts": {
+        "XX": {
+          "all": 100,
+          "accepted": 100
+        },
+        "YY": {
+          "all": 100,
+          "accepted": 100
+        },
+        "XY": {
+          "all": 100,
+          "accepted": 100
+        },
+        "YX": {
+          "all": 100,
+          "accepted": 100
+        },
+        "ZZ": {
+          "all": 100,
+          "accepted": 100
+        }
+      },
+      "median_commit_verify_ms": 1.237619999301387,
+      "p95_commit_verify_ms": 2.3372119498162625,
+      "worker_processes": 2
+    },
+    {
+      "name": "low_contrast",
+      "cycles": 500,
+      "T2_us": 2440.0,
+      "delay_us": 0.01,
+      "mu0": 0.2,
+      "mu1": 0.15,
+      "C_first": 0.9999918033122813,
+      "C_last": 0.9999918033122813,
+      "C_min": 0.9999918033122813,
+      "C_max": 0.9999918033122813,
+      "target_met_model": true,
+      "accepted": 0,
+      "rejected": 500,
+      "wrong_accepted": 0,
+      "correct": 0,
+      "correct_all_fraction": 0.0,
+      "one_sided_95_lower_success": 0.0,
+      "events_recovered": 500,
+      "fragments_recovered": 1000,
+      "corrupt": 0,
+      "truth_tomography": {
+        "correlations": {
+          "XX": 1.0,
+          "YY": -1.0,
+          "XY": 0.04,
+          "YX": -0.02,
+          "ZZ": 1.0
+        },
+        "C": 1.0000499987500624,
+        "F": 1.0
+      },
+      "decoded_tomography": {
+        "correlations": {
+          "XX": null,
+          "YY": null,
+          "XY": null,
+          "YX": null,
+          "ZZ": null
+        },
+        "C": null,
+        "F": null
+      },
+      "basis_counts": {
+        "XX": {
+          "all": 100,
+          "accepted": 0
+        },
+        "YY": {
+          "all": 100,
+          "accepted": 0
+        },
+        "XY": {
+          "all": 100,
+          "accepted": 0
+        },
+        "YX": {
+          "all": 100,
+          "accepted": 0
+        },
+        "ZZ": {
+          "all": 100,
+          "accepted": 0
+        }
+      },
+      "median_commit_verify_ms": 1.3137924997863593,
+      "p95_commit_verify_ms": 2.054606399906332,
+      "worker_processes": 2
+    }
+  ],
+  "wall_seconds": 27.25760517799972,
+  "limitations": [
+    "Ideal H/CNOT and reduced R29 dephasing; no gate errors or bath memory.",
+    "Stationary Poisson photon counts, fixed window; no laser dynamics, time tags or calibrated latency.",
+    "Quantum reset simulated each cycle; real database reopening each cycle, actual subprocess restart every 250 cycles, one injected process exit; not physical power failure.",
+    "Finite synthetic tomography may exceed physical bounds; accepted-only tomography may be biased. No measured coherence.",
+    "Classical confidence bounds assume independent Bernoulli trials in the synthetic model."
+  ]
+}
