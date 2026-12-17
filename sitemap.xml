@@ -1,31 +1,43 @@
 <?xml version='1.0' encoding='utf-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index.html"/>
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index-es.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/index.html"/>
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/object-c7-1.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/object-c7-1.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/object-c7-1-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/object-c7-1.html"/>
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/physical-parameters.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/physical-parameters.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/physical-parameters-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/physical-parameters.html"/>
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/reproduce-quick.html</loc>
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/publications.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/publications.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/publications-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/publications.html"/>
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/downloads/preprints/2026-12-06/C7-1-review.pdf</loc>
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/downloads/preprints/2026-12-06/hybrid-NV-graphene-review.pdf</loc>
-  </url>
-  <url>
-    <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/downloads/preprints/CQL-arxiv-preprints-2026-12-06.zip</loc>
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/genesis-research-20261208/index.html</loc>
@@ -56,6 +68,9 @@
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/research-integrity.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/research-integrity.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/research-integrity-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/research-integrity.html"/>
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/academic-bibliography.html</loc>
@@ -71,45 +86,81 @@
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/mathematical-errata.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/mathematical-errata.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/mathematical-errata-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/mathematical-errata.html"/>
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/research-register.html</loc>
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/diamond-machine.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/diamond-machine.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/diamond-machine-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/diamond-machine.html"/>
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/diamond-machine-es.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/diamond-machine.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/diamond-machine-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/diamond-machine.html"/>
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/pre-submission-review-20261206.html</loc>
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/research-roadmap.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/research-roadmap.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/research-roadmap-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/research-roadmap.html"/>
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/research-roadmap-es.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/research-roadmap.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/research-roadmap-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/research-roadmap.html"/>
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/operational-architecture.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/operational-architecture.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/operational-architecture-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/operational-architecture.html"/>
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/operational-architecture-es.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/operational-architecture.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/operational-architecture-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/operational-architecture.html"/>
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/publications-es.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/publications.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/publications-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/publications.html"/>
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/object-c7-1-es.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/object-c7-1.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/object-c7-1-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/object-c7-1.html"/>
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/physical-parameters-es.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/physical-parameters.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/physical-parameters-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/physical-parameters.html"/>
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/mathematical-errata-es.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/mathematical-errata.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/mathematical-errata-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/mathematical-errata.html"/>
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/research-integrity-es.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/research-integrity.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/research-integrity-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/research-integrity.html"/>
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/archived-dossier.html</loc>
@@ -119,15 +170,27 @@
   <url><loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/preprints/hybrid-nv-graphene-2026-12-06.html</loc><lastmod>2026-12-11</lastmod></url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/research-priority.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/research-priority.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/research-priority-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/research-priority.html"/>
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/research-priority-es.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/research-priority.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/research-priority-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/research-priority.html"/>
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/experimental-evidence-atlas.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/experimental-evidence-atlas.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/experimental-evidence-atlas-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/experimental-evidence-atlas.html"/>
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/experimental-evidence-atlas-es.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/experimental-evidence-atlas.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/experimental-evidence-atlas-es.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diegoalonsok-png.github.io/carbon-quantum-lab/site/experimental-evidence-atlas.html"/>
   </url>
   <url>
     <loc>https://diegoalonsok-png.github.io/carbon-quantum-lab/site/foundational-evidence.html</loc>
